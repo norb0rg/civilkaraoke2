@@ -1,0 +1,21 @@
+# Let It Be's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| C G | Am F | C G | F Em C C | C G | Am F | C G | F Em C C |
+# bars 9-16
+| C G | Am F | C G | F Em C C | Am C/G | F C | C G | F Em C C |
+# bars 17-24
+| C G | Am F | C G | F Em C C | C G | Am F | C G | F Em C C |
+# bars 25-32
+| Am C/G | F C | C G | F Em C C | Am G | F C | C G | F Em C C |
+# bars 33-40
+| F Em C C | Bb Am F C | F Em C C | Bb Am F C | C G | Am F | C G | F Em C C |
+# bars 41-48
+| C G | Am F | C G | F Em C C | Am C/G | F C | C G | F Em C C |
+# bars 49-56
+| C G | Am F | C G | F Em C C | C G | Am F | C G | F Em C C |
+# bars 57-64
+| Am C/G | F C | C G | F Em C C | Am G | F C | C G | F Em C C |
+# bars 65-70
+| Am G | F C | C G | F Em C C | F C G C | Bb Am F C |

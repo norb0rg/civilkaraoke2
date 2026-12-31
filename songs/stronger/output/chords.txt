@@ -1,0 +1,33 @@
+# Stronger's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Ebm Gb | B | Ebm | Db | Ab/C | B Bb | Ebm | Db |
+# bars 9-16
+| Ab/C | B | Ebm | Db | Ab/C | B | Ebm | Db |
+# bars 17-24
+| Ab/C | B | Ebm | Db | Ab/C | B | Ebm | Db |
+# bars 25-32
+| Ab/C | B | Ebm | Db | Ab/C | B | Ebm | Db |
+# bars 33-40
+| Ab/C | B Bb | Ebm | Db | Ab/C | B | Ebm | Db |
+# bars 41-48
+| Ab/C | B | Ebm | Db | Ab/C | B | Ebm | Db |
+# bars 49-56
+| Ab/C | B | Ebm | Db | Ab/C | B | Ebm | Db |
+# bars 57-64
+| Ab/C | B | Ebm | Db | Ab/C | B Bb | Ebm | Db |
+# bars 65-72
+| Ab/C | B | Ebm | Db | Ab/C | B Bb | Ebm | Db |
+# bars 73-80
+| Ab/C | B | Ebm | Db | Ab/C | B | Ebm | Db |
+# bars 81-88
+| Ab/C | B | Ebm | Db | Ab/C | B Bb | Ebm | Db |
+# bars 89-96
+| Ab/C | B | Ebm | Db | Ab/C | B Bb | Ebm | Db |
+# bars 97-104
+| Ab/C | B Bb | Ebm | Db | Ab/C | B Bb | Ebm | Db |
+# bars 105-112
+| Ab/C | B Bb | Ebm | - | - | - | Db | Ab/C |
+# bars 113-114
+| B | Ebm |

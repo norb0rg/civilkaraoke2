@@ -1,0 +1,118 @@
+// Rock the Casbah, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The shouted lines in bars 107, 110-111, 114-115 and 119 have crosses and no notes on the sheet. They are given
+// A, the note the verses are sung on. "Funda-" is one cross in bar 110 and is split in two here.
+// The words of bars 37-41, 70-74, 105-109 and 117-119 are cut off in vocals.pdf and come from the chords page.
+// How "crazy" is shared over three notes in bar 72 is a guess.
+// The chords page fills bars 2-9 of the intro; bar 1 is taken to be drums alone.
+title: Rock the Casbah
+artist: The Clash
+bpm: 130
+key: Am
+octave: -1
+beat: rock
+chords: N.C. Dm Am+G Em+Fmaj7 Em+C Dm Am+G Em+Fmaj7 Em+C
+chords: Am Em7 G Dm Am Em7 G Dm Am Em7 G Dm Am Em7 F F
+chords: Dm Am+G Em+Fmaj7 Em+C Dm Am+G Em+Fmaj7 Em+C
+chords: Am Em7 G Dm Am Em7 G Dm Am Em7 G Dm Am Em7 F F
+chords: Dm Am+G Em+Fmaj7 Em+C Dm Am+G Em+Fmaj7 Em+C
+chords: Am Am Am Am Am Am Am Am Fmaj7 Fmaj7 Fmaj7 G Am Am Am Am
+chords: Dm Am+G Em+Fmaj7 Em+C Dm Am+G Em+Fmaj7 Em+C
+chords: Am Em7 G Dm Am Em7 G Dm Am Em7 G Dm Am Em7 F F
+chords: Dm Am+G Em+Fmaj7 Em+C Dm Am+G Em+Fmaj7 Em+C
+chords: Dm Am+G Em+Fmaj7 Em+C Dm Am+G Em+Fmaj7 Em+C Dm Am+G Em+Fmaj7 Em+C Dm Am+G
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 r:3 #Verse_1 Now:C5:.5 the:A4:.5
+10 king:A4:1 told:A4:.5 the:A4:.5 boo-:C5:.5 gie:A4:.5 men:A4:1 /
+11 r:2.5 You:C5:.5 have:A4:.5 to:A4:.5
+12 let:A4:.5 that:A4:.5 ra-:A4:.5 ga:A4:.5 r:.5 drop:D5:1.5 /
+13 r:3.5 The:C5:.5
+14 o-:A4:.5 il:A4:.5 down:A4:.5 the:A4:.5 de-:C5:.5 sert:A4:.5 way:A4:1 /
+15 r:3 Has:C5:.5 been:A4:.5
+16 sha-:A4:.5 ken:A4:.5 to:A4:.5 the:A4:.5 r:.5 top:D5:1.5 /
+17 r:3.5 The:C5:.5
+18 Sheik:A4:.5 he:A4:.5 drove:A4:.5 his:A4:.5 Ca-:C5:.5 dil-:A4:.5 lac:A4:1 /
+19 r:2.5 He:C5:.5 went:A4:.5 a':A4:.5
+20 crui-:A4:.5 sin':A4:.5 down:A4:.5 the:A4:.5 ville:D5:.5 ~:B4:.5 ~:A4:1 /
+21 r:3.5 The:B4:.5
+22 muezz-:C5:.5 in:A4:.5 was:A4:.5 a'-:A4:.5 stand-:C5:.5 ing:A4:.5 ~:A4:1 /
+23 r:3 On:C5:.5 the:A4:.5
+24 ra-:A4:.5 di-:A4:.5 a-:A4:.5 tor:A4:.5 grill:D5:.5 ~:A4:.5 ~:A4:.5 ~:G4:.5
+25 ~:A4:1 r:2.5 / #Chorus Sha-:F5:.5
+26 reef:F5:.5 ~:E5:.5 ~:D5:.5 don't:C5:.5 like:E5:1 it:D5:.5 ~:C5:.5 /
+27 r:4
+28 Rock-:D5:.5 in':B4:.5 the:B4:.5 Cas-:A4:.5 r:.5 bah:A4:.5 r:1 /
+29 Rock:D5:.5 r:.5 the:B4:.5 Cas-:A4:.5 r:.5 bah:A4:.5 r:.5 / Sha-:F5:.5
+30-32 = 26-28
+33 Rock:D5:.5 r:.5 the:B4:.5 Cas-:A4:.5 r:.5 bah:A4:.5 r:.5 / #Verse_2 By:A4:.5
+34 or-:A4:.5 der:A4:.5 of:A4:.5 the:A4:.5 pro-:C5:1 phet:A4:1 /
+35 r:3.5 We:A4:.5
+36 ban:A4:.5 that:A4:.5 r:.5 boo-:A4:.5 gie:A4:.75 sound:D5:.75 ~:B4:.5
+37 ~:A4:1 r:2.5 / De-:C5:.5
+38 ge-:A4:.5 ne-:A4:.5 rate:A4:.5 the:A4:.5 faith-:C5:1 ful:A4:1 /
+39 r:2.5 With:A4:1 that:A4:.5
+40 cra-:A4:.5 zy:A4:1 Cas-:A4:.5 bah:A4:1 sound:D5:1 /
+41 r:3 But:C5:.5 the:A4:.5
+42 Be-:A4:.5 dou-:A4:.5 in:A4:.5 they:A4:.5 brought:C5:.5 out:A4:.5 r:.5 / The:A4:.25 e-:A4:.25
+43 lec-:A4:.5 tric:A4:.5 ca-:A4:.5 mel:G4:.5 drum:A4:1 r:.5 / The:A4:.5
+44 lo-:A4:.5 cal:A4:.5 gui-:A4:.5 tar:A4:.5 pick-:D5:.5 er:A4:.5 / Got:A4:.5 his:A4:.5
+45 gui-:A4:.5 tar:A4:.5 pick-:A4:.5 in':A4:.5 thumb:A4:1.5 / As:A4:.5
+46 soon:A4:1 as:A4:.5 the:A4:.5 Sha-:C5:.5 rif:A4:.5 r:1 /
+47 Cleared:A4:1 the:B4:1 square:A4:1 r:1 /
+48 They:A4:.5 be-:A4:.5 gan:A4:.5 to:A4:.5 wail:C5:.5 ~:A4:.5 ~:A4:.5 ~:G4:.5
+49 ~:A4:.5 ~:C5:.5 ~:A4:.5 ~:G4:.5 ~:A4:1 r:.5 / #Chorus Sha-:F5:.5
+50-56 = 26-32
+57 Rock:D5:.5 r:.5 the:B4:.5 Cas-:A4:.5 r:.5 bah:A4:.5 r:.5 / #Bridge Now:A4:.5
+58 o-:A4:.5 ver:A4:.5 at:A4:.5 the:A4:.5 tem-:C5:.5 ple:A4:.5 ~:A4:1 /
+59 r:2.5 Oh!:A4:1 They:A4:.5
+60 real-:A4:.5 ly:A4:.5 pack:A4:.5 'em:A4:.5 in:A4:1 r:1 /
+61 r:3.5 The:A4:.5
+62 in:A4:.5 crowd:A4:1 say:A4:.25 it's:A4:.25 r:.5 cool:A4:.5 r:1 /
+63 r:2.5 To:A4:.5 dig:A4:.5 this:A4:.5
+64 chan-:A4:1 ting:A4:1 thing:A4:1 r:1 /
+65 r:2.5 But:A4:.5 as:A4:.5 the:G4:.5
+66 wind:A4:1 changed:A4:.75 di-:G4:.75 rec-:C5:.75 tion:A4:.75 /
+67 r:2.5 And:A4:1 the:G4:.5
+68 tem-:A4:.5 ple:A4:.5 band:A4:.75 took:A4:.25 r:1 five:A4:1 /
+69 r:3.5 The:A4:.5
+70 crowd:A4:1 caught:A4:.5 a:A4:.5 whiff:C5:.5 ~:G4:.5 ~:A4:1 /
+71 r:3 Of:A4:.5 that:A4:.5
+72 cra-:A4:.5 zy:A4:.5 ~:A4:.5 Cas-:A4:.5 r:.5 bah:A4:.5 r:1
+73 jive:E5:3.5 / #Chorus Sha-:F5:.5
+74-80 = 26-32
+81 Rock:D5:.5 r:.5 the:B4:.5 Cas-:A4:.5 r:.5 bah:A4:.5 r:.5 / #Verse_3 The:A4:.5
+82 king:A4:.5 called:A4:.5 up:A4:.5 his:A4:.5 jet:D5:.75 figh-:A4:.75 ters:A4:.5 /
+83 r:2.5 He:A4:.5 said:A4:.5 You:A4:.5
+84 bet-:A4:.5 ter:A4:.5 earn:A4:.5 your:A4:.5 r:.5 pay:E5:1.5 /
+85 r:2.5 Drop:D5:1 your:A4:.5
+86 bombs:A4:1 bet-:A4:1/3 ween:A4:1/3 the:A4:1/3 mi-:D5:1/3 na-:A4:1/3 rets:A4:1/3 r:1 /
+87 r:2.5 Down:C5:1 the:A4:.5
+88 Cas-:A4:1 bah:A4:1 way:E5:2 /
+89 r:3.5 As:G4:.5
+90 soon:A4:1 as:A4:.5 the:A4:.5 Sha-:C5:.5 ~:A4:.5 rif:A4:.5 was:A4:.5 /
+91 Chauff-:A4:.5 eured:A4:.5 out-:A4:.5 ta:G4:.5 there:A4:1 r:.5 / The:G4:.5
+92 jet:A4:1 pi-:A4:.5 lots:A4:.5 tuned:C5:.5 ~:A4:.5 to:A4:.5 / The:G4:.5
+93 cock-:A4:.5 pit:A4:.5 ra-:A4:.5 dio:G4:.5 blare:A4:1 r:.5 / As:A4:.5
+94 soon:A4:1 as:A4:.5 the:A4:.5 Sha-:C5:1 rif:A4:.5 was:A4:.5 /
+95 Out:A4:.5 of:A4:.5 their:A4:1 hair:A4:1 r:.5 / The:A4:.5
+96 jet:A4:1 pi-:A4:.5 lots:A4:.5 wailed:C5:.5 ~:A4:.5 ~:A4:.5 ~:G4:.5
+97 ~:A4:3 r:.5 / #Chorus Sha-:F5:.5
+98-104 = 26-32
+105-106 = 29-30
+107 Thinks:A4:.5 it's:A4:.5 not:A4:1 ko-:A4:1 sher:A4:1 /
+108-108 = 28-28
+109 Rock:D5:.5 r:.5 the:B4:.5 Cas-:A4:.5 r:.5 bah:A4:.5 r:.5 / #Fade_Out Sha-:F5:.5
+110 reef:F5:.5 ~:E5:.5 ~:D5:.5 don't:C5:.5 like:E5:1 it:D5:.5 / Fun-:A4:.25 da-:A4:.25
+111 men-:A4:.5 tal-:A4:.5 ly:A4:.5 can't:A4:.5 take:A4:1 it:A4:1 /
+112-113 = 28-29
+114 reef:F5:.5 ~:E5:.5 ~:D5:.5 don't:C5:.5 like:E5:1 it:D5:.5 / You:A4:.5
+115 know:A4:.5 he:A4:.5 real-:A4:.5 ly:A4:.5 hates:A4:1 it:A4:1 /
+116-118 = 28-30
+119 Real-:A4:.5 ly,:A4:.5 real-:A4:.5 ly:A4:.5 hates:A4:1 it:A4:1

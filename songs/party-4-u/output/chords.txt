@@ -1,0 +1,27 @@
+# Party 4 U's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| F# | - | - | - | - | - | - | - |
+# bars 9-16
+| - | G# | A#m | C# | F# | G# | A#m | C# |
+# bars 17-24
+| F# | G# | A#m | C# | F# | G# | A#m | C# |
+# bars 25-32
+| F# | G# | A#m | C# | F# | G# | A#m | C# |
+# bars 33-40
+| F# | G# | A#m | C# | F# | G# | A#m | C# |
+# bars 41-48
+| F# | Fm | A#m | Gm7b5 | F# | Fm | A#m | G#dim/D |
+# bars 49-56
+| F# | Fm | A#m | Gm7b5 | F# | Fm | A#m | - |
+# bars 57-64
+| D#m | C#/F | D#m | C#/F G# | D#m | C#/F | D#m | C#/F G# |
+# bars 65-72
+| D#m | C#/F | D#m | C#/F G# | D#m | C#/F | D#m | C#/F G# |
+# bars 73-80
+| D#m | C#/F | D#m | C#/F G# | D#m | C#/F | D#m | C#/F G# |
+# bars 81-88
+| D#m | C#/F | D#m | C#/F G# | D#m | C#/F | D#m | C#/F G# |
+# bars 89-96
+| D#m | C#/F | D#m | C#/F G# | D#m | C#/F | D#m | C#/F |

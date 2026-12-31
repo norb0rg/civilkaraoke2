@@ -1,0 +1,19 @@
+# Heart of Gold's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Em7 | D Em | Em7 | D Em | Em C | D G | Em C | D G |
+# bars 9-16
+| Em C | D G | Em7 | D Em | Em C | D D G G/F# | Em C | D D G G/F# |
+# bars 17-24
+| Em C | D D G G/F# | Em7 | G | C | G | Em7 | G |
+# bars 25-32
+| C | G | Em C | D G | Em C | D G | Em C | D G |
+# bars 33-40
+| Em7 | D Em | Em C | D D G G/F# | Em C | D D G G/F# | Em C | D D G G/F# |
+# bars 41-48
+| Em7 | G | C | G | Em7 | G | C | G |
+# bars 49-56
+| Em C | D G | Em C | D G | Em C | D G | Em7 | D Em |
+# bars 57-64
+| Em7 | D Em | Em7 | D Em | - | G | C | G |

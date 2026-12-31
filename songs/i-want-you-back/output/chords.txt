@@ -1,0 +1,17 @@
+# I Want You Back's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Ab | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab | - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab |
+# bars 9-16
+| - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab | - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab |
+# bars 17-24
+| - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab | - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab |
+# bars 25-32
+| - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab | - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab |
+# bars 33-40
+| - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab | - | Db | Fm Ab/C Db Ab | - |
+# bars 41-48
+| - | - | - | - | - | - | Db | Fm Ab/C Db Ab |
+# bars 49-54
+| Bbm Eb Ab Ab | - | Db | Fm Ab/C Db Ab | Bbm Eb Ab Ab | - |

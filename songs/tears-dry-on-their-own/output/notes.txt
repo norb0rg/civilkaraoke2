@@ -1,0 +1,108 @@
+// Tears Dry On Their Own, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Spoken notes (x in the tab) have no pitch there, so they are given a note on the same string. Bends are written as the note they reach.
+// Words cut off in vocals.pdf come from the chords page.
+title: Tears Dry On Their Own
+artist: Amy Winehouse
+bpm: 122
+key: C#m
+beat: rock
+chords: E6/B E6/B C#m6/A# A+A/G# F#m E6/B C#m6/A# A+A/G# F#m E6/B C#m6/A# A+A/G# F#m E6/B C#m6/A# A+A/G#
+chords: F#m+G#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m F# A E6/B C#m6/A# A+A/G# F#m E6/B C#m6/A# A+A/G#
+chords: F#m E6/B C#m6/A# A+A/G# F#m E6/B C#m6/A# A+A/G# F#m+G#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m F#
+chords: A Bsus4 Bsus4 Bsus4 B/A G#7 C#m A A Bsus4 Bsus4 Bsus4 Bsus4 E6/B C#m6/A# A+A/G#
+chords: F#m E6/B C#m6/A# A+A/G# F#m+G#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m F# A A+F#m7 G#m7+C#m A+F#m7
+chords: G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m A+F#m7 G#m7+C#m C#m
+1 #Verse_1 r:3.75 All:s4f2:.25
+2 ~:s4f2:.25 I:s4f4:.5 can:s4f6:.75 e-:s3f4:.25 ver:s3f4:.25 be:s3f4:.5 to:s3f6:.25 you:s3f4:.25 r:.5 / Is:s4f6:.25 a:s4f6:.25
+3 dark-:s3f4:.5 ness:s3f4:.5 that:s3f4:.5 we:s3f6:.5 knew:s3f4:1.5 / And:s3f3:.5
+4 this:s4f6:.5 re-:s4f4:.5 gret:s4f6:.5 I've:s4f4:.5 got:s4f6:.5 ~:s4f4:.5 ac-:s5f7:.5 cus-:s4f6:.5
+5 ~:s4f6:.25 tomed:s4f4:.75 to:s5f7:1 r:2 /
+6 Once:s3f4:.5 it:s4f7:.25 was:s4f6:.5 so:s4f7:.25 right:s3f4:1.5 r:.5 / When:s4f6:.5
+7 we:s3f4:.25 were:s4f7:.5 at:s4f6:.5 our:s4f7:.5 height:s3f4:1.25 r:1 /
+8 Wai-:s4f6:.5 ting:s4f6:.5 for:s4f6:.5 you:s4f4:.5 in:s4f6:.5 the:s4f4:.5 ho-:s5f7:.5 tel:s4f6:.5
+9 ~:s4f6:.25 at:s4f4:.75 night:s5f7:1 r:1 / I:s4f6:1/3 knew:s3f4:1/3 I:s4f6:1/3
+10 had-:s3f4:.5 n't:s4f7:.25 met:s4f6:.5 my:s4f7:.25 match:s3f4:.5 r:1.5 / But:s3f4:.25 every:s4f6:.25
+11 mo-:s3f4:.25 ment:s4f6:.5 r:.25 we:s4f6:.25 could:s4f7:.25 snatch:s3f4:1 r:1 / I:s3f4:.5
+12 don't:s4f6:.5 know:s4f6:.5 why:s4f6:.5 I:s4f6:.5 r:.5 got:s4f6:.5 r:.5 so:s4f6:.5
+13 ~:s4f6:.5 at-:s4f4:.25 tached:s5f7:1.25 r:1.25 / It's:s4f6:.25 my:s3f4:.25 re-:s4f6:.25
+14 spon-:s3f4:.5 si-:s4f7:.25 bi-:s4f6:.25 li-:s4f7:.25 ty:s3f4:.75 r:1.25 / And:s4f6:.25 you:s3f4:.25 don't:s4f6:.25
+15 owe:s3f4:.5 no-:s4f7:.5 thing:s4f6:.5 to:s4f7:.5 me:s3f4:1 / But:s3f4:.5 to:s3f4:.5
+16 walk:s4f6:.5 a-:s4f4:.5 way:s4f6:.5 I:s4f4:.5 have:s4f6:.5 no:s4f4:.5 ca-:s5f7:.5 pa-:s4f6:.5
+17 ~:s4f6:.25 ci-:s4f4:.75 ty:s5f7:1 r:1.75 / He:s5f7:.25
+18 ~:s5f7:.75 #Chorus walks:s3f9:1.5 a-:s2f7:.25 way:s2f7:.25 ~:s2f5:.5 r:.75 /
+19 r:.5 The:s3f4:.5 sun:s2f5:.5 goes:s2f7:1 down:s2f7:1 r:.5 /
+20 r:.5 He:s3f6:.5 ~:s3f9:.5 takes:s2f7:.75 the:s2f5:.25 day:s2f5:.75 ~:s2f4:.5 / but:s2f4:.25
+21 I'm:s2f4:.5 r:.5 grown:s2f5:.5 r:1 / And:s3f6:.5 in:s3f6:.5 your:s2f9:.5
+22 ~:s2f9:1 way,:s2f9:.5 ~:s2f7:.5 r:.5 / in:s3f6:.5 this:s3f6:.5 blue:s2f9:.5
+23 ~:s2f9:.5 r:.5 shade:s2f8:.5 ~:s2f7:.5 r:.5 / My:s2f9:.5 ~:s2f7:.5 ~:s2f5:.5
+24 tears:s3f9:.5 ~:s3f6:.5 dry:s3f9:1 on:s3f9:.5 their:s3f9:1 own:s3f9:.5
+25 ~:s3f9:2 r:2 /
+26 #Verse_2 I:s3f4:.25 don't:s4f7:.25 un-:s4f6:.25 der-:s4f7:.25 stand:s3f4:1 r:1.5 / Why:s4f6:.5
+27 do:s3f4:.25 I:s4f7:.5 stress:s4f6:.5 the:s4f7:.25 man:s3f4:1.5 r:.5 / When:s3f6:.5
+28 there's:s4f6:.5 so:s4f4:.5 ma-:s4f6:.5 ny:s4f4:.5 big-:s4f6:.5 ~:s4f4:.5 ger:s5f7:.5 things:s4f6:.5
+29 ~:s4f6:.25 at:s4f4:.75 hand:s5f7:1 r:1.25 / We:s4f6:.25 could:s3f4:.25 a:s4f6:.25
+30 ne-:s3f4:.25 ver:s4f7:.75 had:s4f6:.25 it:s4f7:.25 all:s3f4:1.5 r:.5 / We:s4f6:.5
+31 had:s3f4:.5 to:s4f7:.25 hit:s4f6:.5 a:s4f7:.25 wall:s3f4:1.5 r:.5 / So:s3f6:.5
+32 this:s2f5:.5 is:s4f6:.5 i-:s4f4:.5 ne-:s2f5:.5 vi-:s4f6:.5 ta-:s4f6:.5 ble:s2f5:1
+33 with-:s2f5:.5 drawal:s3f6:1 r:1.75 / E-:s4f6:.25 ven:s3f4:.25 if:s4f6:.25
+34 I:s3f4:.5 stop:s4f7:1/3 wan-:s4f6:1/3 ting:s4f7:1/3 you:s3f4:1.5 r:.5 / A:s4f6:.25 per-:s4f6:.25
+35 spec-:s3f4:.5 tive:s4f7:.25 pu-:s4f6:.5 shes:s4f7:.25 r:.5 through:s3f4:1.5 / I'll:s3f4:.5
+36 be:s4f6:.5 some:s4f4:.5 next:s4f6:.5 man's:s4f6:.5 ~:s4f4:.5 o-:s4f6:.5 ther:s4f6:.5 wo-:s4f6:.5
+37 ~:s4f6:.25 man:s4f4:.75 soon:s5f7:1 r:.75 / I:s3f4:.5 r:.25 can:s3f4:.25 not:s3f4:.25
+38 play:s2f5:2/3 my-:s3f4:1/3 self:s2f5:.25 a-:s2f7:.25 gain:s2f9:1 ~:s2f7:.5 r:.25 / I:s3f4:.25 should:s2f5:.25 just:s3f4:.25
+39 be:s2f5:.25 my:s2f5:.5 own:s2f7:.5 ~:s2f9:.75 best:s2f9:1 friend:s2f9:.75 / Not:s2f7:.25
+40 r:.5 my-:s2f5:.5 self:s2f5:.5 ~:s2f2:.5 in:s2f5:.25 the:s2f5:.25 head:s2f5:.5 with:s2f5:.5 r:.5
+41 r:.5 stu-:s2f5:.5 pid:s3f6:.25 men:s3f6:.75 r:1.75 / He:s3f4:.25
+42 ~:s3f4:.75 #Chorus walks:s3f9:1.5 a-:s2f7:.25 way:s2f7:.25 ~:s2f5:.5 r:.75 /
+43 r:.5 The:s3f4:.5 sun:s2f5:.5 goes:s2f7:1 down:s2f7:1 r:.5 /
+44 r:.5 He:s3f6:.5 ~:s3f9:.5 takes:s2f7:.75 the:s2f5:.25 day:s2f5:.75 ~:s2f4:.5 / but:s2f4:.25
+45 I'm:s2f4:.75 grown:s2f5:.75 r:1 / And:s3f6:.5 in:s3f6:.5 your:s2f9:.5
+46 ~:s2f9:1 way,:s2f9:.5 ~:s2f7:.5 r:.5 / in:s3f6:.5 this:s3f6:.5 blue:s2f9:.5
+47 ~:s2f9:.5 r:.5 shade:s2f8:.5 ~:s2f7:.5 r:.5 / My:s2f9:.5 ~:s2f7:.5 ~:s2f5:.5
+48 tears:s3f9:.5 ~:s3f6:.5 dry:s3f9:1 on:s3f9:.5 their:s3f9:1 own:s3f9:.5
+49 ~:s3f9:2 r:1.5 / So:s3f6:.5
+50 #Bridge we:s2f5:.5 are:s2f5:1 his-:s2f7:.75 to-:s3f6:.25 ry:s3f6:.75 r:.5 / Your:s3f6:.25
+51 sha-:s2f5:.5 dow:s2f5:1 co-:s2f7:.75 vers:s3f6:.25 me:s3f6:.75 r:.25 / The:s3f6:.5
+52 sky:s2f5:.5 r:.5 a-:s3f6:.5 bove:s2f5:.5 r:.5 a-:s2f7:.5 r:.5 blaze:s1f7:.5
+53 ~:s1f7:1.5 ~:s2f9:1.5 r:.5 / He:s2f9:.5
+54 ~:s2f9:.5 ~:s2f7:.25 ~:s2f5:.25 #Interlude walks:s2f5:1.25 a-:s2f7:.25 way:s2f7:.5 ~:s2f5:.5 r:.5 /
+55 r:.5 The:s3f4:.5 sun:s2f5:.5 goes:s2f7:1 down:s2f7:1 r:.5 /
+56 r:.5 He:s3f6:.5 ~:s3f9:.5 takes:s2f7:.75 the:s2f5:.25 day:s2f5:.75 ~:s2f4:.75
+57 ~:s2f4:.25 / but:s3f6:.25 I'm:s2f5:.5 grown:s3f8:.5 r:1 / And:s3f4:.5 in:s3f4:.5 your:s2f9:.5
+58 ~:s2f9:1 way,:s2f9:.5 ~:s2f7:.5 r:.5 / in:s3f6:.5 this:s3f6:.5 blue:s2f9:.5
+59 ~:s2f9:.5 r:.5 shade:s2f8:.5 ~:s2f7:.5 r:.5 / My:s2f9:.5 ~:s2f7:.5 ~:s2f5:.5
+60 tears:s3f9:1 dry:s3f9:1 on:s3f9:.5 their:s3f9:1 own:s3f9:.5
+61 ~:s3f9:2 r:1.5 / I:s4f6:.5
+62 #Verse_3 wish:s4f4:.5 I:s4f6:1/3 could:s3f4:1/3 say:s3f4:1/3 no:s3f4:.25 re-:s3f6:.25 grets:s3f4:.5 r:1 / And:s4f6:.25 no:s4f6:.25
+63 emo-:s3f4:.5 tio-:s3f4:.5 nal:s3f6:.5 debts:s3f4:1 r:1 / Cause:s3f6:.5
+64 as:s2f5:.5 we:s3f6:.5 kiss:s2f5:.5 good-:s3f6:.5 bye:s3f9:1 the:s2f5:.5 sun:s2f7:.5
+65 ~:s2f7:.25 sets:s3f6:.5 r:2.75 / So:s3f4:.5
+66 we:s2f5:.5 are:s3f6:.5 his-:s2f5:.5 to-:s2f7:.25 ry:s2f9:1.25 r:.5 / The:s3f6:.5
+67 sha-:s2f5:.5 dow:s3f6:.5 co-:s2f5:.25 vers:s2f7:.25 me:s2f9:1 r:1 / The:s3f6:.5
+68 sky:s2f7:.5 a-:s2f7:.5 bove:s2f9:.25 a-:s2f9:.5 blaze:s2f10:.75 ~:s2f9:.5 r:.5 / on-:s2f9:.5
+69 ly:s2f9:.5 lo-:s2f8:1 vers:s2f5:.5 see:s2f5:1 r:.75 / He:s3f4:.25
+70 ~:s3f4:.75 #Chorus walks:s3f9:1.5 a-:s2f7:.25 way:s2f7:.25 ~:s2f5:.5 r:.75 /
+71 r:.5 The:s3f4:.5 sun:s2f5:.5 goes:s2f7:1 down:s2f7:1 r:.5 /
+72 r:.5 He:s3f6:.5 ~:s3f9:.5 takes:s2f7:.75 the:s2f5:.25 day:s2f5:.75 ~:s2f4:.5 / but:s2f4:.25
+73 I'm:s2f4:.75 grown:s2f5:.75 r:1 / And:s3f6:.5 in:s3f6:.5 your:s2f9:.5
+74 ~:s2f9:1 way,:s2f9:.5 ~:s2f7:.5 r:.5 / my:s3f6:.5 r:.5 blue:s2f9:.5
+75 r:1 shade:s2f8:.5 ~:s2f7:.5 r:.5 / My:s2f8:.5 ~:s2f7:.5 ~:s2f5:.5
+76 tears:s3f9:.5 ~:s3f6:.5 dry:s3f9:.5 ~:s3f6:.5 on:s3f9:.5 r:.5 their:s3f6:.5 own:s3f6:.5
+77 ~:s3f6:.5 ~:s2f7:1 ~:s2f9:1.5 / He:s2f9:.5 ~:s2f8:.25 ~:s2f7:.25
+78 ~:s2f7:.5 #Chorus walks:s2f5:1.5 r:.25 a-:s2f7:.25 way:s2f7:.25 ~:s2f5:.5 r:.75 /
+79 r:.5 The:s3f4:.5 sun:s2f5:.5 goes:s2f7:1 down:s2f7:1 r:.5 /
+80 r:.5 He:s3f6:.5 ~:s3f9:.5 takes:s2f7:.75 the:s2f5:.25 day:s2f5:.75 ~:s2f4:.5 / but:s2f4:.25
+81 I:s2f4:.75 am:s3f4:.75 grown:s3f8:1 / And:s3f6:.5 in:s3f6:.5 your:s2f9:.5
+82 ~:s2f9:1 way,:s2f9:.5 ~:s2f7:.5 r:.5 / my:s3f6:.5 r:.5 deep:s2f9:.5
+83 r:1 shade:s2f10:.5 ~:s2f9:.5 ~:s2f7:.5 ~:s2f9:.5 / My:s2f5:1
+84 tears:s2f5:1 dry:s2f5:1 on:s2f5:.5 their:s2f5:1 own:s2f5:.5
+85 ~:s2f5:1.5 ~:s3f6:1 r:1 / He:s3f4:.5
+86 ~:s3f4:.75 walks:s3f9:1.5 a-:s2f7:.25 way:s2f7:.25 ~:s2f5:.5 r:.75 /
+87 r:.5 The:s3f4:.5 sun:s2f5:.5 goes:s2f7:1 down:s2f7:1 r:.5 /
+88 r:.5 He:s3f6:.5 ~:s3f9:.5 takes:s2f7:.75 the:s2f5:.25 day:s2f5:.75 ~:s2f4:.5 / but:s2f4:.25
+89 I'm:s2f4:.75 grown:s2f5:.75 r:1 / And:s3f6:.5 in:s3f6:.5 your:s2f9:.5
+90 ~:s2f9:1 way,:s2f9:.5 ~:s2f7:.5 r:.5 / my:s3f6:.5 r:.5 deep:s2f9:.5
+91 r:1 shade:s2f10:.5 ~:s2f9:.5 r:.5 / My:s2f10:.5 ~:s2f9:.5 ~:s2f5:.5
+92 ~:s2f5:.5 r:.5 tears:s1f5:.5 dry:s2f9:1.5 ~:s2f7:.75 ~:s2f12:.25
+93 ~:s2f9:1 r:3
+94 r:4

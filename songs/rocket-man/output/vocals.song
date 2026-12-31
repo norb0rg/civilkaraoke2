@@ -1,0 +1,77 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Rocket Man, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Bends are written as the note they reach, and very quick slides are written as held notes.
+# The chords page spells the flat chords as D# and A#; they are written Eb and Bb here, which are the same notes.
+# Words cut off in vocals.pdf come from the chords page.
+title: Rocket Man
+artist: Elton John
+bpm: 69
+time: 4/4
+bars: 80
+beat: ballad
+key: Gm
+sheet: lyrics chords.pdf
+
+[Verse 1]
+_/.5 She/.25/G3 packed/.75/A#3 my/.25/G3 bags/.75/A#3 last/.5/G3 night/1/A#3 | pre-/.25/G3 flight,/.25/A#3 ~/.25/C4 _/3.25
+| _/1 Ze-/.25/A#3 ro/.25/G3 ho-/.5/A#3 ur,/1/G3 nine/.25/A#3 a./.25/C4 ~/.5/C4 | ~/.25/C4 m./.25/D4 _/3.5
+| _/.5 And/.25/G3 I'm/.25/G3 gon-/.25/A#3 na/.25/A#3 be/.5/D4 high/1.25/F4 ~/.75/A#4 | ~/.25/A#4 ~/.125/D4 ~/.125/C4 ~/.75/A#3 ~/.25/C4 _/1
+as/.25/G3 a/.25/F3 kite/.5/A#3 by/.5/F3 | then/1.5/F3 _/2.5
+| _/4 | _/.5 I/.25/G3 miss/.5/A#3 the/.25/G3 earth/.75/A#3 so/.25/G3 much,/.5/A#3 _/.75
+I/.25/G3 | miss/.25/A#3 my/.25/C4 wife./.5/C4 ~/.5/D4 _/2.5
+| _/1.75 It's/.25/G3 lone-/.5/A#3 ly/.25/G3 out/.5/A#3 in/.25/C4 space/.5/C4 | ~/1/C4 _/3
+| _/.5 On/.5/G3 such/.25/A#3 a/.25/D4 time-/1.75/F4 ~/.75/A#4 | ~/.25/A#4 ~/.125/D4 ~/.125/C4 ~/.25/A#3 less/.5/D4 flight/1/C4 ~/.25/D4 _/1.5
+| _/4 | _/4 |
+
+[Chorus]
+_/.5 And/.25/F3 I/.25/F3 think/.25/A#3 it's/.25/A#3 gon-/.25/D4 na/.25/D4 be/.5/D#4 a/.25/D4 long,/.5/C4 long/.5/D4 time/.25/A#3
+| _/.5 Till/.25/G3 touch/.5/A#3 down/.5/C4 brings/.5/D#4 me/.25/D4 round/.25/A#3 a-/.25/A#3 gain/.25/C4 to/.5/D4 find/.25/A#3 | ~/.5/G3 _/.25
+I'm/.25/F3 not/.25/A#3 the/.5/C4 man/.5/D#4 they/.25/D4 think/.25/C4 I/.25/A#3 am/.25/C4 at/.5/D4 home./.25/A#3
+| _/.25 Oh,/.5/A#4 no,/.25/C4 ~/.25/A#3 no,/.5/C4 no,/.75/A#3 _/1
+I'm/.25/A#3 a/.25/G3 | ro-/.25/D4 cket/.25/C4 man/.5/A#3 ~/1/C4 _/2
+| Ro-/.25/D#4 cket/.25/D4 man/1/D#4 _/.25 burn-/.5/D#4 ing/.25/D4 out/.25/D#4 his/.25/D4 fuse/.25/D#4 up/.5/D4 here/.25/F4 | ~/.25/F4 a-/.25/D4 lone/.75/A#3 _/2.75
+| _/4 | _/.5 And/.25/F3 I/.25/F3 think/.25/A#3 it's/.25/A#3 gon-/.25/D4 na/.25/D4 be/.5/D#4 a/.25/D4 long,/.5/C4 long/.5/D4 time/.25/A#3
+| _/.5 Till/.25/G3 touch/.5/A#3 down/.5/C4 brings/.5/D#4 me/.25/D4 round/.25/A#3 a-/.25/A#3 gain/.25/C4 to/.5/D4 find/.25/A#3 | ~/.5/G3 _/.25
+I'm/.25/F3 not/.25/A#3 the/.5/C4 man/.5/D#4 they/.25/D4 think/.25/C4 I/.25/A#3 am/.25/C4 at/.5/D4 home./.25/A#3
+| _/.25 Oh,/.5/A#4 no,/.25/C4 ~/.25/A#3 no,/.5/C4 no,/.75/A#3 _/1
+I'm/.25/A#3 a/.25/G3 | ro-/.25/D4 cket/.25/C4 man/1.5/A#3 _/2
+| Ro-/.25/D#4 cket/.25/D4 man/.5/D#4 ~/.5/D4 _/.25 burn-/.5/D#4 ing/.25/D4 out/.25/D#4 his/.25/D4 fuse/.25/D#4 up/.5/D4 here/.25/F4 | ~/.25/F4 a-/.25/D4 lone/.5/A#3 _/3
+| _/4 |
+
+[Verse 2]
+_/.5 Mars/.5/G3 ain't/.5/A#3 the/.25/G3 kind/.5/A#3 of/.25/G3 place/1.25/A#3 to/.25/G3 | raise/.5/A#3 your/.25/C4 kids,/.5/C4 ~/.75/D4 _/2
+| _/1.5 In/.25/G3 fact/.5/A#3 it's/.25/G3 cold/.75/A#3 as/.25/C4 hell/.5/A#3 | ~/.5/C4 _/3.5
+| _/.5 And/.25/G3 there's/.25/G3 no/.25/A#3 one/.5/D4 there/1/F4 ~/.75/A#4 to/.167/D4 ~/.167/C4 raise/.167/A#3 | ~/.25/A#3 them/.75/C4 ~/1/D4 _/1
+if/.25/D4 you/.25/A#3 did/.5/C4 | ~/.5/C4 _/3.5
+| _/4 | _/.5 And/.25/G3 all/.5/A#3 this/.25/G3 sci-/.25/A#3 ence,/.75/G3 _/.75
+I/.25/D4 don't/.25/A#3 un-/.25/A#3 | der-/.25/C4 stand/.75/C4 _/3
+| _/.5 It's/.25/G3 just/.5/A#3 my/.25/G3 job,/1/A#3 five/.5/G3 days/.5/A#3 a/.25/C4 week/.25/C4 | ~/1/C4 _/1.75
+A/.25/G3 ro-/.25/A#3 cket/.25/D4 _/.5 | man,/2/G4 ~/1.25/F4 ~/.75/A#4 | ~/.25/A#4 ~/.125/D4 ~/.125/C4 ~/.5/A#3 _/1.75
+a/.25/F3 ro-/.25/D4 cket/.25/A#3 man/.5/C4 | ~/.5/C4 ~/.5/A#3 _/3
+| _/4 |
+
+[Chorus]
+_/.5 And/.25/F3 I/.25/F3 think/.25/A#3 it's/.25/A#3 gon-/.25/D4 na/.25/D4 be/.5/D#4 a/.25/D4 long,/.5/C4 long/.5/D4 time/.25/A#3
+| _/.5 Till/.25/G3 touch/.5/A#3 down/.5/C4 brings/.5/D#4 me/.25/D4 round/.25/A#3 a-/.25/A#3 gain/.25/C4 to/.5/D4 find/.25/A#3 | ~/.5/G3 _/.25
+I'm/.25/F3 not/.25/A#3 the/.5/C4 man/.5/D#4 they/.25/D4 think/.25/C4 I/.25/A#3 am/.25/C4 at/.5/D4 home./.25/A#3
+| _/.25 Oh,/.5/A#4 no,/.25/C4 ~/.25/A#3 no,/.5/C4 no,/.75/A#3 _/1
+I'm/.25/A#3 a/.25/G3 | ro-/.25/D4 cket/.25/C4 man/1.5/C4 _/2
+| Ro-/.25/D#4 cket/.25/D4 man/.5/D#4 ~/.5/D4 _/.25 burn-/.5/D#4 ing/.25/D4 out/.25/D#4 his/.25/D4 fuse/.25/D#4 up/.5/D4 here/.25/F4 | ~/.25/F4 a-/.25/D4 lone/1.5/A#3 _/2
+| _/4 | _/.5 And/.25/F3 I/.25/F3 think/.25/A#3 it's/.25/A#3 gon-/.25/D4 na/.25/D4 be/.5/D#4 a/.25/D4 long,/.5/C4 long/.5/D4 time/.25/A#3
+| _/.5 Till/.25/G3 touch/.5/A#3 down/.5/C4 brings/.5/D#4 me/.25/D4 round/.25/A#3 a-/.25/A#3 gain/.25/C4 to/.5/D4 find/.25/A#3 | ~/.5/G3 _/.25
+I'm/.25/F3 not/.25/A#3 the/.5/C4 man/.5/D#4 they/.25/D4 think/.25/C4 I/.25/A#3 am/.25/C4 at/.5/D4 home./.25/A#3
+| _/.25 Oh,/.5/A#4 no,/.25/C4 ~/.25/A#3 no,/.5/C4 no,/.75/A#3 _/1
+I'm/.25/A#3 a/.25/G3 | ro-/.25/D4 cket/.25/C4 man/.5/A#3 ~/1/C4 _/2
+| Ro-/.25/D#4 cket/.25/D4 man/.5/D#4 ~/.5/D4 _/.25 burn-/.5/D#4 ing/.25/D4 out/.25/D#4 his/.25/D4 fuse/.25/D#4 up/.5/D4 here/.25/F4 | ~/.25/F4 a-/.25/D4 lone/1.5/A#3 _/2
+| _/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.5/D4 long,/.25/F4 | ~/.25/F4 long/.5/D4 time/1.25/A#3 _/2
+|
+
+[Outro]
+_/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.5/D4 long,/.25/F4 | ~/.25/F4 long/.5/D4 time/1/A#3 ~/.25/D4 _/2
+| _/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.5/D4 long,/.25/F4 | ~/.25/F4 long/.5/D4 time/1/A#3 ~/.25/D4 _/2
+| _/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.75/D4 | long,/.25/A#4 long/.5/D4 time/1.25/A#3 _/2
+| _/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.5/D4 long,/.25/A#4 | ~/.25/A#4 long/.5/D4 time/1.25/A#3 _/2
+| _/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.5/D4 long,/.25/A#4 | ~/.25/A#4 long/.5/D4 time/1/A#3 ~/.25/D4 _/2
+| _/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.5/D4 long,/.25/A#4 | ~/.25/A#4 long/.5/D4 time/1/A#3 ~/.25/D4 _/2
+| _/1.5 And/.25/G3 I/.25/A#3 think/.25/D#4 it's/.25/D4 gon-/.25/D#4 na/.25/D4 be/.25/D#4 a/.5/D4 long,/.25/A#4 | ~/.25/A#4 long/.5/D4 time/1.25/A#3 _/2
+| _/4 |

@@ -1,0 +1,113 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Rock the Casbah, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# The shouted lines in bars 107, 110-111, 114-115 and 119 have crosses and no notes on the sheet. They are given
+# A, the note the verses are sung on. "Funda-" is one cross in bar 110 and is split in two here.
+# The words of bars 37-41, 70-74, 105-109 and 117-119 are cut off in vocals.pdf and come from the chords page.
+# How "crazy" is shared over three notes in bar 72 is a guess.
+# The chords page fills bars 2-9 of the intro; bar 1 is taken to be drums alone.
+title: Rock the Casbah
+artist: The Clash
+bpm: 130
+time: 4/4
+bars: 119
+beat: rock
+key: Am
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/3
+
+[Verse 1]
+Now/.5/C4 the/.5/A3 | king/1/A3 told/.5/A3 the/.5/A3 boo-/.5/C4 gie/.5/A3 men/1/A3
+| _/2.5 You/.5/C4 have/.5/A3 to/.5/A3 | let/.5/A3 that/.5/A3 ra-/.5/A3 ga/.5/A3 _/.5 drop/1.5/D4
+| _/3.5 The/.5/C4 | o-/.5/A3 il/.5/A3 down/.5/A3 the/.5/A3 de-/.5/C4 sert/.5/A3 way/1/A3
+| _/3 Has/.5/C4 been/.5/A3 | sha-/.5/A3 ken/.5/A3 to/.5/A3 the/.5/A3 _/.5 top/1.5/D4
+| _/3.5 The/.5/C4 | Sheik/.5/A3 he/.5/A3 drove/.5/A3 his/.5/A3 Ca-/.5/C4 dil-/.5/A3 lac/1/A3
+| _/2.5 He/.5/C4 went/.5/A3 a'/.5/A3 | crui-/.5/A3 sin'/.5/A3 down/.5/A3 the/.5/A3 ville/.5/D4 ~/.5/B3 ~/1/A3
+| _/3.5 The/.5/B3 | muezz-/.5/C4 in/.5/A3 was/.5/A3 a'-/.5/A3 stand-/.5/C4 ing/.5/A3 ~/1/A3
+| _/3 On/.5/C4 the/.5/A3 | ra-/.5/A3 di-/.5/A3 a-/.5/A3 tor/.5/A3 grill/.5/D4 ~/.5/A3 ~/.5/A3 ~/.5/G3 | ~/1/A3 _/2.5
+
+[Chorus]
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+
+[Verse 2]
+By/.5/A3 | or-/.5/A3 der/.5/A3 of/.5/A3 the/.5/A3 pro-/1/C4 phet/1/A3
+| _/3.5 We/.5/A3 | ban/.5/A3 that/.5/A3 _/.5 boo-/.5/A3 gie/.75/A3 sound/.75/D4 ~/.5/B3 | ~/1/A3 _/2.5
+De-/.5/C4 | ge-/.5/A3 ne-/.5/A3 rate/.5/A3 the/.5/A3 faith-/1/C4 ful/1/A3
+| _/2.5 With/1/A3 that/.5/A3 | cra-/.5/A3 zy/1/A3 Cas-/.5/A3 bah/1/A3 sound/1/D4
+| _/3 But/.5/C4 the/.5/A3 | Be-/.5/A3 dou-/.5/A3 in/.5/A3 they/.5/A3 brought/.5/C4 out/.5/A3 _/.5
+The/.25/A3 e-/.25/A3 | lec-/.5/A3 tric/.5/A3 ca-/.5/A3 mel/.5/G3 drum/1/A3 _/.5
+The/.5/A3 | lo-/.5/A3 cal/.5/A3 gui-/.5/A3 tar/.5/A3 pick-/.5/D4 er/.5/A3
+Got/.5/A3 his/.5/A3 | gui-/.5/A3 tar/.5/A3 pick-/.5/A3 in'/.5/A3 thumb/1.5/A3
+As/.5/A3 | soon/1/A3 as/.5/A3 the/.5/A3 Sha-/.5/C4 rif/.5/A3 _/1
+| Cleared/1/A3 the/1/B3 square/1/A3 _/1
+| They/.5/A3 be-/.5/A3 gan/.5/A3 to/.5/A3 wail/.5/C4 ~/.5/A3 ~/.5/A3 ~/.5/G3 | ~/.5/A3 ~/.5/C4 ~/.5/A3 ~/.5/G3 ~/1/A3 _/.5
+
+[Chorus]
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+
+[Bridge]
+Now/.5/A3 | o-/.5/A3 ver/.5/A3 at/.5/A3 the/.5/A3 tem-/.5/C4 ple/.5/A3 ~/1/A3
+| _/2.5 Oh!/1/A3 They/.5/A3 | real-/.5/A3 ly/.5/A3 pack/.5/A3 'em/.5/A3 in/1/A3 _/1
+| _/3.5 The/.5/A3 | in/.5/A3 crowd/1/A3 say/.25/A3 it's/.25/A3 _/.5 cool/.5/A3 _/1
+| _/2.5 To/.5/A3 dig/.5/A3 this/.5/A3 | chan-/1/A3 ting/1/A3 thing/1/A3 _/1
+| _/2.5 But/.5/A3 as/.5/A3 the/.5/G3 | wind/1/A3 changed/.75/A3 di-/.75/G3 rec-/.75/C4 tion/.75/A3
+| _/2.5 And/1/A3 the/.5/G3 | tem-/.5/A3 ple/.5/A3 band/.75/A3 took/.25/A3 _/1 five/1/A3
+| _/3.5 The/.5/A3 | crowd/1/A3 caught/.5/A3 a/.5/A3 whiff/.5/C4 ~/.5/G3 ~/1/A3
+| _/3 Of/.5/A3 that/.5/A3 | cra-/.5/A3 zy/.5/A3 ~/.5/A3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1 | jive/3.5/E4
+
+[Chorus]
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+
+[Verse 3]
+The/.5/A3 | king/.5/A3 called/.5/A3 up/.5/A3 his/.5/A3 jet/.75/D4 figh-/.75/A3 ters/.5/A3
+| _/2.5 He/.5/A3 said/.5/A3 You/.5/A3 | bet-/.5/A3 ter/.5/A3 earn/.5/A3 your/.5/A3 _/.5 pay/1.5/E4
+| _/2.5 Drop/1/D4 your/.5/A3 | bombs/1/A3 bet-/.333/A3 ween/.333/A3 the/.333/A3 mi-/.333/D4 na-/.333/A3 rets/.333/A3 _/1
+| _/2.5 Down/1/C4 the/.5/A3 | Cas-/1/A3 bah/1/A3 way/2/E4
+| _/3.5 As/.5/G3 | soon/1/A3 as/.5/A3 the/.5/A3 Sha-/.5/C4 ~/.5/A3 rif/.5/A3 was/.5/A3
+| Chauff-/.5/A3 eured/.5/A3 out-/.5/A3 ta/.5/G3 there/1/A3 _/.5
+The/.5/G3 | jet/1/A3 pi-/.5/A3 lots/.5/A3 tuned/.5/C4 ~/.5/A3 to/.5/A3
+The/.5/G3 | cock-/.5/A3 pit/.5/A3 ra-/.5/A3 dio/.5/G3 blare/1/A3 _/.5
+As/.5/A3 | soon/1/A3 as/.5/A3 the/.5/A3 Sha-/1/C4 rif/.5/A3 was/.5/A3
+| Out/.5/A3 of/.5/A3 their/1/A3 hair/1/A3 _/.5
+The/.5/A3 | jet/1/A3 pi-/.5/A3 lots/.5/A3 wailed/.5/C4 ~/.5/A3 ~/.5/A3 ~/.5/G3 | ~/3/A3 _/.5
+
+[Chorus]
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| _/4 | Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| Thinks/.5/A3 it's/.5/A3 not/1/A3 ko-/1/A3 sher/1/A3
+| Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+
+[Fade Out]
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4
+Fun-/.25/A3 da-/.25/A3 | men-/.5/A3 tal-/.5/A3 ly/.5/A3 can't/.5/A3 take/1/A3 it/1/A3
+| Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4
+You/.5/A3 | know/.5/A3 he/.5/A3 real-/.5/A3 ly/.5/A3 hates/1/A3 it/1/A3
+| Rock-/.5/D4 in'/.5/B3 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/1
+| Rock/.5/D4 _/.5 the/.5/B3 Cas-/.5/A3 _/.5 bah/.5/A3 _/.5
+Sha-/.5/F4 | reef/.5/F4 ~/.5/E4 ~/.5/D4 don't/.5/C4 like/1/E4 it/.5/D4 ~/.5/C4
+| Real-/.5/A3 ly,/.5/A3 real-/.5/A3 ly/.5/A3 hates/1/A3 it/1/A3 |

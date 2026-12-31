@@ -1,0 +1,118 @@
+// Baby I Love You, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The sheet has a capo on the first fret, so every note is one semitone above the number in the tab. The chords page is already in the sounding key.
+// The chords page writes G#, C# and D#; the key is Ab, so they are written Ab, Db and Eb here. They are the same chords.
+// The spoken notes (x in the tab) have no pitch there; they are given the note of the word before.
+// The intro lists two rounds of chords for six bars, so the first two bars hold Ab.
+// Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+title: Baby I Love You
+artist: Ramones
+bpm: 108
+key: Ab
+beat: rock
+chords: Ab Ab Ab Bbm+Eb Ab Bbm+Eb Ab Bbm+Eb Ab Bbm+Eb Ab Bbm+Eb Ab Bbm+Eb Ab Ab7
+chords: Db Dbm Ab Ab Bbm Eb Eb Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb
+chords: Ab Bbm+Eb Ab Bbm+Eb Ab Bbm+Eb Ab Bbm+Eb Ab Ab7 Db Dbm Ab Ab Bbm Eb
+chords: Eb Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Bbm+Eb Ab Bbm+Eb Ab Bbm+Eb
+chords: Ab Bbm+Eb Ab Ab7 Db Dbm Ab Ab Bbm Eb Eb Eb Ab Db+Eb Ab Db+Eb
+chords: Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb Ab Db+Eb
+chords: Ab Db+Eb Ab Db+Eb
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 #Verse_1 r:2 Have:s4f6:.5 I:s4f6:1 e-:s4f6:.5
+8 ~:s4f6:.5 ver:s4f5:1 told:s4f3:1 you:s4f5:1.5 /
+9 r:1.5 How:s3f5:.5 good:s3f3:.5 it:s3f5:1 feels:s3f6:.5
+10 ~:s3f6:.5 to:s3f6:1 hold:s3f5:1 you?:s3f3:1.5 /
+11 r:1.5 It:s4f6:.5 is-:s4f6:.5 n't:s4f6:1 ea-:s4f6:.5
+12 ~:s4f6:.5 sy:s4f5:1 r:.5 to:s4f3:.5 ex-:s4f5:1 plain:s4f5:.5
+13 ~:s4f6:1 r:3
+14 r:4
+15 #Pre-Chorus r:1.5 And:s3f5:.5 though:s3f3:.5 I'm:s3f5:1 real-:s3f6:.5
+16 ~:s3f6:.5 ly:s3f5:1 try-:s3f3:1 ing:s3f5:1.5 /
+17 r:1.5 I:s3f6:.5 think:s3f6:.5 I:s3f6:1 may:s3f8:.5
+18 ~:s3f8:.5 start:s3f6:1 cry-:s4f6:1 ing:s4f8:1.5 /
+19 r:1.5 My:s3f5:.5 heart:s3f3:.5 can't:s3f5:1 wait:s3f6:.5
+20 ~:s3f6:.5 a-:s3f5:1 no-:s3f3:1 ther:s3f1:1 day:s3f1:.5
+21 ~:s3f3:1 r:1.5 / When:s3f3:.5 you:s3f3:.5 kiss:s3f5:.5
+22 ~:s3f5:.5 me:s3f3:.5 I:s3f3:.5 just:s3f3:.5 got:s3f3:.5 to:s3f3:1 / Kiss:s3f5:.5
+23 ~:s3f5:.5 me:s3f5:.5 I:s3f5:.5 just:s3f5:.5 got-:s3f5:.5 ta:s3f5:1 / Kiss:s3f5:.5
+24 ~:s3f5:.5 me:s3f5:.5 I:s4f6:.5 just:s4f3:.5 got-:s4f6:.5 ta:s3f3:1 say:s3f3:.5
+25 ~:s3f1:1 #Chorus / Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+26 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+27 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+28 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+29 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+30 love,:s3f1:1 r:1 I:s3f5:.5 love:s3f3:.5 on-:s3f1:.5 ly:s3f3:.5
+31 you:s3f1:1 r:3 /
+32 r:4
+33 #Verse_2 r:2 I:s4f6:.5 can't:s4f6:1.5
+34 live:s4f6:.5 with-:s4f5:1 out:s4f3:1 you:s4f5:1.5 /
+35 r:1.5 I:s3f5:.5 love:s3f5:.5 eve-:s3f5:.5 ry-:s3f5:.5 thing:s3f6:.5
+36 ~:s3f6:.5 a-:s3f6:1 bout:s3f5:1 you:s3f1:1.5 /
+37 r:2 I:s4f6:.5 can't:s4f6:1 help:s4f6:.5
+38 ~:s4f6:.5 it:s4f5:.5 if:s4f5:.5 I:s4f3:.5 feel:s4f3:.5 this:s4f5:1 way:s4f5:.5
+39 ~:s4f6:1 r:3
+40 r:4
+41 #Pre-Chorus r:1.5 Oh,:s3f5:.5 I'm:s3f3:.5 so:s3f5:1 glad:s3f6:.5
+42 ~:s3f6:.5 I:s3f5:1 found:s3f3:1 you:s3f5:1.5 /
+43 r:1.5 I:s3f6:.5 want:s3f6:.5 my:s3f6:1 arms:s3f8:.5
+44 ~:s3f8:1 a-:s3f6:.5 round:s4f6:1 you:s4f8:1.5 /
+45 r:1.5 I:s3f5:.5 love:s3f3:.5 to:s3f5:1 hear:s3f6:.5
+46 ~:s3f6:.5 you:s3f5:1 call:s3f3:1 my:s3f1:1 name:s3f1:.5
+47 ~:s3f3:1 r:1.5 / Oh,:s3f3:1 tell:s3f5:.5
+48 ~:s3f5:.5 me:s3f3:.5 that:s3f3:.5 you:s3f3:.5 feel:s3f3:1 r:.5 / Tell:s3f5:.5
+49 ~:s3f5:.5 me:s3f5:.5 that:s3f5:.5 you:s3f5:.5 feel:s3f5:1 r:.5 / Tell:s3f5:.5
+50 ~:s3f5:.5 me:s3f5:.5 that:s4f8:.5 you:s4f6:.5 feel:s4f6:.5 the:s3f3:1 same:s4f3:.5
+51 ~:s4f6:1 #Chorus / Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+52 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+53 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+54 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+55 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+56 love,:s3f1:1 r:1 I:s3f5:.5 love:s3f3:.5 on-:s3f1:.5 ly:s3f3:.5
+57 you:s3f1:1 r:3 /
+58 r:4
+59 #Bridge r:4
+60 r:4
+61 r:4
+62 r:4
+63 r:4
+64 r:4
+65 r:4
+66 r:4
+67 #Pre-Chorus r:1.5 Oh,:s3f5:.5 I'm:s3f3:.5 so:s3f5:1 glad:s3f6:.5
+68 ~:s3f6:.5 I:s3f5:1 found:s3f3:1 you:s3f5:1.5 /
+69 r:1.5 I:s3f6:.5 want:s3f6:.5 my:s3f6:1 arms:s3f8:.5
+70 ~:s3f8:1 a-:s3f6:.5 round:s4f6:1 you:s4f8:1.5 /
+71 r:1.5 I:s3f5:.5 love:s3f3:.5 to:s3f5:1 hear:s3f6:.5
+72 ~:s3f6:.5 you:s3f5:1 call:s3f3:1 ~:s3f1:.5 my:s3f5:.5 ~:s3f1:.5
+73 name:s3f3:1 r:1.5 / Oh,:s3f3:1 tell:s3f5:.5
+74 ~:s3f5:.5 me:s3f3:.5 that:s3f3:.5 you:s3f3:.5 feel:s3f3:1 r:.5 / Tell:s3f5:.5
+75 ~:s3f5:.5 me:s3f5:.5 that:s3f5:.5 you:s3f5:.5 feel:s3f5:1 r:.5 / Tell:s3f5:.5
+76 ~:s3f5:.5 me:s3f5:.5 that:s4f8:.5 you:s4f8:.5 feel:s2f6:.5 the:s3f5:1 same:s2f4:.5
+77 ~:s2f4:.5 ~:s2f6:.5 #Chorus / Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+78 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+79 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+80 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+81 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+82 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+83 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+84 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+85 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+86 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+87 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+88 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+89 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+90 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+91 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+92 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+93 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+94 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+95 #Fade_Out r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+96 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+97 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+98 love:s3f1:1.5 you:s3f3:1.5 r:1 /
+99 r:1 Ba-:s3f5:1.5 by,:s3f5:.5 I:s3f3:1
+100 love:s3f1:1.5 you:s3f3:1.5 r:1 /

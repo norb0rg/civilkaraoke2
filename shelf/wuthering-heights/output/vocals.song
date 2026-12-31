@@ -1,0 +1,93 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Wuthering Heights, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# The words of bars 28-31, 55-58 and 84-86 are cut off in vocals.pdf and come from the chords page.
+# The key signature is Db but the verses are full of naturals. In bars 8, 11, 12, 41, 42 and 48-50 the A has no
+# natural sign and is kept as Ab, as printed.
+# The solo's chords fit its 30 bars exactly. The fade-out names 8 bars of chords for 11 bars; Db is held at the end.
+title: Wuthering Heights
+artist: Kate Bush
+bpm: 125
+time: 4/4
+bars: 139
+beat: rock
+key: Db
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+Out/.5/E5 on/.5/D5 the/.5/C#5 wi-/1/E5 ley,/1/E5 _/.5 | win-/1/E4 dy/.5/A4 moors/1.5/C5
+We'd/1/D5 | roll/1/B4 and/1/D5 fall/1/B4 in/1/C#5 | green/2/G#4 _/2
+| You/.5/E5 had/.5/D5 a/.5/C#5 tem-/1/E5 per/1/E5 _/.5 | _/.5 like/1/E4 my/.5/A4 jea-/.5/C5 lou-/1/D5 sy/.5/B4 | ~/1/B4
+Too/1/D5 hot,/1/B4 too/1/G#4 | gree-/1/B4 dy/2/G#4 _/1
+| _/.5 How/.5/A4 could/.5/E5 you/.5/E5 leave/1/E5 me/1/F#5
+| _/1 When/.5/C5 I/.5/C5 nee-/.5/E5 ded/.5/E5 to/1/D5 | ~/1/D5 pos-/.5/B4 sess/1/D5 you?/1.5/B4
+| _/1 I/.5/G#4 ha-/.5/B4 ted/.5/B4 you,/1/G#4 I/.5/E4 | loved/.5/G#4 you,/.5/G#4 too/2/G#4 _/1
+|
+
+[Bridge]
+_/1 Bad/1/D#5 dreams/1/C#5 in/.5/C#5 the/.5/C5 | night/1/C5 _/3
+| _/.5 They/.5/F#4 told/1/D#5 me/1/C#5 I/.5/C#5 was/.5/C5 | go-/.5/C5 ing/.5/C5 to/.5/A#4 lose/1/C5 the/.5/A#4 fight/1/C5
+| _/1 Leave/.5/D#5 be-/.5/C#5 hind/1.5/D#5 my/.5/F4 | wuth-/.5/F4 er-/.5/A#4 ing,/1/C5 wuth-/.5/F4 er-/.5/A#4 ing/1/C5
+| Wuth-/.5/F4 er-/.5/A#4 ing/.5/C5 ~/.5/A#4 Heights/1/C5
+
+[Chorus]
+Heath-/1/C#5 | cliff,/3/C#5 it's/.5/F5 me,/.5/D#5 | ~/.5/D#5 I'm/.5/C#5 Ca-/.5/F5 thy/1/D#5
+I've/.5/C#5 come/.5/F5 home,/.5/D#5 | ~/1/D#5 I'm/1/G#4 _/1 so/1/F#4 | ~/.5/F#4 ~/.5/G#4 ~/.5/C#5 cold/.5/D#5 ~/1/D#5
+Let/.5/C#5 me/.5/F5 | ~/.5/D#5 in/.5/C#5 through/.5/A#4 your/.5/G#4 _/1 win-/1/F#4 | ~/.5/G#4 ~/.5/C5 dow/1/C#5 _/1
+Heath-/1/C#5 | cliff,/3/C#5 it's/.5/F5 me,/.5/D#5 | ~/.5/D#5 I'm/.5/C#5 Ca-/.5/F5 thy/1/D#5
+I've/.5/C#5 come/.5/F5 home,/.5/D#5 | ~/1/D#5 I'm/1/G#4 _/1 so/1/F#4 | ~/.5/F#4 ~/.5/G#4 ~/.5/C#5 cold/.5/D#5 ~/1/D#5
+Let/.5/C#5 me/.5/F5 | ~/.5/D#5 in/.5/C#5 through/.5/A#4 your/.5/G#4 _/1 win-/1/F#4 | ~/.5/G#4 ~/.5/C5 dow/1/C#5 _/2
+| _/4 |
+
+[Verse 2]
+Ooh,/.5/E5 it/.5/D5 gets/1/C#5 dark,/1/E5 _/1 | _/.5 it/.5/C5 gets/1/C5 lone-/1/E5 ~/1/D5 | ly/1/B4
+On/.5/G#4 the/.5/G#4 o-/.5/B4 ther/1/B4 side/.5/C#5 | ~/1/C#5 from/.5/G#4 you/2/G#4 _/.5
+| _/1 I/.5/G#4 pine/1/E5 a/.5/E5 lot,/1/F#5 | _/1 I/.5/C5 find/1/E5 the/.5/D5 lot/1/D5 | ~/1/B4
+Falls/1/D5 through/1/B4 with-/.5/G#4 out/.5/B4 | ~/1/B4 you/2/G#4 _/1
+| _/.5 I'm/.5/A4 co-/.5/E5 ming/.5/E5 back,/1/E5 love/1/F#5
+| _/1 Cru-/.5/C5 el/.5/A4 Heath-/1/E5 cliff,/1/C5 | _/1 my/1/G#4 one/1/B4 dream/1/C#5
+| _/1 My/.5/G#4 on-/1/B4 ly/1.5/G#4 | mas-/1/G#4 ter/2/G#4 _/1
+|
+
+[Bridge]
+_/.5 Too/.5/D#5 long/.5/D#5 I/.5/C#5 roam/1/D#5 in/.5/D#5 the/.5/C#5 | night/1/C5 _/3
+| _/.5 I'm/.5/F4 co-/.5/D#5 ming/.5/D#5 back/1/C#5 to/.5/C#5 his/.5/C5 | side,/1/C5 to/.5/A#4 put/1/D#5 right/1.5/A#4
+| _/.5 I'm/.5/F4 co-/.5/D#5 ming/.5/C#5 home/1.5/D#5 to/.5/F4 | wuth-/.5/F4 er-/.5/A#4 ing,/1/C5 wuth-/.5/F4 er-/.5/A#4 ing/1/C5
+| Wuth-/.5/F4 er-/.5/A#4 ing/.5/C5 ~/.5/A#4 Heights/1/C5
+
+[Chorus]
+Heath-/1/C#5 | cliff,/3/C#5 it's/.5/F5 me,/.5/D#5 | ~/.5/D#5 I'm/.5/C#5 Ca-/.5/F5 thy/1/D#5
+I've/.5/C#5 come/.5/F5 home,/.5/D#5 | ~/1/D#5 I'm/1/G#4 _/1 so/1/F#4 | ~/.5/F#4 ~/.5/G#4 ~/.5/C#5 cold/.5/D#5 ~/1/D#5
+Let/.5/C#5 me/.5/F5 | ~/.5/D#5 in/.5/C#5 through/.5/A#4 your/.5/G#4 _/1 win-/1/F#4 | ~/.5/G#4 ~/.5/C5 dow/1/C#5 _/1
+Heath-/1/C#5 | cliff,/3/C#5 it's/.5/F5 me,/.5/D#5 | ~/.5/D#5 I'm/.5/C#5 Ca-/.5/F5 thy/1/D#5
+I've/.5/C#5 come/.5/F5 home,/.5/D#5 | ~/1/D#5 I'm/1/G#4 _/1 so/1/F#4 | ~/.5/F#4 ~/.5/G#4 ~/.5/C#5 cold/.5/D#5 ~/1/D#5
+Let/.5/C#5 me/.5/F5 | ~/.5/D#5 in/.5/C#5 through/.5/A#4 your/.5/G#4 _/1 win-/1/F#4 | ~/.5/G#4 ~/.5/C5 dow/1/C#5 _/1.5
+Ooh,/.5/F5 | ~/1/F5 _/2
+
+[Interlude]
+let/.5/F5 me/.5/D#5 | have/1/F5 it/1/D#5 _/1
+Let/.5/D#5 me/.5/C#5 | ~/.5/F5 ~/.5/D#5 ~/.5/D#5 grab/.5/A#4 your/.5/A#4 _/.5 soul/.5/C#5 a-/.5/D#5 | ~/1/D#5 way/1/A#4 ~/.5/A#4 ~/.5/C#5 ~/.5/D#5
+Ooh,/.5/F5 | ~/1/F5 _/2 let/.5/F5 me/.5/D#5 | have/1/F5 it/1/D#5 _/1
+Let/.5/D#5 me/.5/C#5 | ~/.5/F5 ~/.5/D#5 ~/.5/D#5 grab/.5/A#4 your/.5/A#4 _/.5 soul/.5/C#5 a-/.5/D#5 | ~/1/D#5 way/1/A#4 ~/.5/A#4 ~/.5/C#5 ~/.5/D#5
+You/.5/D#5 | ~/.5/D#5 know/.5/D#5 ~/.5/C#5 _/1.5 it's/.5/C#5 me,/.5/C#5 | ~/.5/C#5 ~/1/D#5 _/1.5 Ca-/1/F5 | thy/4/C#5
+| _/4 | _/3
+
+[Chorus]
+Heath-/1/C#5 | cliff,/3/C#5 it's/.5/F5 me,/.5/D#5 | ~/.5/D#5 I'm/.5/C#5 Ca-/.5/F5 thy/1/D#5
+I've/.5/C#5 come/.5/F5 home,/.5/D#5 | ~/1/D#5 I'm/1/G#4 _/1 so/1/F#4 | ~/.5/F#4 ~/.5/G#4 ~/.5/C#5 cold/.5/D#5 ~/1/D#5
+Let/.5/C#5 me/.5/F5 | ~/.5/D#5 in/.5/C#5 through/.5/A#4 your/.5/G#4 _/1 win-/1/F#4 | ~/.5/G#4 ~/.5/C5 dow/1/C#5 _/1
+Heath-/1/C#5 | cliff,/3/C#5 it's/.5/F5 me,/.5/D#5 | ~/.5/D#5 I'm/.5/C#5 Ca-/.5/F5 thy/1/D#5
+I've/.5/C#5 come/.5/F5 home,/.5/D#5 | ~/1/D#5 I'm/1/G#4 _/1 so/1/F#4 | ~/.5/F#4 ~/.5/G#4 ~/.5/C#5 cold/.5/D#5 ~/1/D#5
+Let/.5/C#5 me/.5/F5 | ~/.5/D#5 in/.5/C#5 through/.5/A#4 your/.5/G#4 _/1 win-/1/F#4 | ~/.5/G#4 ~/.5/C5 dow/1/C#5 _/1
+Heath-/1/C#5 | cliff,/3/C#5 it's/.5/F5 me,/.5/D#5 | ~/.5/D#5 I'm/.5/C#5 Ca-/.5/F5 thy/1/D#5
+I've/.5/C#5 come/.5/F5 home,/.5/D#5 | ~/1/D#5 I'm/1/G#4 _/1 so/1/F#4 | ~/.5/F#4 ~/.5/G#4 ~/.5/C#5 cold/1.5/D#5 _/1
+|
+
+[Guitar Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Fade Out]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |

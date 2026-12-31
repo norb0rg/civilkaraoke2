@@ -4,10 +4,11 @@
 # between carry the chord before them on, written -. Where the page puts two changes over one bar's
 # worth of words they share the bar, written side by side.
 #
-# The page's heading says "Capo: 1st fret" and "Key: Db", which disagree with each other: D shapes
-# with a capo on the 1st fret sound E flat, not D flat. The chords are written here exactly as the
-# page prints them - D, A, G, Bm, Gmaj7 - so a guitarist with a capo plays what the page says. The
-# song file's  key: Db  follows the notation instead, which spells D flat major all the way through.
+# The page prints D shapes - D, A, G, Bm, Gmaj7 - and its heading says "Capo: 1st fret" and "Key: Db",
+# which disagree: those shapes with that capo sound E flat. The notation spells D flat major all the
+# way through, and the melody fits the chords only when they are a semitone below the printed ones. So
+# every chord here is written as it has to SOUND, one semitone down: Db, Ab, Gb, Bbm, Gbmaj7. What is
+# written here goes to Logic, which has no capo. (They were first copied as printed, and clashed.)
 # See the head of output/vocals.song: both sheets are the Calum Scott cover, while the recording in
 # this song's folder is Robyn's original in a different key again.
 #
@@ -15,76 +16,76 @@
 
 [Intro]
 # bars 1-4
-| D | - | - | - |
+| Db | - | - | - |
 
 [Verse 1]
 # bars 5-8   Somebody said you got a new friend
-| D | A D | - | - |
+| Db | Ab Db | - | - |
 # bars 9-12   But does she love you better than I can?
-| G D | A D | G | - |
+| Gb Db | Ab Db | Gb | - |
 # bars 13-16   And there's a big black sky over my town
-| D | A D | G | - |
+| Db | Ab Db | Gb | - |
 # bars 17-20   I know where you're at, I bet she's around
-| D | A D | G | - |
+| Db | Ab Db | Gb | - |
 
 [Chorus]
 # bars 21-24   And yeah, I know it's stupid / But I just gotta see it for myself
-| Bm | A | G | - |
+| Bbm | Ab | Gb | - |
 # bars 25-28   I'm in the corner, watching you kiss her, oh oh oh
-| D | A | G | - |
+| Db | Ab | Gb | - |
 # bars 29-32   And I'm right over here, why can't you see me, oh oh oh
-| D | A | G | - |
+| Db | Ab | Gb | - |
 # bars 33-36   And I'm giving it my all, But I'm not the guy you're taking home, ooh
-| Bm | A | G | - |
+| Bbm | Ab | Gb | - |
 # bars 37-40   I keep dancing on my own
-| Bm | A | G | - |
+| Bbm | Ab | Gb | - |
 
 [Verse 2]
 # bars 41-44   I'm just wanna dance all night
-| D | A D | - | - |
+| Db | Ab Db | - | - |
 # bars 45-48   And I'm all messed up, I'm so out of line, yeah
-| G D | A D | G | - |
+| Gb Db | Ab Db | Gb | - |
 
 [Chorus]
 # bars 49-52   Stilettos and broken bottles / I'm spinning around in circles
-| Bm | A | G | - |
+| Bbm | Ab | Gb | - |
 # bars 53-56   And I'm in the corner, watching you kiss her, oh
-| D | A | G | - |
+| Db | Ab | Gb | - |
 # bars 57-60   And I'm right over here, why can't you see me, oh
-| D | A | G | - |
+| Db | Ab | Gb | - |
 # bars 61-64   And I'm giving it my all, But I'm not the guy you're taking home, ooh
-| Bm | A | G | - |
+| Bbm | Ab | Gb | - |
 # bars 65-68   And I keep dancing on my own / And oh no
-| Bm | A | G | D |
+| Bbm | Ab | Gb | Db |
 
 [Solo]
 # bars 69-76   the page prints A G D A on one line and G on the next
-| A | G | D | A | G | - | - | - |
+| Ab | Gb | Db | Ab | Gb | - | - | - |
 
 [Bridge]
 # bars 77-80   So far away, but still so near / The lights come up, the music dies
-| Gmaj7 | A | Bm | A |
+| Gbmaj7 | Ab | Bbm | Ab |
 # bars 81-84   But you don't see me standing here / I just came to say goodbye
-| Gmaj7 | A | Bm | A |
+| Gbmaj7 | Ab | Bbm | Ab |
 
 [Chorus]
 # bars 85-88   I'm in the corner, watching you kiss her, oh
-| D | - | - | D |
+| Db | - | - | Db |
 # bars 89-92   And I'm giving it my all, But I'm not the guy you're taking home, ooh
-| Bm | A | G | - |
+| Bbm | Ab | Gb | - |
 # bars 93-96   And I keep dancing on my own / And oh no
-| Bm | A | G | D |
+| Bbm | Ab | Gb | Db |
 # bars 97-100   Sit down in the corner, watching you kiss her, oh no
-| - | A | G | - |
+| - | Ab | Gb | - |
 # bars 101-104   And I'm right over here, why can't you see me, oh no
-| D | A | G | - |
+| Db | Ab | Gb | - |
 # bars 105-108   And I'm giving it my all, But I'm not the guy you're taking home, ooh
-| D | A | G | - |
+| Db | Ab | Gb | - |
 # bars 109-112   And I keep dancing on my own
-| D | A | G | - |
+| Db | Ab | Gb | - |
 
 [Outro]
 # bars 113-116   So far away, but still so near / The lights come up, the music dies
-| D | A | G | - |
+| Db | Ab | Gb | - |
 # bars 117-120   But you don't see me standing here
-| Bm | A | G | - |
+| Bbm | Ab | Gb | - |

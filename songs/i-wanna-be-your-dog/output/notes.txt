@@ -1,0 +1,104 @@
+// I Wanna Be Your Dog, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The words of bars 63-67 are cut off in vocals.pdf and come from the chords page.
+// Crossed notes that have a word ("To", "And") are half spoken; they keep the B they are drawn on.
+// Crossed notes with no word (bars 33, 35, 82 and 85) are noises, and are left as rests.
+// Bar 79 has a sung note with no word under it. "ooh" is put there; the sheet does not say it.
+// The chords page lists five rounds of the riff in a 15-bar intro, the last with E5 on a line of its
+// own, so E5 is held from bar 10 until the verse. That is a reading of the layout, not a printed fact.
+// In the choruses E5 stands over "dog", half a beat after beat 2, and is put on beat 2.
+title: I Wanna Be Your Dog
+artist: The Stooges
+bpm: 122
+key: Em
+octave: -1
+beat: rock
+chords: G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 E5 E5 E5 E5 E5
+chords: G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5
+chords: G5+F#5 F#5+E5+E5+E5 G5+F#5 F#5+E5+E5+E5 G5+F#5 F#5+E5+E5+E5
+chords: G5 E5 D5 C5 E5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5
+chords: G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5
+chords: G5+F#5 F#5+E5+E5+E5 G5+F#5 F#5+E5+E5+E5 G5+F#5 F#5+E5+E5+E5
+chords: G5 E5 D5 C5 E5 E5
+chords: G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5 E5 G5+F#5
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 r:4
+10 r:4
+11 r:4
+12 r:4
+13 r:4
+14 r:4
+15 r:4
+16 #Verse_1 So:E5:1 messed:E5:1 up:E5:1 r:.5 / I:B4:.5
+17 want:E5:.5 you:G4:.5 r:.5 here:E5:1 r:1.5 /
+18 r:4
+19 r:4
+20 In:E5:1 my:E5:1 room:E5:1 r:.5 / I:B4:.5
+21 want:E5:.5 you:G4:.5 r:.5 here:E5:1 r:1.5 /
+22 r:4
+23 r:4
+24 Now:E5:1 we're:E5:1 go-:E5:.5 nna:E5:.5 be:B4:.5 r:.5 /
+25 r:.5 Face:E5:.75 to:B4:.75 face:E5:1 r:1 /
+26 r:4
+27 r:3 And:Eb5:.5 I'll:C5:.5
+28 lay:E5:1 right:E5:1 down:E5:1 / In:E5:.5 my:B4:.5
+29 fa-:E5:.5 vo-:B4:.5 rite:B4:.5 place:E5:1 r:1.5 /
+30 r:4
+31 r:3 r:.5 #Chorus but:B4:.5
+32 now:E5:1 I:E5:1 wa-:E5:.5 nna:E5:.75 r:.75 /
+33 Be:E5:.5 your:B4:.5 r:.5 dog:E5:1 r:1.5 /
+34 Now:E5:1 I:E5:1 wa-:E5:.5 nna:E5:.75 r:.75 /
+35-36 = 33-34
+37 Be:E5:.5 your:B4:.5 r:.5 dog:E5:1 r:1.5 /
+38 r:4
+39 r:4
+40 r:4
+41 r:2.5 Well:D5:.5 c'-:G5:.5 mon:E5:.5
+42 ~:E5:.5 r:3.5 /
+43 r:4
+44 r:4
+45 r:4
+46 r:4
+47 r:4
+48 r:4
+49 r:4
+50 r:4
+51 r:4
+52 #Verse_2 Now:E5:1 I'm:E5:1 rea-:E5:.5 dy:E5:.5 / To:B4:.5 close:E5:.5
+53 ~:E5:.5 my:B4:1 eyes:E5:1 r:1.5 /
+54 r:4
+55 r:3.5 And:B4:.5
+56 now:E5:1 I'm:E5:1 rea-:E5:.5 dy:E5:.5 / To:B4:.5 close:E5:.5
+57 ~:E5:.5 my:B4:1 mind:E5:1 r:1.5 /
+58 r:4
+59 r:3.5 And:B4:.5
+60 now:E5:1 I'm:E5:1 rea-:E5:.5 dy:E5:.5 / To:B4:.5 feel:E5:.5
+61 ~:E5:.5 your:B4:1 hand:E5:1 r:1.5 /
+62 r:4
+63 r:3.5 But:B4:.5
+64 lose:E5:1 my:E5:1 heart:E5:1 / On:E5:.5 the:B4:.5
+65 bur-:E5:.5 ning:B4:1 sands:E5:1 r:1.5 /
+66 r:4
+67 r:3.5 #Chorus And:B4:.5
+68-78 = 32-42
+79 r:3 ooh:A5:.5 r:.5
+80 #Solo r:4
+81 r:4
+82 r:4
+83 r:4
+84 r:4
+85 r:4
+86 r:4
+87 r:4
+88 r:4
+89 r:4
+90 r:4
+91 r:4
+92 r:4

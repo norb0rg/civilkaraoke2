@@ -1,0 +1,99 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Let It Be, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The words of bars 13-16, 27-30, 53-54 and 66-67 are cut off in vocals.pdf and come from the chords page.
+# Bars 28, 60, 64 and 68 have a high C with no word. It is written as "ooh".
+# The run F Em Dm C has two chords inside one beat, and a chart changes chord on whole beats only: the Dm is left out.
+# Bars 34, 36 and 70 are Bb Am G F C on the chords page. The G is left out there, and the places of the rest are a guess.
+title: Let It Be
+artist: The Beatles
+bpm: 72
+time: 4/4
+bars: 70
+beat: ballad
+key: C
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/3.5 When/.25/A3 I/.25/E3 |
+
+[Verse 1]
+find/.5/G3 my-/.25/G3 self/.5/A3 in/.5/E3 ti-/.75/G3 mes/.5/G3 of/.25/C4 trouble/.75/D4
+| Mo-/.25/D4 ther/.25/E4 Ma-/1/E4 ry/.25/D4 comes/.5/D4 to/.25/C4 me/1.5/C4
+| Spea-/.25/E4 king/.75/E4 words/.25/E4 ~/.25/F4 of/.25/E4 wis-/.5/E4 dom/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 _/2.75
+And/.25/G3 | in/.25/G3 my/.75/G3 hour/.5/A3 of/.25/C4 dark-/.5/G3 ness/.75/G3
+She/.25/C4 ~/.5/D4 is/.25/D4 | stan-/.25/D4 ding/.75/E4 right/.75/E4 in/.25/D4 front/.333/D4 of/.333/C4 me/.333/C4 ~/1/C4
+| Spea-/.25/E4 king/.75/E4 words/.25/E4 ~/.25/F4 of/.25/E4 wis-/.5/E4 dom/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 _/2
+Let/.25/E4 it/.25/D4 be,/.5/C4 | ~/1/C4
+
+[Chorus]
+let/.25/E4 it/.25/G4 be,/.5/A4 _/1
+let/.25/G4 it/.25/G4 be,/.167/E4 ~/.167/D4 ~/.167/C4 | ~/1/C4 let/.25/A3 it/.5/G3 be/1.25/E4 _/1
+| _/.25 Whis-/.25/E4 per/.25/E4 words/.5/E4 ~/.25/F4 of/.25/E4 wis-/.5/E4 dom/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 _/2.75
+And/.25/E3 |
+
+[Verse 2]
+when/.5/G3 the/.25/G3 bro-/.5/A3 ken/.5/C4 hear-/.5/G3 ted/.5/G3 peo-/.5/C4 ple/.75/D4
+| Li-/.25/D4 ving/.25/E4 in/1/E4 the/.25/D4 world/.5/D4 a-/.25/C4 gree/1.5/C4
+| There/.75/E4 will/.25/E4 be/.25/E4 ~/.25/F4 an/.25/E4 an-/.5/E4 swer/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 _/2.75
+For/.25/E3 | though/.5/G3 they/.25/G3 may/.5/A3 be/.25/C4 par-/.5/A3 ted/.5/G3 _/.75
+there/.25/C4 is/.5/D4 | still/.25/D4 a/.25/E4 chance/.75/E4 ~/.5/C4 ~/.5/A4 that/.25/E4 they/.25/D4 will/.25/C4 see/1/C4
+| There/.25/E4 will/.75/E4 be/.25/E4 ~/.25/F4 an/.25/E4 an-/.5/E4 swer/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 _/2
+Let/.25/E4 it/.25/D4 be,/.5/C4 | ~/1/C4
+
+[Chorus]
+let/.25/E4 it/.25/G4 be,/.5/A4 _/1
+let/.25/G4 it/.25/G4 be,/.167/E4 ~/.167/D4 ~/.167/C4 | ~/.5/C4 ~/.5/D4 let/.25/A3 it/.25/G3 be/1.5/E4 _/.75
+Yeah,/.25/G3 | there/.5/E4 will/.5/E4 be/.5/G4 an/.25/E4 an-/.5/E4 swer/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1.5/D4 ooh/1.5/C5 _/.25
+Let/.25/E4 it/.25/D4 be,/.25/C4 | ~/1/C4 let/.25/E4 it/.25/G4 be,/.5/A4 ~/.5/E4 _/.5
+let/.25/G4 it/.25/G4 be,/.167/E4 ~/.167/D4 ~/.167/C4 | ~/1/C4 let/.25/A3 it/.5/G3 be/.25/E4 ~/1/E4 _/1
+| Whis-/.5/E4 per/.25/E4 words/.25/E4 ~/.5/F4 of/.25/E4 wis-/.5/E4 dom/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/.25/D4 ~/1.75/C4 _/2
+|
+
+[Bridge]
+_/4 | _/4 | _/4 | _/4 |
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/3 Let/.25/E4 it/.25/D4 be,/.5/C4 | ~/1/C4
+
+[Chorus]
+let/.25/E4 it/.25/G4 be,/.5/A4 _/1
+let/.25/G4 it/.25/G4 be,/.167/E4 ~/.167/D4 ~/.167/C4 | ~/.5/C4 ~/.5/D4 let/.25/A3 it/.5/G3 be/1.25/E4 _/1
+| Whis-/.5/E4 per/.25/E4 words/.25/E4 ~/.75/F4 of/.25/E4 wis-/.25/E4 dom/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 ~/2/C5 _/.75
+And/.25/G3 |
+
+[Verse 3]
+when/.5/G3 the/.25/G3 night/.5/A3 is/.5/E3 clou-/.75/G3 dy/.5/G3
+There/.25/C4 is/.75/D4 | still/.25/D4 a/.25/E4 light/1/E4 that/.25/D4 shines/.5/D4 on/.25/C4 me/1.5/C4
+| Shine/.25/E4 ~/.75/E4 un-/.25/E4 til/.25/F4 to-/.25/E4 mor-/.5/E4 row/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 _/2.75
+I/.25/G3 | wake/.25/G3 up/.75/G3 to/.5/A3 the/.25/C4 sound/.5/G3 of/.75/G3 mu-/.25/C4 sic/.5/D4
+Mo-/.25/D4 | ~/.25/D4 ther/.75/E4 Ma-/.75/E4 ry/.25/D4 comes/.333/D4 to/.333/C4 me/.333/C4 ~/1/C4
+| Spea-/.25/E4 king/.75/E4 words/.25/E4 ~/.25/F4 of/.25/E4 wis-/.5/E4 dom/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1/C4 _/2
+Let/.25/E4 it/.25/D4 be,/.5/C4 | ~/1/C4
+
+[Chorus]
+let/.25/E4 it/.25/G4 be,/.5/A4 _/1
+let/.25/G4 it/.25/G4 be,/.167/E4 ~/.167/D4 yeah,/.167/C4 | ~/1/C4 let/.25/A3 it/.5/G3 be/1.25/E4 _/1
+| _/.25 There/.25/E4 will/.25/E4 be/.5/E4 an/.25/F4 an-/.25/E4 swer/.5/E4 ~/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/1.5/D4 ooh/1.5/C5 _/.25
+Let/.25/E4 it/.25/D4 be,/.25/C4 | ~/1/C4 let/.25/E4 it/.25/G4 be,/.5/A4 ~/.5/E4 _/.5
+let/.25/G4 it/.25/G4 be,/.167/E4 ~/.167/D4 yeah,/.167/C4 | ~/1/C4 let/.25/A3 it/.5/G3 be/.25/E4 ~/1/E4 _/1
+| There/.5/E4 will/.25/E4 be/.25/E4 ~/.5/F4 an/.25/E4 an-/.5/E4 swer/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/.25/D4 ~/1.25/C4 ooh/1.5/C5
+Let/.25/E4 it/.5/D4 be,/.25/C4 | ~/1/C4
+
+[Outro]
+let/.25/E4 it/.25/G4 be,/.5/A4 _/1
+let/.25/G4 it/.25/G4 be,/.167/E4 ~/.167/D4 yeah,/.167/C4 | ~/.5/C4 ~/.5/D4 let/.25/A3 it/.5/G3 be/1.25/E4 _/1
+| Whis-/.5/E4 per/.25/E4 words/.25/E4 of/.5/F4 wis-/.25/G4 dom/.25/D4 ~/.25/E4 ~/.75/D4
+_/.25 Let/.25/E4 it/.25/D4 be/.25/D4 | ~/.25/D4 ~/.5/C4 ooh/2.25/C5 _/1
+| _/4 | _/4 |

@@ -1,0 +1,10 @@
+{title: Vem kan segla}
+{artist: Trad.}
+{key: Am}
+{bpm: 96}
+{time: 3/4}
+{beat: waltz}
+|[Am]Vem _ kan |seg~_~la |[Dm]för~u~tan |[Am]vind _ .
+|[Am]vem _ kan |[E7]ro _ _ |[Am]u~tan _ |å~_~ror
+|[C]vem _ kan |[G]skil~_~jas |[Am]från vän~nen |[E7]sin _ .
+|[Am]u~tan att |[E7]fäl~_~la |[Am]tå~_~rar |_ . .

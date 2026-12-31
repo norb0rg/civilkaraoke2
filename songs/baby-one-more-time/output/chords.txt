@@ -1,0 +1,25 @@
+# Baby One More Time's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Cm | - | - | - | - | - | G7/B G7/B G G7 | Eb |
+# bars 9-16
+| Fm G | Cm | G7/B G7/B G G7 | Eb | Fm G | Cm | G7/B G7/B G G7 | Eb |
+# bars 17-24
+| Fm G | Cm | G7/B G7/B G G7 | Eb | Fm G | Cm | G7/B G7/B Ab Bb | Eb |
+# bars 25-32
+| Fm G | Cm | G7/B G7/B G G7 | Eb | Fm G | Cm | G7/B G7/B G G7 | Eb |
+# bars 33-40
+| Fm G | Cm | G7/B G7/B G G7 | Eb | Fm G | Cm | G7/B G7/B G G7 | Eb |
+# bars 41-48
+| Fm G | Cm | G7/B G7/B Ab Bb | Eb | Fm G | Cm | - | - |
+# bars 49-56
+| - | - | G7/B G7/B G G7 | Eb | Fm G | Ab | Bb | Fm7 |
+# bars 57-64
+| Ab Bb | Cm | G7/B G7/B G G7 | Eb | Fm G | Ab | Bb | Ab |
+# bars 65-72
+| Fm7 Fm7 Bb G7/B | Cm | G7/B G7/B G G7 | Eb | Fm G | Cm | G7/B G7/B Ab Bb | Eb |
+# bars 73-80
+| Fm G | Cm | G7/B G7/B G G7 | Eb | Fm G | Cm | G7/B G7/B Ab Bb | Eb |
+# bars 81-82
+| Fm G | Cm |

@@ -1,0 +1,99 @@
+// Last Nite, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+// Where two syllables share one printed note (walkin', about, gonna, was a) the note is split in half.
+// The chords page lists the break and the solo without bar lines: C is held, then F and G change bar by bar, as in the intro.
+title: Last Nite
+artist: The Strokes
+bpm: 105
+key: C
+beat: rock
+chords: C C C C F G F G F G F G C C Dm G
+chords: Em C C Dm G Em C C Dm G Em F G F G F
+chords: G F G C C Dm G Em C C Dm G Em C C F
+chords: G F G C C C C F G F G F G F G F
+chords: G C C Dm G Em C C Dm G Em C C F G F
+chords: G F G G
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 r:4
+10 r:4
+11 r:4
+12 r:3.5 Last:s2f5:.5
+13 ~:s2f5:.5 #Verse_1 night:s2f3:.5 ~:s3f5:1 r:1.5 she:s2f3:.5
+14 ~:s2f3:.5 said,:s2f3:.5 ~:s3f5:1 r:.75 / Oh,:s3f2:.25 ba-:s3f5:.25 by,:s3f2:.25 I:s3f5:.5
+15 feel:s2f3:.75 so:s2f5:.75 down.:s3f2:1 r:.75 / Oh:s3f2:.25 it:s2f1:.5
+16 turns:s2f3:.5 me:s2f5:.5 off,:s4f5:1 r:1.5 / When:s4f5:.25 I:s4f5:.25
+17 feel:s4f2:.5 left:s4f2:.5 out.:s4f0:2 r:.5 / So:s2f4:.5
+18 ~:s2f4:.5 I,:s2f3:.5 ~:s3f5:1 r:1.5 I:s2f4:.25 turn:s2f4:.25
+19 'round,:s2f4:.25 ~:s2f3:.25 ~:s2f5:.5 r:1.75 / Oh,:s3f2:.25 ba-:s3f5:.25 by,:s3f2:.25 don't:s3f5:.5
+20 care:s2f3:.75 no:s2f5:.75 more.:s3f2:1 r:.75 / I:s3f2:.25 know:s2f1:.5
+21 this:s2f3:.5 for:s2f5:.5 sure,:s4f5:1 r:1.5 / I'm:s4f5:.25 wal-:s4f5:.125 kin':s4f5:.125
+22 out:s4f2:.5 that:s4f2:.5 door.:s4f0:2 r:.5 / Well,:s3f2:.25 I've:s3f4:.25
+23 been:s3f5:.5 in:s3f7:.5 town:s3f4:.25 for:s3f5:.5 just:s3f2:.5 a-:s3f4:.25 bout:s3f4:.25 fif-:s3f0:.5 teen:s3f2:.75
+24 r:.5 mi-:s4f2:.5 nutes:s4f2:.25 now:s4f2:1 r:.5 / And:s3f2:.25 ba-:s3f5:.25 by,:s3f2:.25 I:s3f5:.5
+25 feel:s2f3:.75 so:s2f5:.75 down:s3f2:1 r:.75 / And:s3f2:.25 I:s2f1:.5
+26 don't:s2f3:.5 know:s2f5:.5 why:s4f5:1 r:1.5 / I:s4f5:.25 keep:s4f5:.25
+27 wal-:s4f7:.25 kin':s4f7:.25 for:s4f5:.25 miles:s4f5:.25 ~:s4f5:1 r:1.5 / See,:s3f0:.5
+28 #Chorus peo-:s3f2:1 ple:s3f2:1 they:s3f2:.5 don't:s3f2:.5 un-:s3f2:.5 der-:s2f1:.5
+29 ~:s2f1:.5 stand:s3f4:1.5 r:1.5 / No,:s3f0:.5
+30 girl-:s3f2:1 friends,:s3f2:1 they:s3f2:.5 can't:s3f2:.5 un-:s3f2:.5 der-:s3f5:.5
+31 ~:s3f5:.5 stand:s3f4:1.5 r:1.5 / Your:s3f0:.5
+32 grand-:s3f2:1 sons,:s3f2:1 they:s3f2:.5 won't:s3f2:.5 un-:s3f2:.5 der-:s3f5:.5
+33 ~:s3f5:.5 stand:s3f4:1.5 r:1.5 / On:s3f0:.5
+34 top:s3f2:.5 of:s3f2:.5 this,:s3f2:.5 I:s3f2:.25 ain't:s3f2:.25 e-:s3f2:.25 ver:s3f2:.25 gon-:s3f2:.25 na:s3f2:.25 un-:s3f2:.5 der-:s3f5:.5
+35 ~:s3f5:.5 stand:s3f4:1.5 r:1.5 / Last:s2f5:.5
+36 ~:s2f5:.5 #Verse_2 night:s2f3:.5 ~:s3f5:1 r:1.5 she:s2f3:.5
+37 ~:s2f3:.5 said,:s2f3:.5 ~:s3f5:1 r:.75 / Oh,:s3f2:.25 ba-:s3f5:.25 by,:s3f2:.25 I:s3f5:.5
+38 feel:s2f3:.75 so:s2f5:.75 down.:s3f2:1 r:.75 / Oh:s3f2:.25 it:s2f1:.5
+39 turns:s2f3:.5 me:s2f5:.5 off,:s4f5:1 r:1.5 / When:s4f5:.25 I:s4f5:.25
+40 feel:s4f2:.5 left:s4f2:.5 out.:s4f0:2 r:.5 / So:s2f4:.5
+41 ~:s2f4:.5 I,:s2f3:.5 ~:s3f5:1 r:1.5 I:s2f4:.25 turn:s2f4:.25
+42 'round,:s2f4:.25 ~:s2f3:.25 ~:s2f5:.5 r:1.75 / Oh,:s3f2:.25 ba-:s3f5:.25 by,:s3f2:.25 gon-:s3f5:.25 na:s3f5:.25
+43 be:s2f3:.75 al-:s2f5:.75 right.:s3f2:1 r:.75 / It:s3f2:.25 was:s2f1:.25 a:s2f1:.25
+44 great:s2f3:.5 big:s2f5:.5 lie:s4f5:1 r:1.5 / 'Cause:s4f5:.25 I:s4f5:.25
+45 left:s4f2:.5 that:s4f2:.5 night,:s4f0:2 yeah:s4f0:.5 r:.5 /
+46 #Break r:4
+47 r:4
+48 r:4
+49 r:4
+50 r:4
+51 r:4
+52 #Solo r:4
+53 r:4
+54 r:4
+55 r:4
+56 r:4
+57 r:3.5 Oh,:s3f0:.5
+58 #Chorus peo-:s3f2:1 ple:s3f2:1 they:s3f2:.5 don't:s3f2:.5 un-:s3f2:.5 der-:s2f1:.5
+59 ~:s2f1:.5 stand:s3f4:1.5 r:1.5 / No,:s3f0:.5
+60 girl-:s3f2:1 friends,:s3f2:1 they:s3f2:.5 don't:s3f2:.5 un-:s3f2:.5 der-:s3f5:.5
+61 ~:s3f5:.5 stand:s3f4:1.5 r:1.5 / In:s3f0:.5
+62 space-:s3f2:1 ships,:s3f2:1 they:s3f2:.5 won't:s3f2:.5 un-:s3f2:.5 der-:s3f5:.5
+63 ~:s3f5:.5 stand:s3f4:1.5 r:1.5 / And:s3f0:.5
+64 me,:s3f2:1 I:s3f2:.5 ain't:s3f2:.5 e-:s3f2:.25 ver:s3f2:.25 gon-:s3f2:.25 na:s3f2:.25 un-:s3f2:.5 der-:s3f5:.5
+65 ~:s3f5:.5 stand:s3f4:1.5 r:1.5 / Last:s2f5:.5
+66 ~:s2f5:.5 #Verse_3 night:s2f3:.5 ~:s3f5:1 r:1.5 she:s2f3:.5
+67 ~:s2f3:.5 said,:s2f3:.5 ~:s3f5:1 r:.75 / Oh,:s3f2:.25 ba-:s3f5:.25 by,:s3f2:.25 I:s3f5:.5
+68 feel:s2f3:.75 so:s2f5:.75 down.:s3f2:1 r:.75 / Oh:s3f2:.25 it:s2f1:.5
+69 turns:s2f3:.5 me:s2f5:.5 off,:s4f5:1 r:1.5 / When:s4f5:.25 I:s4f5:.25
+70 feel:s4f2:.5 left:s4f2:.5 out.:s4f0:2 r:.5 / So:s2f4:.5
+71 ~:s2f4:.5 I,:s2f3:.5 ~:s3f5:1 r:1.5 I:s2f4:.25 turn:s2f4:.25
+72 'round:s2f4:.25 ~:s2f3:.25 ~:s2f5:.5 r:1.25 / Oh,:s3f2:.25 lit-:s3f5:.25 tle:s3f2:.25 girl,:s3f5:.25 I:s3f2:.25 don't:s3f5:.5
+73 care:s2f3:.75 no:s2f5:.75 more.:s3f2:1 r:.75 / I:s3f2:.25 know:s2f1:.5
+74 this:s2f3:.5 for:s2f5:.5 sure,:s4f5:1 r:1.5 / I'm:s4f5:.25 wal-:s4f5:.125 kin':s4f5:.125
+75 out:s4f2:.5 that:s4f2:.5 door,:s4f0:2 yeah:s4f0:.5 r:.5 /
+76 r:4
+77 r:4
+78 #Outro r:4
+79 r:4
+80 r:4
+81 r:4
+82 r:4
+83 r:4
+84 r:4

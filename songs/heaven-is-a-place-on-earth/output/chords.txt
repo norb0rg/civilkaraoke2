@@ -1,0 +1,31 @@
+# Heaven Is A Place On Earth's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| C#m A | B C#m | E A | B C#m | C#m A | B C#m | E A | B C#m |
+# bars 9-16
+| E A | B C#m | C#m A | B C#m | E A | B C#m | - | E |
+# bars 17-24
+| B | A | B | E | B | A | B | G |
+# bars 25-32
+| A | - | - | F#m | G | E F#m | G A | C#m A |
+# bars 33-40
+| B C#m | E A | B C#m | C#m A | B C#m | E A | B C#m | E A |
+# bars 41-48
+| B C#m | - | E | B | A | B | E | B |
+# bars 49-56
+| A | B | G | A | - | - | F#m | G |
+# bars 57-64
+| E F#m | G A | C#m A | B C#m | E A | B C#m | C#m A | B C#m |
+# bars 65-72
+| E A | B C#m | E A | B E | - | - | C#m | - |
+# bars 73-80
+| A | - | B | - | G | A | - | - |
+# bars 81-88
+| F#m | G | E F#m | G A | C#m A | B C#m | E A | B |
+# bars 89-96
+| D#m B | C# D#m | F# B | C# D#m | D#m B | C# D#m | F# B | C# D#m |
+# bars 97-104
+| F# B | C# D#m | F# B | C# D#m | F# B | C# D#m | F# B | C# D#m |
+# bars 105-108
+| F# B | C# D#m | F#m | - |

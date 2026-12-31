@@ -1,0 +1,110 @@
+// Valerie, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Quick slides on one word are written as held notes, the shortest ones left out. Bends are written as the note they reach.
+// Where two syllables share one printed note, the note is split. Words cut off in vocals.pdf come from the chords page.
+title: Valerie
+artist: Mark Ronson feat. Amy Winehouse
+bpm: 106
+key: Eb
+beat: rock
+chords: Ebmaj7 Ebmaj7 Ebmaj7 Ebmaj7 Ebmaj7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ab Gm Ab
+chords: Gm Ab Gm Bb Bb Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7
+chords: Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ab Gm Ab
+chords: Gm Ab Gm Bb Bb Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7
+chords: Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ab Gm Ab Gm Ab Gm Bb Bb Ebmaj7 Ebmaj7 Fm7
+chords: Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Fm7 Fm7 Ebmaj7 Ebmaj7 Ebmaj7
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:3 Well:s3f3:.5 some-:s2f1:.5
+6 #Verse_1 times:s2f4:.5 r:.5 I:s2f4:.5 go:s3f5:.5 out:s2f4:1 by:s2f4:.25 my-:s2f4:.5 self:s3f5:.25
+7 ~:s3f5:.5 r:1 / And:s2f4:.25 I:s3f5:.5 look:s2f4:.25 a-:s3f5:.5 cross:s2f4:.5 the:s2f4:.25 wa-:s3f5:.25
+8 ~:s3f5:.5 ter:s2f4:1 ~:s2f6:.5 r:2 /
+9 r:3 And:s3f5:.5 I:s3f5:.5
+10 think:s3f8:.5 of:s3f5:.5 all:s3f8:.5 the:s3f5:.25 things,:s3f8:.75 r:.5 / what:s2f6:.5 you're:s2f6:.25 do-:s3f5:.25
+11 ~:s3f5:.25 ing:s3f5:.25 r:.25 / And:s4f8:.25 in:s4f8:.25 my:s3f5:.5 head:s3f8:.5 I:s2f6:.25 ~:s2f8:.25 r:.25 paint:s2f8:.5 a:s2f8:.25 pic-:s2f8:.25
+12 ~:s2f8:.25 ~:s2f6:.25 ture:s2f6:1 ~:s2f8:.5 r:2 /
+13 r:3.5 'Cause:s3f3:.5
+14 #Pre-Chorus since:s3f5:.5 I've:s2f4:.5 come:s2f4:.5 on:s3f5:.25 home,:s2f4:.25 ~:s2f1:.25 r:.75 / Well:s2f4:.5 my:s2f6:.25 bo-:s3f3:.25
+15 ~:s3f5:.5 dy's:s3f3:.5 been:s3f3:.5 a:s4f5:.25 mess:s3f3:.5 ~:s3f5:.25 r:.5 / And:s3f3:.25 I've:s3f3:.5 missed:s3f5:.25
+16 ~:s3f5:.5 your:s3f8:.5 gin-:s3f8:.5 ger:s3f5:.25 hair:s3f8:.25 r:1 / And:s2f4:.5 the:s2f6:.25 way:s3f3:.25
+17 ~:s3f5:.5 you:s3f3:.5 like:s4f8:.5 to:s4f5:.25 dress:s3f3:.5 ~:s3f5:.25 r:1.5 /
+18 r:.25 Won't:s3f5:.25 ~:s3f8:.25 you:s3f5:.25 come:s3f8:.5 on:s3f8:.25 o-:s3f8:.5 ver:s3f5:.5 r:1.25 /
+19 r:.5 Stop:s1f3:.25 r:.25 ma-:s1f3:.5 king:s1f3:.25 a:s1f1:.25 fool:s1f3:.5 ~:s1f1:.5 out:s1f3:.5 of:s1f3:.25 me:s1f3:.25
+20 ~:s1f3:.5 ~:s1f1:.5 ~:s1f3:1 r:2 /
+21 Why:s2f6:.25 don't:s2f8:.5 you:s2f8:.25 come:s2f8:.25 on:s2f8:.5 o-:s2f8:.5 ver:s2f6:.25 ~:s2f8:.5 / Va-:s2f6:.25 ~:s2f8:.25 ~:s2f6:.25 ~:s2f8:.25
+22 ~:s2f6:.25 ~:s2f8:1 #Chorus le-:s3f8:.25 rie?:s3f8:.75 ~:s3f5:.25 ~:s3f3:.25 r:1.25 /
+23 r:3 Va-:s2f8:.5 le-:s2f8:.25 rie:s2f6:.25
+24 ~:s2f8:.5 ~:s2f6:.5 ~:s2f8:1 r:2 /
+25 r:3 Va-:s2f8:.5 ~:s2f6:.5
+26 ~:s2f8:.25 ~:s2f6:1 le-:s3f8:.25 rie:s3f8:.75 ~:s3f5:.25 ~:s3f3:.25 r:1.25 /
+27 r:3 Va-:s2f8:.5 le-:s2f8:.25 rie:s2f6:.25
+28 ~:s2f8:.5 ~:s2f6:.5 ~:s2f8:1 r:2 /
+29 r:3 Did:s3f3:.5 you:s2f1:.5
+30 #Verse_2 have:s2f4:.5 to:s3f5:.5 go:s2f6:.5 to:s3f5:.25 jail,:s3f5:.75 r:1 / Put:s3f3:.25 your:s3f5:.25
+31 house:s2f4:.5 on:s3f5:.25 a:s3f5:.25 up:s2f6:.25 r:.25 for:s3f5:.25 sale,:s3f5:.75 / did:s2f4:1/3 you:s2f4:1/6 get:s2f4:.25 a:s2f4:.25 good:s2f6:.5
+32 law-:s3f5:.5 ~:s2f4:.5 yer?:s2f6:.5 ~:s2f8:1 r:1.5 /
+33 r:3 I:s3f3:.5 hope:s2f1:.25 you:s2f1:.25
+34 did-:s2f4:.5 n't:s3f5:.5 catch:s2f6:.5 a:s3f5:.25 tan,:s3f5:.75 r:1 / I:s3f3:.25 hope:s3f5:.125 you'll:s3f5:.125
+35 find:s2f4:1 the:s2f4:.25 right:s2f6:.5 man:s2f8:.5 who'll:s2f6:.25 ~:s2f8:.5 fix:s1f6:.5 it:s2f8:.5
+36 for:s2f8:1 ya:s2f6:.5 ~:s2f8:2 r:.5 /
+37 r:3 Are:s3f8:.5 you:s3f5:.5
+38 shop-:s3f8:.5 ping:s3f5:.5 a-:s3f8:.5 ny-:s2f6:.25 where,:s2f8:.75 r:.75 / Changed:s2f4:.5 the:s3f5:.25
+39 co-:s3f8:.25 lor:s3f5:.75 of:s3f8:.5 your:s2f6:.25 hair,:s2f8:.75 r:1 / are:s2f6:.5
+40 ~:s2f6:1 you:s2f6:.5 bu-:s2f6:.25 sy?:s2f6:.25 r:2 /
+41 r:3.25 And:s3f5:.25 did:s3f8:.25 you:s3f5:.25
+42 have:s3f8:.5 to:s3f5:.25 pay:s3f8:.5 that:s2f6:.5 fine:s2f8:.75 r:.75 / If:s3f5:.25 you:s2f4:.25 were:s3f5:.25
+43 dod-:s3f8:.5 ging:s3f5:.5 all:s3f8:.5 the:s2f6:.25 time,:s2f8:.5 are:s2f6:.25 you:s2f8:.5 ~:s1f6:.5 still:s1f6:.5
+44 diz-:s2f8:1 zy?:s2f6:.5 ~:s2f8:.5 r:2 /
+45 r:4
+46 #Pre-Chorus 'Cause:s3f5:.25 since:s3f5:.25 I've:s2f4:.5 come:s2f4:.5 on:s3f5:.25 home,:s2f4:.25 ~:s2f1:.25 r:.75 / Well:s2f4:.5 my:s2f6:.25 bo-:s3f3:.25
+47 ~:s3f5:.5 dy's:s3f3:.5 been:s3f3:.5 a:s4f5:.25 mess:s3f3:.5 ~:s3f5:.25 r:.5 / And:s3f3:.25 I've:s3f3:.5 missed:s3f5:.25
+48 ~:s3f5:.5 your:s3f8:.5 gin-:s3f8:.5 ger:s3f5:.25 hair:s3f8:.25 r:1 / And:s2f4:.5 the:s2f6:.25 way:s3f3:.25
+49 ~:s3f5:.5 you:s3f3:.5 like:s4f8:.5 to:s4f5:.25 dress:s3f3:.75 ~:s3f5:.25 r:1.25 /
+50 r:.5 Won't:s3f8:.25 you:s3f5:.25 come:s3f8:.25 on:s3f8:.5 o-:s3f8:.5 ver:s3f5:.5 r:1.25 /
+51 r:.5 Stop:s1f3:.25 r:.25 ma-:s1f3:.5 king:s1f3:.25 a:s1f1:.25 fool:s1f3:.5 ~:s1f1:.5 out:s1f3:.5 of:s1f3:.25 me:s1f3:.25
+52 ~:s1f3:.5 ~:s1f1:.5 ~:s1f3:1.5 r:1.5 /
+53 Why:s2f6:.25 don't:s2f8:.5 you:s2f8:.25 come:s2f8:.25 on:s2f8:.5 o-:s2f8:.5 ver:s2f6:.25 ~:s2f8:.5 / Va-:s2f6:.25 ~:s2f8:.25 ~:s2f6:.25 ~:s2f8:.25
+54 ~:s2f6:.25 ~:s2f8:1 #Chorus le-:s3f8:.25 rie?:s3f8:.75 ~:s3f5:.25 ~:s3f3:.25 r:1.25 /
+55 r:3 Va-:s2f8:.5 le-:s2f8:.25 rie:s2f6:.25
+56 ~:s2f8:.5 ~:s2f6:.5 ~:s2f8:1 r:2 /
+57 r:3 Va-:s2f8:.75 ~:s2f6:.25
+58 ~:s2f6:1.25 le-:s3f8:.25 rie:s3f8:.75 ~:s3f5:.25 ~:s3f3:.25 r:1.25 /
+59 r:3 Va-:s2f8:.5 le-:s2f8:.25 rie:s2f6:.25
+60 ~:s2f8:.5 ~:s2f6:.5 ~:s2f8:1.5 r:1.5 /
+61 r:3 Well:s3f3:.5 some-:s2f1:.5
+62 #Verse_3 times:s2f4:.5 r:.5 I:s2f4:.25 go:s3f5:.5 out:s2f4:1 by:s2f4:.25 my-:s2f4:.75 self:s3f5:.25
+63 ~:s3f5:.5 r:1 / And:s2f4:.25 I:s3f5:.5 look:s2f4:.5 a-:s3f5:.25 cross:s2f4:.5 the:s2f4:.5
+64 wa-:s3f5:.5 ter:s2f4:1 ~:s2f6:.5 r:2 /
+65 r:3 And:s3f5:.5 I:s3f5:.5
+66 think:s3f8:.5 of:s3f5:.5 all:s3f8:.5 the:s3f5:.25 things,:s3f8:.75 r:.5 / what:s2f6:.5 you're:s2f6:.25 do-:s3f5:.25
+67 ~:s3f5:.25 ing:s3f5:.25 r:.25 / And:s4f8:.25 in:s4f8:.25 my:s3f5:.5 head:s3f8:.5 I:s2f6:.25 ~:s2f8:.25 r:.25 paint:s2f8:.5 a:s2f8:.25 pic-:s2f8:.25
+68 ~:s2f8:.25 ~:s2f6:.25 ture:s2f6:1 ~:s2f8:.5 r:2 /
+69 r:3.75 'Cause:s3f3:.25
+70 #Pre-Chorus since:s3f5:.5 I've:s2f4:.5 come:s2f4:.5 on:s3f5:.25 home,:s2f4:.25 ~:s2f1:.25 r:.75 / Well:s2f4:.5 my:s2f6:.25 bo-:s3f3:.25
+71 ~:s3f5:.5 dy's:s3f3:.5 been:s3f3:.5 a:s4f5:.25 mess:s3f3:.5 ~:s3f5:.25 r:.5 / And:s3f3:.25 I've:s3f3:.5 missed:s3f5:.25
+72 ~:s3f5:.5 your:s3f8:.5 gin-:s3f8:.5 ger:s3f5:.25 hair:s3f8:.25 r:1 / And:s2f4:.5 the:s2f6:.25 way:s3f3:.25
+73 ~:s3f5:.5 you:s3f3:.5 like:s4f8:.5 to:s4f5:.25 dress:s3f3:.75 ~:s3f5:.25 r:1.25 /
+74 r:.25 Won't:s3f5:.25 ~:s3f8:.25 you:s3f5:.25 come:s3f8:.25 on:s3f8:.5 o-:s3f8:.5 ver:s3f5:.5 r:1.25 /
+75 r:.5 Stop:s1f3:.25 r:.25 ma-:s1f3:.5 king:s1f3:.25 a:s1f1:.25 fool:s1f3:.5 ~:s1f1:.5 out:s1f3:.5 of:s1f3:.25 me:s1f3:.25
+76 ~:s1f3:.5 ~:s1f1:.5 ~:s1f3:1.5 r:1.5 /
+77 Why:s2f6:.25 don't:s2f8:.5 you:s2f8:.25 come:s2f8:.25 on:s2f8:.5 o-:s2f8:.5 ver:s2f6:.25 ~:s2f8:.5 / Va-:s2f6:.25 ~:s2f8:.25 ~:s2f6:.25 ~:s2f8:.25
+78 ~:s2f6:.25 #Chorus le-:s3f8:.25 rie?:s3f8:.5 r:3 /
+79 r:3 Va-:s2f8:.5 le-:s2f8:.25 rie:s2f6:.25
+80 ~:s2f8:.5 ~:s2f6:.5 ~:s2f8:1.5 r:1.5 /
+81 r:3 Va-:s2f8:.75 ~:s2f6:.25
+82 ~:s2f6:1.25 le-:s3f8:.25 rie:s3f8:.75 ~:s3f5:.25 ~:s3f3:.25 r:1.25 /
+83 r:3 Va-:s2f8:.5 le-:s2f8:.25 rie:s2f6:.25
+84 ~:s2f8:.5 ~:s2f6:.5 ~:s2f8:1 r:2 /
+85 r:2 Va-:s2f4:.5 ~:s3f5:.5 ~:s2f6:1
+86 #Outro le-:s3f5:1 ~:s3f3:.5 rie:s3f5:2.5 /
+87 r:3 Va-:s4f8:.5 le-:s3f5:.25 rie:s3f8:.25
+88 ~:s3f8:.25 ~:s3f7:.25 ~:s3f5:.25 ~:s3f7:.25 ~:s3f8:3 /
+89 r:3.25 Va-:s3f5:.25 le-:s2f4:.25 ~:s2f6:.25
+90 rie:s2f8:.25 ~:s2f6:.25 ~:s2f4:.25 ~:s2f6:.25 ~:s2f8:3 /
+91 r:2.5 Va-:s3f3:.5 le-:s1f6:1
+92 rie:s1f6:.5 ~:s1f4:.25 ~:s1f3:.25 ~:s2f6:2 r:.5 / Why:s2f4:.5
+93 don't:s3f5:.5 you:s3f5:.5 come:s2f4:.5 on:s2f6:.5 o-:s2f8:.5 ver:s2f6:.5 Va-:s2f4:1
+94 ~:s3f7:.5 le-:s3f7:.5 ~:s3f8:.5 ~:s3f7:.5 rie?:s3f5:.75 ~:s3f3:1.25
+95 r:4
+96 r:4

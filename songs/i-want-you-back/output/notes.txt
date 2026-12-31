@@ -1,0 +1,69 @@
+// I Want You Back, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Left out to keep the waiting short: the first 9 bars, the calls without words in sheet bars 9-12, 2 of the 3 bars before
+// "All I want", and sheet bars 61-62 near the end.
+// Sheet bars 29 and 66 are half bars (2/4). They are filled up with the first half of the next bar, so that the beat never
+// changes; bar 30 is then a whole bar without singing, and bar 67 is not needed.
+// The chords page names no chords for the bridge; the bass stays on Ab there. Words cut off come from the chords page.
+title: I Want You Back
+artist: The Jackson 5
+bpm: 98
+key: Ab
+beat: rock
+chords: Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab
+chords: Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab
+chords: Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Ab Ab Ab Ab Ab Ab Ab Db Fm+Ab/C+Db+Ab
+chords: Bbm+Eb+Ab+Ab Ab Db Fm+Ab/C+Db+Ab Bbm+Eb+Ab+Ab Ab
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 When:s2f4:.25 I:s2f6:.5 had:s1f4:.25 r:.25 you:s1f6:.25 r:.25 to:s1f6:.25 r:.25 my-:s2f6:.25 r:.25 self,:s2f6:.75 / r:.25 I:s2f6:.25
+6 did-:s2f4:.25 n't:s2f4:.25 want:s2f6:.25 r:.25 you:s1f4:.25 a-:s1f6:.5 round:s1f8:.25 ~:s1f8:1 / r:.5 Those:s1f8:.5
+7 pret-:s1f11:.25 ty:s1f8:.25 r:.25 fac-:s1f8:.25 r:.25 es:s2f11:.5 al-:s1f8:.25 ~:s1f8:.5 ways:s2f9:.5 make:s3f10:.5 you:s3f10:.5
+8 stand:s2f9:.5 out:s3f10:.5 in:s2f9:.25 a:s2f9:.5 crowd:s3f10:.5 ~:s3f8:.75 / r:.5 But:s3f8:.25 r:.25
+9 some-:s2f4:.25 one:s2f4:.25 pick-:s2f6:.25 r:.25 ed:s1f4:.25 r:.25 you:s1f6:.25 from:s1f6:.25 r:.25 the:s2f6:.25 r:.25 bunch,:s2f6:.75 / r:.25 one:s2f6:.25
+10 glance:s2f4:.25 is:s2f4:.25 all:s2f6:.25 r:.25 it:s1f4:.25 took:s1f6:.5 ~:s1f8:.25 ~:s1f8:1 r:1 /
+11 Now:s1f11:.25 it's:s1f8:.25 r:.25 much:s1f8:.25 r:.25 too:s2f11:.5 late:s1f8:.25 ~:s1f8:.5 for:s2f9:.5 me:s3f10:.5 to:s3f10:.5
+12 take:s2f9:.5 a:s3f10:.5 sec-:s2f9:.25 ond:s2f9:.5 look:s3f10:.5 ~:s3f8:.75 r:1 /
+13 #Chorus Oh:s1f11:1 ba-:s1f8:.25 by,:s2f11:.5 give:s2f9:.25 r:.25 me:s2f11:.25 r:.25 one:s1f8:.25 r:.25 more:s2f9:.25 r:.25 chance:s2f11:.25
+14 ~:s2f11:2 r:2 /
+15 Won't:s1f8:.5 r:.5 you:s1f8:.5 r:.5 please:s1f8:.5 r:.5 let:s1f8:.5 r:.5
+16 me:s1f8:.75 ~:s1f6:.25 ~:s1f4:.75 back:s1f8:.25 ~:s1f8:.25 in:s1f4:.25 your:s1f6:.5 heart:s1f4:.5 r:.5 /
+17 Oh:s1f11:1 dar-:s1f8:.25 lin',:s2f11:.5 I:s2f9:.25 r:.25 was:s2f11:.25 r:.25 blind:s1f8:.25 r:.75 to:s2f9:.25
+18 let:s1f6:.5 you:s2f9:.25 go:s2f6:.25 ~:s2f6:1 / r:1.5 But:s1f4:.5
+19 now:s1f8:.5 r:.5 since:s1f8:.5 r:.5 I've:s1f8:.5 r:.5 seen:s1f8:.5 r:.5
+20 you:s1f8:1 it:s1f4:.25 is:s1f6:.5 on:s1f4:.25 ~:s1f4:.25 / (I:s1f4:.25 want:s1f4:.25 you:s1f4:.25 back):s1f4:.25 r:.75 /
+21 #Interlude r:4
+22 r:4
+23 r:4
+24 r:4
+25 #Verse_2 Try-:s1f11:.25 ing:s1f8:.5 to:s1f8:.25 live:s1f6:.5 with-:s1f6:.25 out:s1f4:.25 r:.25 your:s2f6:.25 r:.25 love:s2f6:.75 r:.25 is:s2f6:.25
+26 one:s2f4:.25 long:s2f4:.25 ~:s2f6:.25 r:.25 sleep-:s1f4:.25 less:s1f6:.5 night:s1f8:.25 ~:s1f8:1 r:1 /
+27 Let:s1f11:.25 me:s1f8:.25 r:.25 show:s1f8:.25 r:.25 you,:s2f11:.5 girl,:s1f8:.25 ~:s1f8:.5 r:1 that:s3f10:.5
+28 I:s2f9:.5 know:s3f10:.5 wrong:s2f9:.25 from:s2f9:.5 right:s3f10:.5 ~:s3f8:.75 r:1 /
+29 Ev-:s2f4:.25 ery:s2f4:.25 street:s2f6:.25 r:.25 you:s1f4:.25 r:.25 walk:s1f6:.25 on,:s1f6:.25 / r:.25 I:s2f6:.25 r:.25 leave:s2f6:.75 r:.25 tear:s2f6:.25
+30 stains:s2f4:.25 ~:s2f4:.25 ~:s2f6:.25 r:.25 on:s1f4:.25 the:s1f6:.5 ground:s1f8:.25 ~:s1f8:1 r:1 /
+31 Fol-:s1f11:.25 low-:s1f8:.25 r:.25 ing:s1f8:.25 r:.25 the:s2f11:.5 girl:s1f8:.25 ~:s1f8:.5 I:s2f9:.5 did-:s3f10:.5 n't:s3f10:.5
+32 e-:s2f9:.5 ven:s3f10:.5 want:s2f9:.25 a-:s2f9:.5 round:s3f10:.25 / r:.5 Let:s1f8:.25 me:s1f8:.25 tell:s1f8:.25 ya:s1f4:.25 now:s1f6:.5 /
+33 #Chorus Oh:s1f11:1 ba-:s1f8:.25 by,:s2f11:.5 give:s2f9:.25 r:.25 me:s2f11:.25 r:.25 one:s1f8:.25 r:.25 more:s2f9:.25 r:.25 chance:s2f11:.25
+34 ~:s2f11:2 r:2 /
+35 Won't:s1f8:.5 r:.5 you:s1f8:.5 r:.5 please:s1f8:.5 r:.5 let:s1f8:.5 r:.5
+36 me:s1f8:.75 ~:s1f6:.25 ~:s1f4:.75 back:s1f8:.25 ~:s1f8:.25 in:s1f4:.25 your:s1f6:.5 heart:s1f4:.5 r:.5 /
+37 Oh:s1f11:1 dar-:s1f8:.25 lin',:s2f11:.5 I:s2f9:.25 r:.25 was:s2f11:.25 r:.25 blind:s1f8:.25 r:.75 to:s2f9:.25
+38 let:s1f6:.5 you:s2f9:.25 go:s2f6:.25 ~:s2f6:1 / r:1.5 But:s1f4:.5
+39 now:s1f8:.5 r:.5 since:s1f8:.5 r:.5 I've:s1f8:.5 r:.5 seen:s1f8:.5 r:.5
+40 #Bridge you:s1f11:.25 it:s1f8:.25 is:s1f8:.25 on:s2f9:.25 ~:s2f9:1 r:2 /
+41 r:4
+42 r:1 All:s1f11:.25 I:s1f8:.5 want:s2f11:.25 r:2 /
+43 r:1 All:s1f11:.25 I:s1f8:.5 need:s2f11:.25 r:2 /
+44 r:1 All:s1f11:.25 I:s1f8:.5 want!:s2f11:.25 r:2 /
+45 r:2.75 All:s1f14:.5 I:s1f14:.5 need!:s1f16:.25
+46 ~:s1f16:1 #Outro r:3 /
+47 r:4
+48 r:4
+49 r:4
+50 Oh:s1f11:1 ba-:s1f8:.25 by,:s2f11:.5 I:s2f9:.25 r:.25 was:s2f11:.25 r:.25 blind:s1f8:.25 r:.25 to:s2f9:.25 r:.25 let:s2f11:.25
+51 ~:s2f11:.25 you:s2f9:.5 go:s2f11:.75 r:2 / But:s1f4:.5
+52 now:s1f8:.5 r:.5 since:s1f8:.5 r:.5 I've:s1f8:.5 r:.5 seen:s1f8:.5 r:.5
+53 you:s1f8:1 it:s1f4:.25 is:s1f6:.5 on:s1f4:.25 ~:s1f4:.25 / (I:s1f4:.25 want:s1f4:.25 you:s1f4:.25 back):s1f4:.25 r:.75 /
+54 r:4

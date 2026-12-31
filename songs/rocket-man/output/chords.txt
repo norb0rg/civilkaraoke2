@@ -1,0 +1,23 @@
+# Rocket Man's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Gm | C7 | Gm | C7 | Eb Bb/D | Cm Eb/Bb | F/A | - |
+# bars 9-16
+| Gm | C7 | Gm | C7 | Eb Bb/D | Eb/Bb | F/A | F7 |
+# bars 17-24
+| Bb | Eb | Bb | Eb Bb | C | Eb | Bb/F | Eb |
+# bars 25-32
+| Bb | Eb | Bb/F | Eb Bb | C | Eb | Bb/F | Eb |
+# bars 33-40
+| Gm | C7 | Gm | C7 | Eb Bb/D | Cm Eb/Bb | F/A | - |
+# bars 41-48
+| Gm | C7 | Gm | C7 | Eb Bb/D | Eb/Bb | F/A | F5 |
+# bars 49-56
+| Bb | Eb | Bb | Eb Bb | C | Eb | Bb/F | Eb |
+# bars 57-64
+| Bb | Eb | Bb/F | Eb Bb | C | Eb | Bb/F | Eb |
+# bars 65-72
+| Bb | Eb | Bb | Eb | Bb | Eb | Bb | Eb |
+# bars 73-80
+| Bb | Eb | Bb | Eb | Bb | Eb | Bb | Eb |

@@ -1,0 +1,25 @@
+# Come Together's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Dm | - | - | - | - | - | - | - |
+# bars 9-16
+| A | - | G | - | Dm | - | - | - |
+# bars 17-24
+| - | - | - | - | A | - | G | - |
+# bars 25-32
+| Bm A | G A | Dm | - | - | - | - | - |
+# bars 33-40
+| - | - | A | - | G | - | Bm A | G A |
+# bars 41-48
+| Dm | - | - | - | - | - | A | - |
+# bars 49-56
+| - | - | Dm | - | - | - | - | - |
+# bars 57-64
+| A | - | G | - | Bm A | G A | Dm | - |
+# bars 65-72
+| - | - | - | - | - | - | - | - |
+# bars 73-80
+| - | - | - | - | - | - | - | - |
+# bars 81-88
+| - | - | - | - | - | - | - | - |

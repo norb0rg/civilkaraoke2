@@ -1,0 +1,141 @@
+// Reptilia, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// SHORTENED: the sheet has 25 bars before the first word. The first 17 are left out, so bar 1 here is bar 18 of the sheet: add 17 to find a bar in vocals.pdf.
+// Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+title: Reptilia
+artist: The Strokes
+bpm: 158
+key: Bm
+beat: rock
+chords: Bm Bm E E Bm Bm E E Bm Bm E E Bm Bm E E
+chords: Bm Bm E E Bm Bm E E Bm Bm E E Bm Bm E E
+chords: Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm
+chords: Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm Bm Bm E E Bm Bm E E
+chords: Bm Bm E E Bm Bm E E Bm Bm E E Bm Bm E E
+chords: Bm Bm E E Bm Bm E E Bm Bm E E Bm Bm E E
+chords: Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm
+chords: Bm+F#m G+A G+A F#m+Bm Bm+F#m G+A G+A F#m+Bm Bm Bm Bm Bm Bm
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 #Verse_1 r:2 He:s5f2:1 seemed:s4f0:.75 im-:s4f0:.25
+10 ~:s4f0:.75 pressed:s4f2:2.5 by:s4f0:.375 the:s4f0:.375
+11 way:s5f4:1 you:s4f0:1 came:s5f4:1 in.:s5f2:1
+12 ~:s5f2:.5 ~:s4f4:3 r:.5 /
+13 Tell:s3f2:1.5 us:s4f4:.5 r:1 a:s3f2:.5 r:.5
+14 sto-:s2f0:1.5 ry:s4f4:.5 r:1 / I:s2f0:1
+15 know:s2f3:1.5 you're:s3f2:1.5 not:s2f3:1
+16 bor-:s2f0:1.5 ing:s3f1:1 r:1.5 /
+17 r:2 I:s5f2:.75 was:s4f0:.75 a-:s4f0:.5
+18 ~:s4f0:.75 fraid:s4f2:2.25 that:s4f0:1
+19 you:s5f4:1 would:s4f0:.75 not:s5f4:1 in-:s5f2:1 sist.:s5f2:.25
+20 ~:s5f2:.5 ~:s4f4:3 r:.5 /
+21 You:s3f2:1.5 sound:s4f4:.5 r:1 so:s3f2:.5 r:.5
+22 slee-:s2f0:1.5 py:s4f4:.5 r:1 / just:s2f0:1
+23 take:s2f3:1.5 this,:s3f1:1.5 now:s2f3:1
+24 leave:s2f0:1.5 me:s3f1:.5 r:.5 / I:s2f3:.5 said:s2f3:.5 please:s1f2:.5
+25 ~:s1f2:1 don't:s2f3:1 slow:s2f0:.5 me:s3f2:.5 down:s2f0:1
+26 ~:s2f0:1 / If:s2f0:.5 I'm:s3f2:.5 go-:s2f0:.75 ing:s2f0:.75 too:s1f2:.5
+27 ~:s1f2:1 fast:s1f0:3
+28 ~:s1f0:2 r:2 /
+29 You're:s2f0:1 in:s3f2:.5 a:s2f0:1.5 strange:s1f2:1
+30 ~:s1f2:3 r:1
+31 part:s1f2:1 of:s1f0:.5 our:s2f7:2.5
+32 town:s2f0:3 r:1 /
+33 #Pre-Chorus r:4
+34 r:4
+35 r:4
+36 r:4
+37 r:4
+38 r:4
+39 r:4
+40 r:4
+41 #Chorus Yeah,:s2f3:3 the:s2f2:.5 night's:s2f3:.5
+42 ~:s2f3:1 not:s1f0:1 o-:s2f3:1 ver:s2f2:1 /
+43 You're:s2f0:2 not:s2f2:2
+44 try-:s1f2:1 ing:s1f0:1 hard:s2f3:1 e-:s2f2:1
+45 nough,:s2f3:3 / Our:s2f2:1
+46 lives:s2f3:1 are:s1f0:1 chan-:s2f3:1 ging:s2f2:1
+47 lanes:s2f0:2 / You:s2f2:2
+48 ran:s1f2:1 me:s1f0:1 off:s2f3:1 the:s2f2:1
+49 road,:s1f0:3 / The:s2f3:.5 wait:s1f0:.5
+50 ~:s1f0:1 is:s1f2:1 o-:s1f0:1 ver:s2f3:1 /
+51 I'm:s1f0:2.5 r:.5 now:s2f3:1
+52 ta-:s1f0:1 king:s1f2:.5 o-:s1f0:1 ver,:s2f3:1 r:.5 /
+53 You're:s2f3:2.5 no:s2f2:1 lon-:s2f3:.5
+54 ~:s2f3:1 ger:s1f0:1 laugh-:s2f3:1 ing:s2f2:1 /
+55 I'm:s2f0:2 not:s2f2:2
+56 drow-:s1f2:1 ning:s1f0:1 fast:s2f3:1 e-:s2f2:1
+57 nough.:s2f0:1.5 #Solo r:2.5
+58 r:4
+59 r:4
+60 r:4
+61 r:4
+62 r:4
+63 r:4
+64 r:4
+65 r:4
+66 r:4
+67 r:4
+68 r:4
+69 r:4
+70 r:4
+71 r:4
+72 r:4
+73 #Verse_2 r:2 Now:s5f2:1 ev-:s4f0:1
+74 ery:s4f0:.75 time:s4f2:2.5 that:s4f0:.75
+75 I:s5f4:1 look:s4f0:1 at:s5f4:1 my-:s5f2:1
+76 ~:s5f2:.5 self:s4f4:3 r:.5 /
+77 I:s3f2:1.5 thought:s4f4:.5 r:1 I:s3f2:.5 r:.5
+78 told:s2f0:1.5 you:s4f4:.5 r:1 / this:s2f0:1
+79 world:s2f3:1.5 is:s3f2:1.5 not:s2f3:1
+80 for:s2f0:1.5 you:s3f1:1 r:1.5 /
+81 r:2 The:s4f9:.75 room:s3f7:.75 is:s3f7:.5
+82 on:s2f3:.75 fire:s2f5:2.25 as:s2f3:1
+83 she's:s2f2:1 fix-:s2f3:.75 ing:s2f2:1 her:s2f0:1.25
+84 ~:s2f0:.5 hair:s1f2:3 r:.5 /
+85 You:s3f2:1.5 sound:s4f4:.5 r:1 so:s3f2:.5 r:.5
+86 an-:s2f0:1.5 gry:s4f4:.5 r:1 / just:s2f0:1
+87 calm:s2f3:1.5 down,:s3f1:1.5 you:s2f3:1
+88 found:s2f0:1.5 me:s3f1:.5 r:.5 / I:s2f3:.5 said:s2f3:.5 please:s1f2:.5
+89 ~:s1f2:1 don't:s2f3:1 slow:s2f0:.5 me:s3f2:.5 down:s2f0:1
+90 ~:s2f0:1 / If:s2f0:.5 I'm:s3f2:.5 go-:s2f0:.75 ing:s2f0:.75 too:s1f2:.5
+91 ~:s1f2:1 fast:s1f0:3
+92 ~:s1f0:2 r:2 /
+93 You're:s2f0:1 in:s3f2:.5 a:s2f0:1.5 strange:s1f2:1
+94 ~:s1f2:3 r:1
+95 part:s1f2:1 of:s1f0:.5 our:s2f7:2.5
+96 town:s2f0:3 r:1 /
+97 #Pre-Chorus r:4
+98 r:4
+99 r:4
+100 r:4
+101 r:4
+102 r:4
+103 r:4
+104 r:4
+105 #Chorus Yeah,:s2f3:3 the:s2f2:.5 night's:s2f3:.5
+106 ~:s2f3:1 not:s1f0:1 o-:s2f3:1 ver:s2f2:1 /
+107 You're:s2f0:2 not:s2f2:2
+108 try-:s1f2:1 ing:s1f0:1 hard:s2f3:1 e-:s2f2:1
+109 nough,:s2f3:3 / Our:s2f2:1
+110 lives:s2f3:1 are:s1f0:1 chan-:s2f3:1 ging:s2f2:1
+111 lanes:s2f0:2 / You:s2f2:2
+112 ran:s1f2:1 me:s1f0:1 off:s2f3:1 the:s2f2:1
+113 road,:s1f0:3 / The:s2f3:.5 wait:s1f0:.5
+114 ~:s1f0:1 is:s1f2:1 o-:s1f0:1 ver:s2f3:1 /
+115 I'm:s1f0:2.5 r:.5 now:s2f3:1
+116 ta-:s1f0:1 king:s1f2:.5 o-:s1f0:1 ver,:s2f3:1 r:.5 /
+117 You're:s2f3:2.5 no:s2f2:1 lon-:s2f3:.5
+118 ~:s2f3:1 ger:s1f0:1 laugh-:s2f3:1 ing:s2f2:1 /
+119 I'm:s2f0:2 not:s2f2:2
+120 drow-:s1f2:1 ning:s1f0:1 fast:s2f3:1 e-:s2f2:1
+121 nough.:s2f0:1.5 #Outro r:2.5
+122 r:4
+123 r:4
+124 r:4
+125 r:4

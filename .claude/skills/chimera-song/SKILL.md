@@ -18,6 +18,15 @@ syllables, so they can never feed Chimera. Use them only when there is no sheet.
 
 **Timing comes only from the sheet, never from a recording** — the user's rule.
 
+**How to transcribe is settled by `TRANSCRIBE-SONGS.md` at the root of the repo** — the user's rule. Read it
+first and follow it. Write `songs/<id>/output/notes.txt` in its format, then run
+
+    python3 tools/transcribe.py <id>
+
+which checks every bar and writes `vocals.song` and `chords.txt`. Steps 1 and 2 below describe those two
+files, which is still useful for reading them and for the older songs that have no `notes.txt`; they are no
+longer how a new song is written. Steps 3 and 4 are unchanged.
+
 ## The song's folder
 
 One folder per song under `songs/`, named by the song's **id** — lowercase with dashes (`dare`, `my-way`,
@@ -30,8 +39,9 @@ what came from outside, `output/` is everything written here.
 | `input/vocals.pdf` | the sung melody in notes, lyrics underneath (Ultimate Guitar "chords vocals") | to write the song file |
 | `input/lyrics chords.pdf` | chord names above the words, in typewriter text (Ultimate Guitar "karaoke" page) | to write the chord file |
 | `input/<anything>.mp3` | the recording | optional, and only for listening by ear |
-| `output/vocals.song` | the song file, written by hand from `input/vocals.pdf` | for the Chimera tab |
-| `output/chords.txt` | the chord bars, written by hand from `input/lyrics chords.pdf` | for the karaoke chart |
+| `output/notes.txt` | the transcription, written by hand from both PDFs | for a new song |
+| `output/vocals.song` | the song file, made from `notes.txt` (by hand in older songs) | for the Chimera tab |
+| `output/chords.txt` | the chord bars, made from `notes.txt` (by hand in older songs) | for the karaoke chart |
 | `output/songbook.txt` | the karaoke chart, made by `tools/song-to-songbook.py` | made, never written by hand |
 | `output/text.png` + `places.json` | the scrolling words, made by `tools/make-lyrics.py` | optional |
 | `output/lyrics chords.png` | the whole chords page as one tall picture | optional |
@@ -81,10 +91,10 @@ Read the lyrics by their **x position**, not by their order: a note with no syll
   Then sections in `[ ]`.
 - `key:` if the key is known, such as `key: Gm`. The chart is made again from this file whenever anything
   changes, so a key the chords alone would get wrong belongs here and not in a `--key` on the command line.
-- `beat:` the drum beat the karaoke player sends to Logic on channel 10. Left out it is **none**, which is
-  what a song played along to its own recording wants: the record has drums already. `rock`, `ballad`,
-  `disco`, `shuffle`, `bossa`, `rumba` for 4/4, `waltz` and `waltzrock` for 3/4. The player, left to
-  itself, would quietly pick `rock` for any 4/4 song, so this line is always written into the chart.
+- `beat:` the drum beat the karaoke player sends to Logic on channel 10. **Every song has one**, also
+  when its record has drums already, so choose what suits the song: `rock`, `ballad`, `disco`, `shuffle`,
+  `bossa`, `rumba` for 4/4, `waltz` and `waltzrock` for 3/4. Left out, it is `rock` in 4/4 and `waltz`
+  in 3/4. Do not write `none` unless the user asks for it.
 - `word/beats/note` is a syllable, its length in quarter notes, and its note: `Take/.5/D#3`.
 - `cur-/.5/D4` joins to the next syllable. `~/.5/B3` holds the syllable before on a new note. `_/1` is a
   rest. `|` ends **every** bar. `{3/4}` changes the time signature from that bar on.

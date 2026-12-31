@@ -6,15 +6,16 @@ the Pi's camera behind the lyrics. More detail: `pc/README.md`, `docs/roadmap.md
 
 ## What it is
 
-One web page, `pc/karaoke/player.html`, served by `pc/serve.py`. The host picks a song and one of three modes:
+One web page, `pc/karaoke/player.html`, served by `pc/serve.py`. The host picks a song and one of four modes:
 
 | Mode | On screen | Sound from Chrome | For the singer |
 |---|---|---|---|
 | Regular | Big lyrics, chords above, chord bars below | None | The mic is autotuned to the song's key |
 | Tuned | Chimera, falling notes, lyrics | None | The mic is tuned to the written melody |
+| Chimera | The same | Chimera's voice | Chimera sings the written melody by himself; no keyboard is needed or listened to. The mic is autotuned to the song's key |
 | Key Chimera | The same | Chimera's voice | Someone plays the melody on a keyboard and Chimera sings it. Wrong key, wrong note; no key, mouth shut |
 
-Tuned and Key Chimera need a song with a vocal melody. Otherwise they are greyed out. The player keeps the time for
+Tuned, Chimera and Key Chimera need a song with a vocal melody. Otherwise they are greyed out. The player keeps the time for
 everything and sends drums, chords and key to Logic by MIDI.
 
 ## Install
@@ -39,7 +40,7 @@ The autotuned mic and the note correction for the audience instruments live in L
 
 ## The camera behind the lyrics
 
-The player can show any of the Pi's streams behind all three modes. It has been tested with a stand-in for the Pi that speaks
+The player can show any of the Pi's streams behind all four modes. It has been tested with a stand-in for the Pi that speaks
 the same protocol, **not with the real Pi**. That test is the most useful thing to do now.
 
 1. Connect the computer to the Pi with the Ethernet cable, as usual (the Pi is `192.168.0.10`).
@@ -64,21 +65,21 @@ address `192.168.0.76`, mask `255.255.255.0`, router empty (steps in `docs/mac.m
 same time, a small network switch is needed.
 
 How it is built: `camera()`, `watch()` and `under()` in `player.html`. WHEP to `http://<pi>:8889/<stream>/whep`, tried again
-every 1.5 s when it fails or stands still. In Tuned and Key Chimera the same picture goes to `<video id="under">` in
+every 1.5 s when it fails or stands still. In Tuned, Chimera and Key Chimera the same picture goes to `<video id="under">` in
 `chimera/web/singer.html`.
 
 ## MIDI
 
 | Channel | What |
 |---|---|
-| 1 | Topline synth (audience) |
+| 1 | Topline synth (audience). The only channel that plays Chimera in the browser |
 | 2 to 7 | Hex guitar, one channel per string (audience) |
-| 8 | Chord synth (musician) |
+| 8 | Chord synth (musician). Heard in Logic only |
 | 9 | Bass and rhythm synth (musician) |
 | 10 | Drums, from the player |
 | 14 | Vocal melody, from the player, only in Tuned |
 | 15 | Chords, from the player |
-| 16 | Song key, from the player. Controller 20 is the mode: 0 Regular, 1 Tuned, 2 Key Chimera |
+| 16 | Song key, from the player. Controller 20 is the mode: 0 Regular, 1 Tuned, 2 Key Chimera, 3 Chimera |
 
 The player reaches Logic through a virtual MIDI port: IAC on the Mac, loopMIDI on Windows. Two Logic Scripter scripts use it:
 

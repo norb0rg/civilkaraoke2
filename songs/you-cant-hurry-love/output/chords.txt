@@ -1,0 +1,21 @@
+# You Can't Hurry Love's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Bb | - | - | - | Eb Bb | Dm Gm | Eb F | Bb |
+# bars 9-16
+| Eb Bb | Dm Gm | Eb F | Bb | Eb Bb | Dm Gm | Eb F | Dm |
+# bars 17-24
+| - | Gm | - | Eb | - | F | - | Bb |
+# bars 25-32
+| Eb Bb | Dm Gm | Eb F | Bb | Eb Bb | Dm Gm | Eb F | Dm |
+# bars 33-40
+| - | Gm | - | Eb | - | F | - | Bb |
+# bars 41-48
+| Eb Bb | Dm Gm | Eb F | Bb | Eb Bb | Dm Gm | Eb F | Bb |
+# bars 49-56
+| - | Eb Bb | Dm Gm | Eb F | Bb | Eb Bb | Dm Gm | Eb F |
+# bars 57-64
+| Bb | Eb Bb | Dm Gm | Eb F | Bb | Eb Bb | Dm Gm | Eb F |
+# bars 65-66
+| Bb | Eb Bb |

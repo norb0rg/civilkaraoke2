@@ -1,0 +1,81 @@
+// You Can't Hurry Love, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The sheet asks for swung sixteenths. They are written straight here, as printed.
+// The words of bars 24-26 and 48-51 are cut off in vocals.pdf and come from the chords page. How "easy" is
+// shared over the three notes of bar 50 is a guess.
+// The sheet fades out in bar 66, in the middle of a line.
+title: You Can't Hurry Love
+artist: The Supremes
+bpm: 97
+key: Bb
+octave: -1
+beat: rock
+chords: Bb Bb Bb Bb Eb+Bb Dm+Gm Eb+F
+chords: Bb Eb+Bb Dm+Gm Eb+F Bb Eb+Bb Dm+Gm Eb+F
+chords: Dm Dm Gm Gm Eb Eb F F
+chords: Bb Eb+Bb Dm+Gm Eb+F Bb Eb+Bb Dm+Gm Eb+F
+chords: Dm Dm Gm Gm Eb Eb F F
+chords: Bb Eb+Bb Dm+Gm Eb+F Bb Eb+Bb Dm+Gm Eb+F
+chords: Bb Bb Eb+Bb Dm+Gm Eb+F Bb Eb+Bb Dm+Gm Eb+F Bb Eb+Bb Dm+Gm Eb+F
+chords: Bb Eb+Bb Dm+Gm Eb+F Bb Eb+Bb
+1 #Intro r:4
+2 r:4
+3 r:3 I:D5:.25 need:F5:.75
+4 love,:G5:1 love:F5:.25 ~:D5:2 r:.25 / To:Bb4:.25 ease:C5:.25
+5 ~:C5:.5 my:G4:.5 mind:Bb4:1.5 / I:D5:.5 need:F5:.5 to:D5:.25 find,:G5:.25
+6 ~:G5:1 find:F5:.25 ~:D5:1 r:.25 / Some-:Bb4:.5 one:C5:.5 to:Bb4:.25 call:C5:.25
+7 ~:C5:.5 mine:G5:.5 r:.5 / But:G5:.25 ma-:Bb5:.5 ma:G5:.5 said:G5:.75 / #Chorus You:F4:.5
+8 can't:Eb5:.5 hur-:D5:.5 ry:C5:.5 love:D5:1 / No,:G5:1 you:F5:.5
+9 just:G5:.5 have:F5:.5 to:Eb5:.5 wait:F5:1 r:.5 / She:D5:.25 said:F5:.75
+10 love:F5:.5 don't:G5:.5 come:A5:.5 ea-:D5:1 sy:C5:.5 ~:Bb4:1 /
+11 It's:C5:.5 a:D5:.5 game:Eb5:.5 of:D5:.5 give:C5:.25 and:D5:.5 take:Eb5:.75 / You:F4:.5
+12-12 = 8-8
+13 just:G5:.5 have:F5:.5 to:Eb5:.5 wait:F5:1 r:.5 / You:D5:.25 got:F5:.5 to:D5:.25
+14 trust,:F5:.5 ~:G5:.5 ~:A5:.5 give:D5:.5 it:C5:.5 time:Bb4:1 / No:Bb4:.5
+15 mat-:C5:.5 ter:D5:.5 how:Eb5:.5 r:.25 long:G5:.75 it:F5:.5 takes:F5:.5 / #Verse_1 But:F5:.5
+16 how:A5:.5 ma-:A5:.5 ny:F5:.5 heart-:A5:.5 aches:F5:1 must:F5:.5 I:G5:.5
+17 stand:A5:1 ~:F5:1 r:.5 / Be-:F5:.5 fore:G5:.25 I:Bb5:.5 find:Bb5:.25
+18 ~:Bb5:.5 a:G5:.5 love:G5:1 r:.5 / To:G5:.5 let:Bb5:.5 me:G5:.5
+19 live:Bb5:.5 a-:G5:.25 gain:G5:1 r:.75 / Right:G5:.5 now:Bb5:.5 the:G5:.5
+20 on-:Bb5:.5 ly:G5:.25 thing:G5:1 r:.75 / That:G5:.5 keeps:Bb5:.5 me:G5:.5
+21 han-:Bb5:.5 gin':G5:.25 on:G5:1 r:1.25 / When:G5:.5 I:G5:.5
+22 feel:A5:.5 my:A5:.5 strength:F5:1 r:1 / Yeah,:G5:.5 it's:Bb5:.25 al-:Bb5:.25
+23 ~:Bb5:.5 most:G5:.5 gone:G5:.5 / I:F5:.25 re-:G5:.25 mem-:Bb5:.25 ber:G5:.5 ma-:Bb5:.5 ma:G5:.5 said:G5:.25 /
+24 #Chorus r:1.5 No,:G5:1.5 r:.5 you:F5:.5
+25-26 = 9-10
+27 It's:C5:.5 a:D5:.5 game:Eb5:.5 of:D5:.5 give:C5:.25 and:D5:.5 take:Eb5:.75 / How:F4:.5
+28 long:Eb5:.5 must:D5:.5 I:C5:.5 wait:D5:1 / How:G5:1 much:F5:.5
+29 more:G5:.5 can:F5:.5 I:Eb5:.5 take:F5:1 r:.5 / Be-:D5:.5 fore:F5:.5
+30 lone-:F5:.5 ~:G5:.5 li-:A5:.5 ness:D5:.75 ~:C5:.25 ~:Bb4:1 / Will:Bb4:.5
+31 cause:C5:.5 my:D5:.5 heart,:Eb5:.5 r:.25 heart:G5:.75 to:F5:.5 break?:F5:.5 / #Verse_2 No:F5:.5
+32 I:A5:.5 can't:A5:.5 bear:A5:1 r:.25 / To:F5:.5 live:G5:.5 my:F5:.5 life:A5:.25
+33 ~:A5:.25 a-:A5:.5 lone:A5:1 r:.5 / I:F5:.5 grow:G5:.5 im-:Bb5:.5 pa-:Bb5:.25
+34 ~:Bb5:.25 tient:G5:.5 for:G5:.5 a:F5:.5 love:G5:.5 ~:Bb5:.5 r:.5 / To:Bb5:.5 call:Bb5:.25
+35 ~:Bb5:.25 my:G5:.5 own:G5:1 r:.75 / But:F5:.5 when:G5:.25 I:Bb5:.5 feel:Bb5:.25
+36 ~:Bb5:.5 that:G5:.25 I:G5:1 r:.75 / I:F5:.25 ~:G5:.25 ~:Bb5:.5 ~:G5:.25 can't:Bb5:.25
+37 ~:Bb5:.5 go:G5:.25 on:G5:1 r:1.75 / These:G5:.5
+38 pre-:A5:.5 cious:A5:.5 words:F5:1 r:.75 keeps:G5:.5 me:Bb5:.5 han-:Bb5:.25
+39 ~:Bb5:.25 gin':G5:.5 on:G5:.5 / I:F5:.25 re-:G5:.25 mem-:Bb5:.5 ber:G5:.5 ma-:Bb5:.5 ma:G5:.5 said:G5:.25 /
+40 #Chorus r:1.5 No,:G5:1.5 r:.5 you:F5:.5
+41-44 = 9-12
+45 just:G5:.5 have:F5:.5 to:Eb5:.5 wait:F5:1 r:.5 / She:D5:.5 said:F5:.5
+46 trust,:F5:.5 ~:G5:.5 ~:A5:.5 give:D5:.5 it:C5:.25 time:Bb4:1 r:.25 / No:Bb4:.5
+47 mat-:C5:.5 ter:D5:.5 how:Eb5:.5 r:.25 long:G5:.75 it:F5:.5 takes:F5:.5 / Now:G5:.5
+48 wait:Bb5:.5 r:3 / #Bridge No,:F5:.5
+49 love,:G5:1 love:F5:.25 ~:D5:1.75 / Don't:Bb4:.5 come:Bb4:.5
+50 ea-:C5:.5 sy:G4:.5 ~:Bb4:1.5 r:.5 / But:D5:.25 I:F5:.75
+51 keep:G5:.5 on:G5:1 wai-:F5:1 ting:D5:1 / An-:Bb4:.5
+52 ti-:C5:.5 ci-:C5:1 pa-:G5:1 ting:F5:.5 / For:D5:.25 that:F5:.75
+53 soft:G5:1 voice:G5:1 r:.75 / To:Bb4:.25 talk:Bb4:.5 to:Bb4:.5
+54 me:C5:.5 at:G4:1 night:Bb4:1 r:.5 / For:D5:.5 some:F5:.5
+55 ten-:G5:.5 der:G5:1 arms:F5:2 / To:Bb4:.5
+56 hold:C5:.5 ~:D5:.5 me:Eb5:.5 tight:G5:.5 ~:F5:1 / I:Bb5:.5 keep:G5:.5
+57 wai-:G5:.5 ting:G5:.5 r:1.75 / I:Bb4:.25 keep:Bb4:.5 on:Bb4:.5
+58 wai-:C5:.5 ting:Bb4:1 r:1.5 / But:D5:.25 it:F5:.25 ain't:F5:.5
+59 ea-:G5:.5 sy:F5:1 ~:D5:.5 r:1 / It:Bb4:.25 ain't:Bb4:.75
+60 ea-:C5:.5 sy:Bb4:1 / But:G5:.25 ma-:Bb5:.5 ma:G5:.5 said:G5:.75 / #Chorus You:A4:.5
+61-62 = 8-9
+63 trust,:F5:.5 ~:G5:.5 ~:A5:.5 give:D5:.25 it:D5:.5 time:C5:.5 ~:Bb4:.75 / No:Bb4:.5
+64 mat-:C5:.5 ter:D5:.5 how:Eb5:.75 long:G5:.75 it:F5:.5 takes:G5:.5 / #Fade_Out You:A4:.5
+65-65 = 8-8
+66 just:G5:.5 have:F5:.5 to:Eb5:.5 wait:F5:1 r:.5 / She:D5:.5 said:F5:.5

@@ -1,0 +1,83 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# SOS, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The guitar in the tab is tuned four semitones low (C F Bb Eb G C), which is counted in here.
+# The chorus is written in two and three voices; this is the top one.
+# The sheet starts at 116 and goes up to 122 at bar 21, where it stays until it slows down in the last two bars.
+# A chart has one tempo, so it is 122 from the start. The first 4 of the 8 bars before the voice and the last bar are left out.
+# The page spells one chord A/Db; it is written A/C# here, which is the same. Words cut off in vocals.pdf come from the chords page.
+title: SOS
+artist: ABBA
+bpm: 122
+time: 4/4
+bars: 95
+beat: rock
+key: Dm
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/.5 Where/.5/F4 are/.5/F4 those/.5/F4 hap-/1/F4 py/.5/E4 days,/.5/E4 | ~/.5/E4
+they/.5/G4 seem/.5/G4 so/.5/G4 hard/1/G4 to/.5/E4 find?/.5/F4 | ~/1/F4 _/3
+| _/.5 I/.5/F4 try/.5/F4 to/.5/F4 reach/1/F4 for/.5/E4 you,/.5/E4 | ~/.5/E4
+but/.5/G4 you/.5/G4 have/.5/G4 closed/1/G4 my/.5/E4 mind./.5/F4 | ~/1/F4 _/3
+| _/.5 What-/.5/A4 ev-/.5/A4 er/.5/A4 hap-/1/A4 pened/.5/A4 to/.5/A4 | ~/.5/A4 our/.5/G4 love?/1/G4 _/2
+| _/.5 I/.5/G4 wish/.5/G4 I/.5/G4 un-/1/G4 der-/.5/F4 stood,/.25/F4 ~/.25/E4 | ~/1/D4 _/3
+| _/.5 it/.5/F4 used/.5/F4 to/.5/F4 be/1/F4 so/.5/E4 nice,/.5/E4 | ~/.5/E4
+it/.5/G4 used/.5/G4 to/.5/G4 be/1/G4 so/.5/E4 good./.5/F4 | ~/1/F4 _/3
+| _/4 |
+
+[Chorus]
+_/.5 So/.5/A4 when/.5/A4 you're/.5/A4 near/1/A4 me/.5/G4 dar-/.5/G4 | ~/.5/G4 ling,/.5/G4 can't/.5/G4 you/.5/G4 hear/1/G4 me,/.5/F4
+S./.5/A4 | ~/.5/A4 O./.5/A4 S./.5/G4 ~/.5/F4 _/2
+| _/4 | _/.5 The/.5/A4 love/.5/A4 you/.5/A4 gave/1/A4 me,/.5/G4 noth-/.5/G4 | ~/.5/G4 ing/.5/G4 else/.5/G4 can/.5/G4 save/1/G4 me/.5/F4
+S./.5/A4 | ~/.5/A4 O./.5/A4 S./.5/G4 ~/.5/F4 _/2
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+how/.5/G#4 can/.5/G4 I/.5/F4 | ~/.5/F4 e-/.5/G#4 ven/.5/G4 try/1/F4 to/.5/G#4 go/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+though/.5/G#4 I/.5/G4 try/.5/F4 | ~/.5/F4 how/.5/G#4 can/.5/G4 I/1/F4 car-/.5/G#4 ry/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+| _/4 |
+
+[Verse 2]
+_/.5 You/.5/F4 seen/.5/F4 so/.5/F4 far/1/F4 a-/.5/E4 way,/.5/E4 | ~/.5/E4
+though/.5/G4 you/.5/G4 are/.5/G4 stand-/1/G4 ing/.5/E4 near./.5/F4 | ~/1/F4 _/3
+| _/.5 You/.5/F4 make/.5/F4 me/.5/F4 feel/1/F4 a-/.5/E4 live,/.5/E4 | ~/.5/E4
+but/.5/G4 some-/.5/G4 thing/.5/G4 died/1/G4 I/.5/E4 fear./.5/F4 | ~/1/F4 _/3
+| _/.5 I/.5/A4 real-/.5/A4 ly/.5/A4 tried/1/A4 to/.5/A4 make/.5/A4 | ~/.5/A4 it/.5/G4 our./1/G4 _/2
+| _/.5 I/.5/G4 wish/.5/G4 I/.5/G4 un-/1/G4 der-/.5/F4 stood,/.25/F4 ~/.25/E4 | ~/1/D4 _/3
+| _/.5 what/.5/F4 hap-/.5/F4 pened/.5/F4 to/1/F4 our/.5/E4 love,/.5/E4 | ~/.5/E4
+it/.5/G4 used/.5/G4 to/.5/G4 be/1/G4 so/.5/E4 good./.5/F4 | ~/1/F4 _/3
+| _/4 |
+
+[Chorus]
+_/.5 So/.5/A4 when/.5/A4 you're/.5/A4 near/1/A4 me/.5/G4 dar-/.5/G4 | ~/.5/G4 ling,/.5/G4 can't/.5/G4 you/.5/G4 hear/1/G4 me,/.5/F4
+S./.5/A4 | ~/.5/A4 O./.5/A4 S./.5/G4 ~/.5/F4 _/2
+| _/4 | _/.5 The/.5/A4 love/.5/A4 you/.5/A4 gave/1/A4 me,/.5/G4 noth-/.5/G4 | ~/.5/G4 ing/.5/G4 else/.5/G4 can/.5/G4 save/1/G4 me/.5/F4
+S./.5/A4 | ~/.5/A4 O./.5/A4 S./.5/G4 ~/.5/F4 _/2
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+how/.5/G#4 can/.5/G4 I/.5/F4 | ~/.5/F4 e-/.5/G#4 ven/.5/G4 try/1/F4 to/.5/G#4 go/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+though/.5/G#4 I/.5/G4 try/.5/F4 | ~/.5/F4 how/.5/G#4 can/.5/G4 I/1/F4 car-/.5/G#4 ry/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+| _/4 |
+
+[Break]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/.5 So/.5/A4 when/.5/A4 you're/.5/A4 near/1/A4 me/.5/G4 dar-/.5/G4 | ~/.5/G4 ling,/.5/G4 can't/.5/G4 you/.5/G4 hear/1/G4 me,/.5/F4
+S./.5/A4 | ~/.5/A4 O./.5/A4 S./.5/G4 ~/.5/F4 _/2
+| _/4 | _/.5 The/.5/A4 love/.5/A4 you/.5/A4 gave/1/A4 me,/.5/G4 noth-/.5/G4 | ~/.5/G4 ing/.5/G4 else/.5/G4 can/.5/G4 save/1/G4 me/.5/F4
+S./.5/A4 | ~/.5/A4 O./.5/A4 S./.5/G4 ~/.5/F4 _/2
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+how/.5/G#4 can/.5/G4 I/.5/F4 | ~/.5/F4 e-/.5/G#4 ven/.5/G4 try/1/F4 to/.5/G#4 go/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+though/.5/G#4 I/.5/G4 try/.5/F4 | ~/.5/F4 how/.5/G#4 can/.5/G4 I/1/F4 car-/.5/G#4 ry/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+how/.5/G#4 can/.5/G4 I/.5/F4 | ~/.5/F4 e-/.5/G#4 ven/.5/G4 try/1/F4 to/.5/G#4 go/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+| _/2.5 When/.5/G#4 you're/.5/G4 gone,/.5/F4 | ~/1/F4 _/1.5
+though/.5/G#4 I/.5/G4 try/.5/F4 | ~/.5/F4 how/.5/G#4 can/.5/G4 I/1/F4 car-/.5/G#4 ry/.5/G4 on?/.5/F4 | ~/1/F4 _/3
+|
+
+[Outro]
+_/4 | _/4 |

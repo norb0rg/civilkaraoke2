@@ -1,0 +1,25 @@
+# My Way's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| D | - | - | Dmaj7 | D/C | B7 | Em | Em/D |
+# bars 9-16
+| Em/C# | D | D7 | - | G | Gm | D | A7 |
+# bars 17-24
+| Asus4 | D | - | Dmaj7 | D/C | B7 | Em | Em/D |
+# bars 25-32
+| Em/C# | D | D7 | - | G | Gm | D | A7 |
+# bars 33-40
+| Asus4 | D | - | D7 | G | - | Em | A7 |
+# bars 41-48
+| F#m | Bm | Em | A7 | G | D | - | Dmaj7 |
+# bars 49-56
+| D/C | B7 | Em | Em/D | Em/C# | D | D7 | - |
+# bars 57-64
+| G | Gm | D | A7 | Asus4 | D | - | D7 |
+# bars 65-72
+| G | - | Em | A7 | F#m | Bm | Em | A7 |
+# bars 73-80
+| G | D | - | D7 | G | - | Bm | Em |
+# bars 81-84
+| A7 | G | D | - |

@@ -1,0 +1,122 @@
+// Heart Of Glass, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Left out to shorten the parts nobody sings: sheet bars 1-4, 37-44 and 66-77.
+// The "la da da" at the end goes round seven times on the sheet (bars 115-170); here it goes round twice.
+// Where the tab has two voices, this is the upper one. Words cut off in vocals.pdf come from the chords page.
+title: Heart Of Glass
+artist: Blondie
+bpm: 116
+key: E
+beat: disco
+chords: E E E E E C# C#m E E C# C#m E E E E E
+chords: C# C#m E E C# C#m E E A A E E A A F# B
+chords: B B E E E C# C#m E E C# C#m E E A A E
+chords: E A A E E A A E E A A E E A A F#
+chords: B E E E E E E E E E C# C#m E E C# C#m
+chords: E E A A E E A A F# B A A E E A A
+chords: F# B A A E E A A F# B
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 Once:s1f9:.25 I:s1f9:.25 had:s1f9:.25 a:s1f9:.25 love:s1f9:.5 ~:s1f7:1 / and:s1f7:.25 it:s1f7:.5 was:s1f9:.25 a:s1f7:.25 gas:s2f9:.25
+6 ~:s2f9:1 r:3 /
+7 Soon:s1f4:.5 turned:s1f4:.5 out:s1f4:1 r:.5 / had:s1f2:.25 a:s1f2:.25 heart:s1f2:.5 of:s1f2:.25 glass:s1f0:.25
+8 ~:s1f0:1 r:2.75 / Seemed:s1f9:.25
+9 ~:s1f9:.25 like:s1f9:.5 the:s1f7:.25 real:s1f9:.5 thing,:s1f9:1 on-:s1f7:.75 ly:s1f9:.25 to:s1f7:.5
+10 find:s2f9:1.5 ~:s3f10:.5 ~:s4f11:1 r:1 /
+11 Mu-:s1f4:.25 cho:s1f4:.25 mis-:s1f4:.5 trust,:s1f4:1 r:.5 / love's:s1f2:.5 gone:s1f2:.5 be-:s1f2:.25 hind:s1f0:.25
+12 ~:s1f0:1 r:3 /
+13 r:4
+14 r:4
+15 r:4
+16 #Verse_2 Once:s1f9:.25 I:s1f9:.25 had:s1f9:.25 a:s1f9:.25 love:s1f9:.5 ~:s1f7:1 / and:s1f7:.25 it:s1f7:.5 was:s1f9:.25 di-:s1f7:.25 vine:s2f9:.25
+17 ~:s2f9:1 r:3 /
+18 Soon:s1f4:.5 found:s1f4:.5 out:s1f4:1 r:.5 / I:s1f2:.25 was:s1f2:.25 lo-:s1f2:.25 sing:s1f2:.25 my:s1f2:.5
+19 mind:s1f0:1 r:2.75 / Seemed:s1f9:.25
+20 ~:s1f9:.25 like:s1f9:.5 the:s1f7:.25 real:s1f9:.5 thing:s1f9:1 but:s1f7:.25 I:s1f7:7/12 was:s1f9:1/3 so:s1f7:1/3
+21 blind:s2f9:1.5 ~:s3f10:.5 ~:s4f11:1 r:1 /
+22 Mu-:s1f4:.25 cho:s1f4:.25 mis-:s1f4:.5 trust,:s1f4:1 r:.5 / love's:s1f2:.5 gone:s1f2:.5 be-:s1f2:.25 hind:s1f0:.25
+23 ~:s1f0:1 r:3 /
+24 r:4
+25 #Chorus In:s1f2:1 be-:s1f0:.5 tween:s2f2:1.5 r:1 /
+26 What:s1f2:.25 I:s1f0:.5 find:s1f2:.75 is:s1f0:.25 plea-:s1f2:.75 sing:s1f4:.5 / and:s1f2:.5 I'm:s1f0:.5
+27 fee-:s1f2:1 ling:s1f0:.5 fine:s2f0:1.5 r:1 /
+28 Love:s1f2:.25 is:s1f0:.5 so:s1f2:.75 con-:s1f0:.25 fu-:s1f2:.75 sing:s1f4:.5 / there's:s1f2:.5 no:s1f0:.5
+29 r:.5 peace:s1f2:.75 of:s1f0:.75 mind:s2f2:1 r:1 /
+30 If:s1f2:.25 I:s1f0:.75 fear:s1f2:.5 I'm:s1f0:.5 lo-:s1f2:.5 sing:s1f4:.25 you:s1f2:.75 / it's:s1f0:.5
+31 just:s1f2:1 r:.5 no:s1f0:.5 good:s1f2:1 r:.5 / You:s1f0:.5
+32 tea-:s1f2:.5 sing:s1f0:.25 like:s1f2:.5 you:s1f0:.25 do:s1f2:.25 ~:s1f4:.25 ~:s1f2:.25 ~:s1f0:.75 r:1 /
+33 #Break r:4
+34 r:4
+35 r:4
+36 r:4
+37 #Verse_3 Once:s1f9:.25 I:s1f9:.25 had:s1f9:.25 a:s1f9:.25 love:s1f9:.5 ~:s1f7:1 / and:s1f7:.25 it:s1f7:.5 was:s1f9:.25 a:s1f7:.25 gas:s2f9:.25
+38 ~:s2f9:1 r:3 /
+39 Soon:s1f4:.5 turned:s1f4:.5 out:s1f4:1 r:.5 / had:s1f2:.25 a:s1f2:.25 heart:s1f2:.5 of:s1f2:.25 glass:s1f0:.25
+40 ~:s1f0:1 r:2.75 / Seemed:s1f9:.25
+41 ~:s1f9:.25 like:s1f9:.5 the:s1f7:.25 real:s1f9:.5 thing,:s1f9:1 on-:s1f7:.75 ly:s1f9:.25 to:s1f7:.5
+42 find:s2f9:1.5 ~:s3f10:.5 ~:s4f11:1 r:1 /
+43 Mu-:s1f4:.25 cho:s1f4:.25 mis-:s1f4:.5 trust,:s1f4:1 r:.5 / love's:s1f2:.5 gone:s1f2:.5 be-:s1f2:.25 hind:s1f0:.25
+44 ~:s1f0:1 r:3 /
+45 r:4
+46 #Chorus Lost:s1f2:1 in-:s1f0:.5 side:s2f2:1.5 r:.5 / A-:s1f0:.5
+47 do-:s1f2:.25 ra-:s1f0:.5 ble:s1f2:.75 il-:s2f2:.25 lu-:s1f2:.75 sion:s1f4:.5 / and:s1f2:.5 I:s1f0:.5
+48 can-:s1f2:.75 not:s1f0:.75 hide:s2f0:1.5 r:1 /
+49 I'm:s1f2:.25 the:s1f0:.5 one:s1f2:.75 you're:s1f0:.25 u-:s1f2:.75 sing,:s1f4:.5 / please:s1f2:.5 don't:s1f0:.5
+50 r:.5 push:s1f2:.5 me:s1f2:.25 a-:s1f0:.5 side:s2f2:1.25 r:.5 / We:s1f0:.5
+51 could:s1f2:.25 've:s1f0:.5 made:s1f2:.5 it:s1f0:.5 crui-:s1f2:.75 sing,:s1f4:.5 yeah:s1f2:.5 ~:s1f0:.5
+52 ~:s1f0:1 r:3 /
+53 r:4
+54 #Break r:4
+55 r:4
+56 r:4
+57 r:4
+58 #La_Da_Da La:s4f4:1 da:s4f2:.5 da:s5f4:1.5 r:.5 la:s4f2:.5
+59 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+60 La:s4f4:1 da:s4f2:.5 da:s5f2:1.5 r:.5 la:s4f2:.5
+61 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+62 La:s4f4:1 da:s4f2:.5 da:s5f4:1.5 r:.5 la:s4f2:.5
+63 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 / Yeah,:s4f2:.5
+64 ri-:s1f2:1 ~:s1f0:.5 ding:s1f0:.5 high:s1f2:.5 ~:s1f0:.5 r:.5 on:s1f0:.5
+65 love's:s1f2:.5 ~:s1f0:.5 true:s1f2:.25 ~:s1f0:.5 blu-:s1f2:.25 ish:s1f4:.5 light:s1f2:.25 ~:s1f0:1.25 /
+66 #Break r:1 Oo-:s1f9:1 oo:s1f7:1 r:.5 woah:s2f4:.5
+67 ~:s1f0:1 ~:s2f0:1 r:2 /
+68 r:1 Oo-:s1f9:1 oo:s1f7:1 r:.5 woah:s2f4:.5
+69 ~:s1f0:1 r:3 /
+70 r:1 Oo-:s1f9:1 oo:s1f7:1 r:.5 woah:s2f4:.5
+71 ~:s1f0:1 r:3 /
+72 r:1 Oo-:s1f9:1 oo:s1f7:1 r:.5 woah:s2f4:.5
+73 ~:s1f0:1 r:3 /
+74 #Verse_4 Once:s1f9:.25 I:s1f9:.25 had:s1f9:.25 a:s1f9:.25 love:s1f9:.5 ~:s1f7:1 / and:s1f7:.25 it:s1f7:.5 was:s1f9:.25 a:s1f7:.25 gas:s2f9:.25
+75 ~:s2f9:1 r:3 /
+76 Soon:s1f4:.5 turned:s1f4:.5 out:s1f4:1 r:.25 / to:s1f2:.25 be:s1f2:.25 a:s1f2:.25 pain:s1f2:.25 in:s1f2:.25 the:s1f2:.5
+77 ass:s1f0:1 r:3 /
+78 Seemed:s1f9:.25 like:s1f9:.5 the:s1f7:.25 real:s1f9:.5 thing:s1f9:1 on-:s1f7:.75 ly:s1f9:.25 to:s1f7:.5
+79 find:s2f9:1.5 ~:s3f10:.5 ~:s4f11:1 r:1 /
+80 Mu-:s1f4:.25 cho:s1f4:.25 mis-:s1f4:.5 trust,:s1f4:1 r:.5 / love's:s1f2:.5 gone:s1f2:.5 be-:s1f2:.25 hind:s1f0:.25
+81 ~:s1f0:1 r:3 /
+82 r:4
+83 #Chorus In:s1f2:1 be-:s1f0:.5 tween:s2f2:1.5 r:1 /
+84 What:s1f2:.25 I:s1f0:.5 find:s1f2:.75 is:s1f0:.25 plea-:s1f2:.75 sing:s1f4:.5 / and:s1f2:.5 I'm:s1f0:.5
+85 fee-:s1f2:1 ling:s1f0:.5 fine:s2f0:1.5 r:1 /
+86 Love:s1f2:.25 is:s1f0:.5 so:s1f2:.75 con-:s1f0:.25 fu-:s1f2:.75 sing:s1f4:.5 / there's:s1f2:.5 no:s1f0:.5
+87 r:.5 peace:s1f2:.75 of:s1f0:.75 mind:s2f2:1 r:1 /
+88 If:s1f2:.25 I:s1f0:.75 fear:s1f2:.5 I'm:s1f0:.5 lo-:s1f2:.5 sing:s1f4:.25 you:s1f2:.75 / it's:s1f0:.5
+89 just:s1f2:1 r:.5 no:s1f0:.5 good:s1f2:1 r:.5 / You:s1f0:.5
+90 tea-:s1f2:.5 sing:s1f0:.25 like:s1f2:.5 you:s1f0:.25 do:s1f2:.25 ~:s1f4:.25 ~:s1f2:.25 ~:s1f0:.75 r:1 /
+91 #La_Da_Da La:s4f4:1 da:s4f2:.5 da:s5f4:1.5 r:.5 la:s4f2:.5
+92 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+93 La:s4f4:1 da:s4f2:.5 da:s5f2:1.5 r:.5 la:s4f2:.5
+94 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+95 La:s4f4:1 da:s4f2:.5 da:s5f4:1.5 r:.5 la:s4f2:.5
+96 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+97 r:4
+98 r:4
+99 La:s4f4:1 da:s4f2:.5 da:s5f4:1.5 r:.5 la:s4f2:.5
+100 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+101 La:s4f4:1 da:s4f2:.5 da:s5f2:1.5 r:.5 la:s4f2:.5
+102 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+103 La:s4f4:1 da:s4f2:.5 da:s5f4:1.5 r:.5 la:s4f2:.5
+104 la:s4f4:.5 da:s4f2:.5 la:s4f4:.5 da:s4f2:.25 la:s4f4:.75 da:s3f1:.5 da:s4f4:.5 da:s4f2:.5 /
+105 r:4
+106 r:4

@@ -1,0 +1,136 @@
+// Believe, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The sheet has 16 bars before the voice. The first 8 (the Intro) are left out here, so the song starts at the Pre-Verse, sheet bar 9.
+// Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+title: Believe
+artist: Cher
+bpm: 133
+key: F#
+beat: disco
+chords: F# C# G#m7 B F# A#m7 G#m7 D#m F# F# F#maj7 F#maj7 B B C# C#
+chords: F# F# A#m7 A#m7 B B C# C# F# C# G#m7 B F# A#m7 G#m7 D#m
+chords: F# C# G#m7 B F# A#m7 G#m7 D#m F# F# F#maj7 F#maj7 B B C# C#
+chords: F# F# A#m7 A#m7 B B C# C# F# C# G#m7 B F# A#m7 G#m7 D#m
+chords: F# C# G#m7 B F# A#m7 G#m7 D#m D#m D#m C# C# D#m D#m C# C#
+chords: B B C# C# B G#m7 C# C# F# C# G#m7 B F# A#m7 G#m7 D#m
+chords: F# C# G#m7 B F# A#m7 G#m7 D#m F# C# G#m7 B F# A#m7 G#m7 D#m
+chords: F# C# G#m7 B F# A#m7 G#m7 D#m
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 #Verse_1 r:1.5 No:s3f1:.5 mat-:s3f3:.5 ter:s3f1:.5 how:s3f1:.5 ~:s4f4:.5
+10 hard:s3f3:1 I:s2f2:.5 try:s3f1:.25 ~:s3f3:2.25 /
+11 r:2 You:s3f3:.5 keep:s2f2:.5 push-:s2f2:.5 ing:s3f3:.5
+12 me:s2f4:1 a-:s3f3:.5 side:s2f2:1 / And:s2f2:.5 I:s2f2:.5 can't:s1f2:.5
+13 ~:s1f2:1 break:s2f4:1 through:s2f4:2 /
+14 r:2.5 There's:s4f4:.75 no:s4f4:.75
+15 talk-:s3f3:.75 ing:s2f2:.75 to:s3f3:.5 you:s2f2:.5 ~:s3f3:1.5 /
+16 r:2.5 It's:s2f2:.5 so:s2f2:1
+17 #Pre-Chorus sad:s2f4:1 ~:s2f6:.5 ~:s2f4:1 that:s2f2:.5 you're:s3f3:.5 leav-:s2f2:.5
+18 ~:s2f2:.5 ing:s3f3:1.5 r:.5 / It:s2f2:.5 takes:s2f2:1
+19 time:s2f4:1 ~:s2f6:.5 ~:s2f4:1 to:s2f2:.5 be-:s3f3:.5 lieve:s2f2:.5
+20 ~:s2f2:.5 it:s3f3:1.5 r:2 /
+21 r:.5 But:s2f2:.5 af-:s2f2:.5 ter:s2f2:.5 all:s2f4:1.5 is:s3f3:.5
+22 said:s2f2:.5 and:s2f2:1 done:s2f4:1.5 r:1 /
+23 r:1.5 You're:s2f2:.5 gon-:s2f2:.5 na:s2f2:.5 be:s2f2:.5 the:s2f2:.5
+24 lone-:s2f4:1 ly:s3f3:.5 one:s2f2:1 / Oh,:s1f2:1 oh:s2f2:.5 /
+25 #Chorus r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+26 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+27 r:4
+28 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+29 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+30 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+31 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+32 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /
+33 r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+34 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+35 r:4
+36 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+37 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+38 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+39 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+40 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /
+41 #Verse_2 r:2 What:s3f3:.5 am:s3f1:.5 I:s3f1:.5 sup-:s4f4:.5
+42 posed:s3f3:1 to:s2f2:.5 do?:s3f1:.25 ~:s3f3:2.25 /
+43 r:2 Sit:s3f3:.5 a-:s2f2:.5 round:s2f2:.5 and:s3f3:.5
+44 wait:s2f4:1 for:s3f3:.5 you?:s2f2:1 / Well,:s2f2:.5 I:s2f2:.5 can't:s1f2:.5
+45 ~:s1f2:1 do:s2f4:1 that:s2f4:2 /
+46 r:2.5 There's:s4f4:1 no:s3f3:.5
+47 ~:s3f3:2/3 turn-:s2f2:2/3 ing:s3f3:2/3 back:s2f2:1/3 ~:s3f3:1/3 ~:s2f2:1/3 ~:s3f3:1/3 ~:s3f1:2/3 /
+48 r:2.5 I:s2f2:.5 need:s2f2:1
+49 #Pre-Chorus time:s2f4:1 ~:s2f6:.5 ~:s2f4:1 to:s2f2:.5 ~:s3f3:.5 move:s2f2:.5
+50 ~:s2f2:.5 on:s3f3:1.5 r:.5 / I:s2f2:.5 need:s2f2:1
+51 love:s2f4:1 ~:s2f6:.5 ~:s2f4:1 to:s2f2:.5 ~:s3f3:.5 feel:s2f2:.5
+52 ~:s2f2:.5 strong:s3f3:1.5 r:2 /
+53 r:.5 'Cause:s2f2:.5 I've:s2f2:.5 had:s2f2:.5 time:s2f4:1.5 / To:s3f3:.5
+54 think:s2f2:.5 it:s2f2:1 through:s2f4:1.5 r:1 /
+55 r:1.5 And:s2f2:.5 may-:s2f2:.5 be:s2f2:.5 I'm:s2f2:.5 too:s2f2:.5
+56 good:s2f4:1 for:s3f3:.5 you:s2f2:1 / Oh,:s1f2:1 oh:s2f2:.5 /
+57 #Chorus r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+58 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+59 r:4
+60 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+61 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+62 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+63 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+64 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /
+65 r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+66 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+67 r:4
+68 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+69 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+70 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+71 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+72 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /
+73 #Bridge r:2.5 Well,:s2f2:.5 I:s2f2:.5 know:s1f9:.5
+74 ~:s1f6:1 that:s1f6:.5 I'll:s1f9:1 get:s1f6:1 through:s1f9:.5
+75 this:s1f6:.5 ~:s1f4:1.5 r:2 /
+76 r:4
+77 r:2.5 'Cause:s2f2:.5 I:s2f2:.5 know:s1f9:.5
+78 ~:s1f6:1 that:s1f6:.5 I:s1f9:1 am:s1f6:1 strong:s1f9:.5
+79 ~:s1f9:.5 ~:s1f6:.25 ~:s1f9:.25 ~:s1f6:.25 ~:s1f4:1.75 r:1 /
+80 r:8/3 I:s1f5:2/3 don't:s1f5:2/3
+81 need:s1f4:.75 You:s1f2:.25 a-:s1f2:.25 ny-:s2f4:.5 more:s1f2:.75 ~:s2f4:1.5 /
+82 r:1.5 I:s1f6:1 don't:s1f6:1 need:s1f6:.5
+83 ~:s1f6:.5 You:s1f4:.5 a-:s1f4:.25 ny-:s1f2:.25 more:s1f6:1 ~:s1f4:1.5 /
+84 r:1.5 I:s1f6:1.5 don't:s1f6:.5 need:s1f6:.5
+85 ~:s1f5:.5 You:s1f4:.5 a-:s1f2:.25 ny-:s2f4:.25 more:s1f2:1 ~:s2f4:1.5 /
+86 r:1.5 No,:s1f2:.5 I:s1f2:.5 don't:s1f2:1 need:s1f6:.5
+87 ~:s1f6:.5 You:s1f9:.5 a-:s1f9:.25 ny-:s1f6:.25 more:s1f9:.5 ~:s1f6:.5 ~:s1f4:1.5 /
+88 r:4
+89 #Break r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+90 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+91 r:4
+92 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+93 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+94 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+95 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+96 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /
+97 r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+98 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+99 r:4
+100 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+101 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+102 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+103 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+104 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /
+105 #Chorus r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+106 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+107 r:4
+108 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+109 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+110 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+111 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+112 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /
+113 #Outro r:1.5 Do:s2f2:.5 you:s2f2:.5 be-:s2f2:1 lieve:s1f6:.5
+114 ~:s1f4:1 In:s1f4:.5 life:s1f4:1 af-:s1f4:.5 ter:s1f2:.5 love?:s1f4:.5 /
+115 r:4
+116 r:2.5 I:s1f2:.5 can:s1f2:.5 feel:s1f2:.5
+117 ~:s1f2:1 some-:s2f2:.5 thing:s1f2:1.5 / In-:s2f2:.5 side:s1f4:.5
+118 ~:s1f4:1 me:s1f4:.5 say,:s1f4:.5 ~:s1f2:1 r:.5 / I:s2f2:.5
+119 real-:s1f4:.5 ly:s1f4:.5 don't:s1f4:1 think:s1f4:1 / You're:s1f2:.5 strong:s1f4:.5
+120 ~:s1f4:.5 e-:s1f6:1 nough,:s1f4:1 no.:s1f6:.75 ~:s1f4:.25 ~:s1f2:.5 /

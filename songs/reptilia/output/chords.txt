@@ -1,0 +1,35 @@
+# Reptilia's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Bm | - | E | - | Bm | - | E | - |
+# bars 9-16
+| Bm | - | E | - | Bm | - | E | - |
+# bars 17-24
+| Bm | - | E | - | Bm | - | E | - |
+# bars 25-32
+| Bm | - | E | - | Bm | - | E | - |
+# bars 33-40
+| Bm F#m | G A | G A | F#m Bm | Bm F#m | G A | G A | F#m Bm |
+# bars 41-48
+| Bm F#m | G A | G A | F#m Bm | Bm F#m | G A | G A | F#m Bm |
+# bars 49-56
+| Bm F#m | G A | G A | F#m Bm | Bm F#m | G A | G A | F#m Bm |
+# bars 57-64
+| - | - | E | - | Bm | - | E | - |
+# bars 65-72
+| Bm | - | E | - | Bm | - | E | - |
+# bars 73-80
+| Bm | - | E | - | Bm | - | E | - |
+# bars 81-88
+| Bm | - | E | - | Bm | - | E | - |
+# bars 89-96
+| Bm | - | E | - | Bm | - | E | - |
+# bars 97-104
+| Bm F#m | G A | G A | F#m Bm | Bm F#m | G A | G A | F#m Bm |
+# bars 105-112
+| Bm F#m | G A | G A | F#m Bm | Bm F#m | G A | G A | F#m Bm |
+# bars 113-120
+| Bm F#m | G A | G A | F#m Bm | Bm F#m | G A | G A | F#m Bm |
+# bars 121-125
+| - | - | - | - | - |

@@ -1,0 +1,131 @@
+// Stronger, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Most of it is rapped: those notes (x in the tab) have no pitch there, so they all get the main note of the chorus.
+// The sheet goes on for 21 bars after this without any singing; they are left out.
+// Words cut off in vocals.pdf come from the chords page.
+title: Stronger
+artist: Kanye West
+bpm: 104
+key: Ebm
+beat: disco
+chords: Ebm+Gb B Ebm Db Ab/C B+Bb Ebm Db Ab/C B Ebm Db Ab/C B Ebm Db
+chords: Ab/C B Ebm Db Ab/C B Ebm Db Ab/C B Ebm Db Ab/C B Ebm Db
+chords: Ab/C B+Bb Ebm Db Ab/C B Ebm Db Ab/C B Ebm Db Ab/C B Ebm Db
+chords: Ab/C B Ebm Db Ab/C B Ebm Db Ab/C B Ebm Db Ab/C B+Bb Ebm Db
+chords: Ab/C B Ebm Db Ab/C B+Bb Ebm Db Ab/C B Ebm Db Ab/C B Ebm Db
+chords: Ab/C B Ebm Db Ab/C B+Bb Ebm Db Ab/C B Ebm Db Ab/C B+Bb Ebm Db
+chords: Ab/C B+Bb Ebm Db Ab/C B+Bb Ebm Db Ab/C B+Bb Ebm Ebm Ebm Ebm Db Ab/C
+chords: B Ebm
+1 #Intro Work:s4f4:.5 it,:s4f4:.5 make:s4f4:.5 it,:s4f4:.5 do:s4f4:.5 it,:s4f4:.5 makes:s4f4:.5 us:s4f4:.5
+2 Har-:s4f4:.5 der,:s4f4:.5 bet-:s4f4:.5 ter,:s4f4:.5 fas-:s4f4:.5 ter,:s4f4:.5 stron-:s4f4:.5 ger:s4f4:.5 /
+3 #Chorus r:.5 N:s4f4:.25 Now:s4f4:.25 r:.25 th:s4f4:.25 r:.25 that:s4f4:.5 that:s4f4:.25 don't:s4f4:.5 kill:s4f4:.5 me:s4f4:.5
+4 r:.75 Can:s4f4:.25 on-:s4f4:.5 ly:s4f4:.5 make:s4f4:.5 us:s4f4:.5 stron-:s4f4:.5 ger:s4f4:.5 /
+5 r:.75 I:s4f6:.5 need:s4f6:.5 you:s4f6:.5 to:s4f6:.25 hur-:s4f6:.25 ry:s4f6:.25 up:s4f8:.5 now:s4f6:.5
+6 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 wait:s4f6:.5 much:s4f4:.5 lon-:s4f3:.5 ger:s4f3:.5 /
+7 r:.5 I:s4f4:.25 know:s4f4:.5 I:s4f4:.5 got:s4f6:.5 to:s4f4:.25 be:s4f4:.5 right:s4f4:.5 now:s4f4:.5
+8 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 get:s4f6:.5 much:s4f4:.5 wron-:s4f3:.5 ger:s4f4:.5 /
+9 r:.75 Man,:s4f4:.5 I've:s4f4:.25 been:s4f4:.5 waiting:s4f4:.5 all:s4f4:.5 night:s4f6:.5 now:s4f4:.5
+10 r:.75 That's:s4f4:.5 how:s4f4:.25 long:s4f4:.5 I:s4f4:.5 been:s4f4:.5 on:s4f4:.5 ya:s4f4:.5 /
+11 #Post-Chorus r:4
+12 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+13 r:4
+14 r:3 Let's:s4f4:.5 get:s4f4:.5
+15 #Verse_1 lost:s4f4:.5 to-:s4f4:.25 night:s4f4:.5 r:.75 / You:s4f4:.25 could:s4f4:.25 be:s4f4:.25 my:s4f4:.25 black:s4f4:.5 Kate:s4f4:.5
+16 Moss:s4f4:.5 to-:s4f4:.25 night:s4f4:.5 r:.75 / Play:s4f4:.5 sec-:s4f4:.25 re-:s4f4:.25 ta-:s4f4:.25 ry,:s4f4:.25 I'm:s4f4:.25 the:s4f4:.25
+17 boss:s4f4:.5 to-:s4f4:.25 night:s4f4:.5 r:.5 / And:s4f4:.25 you:s4f4:.25 don't:s4f4:.25 give:s4f4:.25 a:s4f4:.25 fuck:s4f4:.5 what:s4f4:.25 they:s4f4:.25
+18 all:s4f4:.5 say,:s4f4:.25 right?:s4f4:.25 r:1 / Awe-:s4f4:.5 some,:s4f4:.25 the:s4f4:.25 Chris-:s4f4:.5 tian:s4f4:.25 in:s4f4:.25
+19 Chris-:s4f4:.5 tian:s4f4:.25 Di-:s4f4:.25 or:s4f4:1 / Damn,:s4f4:.5 they:s4f4:.25 don't:s4f4:.25 make:s4f4:.25 'em:s4f4:.25 like:s4f4:.5
+20 this:s4f4:.5 a-:s4f4:.25 ny-:s4f4:.25 more:s4f4:1 r:.5 / I:s4f4:.5 ask,:s4f4:.75 'cause:s4f4:.25
+21 I'm:s4f4:.5 not:s4f4:.5 sure:s4f4:.75 / Do:s4f4:.25 a-:s4f4:.25 ny-:s4f4:.25 bo-:s4f4:.25 dy:s4f4:.25 make:s4f4:.5 real:s4f4:.5
+22 shit:s4f4:.5 a-:s4f4:.25 ny-:s4f4:.25 more?:s4f4:.5 r:.5 / Bow:s4f4:.5 in:s4f4:.25 the:s4f4:.25 pre-:s4f4:1/3 sence:s4f4:1/3 of:s4f4:1/3
+23 great-:s4f4:.5 ness:s4f4:.5 r:.75 / 'Cause:s4f4:.25 right:s4f4:.5 now,:s4f4:.5 thou:s4f4:.5 hast:s4f4:.25 for-:s4f4:.25
+24 saken:s4f4:.5 us:s4f4:.5 r:1 / You:s4f4:.25 should:s4f4:.25 be:s4f4:.5 ho-:s4f4:.25 nored:s4f4:.25 by:s4f4:.25 my:s4f4:.25
+25 late-:s4f4:.5 ness:s4f4:.5 r:.25 / That:s4f4:.25 I:s4f4:.25 would:s4f4:.25 e-:s4f4:.25 ven:s4f4:.25 show:s4f4:.5 up:s4f4:.5 to:s4f4:.25 this:s4f4:.25
+26 fake:s4f4:.5 shit:s4f4:.5 r:.25 / So:s4f4:.25 go:s4f4:.25 a-:s4f4:.25 head,:s4f4:.5 go:s4f4:.5 nuts,:s4f4:.5 go:s4f4:.5
+27 ape-:s4f4:.5 shit!:s4f4:.5 r:.5 / 'Spe-:s4f4:.25 cially:s4f4:.25 in:s4f4:.25 my:s4f4:.25 Pas-:s4f4:.5 telle,:s4f4:.5 on:s4f4:.25 my:s4f4:.25
+28 Bape:s4f4:.5 shit:s4f4:.5 r:.5 / Act:s4f4:.5 like:s4f4:.25 you:s4f4:.25 can't:s4f4:.5 tell:s4f4:.5 who:s4f4:.5
+29 made:s4f4:.5 this:s4f4:.5 / New:s4f4:.5 Gos-:s4f4:.5 pel,:s4f4:.5 ho-:s4f4:.25 mie,:s4f4:.25 take:s4f4:.5 six:s4f4:.5
+30 r:.75 And:s4f4:.25 take:s4f4:.5 this,:s4f4:.5 r:1 ha-:s4f4:.5 ters!:s4f4:.5 /
+31 #Chorus r:.5 N:s4f4:.25 Now:s4f4:.25 r:.25 th:s4f4:.25 r:.25 that:s4f4:.5 that:s4f4:.25 don't:s4f4:.5 kill:s4f4:.5 me:s4f4:.5
+32 r:.75 Can:s4f4:.25 on-:s4f4:.5 ly:s4f4:.5 make:s4f4:.5 us:s4f4:.5 stron-:s4f4:.5 ger:s4f4:.5 /
+33 r:.75 I:s4f6:.5 need:s4f6:.5 you:s4f6:.5 to:s4f6:.25 hur-:s4f6:.25 ry:s4f6:.25 up:s4f8:.5 now:s4f6:.5
+34 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 wait:s4f6:.5 much:s4f4:.5 lon-:s4f3:.5 ger:s4f3:.5 /
+35 r:.5 I:s4f4:.25 know:s4f4:.5 I:s4f4:.5 got:s4f6:.5 to:s4f4:.25 be:s4f4:.5 right:s4f4:.5 now:s4f4:.5
+36 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 get:s4f6:.5 much:s4f4:.5 wron-:s4f3:.5 ger:s4f4:.5 /
+37 r:.75 Man,:s4f4:.5 I've:s4f4:.25 been:s4f4:.5 waiting:s4f4:.5 all:s4f4:.5 night:s4f6:.5 now:s4f4:.5
+38 r:.75 That's:s4f4:.5 how:s4f4:.25 long:s4f4:.5 I:s4f4:.5 been:s4f4:.5 on:s4f4:.5 ya:s4f4:.5 /
+39 #Post-Chorus r:4
+40 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+41 r:4
+42 r:1.75 Me:s4f4:.25 li-:s4f4:.5 key!:s4f4:.5 r:1 /
+43 #Verse_2 r:.5 I:s4f4:.25 don't:s4f4:.25 know:s4f4:.5 if:s4f4:.5 you:s4f4:.5 got:s4f4:.25 a:s4f4:.25 man:s4f4:.5 or:s4f4:.25 not:s4f4:.25 /
+44 r:1.5 If:s4f4:.5 you:s4f4:.5 made:s4f4:.5 plans:s4f4:.5 or:s4f4:.25 not:s4f4:.25 /
+45 r:1.25 If:s4f4:.25 God:s4f4:.5 put:s4f4:.25 me:s4f4:.25 in:s4f4:.25 your:s4f4:.25 plans:s4f4:.5 or:s4f4:.25 not:s4f4:.25 /
+46 r:.5 I'm:s4f4:.5 trip-:s4f4:.25 pin',:s4f4:.25 this:s4f4:.5 drink:s4f4:.5 got:s4f4:.25 me:s4f4:.25 say-:s4f4:.25 ing:s4f4:.25 a:s4f4:.25 lot:s4f4:.25 /
+47 r:.5 But:s4f4:.25 I:s4f4:.25 know:s4f4:.5 that:s4f4:.25 God:s4f4:.5 put:s4f4:.25 you:s4f4:.25 in:s4f4:.25 front:s4f4:.25 of:s4f4:.25 me:s4f4:.5 /
+48 r:1.25 So:s4f4:.25 how:s4f4:.25 the:s4f4:.25 hell:s4f4:.5 could:s4f4:.25 you:s4f4:.25 front:s4f4:.25 on:s4f4:.25 me?:s4f4:.5 /
+49 r:.5 There's:s4f4:.25 a:s4f4:.25 thou-:s4f4:.5 sand:s4f4:.25 you's,:s4f4:.5 there's:s4f4:.25 on-:s4f4:.25 ly:s4f4:.25 one:s4f4:.25 of:s4f4:.25 me:s4f4:.5 /
+50 r:.5 I'm:s4f4:.5 trip-:s4f4:.25 pin',:s4f4:.25 I'm:s4f4:.5 caught:s4f4:.25 up:s4f4:.25 in:s4f4:.25 the:s4f4:.25 mo-:s4f4:.5 ment,:s4f4:.25 right?:s4f4:.25 /
+51 r:1.25 'Cause:s4f4:.25 it's:s4f4:.25 Lo-:s4f4:.25 uis:s4f4:.25 Vuit-:s4f4:.25 ton:s4f4:.5 Don:s4f4:.5 night:s4f4:.5 /
+52 r:.75 So:s4f4:.25 we:s4f4:.25 gon':s4f4:.25 do:s4f4:.25 ev-:s4f4:.25 ery-:s4f4:.25 thing:s4f4:.5 that:s4f4:.25 Kan:s4f4:.5 like:s4f4:.5 /
+53 r:.75 Heard:s4f4:.5 they'd:s4f4:.25 do:s4f4:.25 a-:s4f4:.25 ny-:s4f4:.25 thing:s4f4:.25 for:s4f4:.25 a:s4f4:.25 Klon-:s4f4:.5 dike:s4f4:.5 /
+54 r:.75 Well,:s4f4:.25 I'd:s4f4:.5 do:s4f4:.25 a-:s4f4:.25 ny-:s4f4:.25 thing:s4f4:.25 for:s4f4:.25 a:s4f4:.25 blonde:s4f4:.5 dyke:s4f4:.5 /
+55 r:.75 And:s4f4:.25 she'll:s4f4:.5 do:s4f4:.25 a-:s4f4:.25 ny-:s4f4:.25 thing:s4f4:.25 for:s4f4:.25 the:s4f4:.25 lime-:s4f4:.5 light:s4f4:.5 /
+56 r:.75 And:s4f4:.25 we'll:s4f4:.5 do:s4f4:.25 a-:s4f4:.25 ny-:s4f4:.25 thing:s4f4:.25 when:s4f4:.25 the:s4f4:.25 time's:s4f4:.5 right:s4f4:.5 /
+57 r:1.5 Uh,:s4f4:.5 r:.25 ba-:s4f4:.25 by,:s4f4:.25 you're:s4f4:.25 ma-:s4f4:.25 kin':s4f4:.25 it:s4f4:.5 /
+58 r:3.5 Whoo:s3f3:.5 /
+59 #Chorus r:.5 N:s4f4:.25 Now:s4f4:.25 r:.25 th:s4f4:.25 r:.25 that:s4f4:.5 that:s4f4:.25 don't:s4f4:.5 kill:s4f4:.5 me:s4f4:.5
+60 r:.75 Can:s4f4:.25 on-:s4f4:.5 ly:s4f4:.5 make:s4f4:.5 us:s4f4:.5 stron-:s4f4:.5 ger:s4f4:.5 /
+61 r:.75 I:s4f6:.5 need:s4f6:.5 you:s4f6:.5 to:s4f6:.25 hur-:s4f6:.25 ry:s4f6:.25 up:s4f8:.5 now:s4f6:.5
+62 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 wait:s4f6:.5 much:s4f4:.5 lon-:s4f3:.5 ger:s4f3:.5 /
+63 r:.5 I:s4f4:.25 know:s4f4:.5 I:s4f4:.5 got:s4f6:.5 to:s4f4:.25 be:s4f4:.5 right:s4f4:.5 now:s4f4:.5
+64 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 get:s4f6:.5 much:s4f4:.5 wron-:s4f3:.5 ger:s4f4:.5 /
+65 r:.75 Man,:s4f4:.5 I've:s4f4:.25 been:s4f4:.5 waiting:s4f4:.5 all:s4f4:.5 night:s4f6:.5 now:s4f4:.5
+66 r:.75 That's:s4f4:.5 how:s4f4:.25 long:s4f4:.5 I:s4f4:.5 been:s4f4:.5 on:s4f4:.5 ya:s4f4:.5 /
+67 #Post-Chorus r:4
+68 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+69 r:4
+70 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+71 r:.5 You:s4f4:.25 know:s4f4:.5 how:s4f4:.5 long:s4f4:.5 I've:s4f4:.25 been:s4f4:.5 on:s4f4:.5 ya:s4f4:.5 /
+72 r:.5 Since:s4f4:.25 Prince:s4f4:.5 was:s4f4:.25 on:s4f4:.5 A-:s4f4:.5 po-:s4f4:.5 llo-:s4f4:.5 nia:s4f4:.5 /
+73 r:.5 Since:s4f4:.25 O.-:s4f4:.5 J.:s4f4:.25 had:s4f4:.5 I-:s4f4:.5 so-:s4f4:.5 to-:s4f4:.5 ners:s4f4:.5 /
+74 r:.5 Don't:s4f4:.25 act:s4f4:.5 like:s4f4:.25 I:s4f4:.5 ne-:s4f4:.5 ver:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 /
+75 #Pre-Chorus r:4
+76 r:.5 Don't:s4f4:.25 act:s4f4:.5 like:s4f4:.25 I:s4f4:.5 r:1 told:s4f4:.5 ya:s4f4:.5 /
+77 r:2.5 Uh:s4f4:.5 r:1 /
+78 r:.5 Don't:s4f4:.25 act:s4f4:.5 like:s4f4:.25 I:s4f4:.5 r:1 told:s4f4:.5 ya:s4f4:.5 /
+79 r:.5 Don't:s4f4:.25 act:s4f4:.5 like:s4f4:.25 I:s4f4:.5 r:1 told:s4f4:.5 ya:s4f4:.5 /
+80 r:.5 Don't:s4f4:.25 act:s4f4:.5 like:s4f4:.25 I:s4f4:.5 r:1 told:s4f4:.5 ya:s4f4:.5 /
+81 r:1.5 Uh,:s4f4:.5 r:.25 ba-:s4f4:.25 by,:s4f4:.25 you're:s4f4:.25 ma-:s4f4:.25 kin':s4f4:.25 it:s4f4:.5 /
+82 r:4
+83 #Chorus r:.5 N:s4f4:.25 Now:s4f4:.25 r:.25 th:s4f4:.25 r:.25 that:s4f4:.5 that:s4f4:.25 don't:s4f4:.5 kill:s4f4:.5 me:s4f4:.5
+84 r:.75 Can:s4f4:.25 on-:s4f4:.5 ly:s4f4:.5 make:s4f4:.5 us:s4f4:.5 stron-:s4f4:.5 ger:s4f4:.5 /
+85 r:.75 I:s4f6:.5 need:s4f6:.5 you:s4f6:.5 to:s4f6:.25 hur-:s4f6:.25 ry:s4f6:.25 up:s4f8:.5 now:s4f6:.5
+86 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 wait:s4f6:.5 much:s4f4:.5 lon-:s4f3:.5 ger:s4f3:.5 /
+87 r:.5 I:s4f4:.25 know:s4f4:.5 I:s4f4:.5 got:s4f6:.5 to:s4f4:.25 be:s4f4:.5 right:s4f4:.5 now:s4f4:.5
+88 r:.75 'Cause:s4f4:.25 I:s4f4:.5 can't:s4f4:.5 get:s4f6:.5 much:s4f4:.5 wron-:s4f3:.5 ger:s4f4:.5 /
+89 r:.75 Man,:s4f4:.5 I've:s4f4:.25 been:s4f4:.5 waiting:s4f4:.5 all:s4f4:.5 night:s4f6:.5 now:s4f4:.5
+90 r:.75 That's:s4f4:.5 how:s4f4:.25 long:s4f4:.5 I:s4f4:.5 been:s4f4:.5 on:s4f4:.5 ya:s4f4:.5 /
+91 #Post-Chorus r:4
+92 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+93 r:4
+94 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+95 r:4
+96 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+97 r:4
+98 r:1.25 I:s3f4:.5 need:s3f4:.5 you:s3f4:.25 right:s3f3:.5 now!:s3f4:1 /
+99 r:.5 You:s4f4:.25 know:s4f4:.5 how:s4f4:.5 long:s4f4:.5 I've:s4f4:.25 been:s4f4:.5 on:s4f4:.5 ya:s4f4:.5 /
+100 r:.5 Since:s4f4:.25 Prince:s4f4:.5 was:s4f4:.25 on:s4f4:.5 A-:s4f4:.5 po-:s4f4:.5 llo-:s4f4:.5 nia:s4f4:.5 /
+101 r:.5 Since:s4f4:.25 O.-:s4f4:.5 J.:s4f4:.25 had:s4f4:.5 I-:s4f4:.5 so-:s4f4:.5 to-:s4f4:.5 ners:s4f4:.5 /
+102 r:.5 Don't:s4f4:.25 act:s4f4:.5 like:s4f4:.25 I:s4f4:.5 ne-:s4f4:.5 ver:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 /
+103 r:.5 You:s4f4:.25 know:s4f4:.5 how:s4f4:.5 long:s4f4:.5 I've:s4f4:.25 been:s4f4:.5 on:s4f4:.5 ya:s4f4:.5 /
+104 r:.5 Since:s4f4:.25 Prince:s4f4:.5 was:s4f4:.25 on:s4f4:.5 A-:s4f4:.5 po-:s4f4:.5 llo-:s4f4:.5 nia:s4f4:.5 /
+105 r:.5 Since:s4f4:.25 O.-:s4f4:.5 J.:s4f4:.25 had:s4f4:.5 I-:s4f4:.5 so-:s4f4:.5 to-:s4f4:.5 ners:s4f4:.5 /
+106 r:.5 Don't:s4f4:.25 act:s4f4:.5 like:s4f4:.25 I:s4f4:.5 ne-:s4f4:.5 ver:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 /
+107 #Bridge Told:s4f4:.5 ya:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 ne-:s4f4:.5 ver:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 /
+108 Told:s4f4:.5 ya:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 ne-:s4f4:.5 ver:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 /
+109 Told:s4f4:.5 ya:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 ne-:s4f4:.5 ver:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 /
+110 Told:s4f4:.5 ya:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 ne-:s4f4:.5 ver:s4f4:.5 told:s4f4:.5 ya:s4f4:.5 /
+111 #Outro r:4
+112 r:4
+113 r:4
+114 r:4

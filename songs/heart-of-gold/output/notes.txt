@@ -1,0 +1,77 @@
+// Heart of Gold, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// In bars 37, 41-42, 45-46, 55-56 and 59-60 the sheet has slid some words one note away from where the same
+// tune has them in bars 15 and 19-24. They are put back, one syllable to a note; the notes are the sheet's.
+// The words of bars 46-47 are cut off in vocals.pdf and come from the chords page.
+// Bars 63-64 have sung notes with no words. "ooh" is put there; the sheet does not say it.
+title: Heart of Gold
+artist: Neil Young
+bpm: 84
+key: Em
+octave: -1
+beat: rock
+chords: Em7 D+Em Em7 D+Em Em+C D+G Em+C D+G Em+C D+G Em7 D+Em
+chords: Em+C D+D+G+G/F# Em+C D+D+G+G/F# Em+C D+D+G+G/F#
+chords: Em7 G C G Em7 G C G
+chords: Em+C D+G Em+C D+G Em+C D+G Em7 D+Em
+chords: Em+C D+D+G+G/F# Em+C D+D+G+G/F# Em+C D+D+G+G/F#
+chords: Em7 G C G Em7 G C G
+chords: Em+C D+G Em+C D+G Em+C D+G
+chords: Em7 D+Em Em7 D+Em Em7 D+Em Em G C G
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 r:4
+10 r:4
+11 r:4
+12 r:4
+13 #Verse_1 r:.5 I:G4:.5 want:G4:.5 to:G4:.5 live,:E5:2 /
+14 r:.5 I:D5:.5 want:D5:.5 to:A4:.5 give:B4:2 /
+15 r:.5 I've:G4:.5 been:G4:.5 a:G4:.5 mi-:E5:.5 ner:E5:.5 for:E5:.5 a:E5:.5
+16 heart:D5:1 of:A4:.5 gold.:B4:2.5 /
+17 r:.5 It's:G4:.5 these:G4:.5 ex-:G4:.5 pres-:E5:1 si-:E5:.5 ons:D5:.5
+18 r:.5 I:D5:.5 ne-:D5:.5 ver:A4:.5 give:B4:2 /
+19 #Chorus r:.5 That:E4:.5 keep:B4:.5 me:A4:.5 sear-:B4:.5 ching:A4:.5 for:G4:.5 a:E4:.5
+20 heart:B4:1 of:E5:.5 gold:D5:1.5 ~:B4:.25 ~:G4:.75 /
+21 r:1 And:E4:.5 I'm:E4:.5 get-:G4:.5 ting:G4:.25 old.:G4:1.25
+22 ~:G4:1 r:3 /
+23 r:1 Keeps:B4:1 me:B4:.5 sear-:A4:.25 ching:A4:.25 for:G4:.5 a:E4:.5
+24 heart:B4:1 of:E5:.5 gold:D5:1 ~:B4:1 ~:G4:.5 /
+25-26 = 21-22
+27 r:4
+28 r:4
+29 r:4
+30 r:4
+31 r:4
+32 r:4
+33 r:4
+34 r:4
+35 #Verse_2 r:.5 I've:G4:.5 been:G4:.5 to:G4:.5 Hol-:E5:.5 ly-:E5:.5 wood:E5:.5 ~:D5:.5 /
+36 r:.5 I've:D5:.5 been:D5:.5 to:A4:.5 Red-:B4:1 wood:B4:1 /
+37 r:.5 I:G4:.5 crossed:G4:.5 the:G4:.5 o-:E5:.5 cean:E5:.5 for:E5:.5 a:E5:.5
+38 heart:D5:1 of:A4:.5 gold:B4:2.5 /
+39 r:.5 I've:G4:.5 been:G4:.5 in:G4:.5 my:E5:1 mind,:E5:.5 ~:D5:.5
+40 r:.5 it's:D5:.5 such:D5:.5 a:A4:.5 fine:B4:1 line:B4:1 /
+41 #Chorus r:.5 That:E4:.5 keeps:B4:.5 me:A4:.5 sear-:B4:.5 ching:A4:.5 for:G4:.5 a:E4:.5
+42-48 = 20-26
+49 #Solo r:4
+50 r:4
+51 r:4
+52 r:4
+53 r:4
+54 r:4
+55 #Chorus r:1 Keep:B4:.5 me:B4:.5 sear-:B4:.5 ching:B4:.5 for:B4:.5 a:B4:.5
+56 heart:A4:1 of:D4:.5 gold:E4:2.5 /
+57 r:.5 You:E4:.5 keep:B4:.5 me:B4:.5 sear-:B4:.5 ching:B4:.5 / And:B4:.5 I'm:A#4:.5
+58 grow-:A4:1 ing:A4:.5 old:G4:2.5 /
+59 r:1 Keep:B4:.5 me:B4:.5 sear-:B4:.5 ching:B4:.5 for:B4:.5 a:B4:.5
+60 heart:A4:1 of:D4:.5 gold:E4:2.5 /
+61 r:.5 I've:E4:.5 been:C5:.5 a:C5:.5 mi-:C5:.5 ner:C5:.5 for:C5:.5 a:G4:.5
+62 heart:C5:1 of:E5:.5 gold.:D5:.75 ~:A4:.25 ~:B4:.75 ~:A4:.25 ~:G4:.5 /
+63 r:1.5 ooh:B4:1.5 ~:A4:.5 ~:G4:.5
+64 ~:B4:1.5 r:2.5 /

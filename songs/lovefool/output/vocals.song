@@ -1,0 +1,91 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Lovefool, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Spoken notes (x in the tab) have no pitch there, so they are given a note near the ones around them. Bends are written as the note they reach.
+# The sheet slows to 86 in the last two bars; a chart has one tempo, so it stays at 111.
+# The verses are in A minor and the choruses in A major. The sheet says Am, and a song has one key here.
+# Eaddb13 on the chords page is written E. Words cut off in vocals.pdf come from the chords page.
+title: Lovefool
+artist: The Cardigans
+bpm: 111
+time: 4/4
+bars: 90
+beat: disco
+key: Am
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 |
+
+[Verse 1]
+Dear,/1/G4 I/.5/E4 fear/1/G4 we're/1/E4 fa-/.5/G4 | ~/.5/G4 cing/1/E4 a/.5/G4 prob-/1/E4 lem/.5/D4 _/.5
+| You/.5/F4 love/1/D4 me/1/F4 no/1/D4 lon-/.5/F4 | ~/.5/F4 ger,/.5/E4 _/.5
+I/.5/F4 know/.5/E4 ~/.5/C4 and/.5/C4 _/.5
+| May-/.5/E4 be/1/C4 there/1/E4 is/.5/C4 _/.5 no-/.5/E4 | ~/.5/E4 thing/1/D4 that/.5/E4 I/.5/D4 can/.5/B3 _/.5 do/.5/D4 | ~/.5/B3 _/1
+To/.5/B3 make/.5/D4 you/.5/B3 _/.5 do/.5/C4 | ~/1/C4 _/3
+| Ma-/1/G4 ma/.5/E4 tells/1/G4 me/1/E4 I/.5/G4 | ~/.5/G4 should-/1/E4 n't/.5/G4 bo-/1/E4 ther/.5/D4 _/.5
+| That/.5/F4 I/1/D4 ought/1/F4 just/1/D4 stick/.5/E4 | ~/.5/E4 to/1/E4 a-/.5/F4 no-/.5/E4 ther/1/C4 man/.5/E4 | ~/.5/D4 _/1
+A/.5/E4 man/.5/E4 that/1/E4 sure-/.5/E4 | ~/.5/D4 ly/1/D4 de-/.5/E4 serves/1/D4 me/1/B3
+| _/1 But/.25/D4 I/.25/D4 think/.5/D4 you/.5/D4 do/.5/D4 ~/1/C4
+| _/4 | So/.5/C4 _/.5 I/.5/C4 cry,/1/C4 _/.25
+and/.25/C4 I/1/C4 | pray,/.75/E4
+and/.25/C4 I/.5/E4 beg/.5/E4 _/2
+|
+
+[Chorus]
+Love/1/A4 me,/.5/F#4 love/1/A4 me/1/F#4
+Say/.5/C#5 | ~/.5/C#5 that/.75/B4 you/.75/A4 love/1/G#4 me/1/E4
+| Fool/1/G#4 me,/.5/E4 fool/1/G#4 me/1/E4
+Go/.5/G#4 | ~/.5/G#4 on/1/A4 and/.5/G#4 fool/1/A4 me/1/B4
+| Love/1/A4 me,/.5/F#4 love/1/A4 me/.5/F#4
+Pre-/.5/A4 tend/.5/C#5 | ~/.5/C#5 that/.75/B4 you/.75/A4 love/1/G#4 me/1/E4
+| Leave/1/G#4 me,/.5/E4 leave/1/G#4 me/.5/E4
+Just/.75/F#4 say/.25/G#4 | ~/.5/G#4 that/.75/A4 you/.75/G#4 need/1/F#4 me/1/E4
+| _/2.5 So/.5/E4 I/.5/F4 cry/.5/F#4 | ~/3/F#4 _/1
+| _/2.5 and/.5/F#4 I/.5/F4 beg/.5/E4 | ~/1.5/E4 for/.5/E4 you/.5/F#4 to/1.5/G#4
+| Love/1/A4 me,/.5/F#4 love/1/A4 me/1/F#4
+Say/.5/C#5 | ~/.5/C#5 that/.75/B4 you/.75/A4 love/1/G#4 me/1/E4
+| Leave/1/G#4 me,/.5/E4 leave/1/G#4 me/.5/E4
+Just/.5/F#4 say/.5/G#4 | ~/.5/G#4 that/.75/A4 you/.75/G#4 need/1/A4 me/1/B4
+| I/1/A4 can't/1/F#4 care/1/A4 a-/.5/F4 bout/.5/F4 | a-/1/E4 ny-/1/F#4 thing/.5/G#4 _/.5 but/1/B4 |
+
+[Break]
+you/4/A4
+| _/4 |
+
+[Verse 2]
+Late-/.75/G4 ly/.75/E4 I/1/G4 have/1/E4 des-/.5/G4 | ~/.5/G4 per-/1/E4 ate-/.25/G4 ly/.25/G4 pon-/1/D4 dered/1/D4
+| _/.5 Spent/1/F4 my/.5/F4 nights/.75/F4 a-/.75/F4 wake/.5/F4 | ~/.5/F4 and/1/E4 I/.5/F4 won-/1/E4 der/.5/C4 _/.5
+| What/.75/E4 I/.75/C4 could/1/E4 have/1/C4 done/.5/E4 | ~/.5/E4 in/1/D4 a-/.5/E4 no-/.5/D4 ther/1/B3 way/.5/D4
+| _/1.5 To/.5/B3 make/.5/D4 you/1/B3 stay/.5/C4 | ~/2/C4 _/2
+| Rea-/1/G4 son/.5/E4 will/1/G4 not/1/E4 lead/.5/G4 | ~/.5/G4 to/1/E4 so-/.5/G4 lu-/1/E4 tion/.5/D4 _/.5
+| I/.5/F4 will/1/D4 end/1/F4 up/1/F4 lost/.5/E4 | ~/.5/E4 in/1/E4 con-/.5/F4 fu-/1/E4 sion/1/C4
+| _/.5 I/.75/E4 don't/.75/E4 care/1/E4 if/.5/E4 you/.5/E4 | ~/.5/E4 real-/1/D4 ly/.5/E4 care/1/D4
+As/1/B3 | long/.5/D4 as/1/B3 you/1/D4 don't/1/B3 go/.5/C4 | ~/2/C4 _/2
+| So/.5/C4 _/1 I/.5/C4 cry,/1/C4 _/.5
+and/.25/C4 I/.25/C4 | pray,/.75/E4
+and/.25/C4 I/.5/E4 beg/.5/E4 _/2
+|
+
+[Chorus]
+Love/1/A4 me,/.5/F#4 love/1/A4 me/1/F#4
+Say/.5/C#5 | ~/.5/C#5 that/.75/B4 you/.75/A4 love/1/G#4 me/1/E4
+| Fool/1/G#4 me,/.5/E4 fool/1/G#4 me/1/E4
+Go/.5/G#4 | ~/.5/G#4 on/1/A4 and/.5/G#4 fool/1/A4 me/1/B4
+| Love/1/A4 me,/.5/F#4 love/1/A4 me/.5/F#4
+Pre-/.5/A4 tend/.5/C#5 | ~/.5/C#5 that/.75/B4 you/.75/A4 love/1/G#4 me/1/E4
+| Leave/1/G#4 me,/.5/E4 leave/1/G#4 me/.5/E4
+Just/.5/F#4 say/.5/G#4 | ~/.5/G#4 that/.75/A4 you/.75/G#4 need/1/F#4 me/1/E4
+| _/2.5 So/.5/E4 I/.5/F4 cry/.5/F#4 | ~/3/F#4 _/1
+| _/2.5 and/.5/F#4 I/.5/F4 beg/.5/E4 | ~/1.5/E4 for/.5/E4 you/.5/F#4 to/1.5/G#4
+| Love/1/A4 me,/.5/F#4 love/1/A4 me/1/F#4
+Say/.5/C#5 | ~/1.5/C#5 that/.5/B4 you/.5/A4 love/.75/G#4 me/.75/E4
+| Leave/1/G#4 me,/.5/E4 leave/1/G#4 me/.5/E4
+Just/.5/F#4 say/.5/G#4 | ~/.5/G#4 that/.75/A4 you/.75/G#4 need/1/A4 me/1/B4
+| I/1/A4 can't/1/F#4 care/1/A4 a-/.5/F4 bout/.5/F4 | a-/1/E4 ny-/1/F#4 thing/.5/G#4 _/.5 but/1/B4 |
+
+[Outro]
+you/4/A4
+| _/4 | _/4 | _/4 | _/3.5 Say/.5/C4 | that/.25/C4 you/.25/C4 love/.5/C4 me/1/C4 _/2
+| _/4 | _/.5 Go/.5/C4 on/.5/C4 and/.5/C4 fool/1/C4 me/1/C4
+| _/4 | _/.5 I/.5/C4 know/.25/C4 that/.25/C4 you/.5/C4 need/.5/C4 me/.5/C4 _/1
+| I/1/A4 can't/1/F#4 care/1/A4 a-/.5/F4 bout/.5/F4 | a-/1/E4 ny-/1/F#4 thing/.5/G#4 _/.5 but/1/B4 | you/4/A4 |

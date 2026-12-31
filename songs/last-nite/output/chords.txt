@@ -1,0 +1,25 @@
+# Last Nite's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| C | - | - | - | F | G | F | G |
+# bars 9-16
+| F | G | F | G | C | - | Dm | G |
+# bars 17-24
+| Em | C | - | Dm | G | Em | C | - |
+# bars 25-32
+| Dm | G | Em | F | G | F | G | F |
+# bars 33-40
+| G | F | G | C | - | Dm | G | Em |
+# bars 41-48
+| C | - | Dm | G | Em | C | - | F |
+# bars 49-56
+| G | F | G | C | - | - | - | F |
+# bars 57-64
+| G | F | G | F | G | F | G | F |
+# bars 65-72
+| G | C | - | Dm | G | Em | C | - |
+# bars 73-80
+| Dm | G | Em | C | - | F | G | F |
+# bars 81-84
+| G | F | G | - |

@@ -1,0 +1,112 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# The Best, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The song goes up a whole step, from F to G, at the sax solo. The key here is the one it starts in.
+# Left out to keep the waiting short: 3 of the 7 bars of sax solo (sheet bars 81, 82, 85) and 6 of the 9 bars of the
+# interlude (107-112). The notes without words in sheet bars 64, 68, 96, 100, 122 and 126 are left as rests.
+# Words cut off in vocals.pdf come from the chords page.
+title: The Best
+artist: Tina Turner
+bpm: 105
+time: 4/4
+bars: 130
+beat: rock
+key: F
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/3.75 I/.25/A3 |
+
+[Verse 1]
+call/.5/C4 you/.5/C4 _/.5 when/.25/C4 I/.25/C4 need/.5/D4 you,/.5/D4 _/.5 my/.5/D4 | heart's/1/E4 on/.5/E4 fire/1/F4 ~/.25/D4 ~/.5/C4 _/.75
+| _/4 | _/3.5 You/.5/A3 | come/1/C4 to/.5/C4 me,/.5/C4 come/1/D4 to/.5/D4 me/.5/D4 | wild/1/E4 and/.5/E4 wired/1/F4 ~/.25/D4 ~/.5/C4 _/.75
+| _/4 | _/2 Oh,/.5/F4 you/.5/F4 come/.5/F4 to/.5/F4 |
+
+[Pre-Chorus]
+me,/1/F4 _/3
+| _/.5 give/.5/A4 me/.5/G4 e-/.5/G4 very-/.5/F4 thing/.5/F4 ~/.5/A3 I/.5/A#3 | ~/.5/A#3 need/1/A#3 _/2.5
+| _/3 Give/.25/C4 me/.25/C4 a/.25/C4 life/.25/C4 | ~/.5/C4
+
+[Verse 2]
+time/.5/C4 _/.5 of/.5/D4 prom-/.25/D4 i-/.25/D4 ses/.5/D4 _/.5 and/.25/D4 a/.25/D4 | world/1/E4 of/.5/E4 dreams/1/F4 ~/.25/D4 ~/.5/C4 _/.75
+| _/4 | _/3 Speak/.25/C4 the/.25/C4 lan-/.5/C4 | ~/.5/C4 guage/.5/C4 of/.5/C4 love/1/D4 like/.75/D4 you/.75/D4 | know/.5/E4 what/.5/E4 it/.5/F4 means/1/F4 ~/.25/D4 ~/.5/C4 _/.75
+| _/4 | _/1.5 Mm,/1/F4 and/.25/F4 it/.25/F4 can't/.5/F4 be/.5/F4 |
+
+[Pre-Chorus]
+wrong,/1/F4 _/3
+| _/.5 take/.5/A4 my/.5/G4 heart/1/G4 and/.5/F4 make/.5/F4 it/.5/F4 | strong,/.5/F4 ~/1/A#3 babe/.5/A#3 _/2
+| _/1.5 You're/.5/C4 sim-/.5/A#4 ply/.5/A#4 the/.5/A#4 best,/.5/A4 | ~/1/A4
+
+[Chorus]
+_/3
+| _/2 bet-/.5/A4 ter/.5/A4 than/.5/A4 ~/.5/A4 | all/.5/A4 ~/.5/F4 the/.5/F4 rest/.5/F4 _/2
+| _/2 Bet-/.5/A4 ter/.5/A4 than/.5/A4 ~/.5/A4 | a-/.5/A4 ~/.5/F4 ny-/.5/F4 one,/.5/F4 _/2
+| _/2 a-/.5/F4 ny-/.5/F4 one/.5/F4 I/.5/F4 | e-/.5/F4 ver/1/C4 met/.5/C4 _/2
+| _/1.5 I'm/.5/C4 stuck/.5/A#4 on/.75/A#4 your/.75/A#4 | heart,/.5/A4 ~/1/F4 _/2.5
+| _/1.5 I/.5/F4 hang/.5/A4 on/.5/A4 e-/.5/A4 very/.5/A4 | word/.5/A4 ~/.5/G4 you/.5/F4 say/.5/F4 _/2
+| _/2 Tear/.5/F4 us/.5/F4 a-/.5/F4 ~/.5/F4 | part,/.5/D4 _/3.5
+| _/2 ba-/.5/F4 by,/.5/F4 I/.5/F4 would/.5/F4 | rath-/.75/D4 er/.75/C4 be/.5/D4 dead/2/C4
+| _/3 In/.25/C4 your/.25/C4 heart/.5/C4 | ~/.5/C4
+
+[Verse 3]
+_/.5 I/.25/C4 see/.125/C4 the/.125/C4 start/1/D4 _/.25 of/.25/D4 e-/.25/D4 very/.25/D4 night/.5/E4 | ~/.75/E4 and/.25/E4 e-/.25/E4 very/.25/E4 day/1/F4 ~/.25/D4 ~/.5/C4 _/.75
+| _/4 | _/3 In/.25/C4 your/.25/C4 eyes/.5/C4 | ~/.5/C4 ~/.5/C4 _/.25 I/.25/C4 get/.5/C4 lost,/1/D4 _/.25 I/.25/D4 get/.5/D4 | washed/1/E4 a-/.5/E4 way/1/F4 ~/.25/D4 ~/.5/C4 _/.75
+| _/4 | _/2.5 Just/.75/A4 as/.75/A4 |
+
+[Pre-Chorus]
+long/.75/A4 ~/.75/G4 ~/.5/G4 here/.75/G4 in/.75/F4 your/.5/F4 | arms/.75/F4 I/.75/F4 could/.5/F4 be/1/F4 in/.5/F4 no/.5/F4 | ~/.5/F4 bet-/.5/F4 ter/.5/A#3 place/.5/A#3 _/2
+| _/1.5 You're/.5/C4 sim-/.5/A#4 ply/.5/A#4 the/.5/A#4 best,/.5/A4 | ~/1/A4
+
+[Chorus]
+_/3
+| _/2 bet-/.5/A4 ter/.5/A4 than/.5/A4 ~/.5/A4 | all/.5/A4 ~/.5/F4 the/.5/F4 rest/.5/F4 _/2
+| _/2 Bet-/.5/A4 ter/.5/A4 than/.5/A4 ~/.5/A4 | a-/.5/A4 ~/.5/F4 ny-/.5/F4 one,/.5/F4 _/2
+| _/2 a-/.5/F4 ny-/.5/F4 one/.5/F4 I/.5/F4 | e-/.5/F4 ver/1/C4 met/.5/C4 _/2
+| _/2 I'm/.5/A#4 stuck/.5/A#4 on/.5/A#4 your/.5/A#4 | heart,/.5/A4 ~/1/F4 _/2.5
+| _/1.5 I/.5/F4 hang/.5/A4 on/.5/A4 e-/.5/A4 very/.5/A4 | word/.5/A4 ~/.5/G4 you/.5/F4 say/.5/F4 _/2
+| _/2 Tear/.5/A4 us/.5/G4 a-/.5/F4 part,/.5/F4 | ~/.5/F4 ~/.5/C4 _/3
+| _/2 ba-/.5/F4 by,/.5/F4 I/.5/F4 would/.5/F4 | rath-/.5/D4 er/1/C4 be/1/D4 dead/1.5/C4
+| _/4 |
+
+[Bridge]
+_/.5 Each/.5/A#4 time/.5/A#4 you/.5/A#4 leave/.5/A#4 me/.5/A#4 I/.5/A#4 start/.5/A#4 | los-/.5/A#4 ing/.5/A4 con-/.5/G4 trol/1.5/A#4
+_/.5 You're/.5/C4 | walk-/.5/A4 ing/.5/A4 a-/.5/A4 way/1/A4 with/.5/G4 my/.5/F4 heart/.5/A4 | ~/.5/A4 and/.5/G4 my/.5/F4 soul/1.5/A4 _/1
+| _/1 I/.5/A#4 can/.5/A#4 feel/.5/A#4 you/.5/A#4 e-/.5/A#4 ven/.5/A#4 | when/.5/A#4 I'm/.5/A4 a-/.5/G4 lone/1.5/A#4 _/1
+| _/.5 Oh,/1/C5 ba-/1/C5 by,/.5/A4 _/1 | _/.5 don't/.5/D5 let/.5/D5 go/1.5/D5 _/1
+|
+
+[Sax Solo]
+_/4 | _/4 | _/4 | _/4 | _/.5 You're/.5/D5 sim-/1.5/D5 ply/.5/C5 the/.5/C5 best,/.5/B4 | ~/1/B4
+
+[Chorus]
+_/3
+| _/2 bet-/.5/B4 ter/.5/B4 than/.5/B4 ~/.5/B4 | all/.5/B4 ~/.5/G4 the/.5/G4 rest/.5/G4 _/2
+| _/2 Bet-/.5/B4 ter/.5/B4 than/.5/B4 ~/.5/B4 | a-/.5/B4 ~/.5/G4 ny-/.5/G4 one,/.5/G4 _/2
+| _/2 a-/.5/G4 ny-/.5/G4 one/.5/G4 I/.5/G4 | e-/.5/G4 ver/1/D4 met/.5/D4 _/2
+| _/1.5 I'm/.5/C5 stuck/.5/C5 on/.75/C5 your/.75/C5 | heart,/.5/B4 ~/1/G4 _/2.5
+| _/1.5 I/.5/G4 hang/.5/B4 on/.5/B4 e-/.5/B4 very/.5/B4 | word/.5/B4 ~/.5/A4 you/.5/G4 say/.5/G4 _/2
+| _/2 Tear/.5/B4 us/.5/A4 a-/.5/G4 part,/.5/G4 | ~/.5/G4 ~/.5/D4 _/3
+| _/2 ba-/.5/G4 by,/.5/G4 I/.5/G4 would/.5/G4 | rath-/.5/E4 er/1/D4 be/1/E4 dead/1.5/D4
+| _/2.5 You're/.5/C5 the/.5/C5 best/.5/B4
+|
+
+[Interlude]
+_/4 | _/4 | _/4 | _/.5 Oh/1/D5 you're/.5/C5 sim-/.5/C5 ply/.5/C5 the/.5/C5 best,/.5/B4 | ~/1/B4
+
+[Chorus]
+_/3
+| _/2 bet-/.5/B4 ter/.5/B4 than/.5/B4 ~/.5/B4 | all/.5/B4 ~/.5/G4 the/.5/G4 rest/.5/G4 _/2
+| _/2 Bet-/.5/B4 ter/.5/B4 than/.5/B4 ~/.5/B4 | a-/.5/B4 ~/.5/G4 ny-/.5/G4 one,/.5/G4 _/2
+| _/2 a-/.5/G4 ny-/.5/G4 one/.5/G4 I/.5/G4 | e-/.5/G4 ver/1/D4 met/.5/D4 _/2
+| _/1.5 I'm/.5/C5 stuck/.5/C5 on/.75/C5 your/.75/C5 | heart,/.5/B4 ~/1/G4 _/2.5
+| _/1.5 I/.5/G4 hang/.5/B4 on/.5/B4 e-/.5/B4 very/.5/B4 | word/.5/B4 ~/.5/A4 you/.5/G4 say/.5/G4 _/2
+| _/2 Tear/.5/B4 us/.5/A4 a-/.5/G4 part,/.5/G4 | ~/.5/G4 ~/.5/D4 _/3
+| _/2 ba-/.5/G4 by,/.5/G4 I/.5/G4 would/.5/G4 | rath-/.5/E4 er/1/D4 be/1/E4 dead/1.5/D4
+| _/2 Oh/.5/C5 you're/.5/C5 the/.5/C5 best,/.5/B4 | ~/1/B4
+
+[Outro Chorus]
+_/3
+| _/2 bet-/.5/B4 ter/.5/B4 than/.5/B4 ~/.5/B4 | all/.5/B4 ~/.5/G4 the/.5/G4 rest/.5/G4 _/2
+| _/2 Bet-/.5/B4 ter/.5/B4 than/.5/B4 ~/.5/B4 | a-/.5/B4 ~/.5/G4 ny-/.5/G4 one,/.5/G4 _/2
+| _/2 a-/.5/G4 ny-/.5/G4 one/.5/G4 I/.5/G4 | e-/.5/G4 ver/1/D4 met/.5/D4 _/2
+| _/1 Oh/1.5/D5 you're/.5/C5 the/.5/C5 best/.5/B4 | ~/1/B4 _/3
+|

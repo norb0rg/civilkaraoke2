@@ -1,0 +1,71 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Reptilia, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# SHORTENED: the sheet has 25 bars before the first word. The first 17 are left out, so bar 1 here is bar 18 of the sheet: add 17 to find a bar in vocals.pdf.
+# Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+title: Reptilia
+artist: The Strokes
+bpm: 158
+time: 4/4
+bars: 125
+beat: rock
+key: Bm
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/2 He/1/B2 seemed/.75/D3 im-/.25/D3 | ~/.75/D3 pressed/2.5/E3 by/.375/D3 the/.375/D3 | way/1/C#3 you/1/D3 came/1/C#3 in./1/B2 | ~/.5/B2 ~/3/F#3 _/.5
+| Tell/1.5/A3 us/.5/F#3 _/1 a/.5/A3 _/.5 | sto-/1.5/B3 ry/.5/F#3 _/1
+I/1/B3 | know/1.5/D4 you're/1.5/A3 not/1/D4 | bor-/1.5/B3 ing/1/G#3 _/1.5
+| _/2 I/.75/B2 was/.75/D3 a-/.5/D3 | ~/.75/D3 fraid/2.25/E3 that/1/D3 | you/1/C#3 would/.75/D3 not/1/C#3 in-/1/B2 sist./.25/B2 | ~/.5/B2 ~/3/F#3 _/.5
+| You/1.5/A3 sound/.5/F#3 _/1 so/.5/A3 _/.5 | slee-/1.5/B3 py/.5/F#3 _/1
+just/1/B3 | take/1.5/D4 this,/1.5/G#3 now/1/D4 | leave/1.5/B3 me/.5/G#3 _/.5
+I/.5/D4 said/.5/D4 please/.5/F#4 | ~/1/F#4 don't/1/D4 slow/.5/B3 me/.5/A3 down/1/B3 | ~/1/B3
+If/.5/B3 I'm/.5/A3 go-/.75/B3 ing/.75/B3 too/.5/F#4 | ~/1/F#4 fast/3/E4 | ~/2/E4 _/2
+| You're/1/B3 in/.5/A3 a/1.5/B3 strange/1/F#4 | ~/3/F#4 _/1 | part/1/F#4 of/.5/E4 our/2.5/F#4 | town/3/B3 _/1
+|
+
+[Pre-Chorus]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+Yeah,/3/D4 the/.5/C#4 night's/.5/D4 | ~/1/D4 not/1/E4 o-/1/D4 ver/1/C#4
+| You're/2/B3 not/2/C#4 | try-/1/F#4 ing/1/E4 hard/1/D4 e-/1/C#4 | nough,/3/D4
+Our/1/C#4 | lives/1/D4 are/1/E4 chan-/1/D4 ging/1/C#4 | lanes/2/B3
+You/2/C#4 | ran/1/F#4 me/1/E4 off/1/D4 the/1/C#4 | road,/3/E4
+The/.5/D4 wait/.5/E4 | ~/1/E4 is/1/F#4 o-/1/E4 ver/1/D4
+| I'm/2.5/E4 _/.5 now/1/D4 | ta-/1/E4 king/.5/F#4 o-/1/E4 ver,/1/D4 _/.5
+| You're/2.5/D4 no/1/C#4 lon-/.5/D4 | ~/1/D4 ger/1/E4 laugh-/1/D4 ing/1/C#4
+| I'm/2/B3 not/2/C#4 | drow-/1/F#4 ning/1/E4 fast/1/D4 e-/1/C#4 | nough./1.5/B3
+
+[Solo]
+_/2.5 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+_/2 Now/1/B2 ev-/1/D3 | ery/.75/D3 time/2.5/E3 that/.75/D3 | I/1/C#3 look/1/D3 at/1/C#3 my-/1/B2 | ~/.5/B2 self/3/F#3 _/.5
+| I/1.5/A3 thought/.5/F#3 _/1 I/.5/A3 _/.5 | told/1.5/B3 you/.5/F#3 _/1
+this/1/B3 | world/1.5/D4 is/1.5/A3 not/1/D4 | for/1.5/B3 you/1/G#3 _/1.5
+| _/2 The/.75/B3 room/.75/D4 is/.5/D4 | on/.75/D4 fire/2.25/E4 as/1/D4 | she's/1/C#4 fix-/.75/D4 ing/1/C#4 her/1.25/B3 | ~/.5/B3 hair/3/F#4 _/.5
+| You/1.5/A3 sound/.5/F#3 _/1 so/.5/A3 _/.5 | an-/1.5/B3 gry/.5/F#3 _/1
+just/1/B3 | calm/1.5/D4 down,/1.5/G#3 you/1/D4 | found/1.5/B3 me/.5/G#3 _/.5
+I/.5/D4 said/.5/D4 please/.5/F#4 | ~/1/F#4 don't/1/D4 slow/.5/B3 me/.5/A3 down/1/B3 | ~/1/B3
+If/.5/B3 I'm/.5/A3 go-/.75/B3 ing/.75/B3 too/.5/F#4 | ~/1/F#4 fast/3/E4 | ~/2/E4 _/2
+| You're/1/B3 in/.5/A3 a/1.5/B3 strange/1/F#4 | ~/3/F#4 _/1 | part/1/F#4 of/.5/E4 our/2.5/F#4 | town/3/B3 _/1
+|
+
+[Pre-Chorus]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+Yeah,/3/D4 the/.5/C#4 night's/.5/D4 | ~/1/D4 not/1/E4 o-/1/D4 ver/1/C#4
+| You're/2/B3 not/2/C#4 | try-/1/F#4 ing/1/E4 hard/1/D4 e-/1/C#4 | nough,/3/D4
+Our/1/C#4 | lives/1/D4 are/1/E4 chan-/1/D4 ging/1/C#4 | lanes/2/B3
+You/2/C#4 | ran/1/F#4 me/1/E4 off/1/D4 the/1/C#4 | road,/3/E4
+The/.5/D4 wait/.5/E4 | ~/1/E4 is/1/F#4 o-/1/E4 ver/1/D4
+| I'm/2.5/E4 _/.5 now/1/D4 | ta-/1/E4 king/.5/F#4 o-/1/E4 ver,/1/D4 _/.5
+| You're/2.5/D4 no/1/C#4 lon-/.5/D4 | ~/1/D4 ger/1/E4 laugh-/1/D4 ing/1/C#4
+| I'm/2/B3 not/2/C#4 | drow-/1/F#4 ning/1/E4 fast/1/D4 e-/1/C#4 | nough./1.5/B3
+
+[Outro]
+_/2.5 | _/4 | _/4 | _/4 | _/4 |

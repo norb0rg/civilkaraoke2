@@ -1,0 +1,33 @@
+# Dreams's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| F | G | F | G | F | G | F | G |
+# bars 9-16
+| F | G | F | G | F | G | F | G |
+# bars 17-24
+| F | G | F | G | F | G | F | G |
+# bars 25-32
+| F | G | F | G | F | G | F | G |
+# bars 33-40
+| Fmaj7 | G7 | Fadd9 | G7 | Fmaj7 | G7 | Fadd9 | G7 |
+# bars 41-48
+| Fmaj7 | G7 | Fadd9 | G7 | Fmaj7 | G7 | Fadd9 | G7 |
+# bars 49-56
+| F | G | Am | G | F | G | F | G |
+# bars 57-64
+| F | G | F | G | F | G | F | G |
+# bars 65-72
+| F | G | F | G | F | G | F | G |
+# bars 73-80
+| F | G | F | G | F | G | F | G |
+# bars 81-88
+| Fmaj7 | G7 | Fadd9 | G7 | Fmaj7 | G7 | Fadd9 | G7 |
+# bars 89-96
+| Fmaj7 | G7 | Fadd9 | G7 | Fmaj7 | G7 | Fadd9 | G7 |
+# bars 97-104
+| Fmaj7 | G7 | Fadd9 | G7 | Fmaj7 | G7 | Fadd9 | G7 |
+# bars 105-112
+| Fmaj7 | G7 | Fadd9 | G7 | Fmaj7 | G7 | Fadd9 | G7 |
+# bars 113-118
+| Fmaj7 | G7 | Fadd9 | G7 | Fmaj7 | - |

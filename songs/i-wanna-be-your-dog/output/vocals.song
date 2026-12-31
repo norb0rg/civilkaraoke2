@@ -1,0 +1,66 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# I Wanna Be Your Dog, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# The words of bars 63-67 are cut off in vocals.pdf and come from the chords page.
+# Crossed notes that have a word ("To", "And") are half spoken; they keep the B they are drawn on.
+# Crossed notes with no word (bars 33, 35, 82 and 85) are noises, and are left as rests.
+# Bar 79 has a sung note with no word under it. "ooh" is put there; the sheet does not say it.
+# The chords page lists five rounds of the riff in a 15-bar intro, the last with E5 on a line of its
+# own, so E5 is held from bar 10 until the verse. That is a reading of the layout, not a printed fact.
+# In the choruses E5 stands over "dog", half a beat after beat 2, and is put on beat 2.
+title: I Wanna Be Your Dog
+artist: The Stooges
+bpm: 122
+time: 4/4
+bars: 92
+beat: rock
+key: Em
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+So/1/E4 messed/1/E4 up/1/E4 _/.5
+I/.5/B3 | want/.5/E4 you/.5/G3 _/.5 here/1/E4 _/1.5
+| _/4 | _/4 | In/1/E4 my/1/E4 room/1/E4 _/.5
+I/.5/B3 | want/.5/E4 you/.5/G3 _/.5 here/1/E4 _/1.5
+| _/4 | _/4 | Now/1/E4 we're/1/E4 go-/.5/E4 nna/.5/E4 be/.5/B3 _/.5
+| _/.5 Face/.75/E4 to/.75/B3 face/1/E4 _/1
+| _/4 | _/3 And/.5/D#4 I'll/.5/C4 | lay/1/E4 right/1/E4 down/1/E4
+In/.5/E4 my/.5/B3 | fa-/.5/E4 vo-/.5/B3 rite/.5/B3 place/1/E4 _/1.5
+| _/4 | _/3 _/.5
+
+[Chorus]
+but/.5/B3 | now/1/E4 I/1/E4 wa-/.5/E4 nna/.75/E4 _/.75
+| Be/.5/E4 your/.5/B3 _/.5 dog/1/E4 _/1.5
+| Now/1/E4 I/1/E4 wa-/.5/E4 nna/.75/E4 _/.75
+| Be/.5/E4 your/.5/B3 _/.5 dog/1/E4 _/1.5
+| Now/1/E4 I/1/E4 wa-/.5/E4 nna/.75/E4 _/.75
+| Be/.5/E4 your/.5/B3 _/.5 dog/1/E4 _/1.5
+| _/4 | _/4 | _/4 | _/2.5 Well/.5/D4 c'-/.5/G4 mon/.5/E4 | ~/.5/E4 _/3.5
+| _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+Now/1/E4 I'm/1/E4 rea-/.5/E4 dy/.5/E4
+To/.5/B3 close/.5/E4 | ~/.5/E4 my/1/B3 eyes/1/E4 _/1.5
+| _/4 | _/3.5 And/.5/B3 | now/1/E4 I'm/1/E4 rea-/.5/E4 dy/.5/E4
+To/.5/B3 close/.5/E4 | ~/.5/E4 my/1/B3 mind/1/E4 _/1.5
+| _/4 | _/3.5 And/.5/B3 | now/1/E4 I'm/1/E4 rea-/.5/E4 dy/.5/E4
+To/.5/B3 feel/.5/E4 | ~/.5/E4 your/1/B3 hand/1/E4 _/1.5
+| _/4 | _/3.5 But/.5/B3 | lose/1/E4 my/1/E4 heart/1/E4
+On/.5/E4 the/.5/B3 | bur-/.5/E4 ning/1/B3 sands/1/E4 _/1.5
+| _/4 | _/3.5
+
+[Chorus]
+And/.5/B3 | now/1/E4 I/1/E4 wa-/.5/E4 nna/.75/E4 _/.75
+| Be/.5/E4 your/.5/B3 _/.5 dog/1/E4 _/1.5
+| Now/1/E4 I/1/E4 wa-/.5/E4 nna/.75/E4 _/.75
+| Be/.5/E4 your/.5/B3 _/.5 dog/1/E4 _/1.5
+| Now/1/E4 I/1/E4 wa-/.5/E4 nna/.75/E4 _/.75
+| Be/.5/E4 your/.5/B3 _/.5 dog/1/E4 _/1.5
+| _/4 | _/4 | _/4 | _/2.5 Well/.5/D4 c'-/.5/G4 mon/.5/E4 | ~/.5/E4 _/3.5
+| _/3 ooh/.5/A4 _/.5 |
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |

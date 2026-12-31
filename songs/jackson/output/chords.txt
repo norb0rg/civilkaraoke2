@@ -1,0 +1,25 @@
+# Jackson's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| C | - | - | - | - | - | - | - |
+# bars 9-16
+| - | - | - | - | F | - | C | - |
+# bars 17-24
+| F | G | C | - | - | - | - | - |
+# bars 25-32
+| - | - | - | F | - | C | - | F |
+# bars 33-40
+| G | C | - | - | - | - | - | - |
+# bars 41-48
+| - | - | F | - | C | - | F | G |
+# bars 49-56
+| C | - | - | - | - | - | - | - |
+# bars 57-64
+| - | F | - | C | - | F | G | C |
+# bars 65-72
+| - | - | - | - | - | - | - | - |
+# bars 73-80
+| - | F | - | C | - | F | G | C |
+# bars 81-88
+| - | - | - | - | - | - | - | - |

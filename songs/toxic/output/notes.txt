@@ -1,0 +1,119 @@
+// Toxic, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The words of bars 40-42, 76-79, 111-113 and 117 are cut off in vocals.pdf and come from the chords page.
+// The sheet squeezes "derWith" under one note in bars 38, 72, 98 and 106. "un-der" is spread over the
+// beat before it instead, which is on the same pitch, so that "With" can have that note to itself.
+// In bar 102 "xic?With" is squeezed the same way, and there the one note is cut in half.
+// Bar 55 has a small note in brackets with no word before "Slowly"; it is left as a rest.
+// The "ah"s in bars 85-91 are marked Violin-Solo on the sheet.
+title: Toxic
+artist: Britney Spears
+bpm: 143
+key: Cm
+octave: -1
+beat: disco
+chords: Cm Cm Cm Cm Cm Cm Cm Cm
+chords: Cm Cm Cm Cm Eb G Cm Cm
+chords: Cm Cm Cm Cm Eb G Cm Cm
+chords: Cm Cm Cm Cm Eb G Cm Cm Cm Cm
+chords: Cm Eb D Db Cm Eb Ab G
+chords: Cm Eb D Db Cm Eb Ab G
+chords: Cm Cm Cm Cm Eb G Cm Cm
+chords: Cm Cm Cm Cm Eb G Cm Cm Cm Cm
+chords: Cm Eb D Db Cm Eb Ab G
+chords: Cm Eb D Db Cm Eb Ab G
+chords: Cm Eb Ab G Cm Eb Ab G Cm Cm
+chords: Cm Eb D Db Cm Eb Ab G
+chords: Cm Eb D Db Cm Eb Ab G
+chords: Cm Eb D Db Cm Eb Ab G
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 #Verse_1 r:1 Ba-:C5:.5 by,:D5:.5 can't:Eb5:.5 you:D5:.5 see:C5:1
+10 r:1.5 I'm:C5:.5 call-:Eb5:.5 ~:C5:.5 ing?:Eb5:1
+11 ~:Eb5:1 r:.5 / A:C5:.5 guy:Eb5:.5 like:D5:.5 you:C5:1
+12 r:.5 should:C5:.5 wear:C5:.5 a:C5:.5 war-:Eb5:.5 ~:C5:.5 ning.:Eb5:1
+13 ~:Eb5:1 r:.5 / It's:Bb4:.5 dan-:D5:.5 ger-:C5:.5 ous,:Bb4:1
+14 r:1.5 I'm:G4:.5 fall-:Bb4:.5 ~:G4:.5 in'.:Bb4:1 /
+15 r:4
+16 r:4
+17 #Verse_2 r:1.5 There's:C5:.5 no:Eb5:.5 es-:D5:.5 cape:C5:1
+18 r:1.5 I:C5:.5 can't:Eb5:1 wait.:Eb5:1
+19 ~:Eb5:1 r:.5 / I:C5:.5 need:Eb5:.5 a:D5:.5 hit,:C5:1
+20 r:1 ba-:C5:.5 by,:C5:.5 give:Eb5:.5 me:C5:.5 it.:Eb5:1
+21 ~:Eb5:1 r:.5 / You're:Bb4:.5 dan-:D5:.5 ger-:C5:.5 ous,:Bb4:1
+22 r:1.5 I'm:G4:.5 lo-:Bb4:.5 vin':G4:.5 it.:Bb4:1 /
+23 r:4
+24 r:4
+25 #Pre-Chorus r:1 Too:G5:1 high:A5:1 r:1 /
+26 Can't:Bb5:1 come:F6:1 down.:Bb5:1 ~:G5:1 /
+27 r:.5 Los-:G5:.5 ing:G5:.5 my:G5:.5 head:A5:1 / Spin-:A5:.5 ning:A5:.5
+28 'round:Bb5:1 and:F6:1 'round.:Bb5:1 ~:G5:1 /
+29 r:4
+30 r:1 Do:F5:.5 you:G5:.5 feel:Bb5:.5 me:G5:.5 now?:F5:1 /
+31 r:4
+32 r:4
+33 #Bridge r:4
+34 r:3 #Chorus With:G5:.5 a:Bb5:.5
+35 taste:D6:1 of:C6:.5 your:Bb5:.5 lips:Bb5:1 I'm:G5:1
+36 on:F5:.5 a:Eb5:.5 ride.:Bb5:2 r:1 /
+37 r:1 You're:C6:1 to-:G5:1 xic:C6:1
+38 I'm:G5:1 slipp-:C6:.5 ing:C6:.5 un-:G5:.5 der:G5:.5 / With:G5:.5 a:Bb5:.5
+39 taste:D6:1 of:C6:.5 a:Bb5:.5 poi-:Bb5:1 son:G5:1
+40 par-:F5:.5 a-:Eb5:.5 dise.:Bb5:2 / I'm:C5:.5 add-:Eb5:.5
+41 ic-:Gb5:1 ted:F5:.5 to:Eb5:.5 you:Eb5:1 / Don't:C5:.5 you:Eb5:.5
+42 know:G5:1 that:F5:.5 you're:Eb5:.5 to-:F5:1 xic?:G5:1 /
+43 r:4
+44 r:3 And:C5:.5 I:Eb5:.5
+45 love:Gb5:1 what:F5:.5 you:Eb5:.5 do:Eb5:1 / Don't:C5:.5 you:Eb5:.5
+46 know:Gb5:1 that:F5:.5 you're:Eb5:.5 to-:F5:1 xic?:G5:1 /
+47 r:4
+48 r:4
+49 r:4
+50 r:4
+51 #Verse_3 r:1.5 It's:C5:.5 gett-:Eb5:.5 ing:D5:.5 late:C5:1
+52 r:1.5 to:C5:.5 give:Eb5:.5 you:C5:.5 up.:Eb5:1 /
+53 r:1.5 I:C5:.5 took:Eb5:.5 a:D5:.5 sip:C5:1
+54 r:1 from:C5:.5 my:C5:.5 de-:Eb5:.5 vil's:C5:.5 cup.:Eb5:1
+55 ~:Eb5:1 r:1 / Slow-:D5:.5 ly,:C5:.5 ~:Bb4:1
+56 r:.5 it's:G4:.5 ta-:G4:.5 king:G4:.5 o-:Bb4:.5 ver:G4:.5 me.:Bb4:1 /
+57 r:4
+58 r:4
+59-60 = 25-26
+61 r:.5 It's:G5:.5 in:G5:.5 the:G5:.5 air:A5:1 / And:A5:.5 it's:A5:.5
+62 all:Bb5:1 a-:F6:1 round.:Bb5:1 ~:G5:1 /
+63 r:4
+64 r:1 Can:F5:.5 you:G5:.5 feel:Bb5:.5 me:G5:.5 now?:F5:1 /
+65 r:4
+66 r:4
+67-80 = 33-46
+81 r:4
+82 r:4
+83 r:3 Don't:C5:.5 you:Eb5:.5
+84 know:Gb5:1 that:F5:.5 you're:Eb5:.5 to-:F5:1 xic:G5:1 /
+85 #Interlude Ah:G6:1.5 ah:Ab6:.5 ah:G6:2
+86 ah:Gb6:2 ah:Eb6:2
+87 ah:C6:4 /
+88 r:4
+89 Ah:G6:1.5 ah:Ab6:.5 ah:G6:2
+90 ah:Gb6:2 ah:Eb6:2
+91 ah:C6:4 /
+92 r:4
+93 r:4
+94 r:4
+95 #Chorus Taste:D6:1 of:C6:.5 your:Bb5:.5 lips:Bb5:1 I'm:G5:1
+96-101 = 36-41
+102 know:G5:1 that:F5:.5 you're:Eb5:.5 to-:F5:1 xic?:G5:.25 #Chorus With:G5:.25 a:Bb5:.5
+103-110 = 35-42
+111 #Outro r:.5 In-:C5:.5 to-:C5:.5 xic-:C5:.5 ate:Eb5:.5 me:C5:.5 now:Eb5:1 /
+112 r:1 With:C5:.5 your:C5:.5 lo-:Eb5:.5 vin':C5:.5 now.:Eb5:1 /
+113 r:.5 I:C5:.5 think:C5:.5 I'm:C5:.5 rea-:Eb5:.5 dy:C5:.5 now.:Eb5:1 /
+114 r:.5 I:Bb4:.5 think:Bb4:.5 I'm:Bb4:.5 rea-:Bb4:.5 dy:Bb4:.5 now.:Bb4:.5 ~:C5:.5 /
+115 r:.5 In-:C5:.5 to-:C5:.5 xic-:C5:.5 ate:Eb5:.5 me:C5:.5 now:Eb5:1 /
+116-117 = 112-113
+118 r:4

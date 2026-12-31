@@ -1,0 +1,135 @@
+// Dreams, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Left out to keep the waiting short: 5 of the 9 bars before the voice, 4 of the 8 bars between the first chorus
+// and verse 2 (sheet bars 56, 58, 60, 61), and the very last bar.
+// The page writes the chorus chords as F7M, G7 and Fadd9. Bends are written as the plain fret. Words cut off come from the chords page.
+title: Dreams
+artist: Fleetwood Mac
+bpm: 120
+key: Am
+beat: rock
+chords: F G F G F G F G F G F G F G F G
+chords: F G F G F G F G F G F G F G F G
+chords: Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7
+chords: F G Am G F G F G F G F G F G F G
+chords: F G F G F G F G F G F G F G F G
+chords: Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7
+chords: Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7 Fmaj7 G7 Fadd9 G7
+chords: Fmaj7 G7 Fadd9 G7 Fmaj7 Fmaj7
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 r:1 Now:s4f7:1 there:s3f5:.5 you:s3f7:1 go:s2f5:.5
+6 ~:s2f5:.5 ~:s2f3:.5 a-:s2f3:.5 gain,:s3f5:1 / You:s4f7:.5 say:s3f5:1
+7 r:1 you:s4f7:.5 want:s3f5:1 your:s4f7:.5 free-:s3f7:1
+8 ~:s3f7:.5 ~:s3f2:.5 dom.:s3f2:1 r:2 /
+9 r:1 Well:s4f7:1 who:s3f5:.5 am:s3f7:1 I:s3f9:.5
+10 ~:s3f9:.5 ~:s3f7:.5 to:s3f7:.5 keep:s3f5:1 you:s3f7:.5 down?:s4f7:1
+11 ~:s4f7:1 r:3 /
+12 r:4
+13 r:1 It's:s3f14:.5 on-:s3f14:1 ly:s3f12:.5 right:s2f13:.5 ~:s2f12:.5
+14 ~:s2f12:1 that:s3f14:.5 you:s3f14:1 should:s3f12:1.5
+15 play:s4f14:1 the:s4f14:.5 way:s4f14:1 you:s4f14:1 feel:s4f14:.5
+16 ~:s4f14:.5 ~:s4f7:.5 it,:s4f7:1 / r:1.5 But:s5f12:.5
+17 lis-:s4f14:.5 ten:s4f12:1.5 care-:s4f10:1 ful-:s4f7:.5 ly:s4f14:.5
+18 ~:s4f14:.5 ~:s4f12:1.5 to:s4f10:.5 the:s5f12:.5 sound:s4f12:1
+19 ~:s4f10:1 r:1.5 of:s5f10:.5 your:s5f10:.5 lone-:s3f9:.5
+20 ~:s3f9:1 li-:s4f12:1 ness.:s4f10:1 / Like:s5f15:.5 a:s5f12:.5
+21 #Pre-Chorus heart-:s4f12:1 beat:s4f10:1 drives:s4f10:1 you:s4f12:.5 mad,:s4f12:.5
+22 ~:s4f12:.5 ~:s4f10:1.5 / r:.5 In:s5f12:.5 the:s5f12:.5 still-:s4f14:.5
+23 ~:s4f14:.5 ness:s4f12:1 of:s4f10:1.5 re-:s4f12:.5 mem-:s3f9:.5
+24 be-:s4f12:.5 ring,:s4f12:.5 ~:s4f10:.5 ~:s4f7:.5 / What:s4f10:.5 you:s4f10:.5 had,:s4f12:1
+25 ~:s4f10:2 r:2
+26 r:1.5 and:s5f12:.5 what:s4f10:.5 you:s4f12:.5 lost,:s4f12:1
+27 ~:s4f10:2 r:2 /
+28 r:1.5 And:s5f12:.5 what:s4f10:.5 you:s4f10:.5 had,:s3f14:1
+29 ~:s3f12:2 r:2
+30 r:1.5 and:s4f12:.5 what:s4f12:.5 you:s3f9:.5 lost.:s4f12:.5 ~:s4f10:.5
+31 ~:s4f10:2 r:2 /
+32 r:3 Oh,:s4f14:1
+33 #Chorus thun-:s4f14:1 der:s4f14:1 on-:s4f14:.5 ly:s4f10:.5 r:.5 hap-:s4f14:.5
+34 ~:s4f14:1 pens:s4f12:1 when:s4f10:.5 it's:s4f10:1 rain-:s4f12:.5
+35 ~:s4f12:1 ing.:s5f12:1 r:2 /
+36 r:4
+37 Play-:s4f14:.5 ers:s4f14:.5 r:1 on-:s4f14:.5 ly:s4f14:1 love:s3f14:.5
+38 ~:s3f14:1 you:s3f12:1 when:s3f9:.5 they're:s3f9:1 play-:s3f9:.5
+39 ~:s3f9:1 ing.:s4f12:.5 ~:s4f10:1.5 r:1 /
+40 r:3 Say,:s4f14:1
+41 wo-:s4f14:.5 men,:s4f7:.5 r:1 they:s4f14:.5 will:s5f12:1 come:s4f14:.5
+42 ~:s4f14:1 and:s4f12:1 they:s4f10:.5 will:s5f10:1 go.:s4f9:.5
+43 ~:s4f9:.5 ~:s4f7:1.5 r:2 /
+44 r:4
+45 When:s4f14:1 the:s4f14:.5 rain:s4f14:1 wash-:s4f14:1 es:s3f14:.5
+46 ~:s3f14:1 you:s3f12:1 clean:s3f9:1 you'll:s3f9:1
+47 know.:s3f7:.5 ~:s3f5:1.5 r:2 /
+48 r:3 You'll:s3f9:1
+49 #Interlude know.:s3f9:.25 ~:s3f7:.25 ~:s3f5:1.5 r:2 /
+50 r:4
+51 r:4
+52 r:4
+53 #Verse_2 r:1 Now:s4f7:1 here:s3f5:.5 I:s3f7:1 go:s3f9:.5
+54 ~:s3f9:.5 ~:s3f7:.5 a-:s3f7:.5 gain,:s3f5:1 / I:s4f7:.5 see:s3f5:1
+55 r:1 the:s4f7:.5 crys-:s3f5:1 tal:s4f7:.5 vi-:s3f7:1
+56 ~:s3f7:.5 ~:s3f2:.5 sion.:s3f2:1 r:2 /
+57 r:1 I:s4f7:1 keep:s3f5:.5 my:s3f7:1 vi-:s3f9:.5
+58 ~:s3f9:.5 ~:s3f7:.5 sions:s3f7:1 to:s3f5:.5 my-:s4f5:1 self.:s4f7:.5
+59 ~:s4f7:1 r:3 /
+60 r:4
+61 r:1 It's:s3f14:.5 on-:s3f14:1 ly:s3f12:.5 me:s2f13:.5 ~:s2f12:.5
+62 ~:s2f12:1 who:s3f14:.5 wants:s3f14:1 to:s3f12:1.5
+63 wrap:s4f14:1 a-:s4f12:.5 round:s4f14:1 your:s4f14:1 dreams.:s4f14:.5
+64 ~:s4f14:1 / And:s5f12:1 r:2
+65 have:s4f14:1 you:s4f12:1 a-:s4f10:.5 ny:s5f12:1 dreams:s4f14:.5
+66 ~:s4f14:.5 ~:s4f12:.5 you'd:s4f12:1 like:s4f10:1 to:s5f10:.5 sell?:s5f12:.5
+67 ~:s5f12:1 / r:1.5 Dreams:s5f10:.5 of:s5f10:.5 lone-:s3f9:.5
+68 ~:s3f9:1 li-:s4f12:1 ness.:s4f10:1 / Like:s4f10:.5 a:s5f12:.5
+69 #Pre-Chorus heart-:s4f12:1 beat:s4f10:1 drives:s4f10:1 you:s4f12:.5 mad,:s4f12:.5
+70 ~:s4f12:.5 ~:s4f10:1.5 / r:.5 In:s5f12:.5 the:s5f12:.5 still-:s4f14:.5
+71 ~:s4f14:1 ness:s4f12:1 of:s4f10:1 re-:s4f12:.5 mem-:s3f9:.5
+72 be-:s4f12:.5 ring,:s4f12:.5 ~:s4f10:.5 ~:s4f7:.5 / What:s4f10:.5 you:s4f10:.5 had,:s4f12:1
+73 ~:s4f10:2 r:2
+74 r:1.5 and:s5f12:.5 what:s4f10:.5 you:s4f12:.5 lost,:s4f12:.5 ~:s4f10:.5
+75 ~:s4f10:1 r:3 /
+76 r:1.5 And:s5f12:.5 what:s4f10:.5 you:s4f10:.5 had,:s2f10:1
+77 ~:s2f8:2 r:2
+78 r:1 and:s3f12:1 what:s4f12:.5 you:s3f9:.5 lost.:s4f12:.5 ~:s4f10:.5
+79 ~:s4f10:2 r:2 /
+80 r:4
+81 #Chorus Thun-:s4f14:1 der:s4f14:1 on-:s4f14:.5 ly:s4f10:.5 r:.5 hap-:s4f14:.5
+82 ~:s4f14:1 pens:s4f12:1 when:s4f10:.5 it's:s4f10:1 rain-:s4f12:.5
+83 ~:s4f12:1 ing.:s4f10:1 r:2 /
+84 r:4
+85 Play-:s4f14:.5 ers:s4f14:.5 r:1 on-:s4f14:.5 ly:s4f14:1 love:s3f14:.5
+86 ~:s3f14:1 you:s3f12:1 when:s3f9:.5 they're:s3f9:1 play-:s3f9:.5
+87 ~:s3f9:1 ing.:s4f12:.5 ~:s4f10:1.5 r:1 /
+88 r:4
+89 Wo-:s4f14:.5 men,:s5f12:.5 r:1 they:s4f14:.5 will:s5f12:1 come:s4f14:.5
+90 ~:s4f14:1 and:s4f12:1 they:s4f10:.5 will:s5f10:1 go.:s4f9:.5
+91 ~:s4f9:.5 ~:s4f7:1.5 r:2 /
+92 r:4
+93 When:s4f14:1 the:s4f14:.5 rain:s4f14:1 wash-:s4f14:1 es:s3f14:.5
+94 ~:s3f14:1 you:s3f12:1 clean:s3f9:1 you'll:s3f9:1
+95 know.:s3f7:1 ~:s3f5:1 r:2 /
+96 r:3 Oh,:s4f14:1
+97 thun-:s4f14:1 der:s4f14:1 on-:s4f14:.5 ly:s4f10:.5 r:.5 hap-:s4f14:.5
+98 ~:s4f14:1 pens:s4f12:1 when:s4f10:.5 it's:s4f10:1 rain-:s4f12:.5
+99 ~:s4f12:1 ing.:s5f12:1 r:2 /
+100 r:4
+101 Play-:s4f14:.5 ers:s4f14:.5 r:1 on-:s4f14:.5 ly:s4f14:1 love:s3f14:.5
+102 ~:s3f14:1 you:s3f12:1 when:s3f9:.5 they're:s3f9:1 play-:s3f9:.5
+103 ~:s3f9:1 ing.:s4f12:.5 ~:s4f10:1.5 r:1 /
+104 r:2.5 They:s4f14:.5 say:s4f14:1
+105 Wo-:s4f14:.5 men,:s5f12:.5 r:1 they:s4f14:.5 will:s5f12:1 come:s4f14:.5
+106 ~:s4f14:1 and:s4f12:1 they:s4f10:.5 will:s5f10:1 go.:s4f9:.5
+107 ~:s4f9:.5 ~:s4f10:.5 ~:s4f9:.5 ~:s4f5:.5 ~:s4f7:1 r:1 /
+108 r:4
+109 When:s4f14:1 the:s4f14:.5 rain:s4f14:1 wash-:s4f14:1 es:s3f14:.5
+110 ~:s3f14:1 you:s3f12:1 clean:s3f9:1 you'll:s3f9:1
+111 know.:s3f7:1 ~:s3f5:1 r:2 /
+112 r:2 You'll:s3f9:2
+113 #Outro know.:s3f7:1 ~:s3f5:1 r:2 /
+114 r:2 You:s4f14:.5 will:s4f14:1.5
+115 know.:s4f12:1 ~:s4f10:1 / r:1.5 Oh.:s2f13:.5
+116 ~:s2f13:.5 ~:s2f12:.5 ~:s2f10:.5 ~:s2f10:.5 ~:s2f8:.5 ~:s2f8:.5 You'll:s3f10:.5 ~:s3f7:.5
+117 know.:s3f7:1 ~:s3f5:1 r:2 /
+118 r:4

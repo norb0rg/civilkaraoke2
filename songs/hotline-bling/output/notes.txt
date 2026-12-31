@@ -1,0 +1,138 @@
+// Hotline Bling, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The last 22 bars on the sheet, which nobody sings, are left out.
+// Words cut off in vocals.pdf come from the chords page.
+title: Hotline Bling
+artist: Drake
+bpm: 135
+key: F
+beat: rumba
+chords: Bbmaj7 Bbmaj7 Bbmaj7 Bbmaj7 Bbmaj7 Bbmaj7 Bbmaj7 Bbmaj7 Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7
+chords: Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7
+chords: Bbmaj7 Bbmaj7 Am7 Am7 C C D D Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7
+chords: Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7
+chords: Bbmaj7 Bbmaj7 Am7 Am7 C C D D Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7
+chords: Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7 Bb Bb Dm Dm C C C C
+chords: Bb Bb Dm Dm C C C C Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7
+chords: Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7 Am7 Am7 Bbmaj7 Bbmaj7
+1 #Intro r:4
+2 r:.5 You:s4f0:.5 used:s4f0:.5 to:s5f3:.5 call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5 /
+3 r:4
+4 r:.5 You:s4f0:.5 used:s5f0:1 to,:s6f3:.5 / you:s6f3:.5 used:s6f3:1
+5 to:s6f1:.5 r:3.5 /
+6 r:4
+7 r:4
+8 r:.5 You:s4f0:.5 used:s4f0:.5 to:s4f0:.5 call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+9 #Chorus cell:s4f2:1 phone:s5f3:3 /
+10 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+11 need:s4f2:2 my:s5f3:2
+12 love:s5f0:2 / Call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+13 cell:s4f2:1 phone:s5f3:3 /
+14 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+15 need:s4f2:2 my:s5f3:2
+16 love:s5f0:1.5 / And:s3f2:.5 I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+17 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+18 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+19 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+20 r:2 I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+21 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+22 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+23 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+24 #Verse_1 E-:s2f1:.5 ver:s3f2:.5 since:s2f1:.5 I:s3f2:.5 left:s2f1:.5 the:s3f2:.5 ci-:s2f1:.5 ty,:s3f2:.5
+25 you:s2f3:1 r:3 /
+26 Got:s3f2:.5 a:s3f2:.5 re-:s3f2:.5 pu-:s3f2:.5 ta-:s2f1:.5 tion:s3f2:.5 for:s3f0:.5 your-:s4f3:.5
+27 self:s3f0:1 now:s3f0:1 r:2 /
+28 Eve-:s3f2:.5 ry-:s3f2:.5 bo-:s3f2:.5 dy:s3f2:.5 knows:s3f3:.5 / and:s3f2:.5 I:s3f0:.5 feel:s4f3:.5
+29 left:s3f0:1 out:s3f0:1 r:2 /
+30 Girl,:s3f2:.5 you:s3f2:.5 got:s3f2:.5 me:s3f2:.5 down,:s3f3:.5 / you:s3f2:.5 got:s3f0:.5 me:s4f3:.5
+31 stressed:s3f0:1 out:s3f0:1 r:1.5 / 'Cause:s3f2:.5
+32 e-:s2f1:.5 ver:s3f2:.5 since:s2f1:.5 I:s3f2:.5 left:s2f1:.5 the:s3f2:.5 ci-:s2f1:.5 ty,:s3f2:.5
+33 you:s2f3:1 r:3 /
+34 Star-:s3f2:.5 ted:s3f2:.5 wea-:s3f2:.5 ring:s3f2:.5 less:s3f3:.5 and:s3f2:.5 go-:s3f0:.5 in':s4f3:.5
+35 out:s3f0:1 more:s3f0:1 r:2 /
+36 Glas-:s3f2:.5 ses:s3f2:.5 of:s3f2:.5 cham-:s3f2:.5 pagne:s3f3:.5 out:s3f2:.5 on:s3f0:.5 the:s4f3:.5
+37 dance:s3f0:1 floor:s3f0:1 r:2 /
+38 Han-:s3f2:.5 gin':s3f2:.5 with:s3f2:.5 some:s3f2:.5 girls:s3f3:.5 / I:s3f2:.5 ne-:s3f0:.5 ver:s4f3:.5
+39 seen:s3f0:.75 be-:s3f2:.25 fore:s3f0:1 r:2 /
+40 r:.5 You:s4f0:.5 used:s4f0:.5 to:s4f0:.5 call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+41 #Chorus cell:s4f2:1 phone:s5f3:3 /
+42 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+43 need:s4f2:2 my:s5f3:2
+44 love:s5f0:2 / Call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+45 cell:s4f2:1 phone:s5f3:3 /
+46 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+47 need:s4f2:2 my:s5f3:2
+48 love:s5f0:2 / I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+49 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+50 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+51 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+52 r:2 I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+53 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+54 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+55 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+56 #Verse_2 E-:s2f1:.5 ver:s3f2:.5 since:s2f1:.5 I:s3f2:.5 left:s2f1:.5 the:s3f2:.5 ci-:s2f1:.5 ty,:s3f2:.5
+57 you,:s2f3:.75 you,:s1f0:.75 you:s2f1:.5 r:2 /
+58 r:1 You:s3f2:.5 and:s3f2:.5 me,:s2f1:.5 / we:s3f2:.5 just:s3f0:.5 don't:s4f3:.5
+59 get:s3f0:.5 a-:s3f0:.5 long:s3f0:1 r:2 /
+60 r:.5 You:s3f2:.5 make:s3f2:.5 me:s3f2:.5 feel:s3f3:.5 ~:s3f2:.5 like:s3f0:.5 I:s4f3:.5
+61 did:s3f0:.5 you:s3f0:.5 wrong:s3f0:1 r:2 /
+62 r:1 Go-:s3f2:.5 ing:s3f2:.5 pla-:s3f3:.5 ces:s3f2:.5 where:s3f0:.5 you:s4f3:.5
+63 don't:s3f0:.5 be-:s3f0:.5 long:s3f0:1 r:2 /
+64 E-:s2f1:.5 ver:s3f2:.5 since:s2f1:.5 I:s3f2:.5 left:s2f1:.5 the:s3f2:.5 ci-:s2f1:.5 ty,:s3f2:.5
+65 you:s2f3:1 r:3 /
+66 r:.5 You:s2f1:.5 got:s3f3:.5 e-:s3f2:.5 xact-:s3f0:.5 ly:s4f3:.5 what:s4f3:.5 you:s4f3:.5
+67 asked:s3f0:1 for:s3f0:1 r:2 /
+68 Run-:s3f2:.5 ning:s3f2:.5 out:s3f2:.5 of:s3f2:.5 pa-:s3f3:.5 ges:s3f2:.5 in:s3f0:.5 your:s4f3:.5
+69 pass-:s3f0:1 port:s3f0:1 r:2 /
+70 Han-:s3f2:.5 gin':s3f2:.5 with:s3f2:.5 some:s3f2:.5 girls:s3f3:.5 / I've:s3f2:.5 ne-:s3f0:.5 ver:s4f3:.5
+71 seen:s3f0:.75 be-:s3f2:.25 fore:s3f0:1 r:2 /
+72 r:.5 You:s4f0:.5 used:s4f0:.5 to:s4f0:.5 call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+73 #Chorus cell:s4f2:1 phone:s5f3:3 /
+74 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+75 need:s4f2:2 my:s5f3:2
+76 love:s5f0:2 / Call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+77 cell:s4f2:1 phone:s5f3:3 /
+78 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+79 need:s4f2:2 my:s5f3:2
+80 love:s5f0:1.5 / And:s3f2:.5 I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+81 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+82 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+83 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+84 r:2 I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+85 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+86 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+87 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+88 These:s2f1:1 days,:s2f1:1 all:s2f1:.5 I:s2f1:.5 do:s2f1:.5 is:s3f3:.5 /
+89 #Bridge Won-:s3f3:.5 der:s3f3:.5 if:s3f3:.5 you're:s3f2:.5 ben-:s3f3:.5 din':s3f2:.5 o-:s3f2:.5 ver:s3f0:.5 /
+90 back-:s3f2:1 wards:s3f0:.5 for:s4f3:.5 some-:s3f0:.5 one:s3f2:.5 else:s3f0:1 /
+91 Won-:s3f3:.5 der:s3f3:.5 if:s3f3:.5 you're:s3f2:.5 rol-:s3f3:.5 ling:s3f2:.5 up:s3f2:.5 a:s3f0:.5 /
+92 Back-:s3f2:1 woods:s3f0:.5 for:s4f3:.5 some-:s3f0:.5 one:s3f2:.5 else:s3f0:1 /
+93 Do-:s3f3:.5 ing:s3f3:.5 things:s3f3:.5 I:s3f2:.5 taught:s3f3:.5 you,:s3f2:.5 / get-:s3f2:.5 tin':s3f0:.5
+94 nas-:s3f2:1 ty:s3f0:.5 for:s4f3:.5 some-:s3f0:.5 one:s3f2:.5 else:s3f0:1 /
+95 r:.5 You:s2f1:.5 don't:s4f3:.5 need:s4f3:.5 no:s3f0:.5 one:s3f2:.5 else:s3f0:1 /
+96 You:s2f1:.5 don't:s2f1:.5 need:s4f3:.5 no-:s4f3:.5 bo-:s3f0:.75 dy:s3f2:.25 else,:s3f0:1
+97 no:s3f2:1 r:1 / Why:s3f2:.5 you:s3f2:.5 ne-:s3f2:.25 ver:s3f2:.25 a-:s3f2:.5
+98 lone?:s3f2:1 r:1 / Why:s3f2:.5 you:s3f2:.25 al-:s3f2:.5 ways:s3f2:.25 tou-:s3f2:.25 ching:s3f2:.25
+99 road?:s3f2:1 r:1 / Used:s3f2:.5 to:s3f2:.25 al-:s3f2:.5 ways:s3f2:.25 stay:s3f2:.25 at:s3f2:.25
+100 home:s3f2:1 / Be:s3f2:.25 a:s3f2:.25 good:s3f2:.5 girl,:s3f2:1 / you:s3f2:.25 was:s3f2:.25 in:s3f2:.25 the:s3f2:.25
+101 zone:s3f2:1 r:2 / Yeah,:s4f3:1
+102 r:.5 you:s2f1:.5 should:s4f3:.5 just:s4f3:.5 be:s3f0:.5 your-:s3f2:.5 self:s3f0:1 /
+103 r:.5 Right:s2f1:.5 now,:s4f3:.5 you're:s4f3:.5 some-:s3f0:.5 one:s3f2:.5 else:s3f0:1 /
+104 r:.5 You:s4f0:.5 used:s4f0:.5 to:s4f0:.5 call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+105 #Chorus cell:s4f2:1 phone:s5f3:3 /
+106 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+107 need:s4f2:2 my:s5f3:2
+108 love:s5f0:2 / Call:s4f3:.5 me:s4f2:.5 on:s4f0:.5 my:s5f3:.5
+109 cell:s4f2:1 phone:s5f3:3 /
+110 r:2 Late:s4f3:.5 night:s4f2:.5 when:s4f0:.5 you:s5f3:.5
+111 need:s4f2:2 my:s5f3:2
+112 love:s5f0:1.5 / And:s3f2:.5 I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+113 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+114 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+115 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+116 r:2 I:s2f1:.5 know:s2f1:.5 when:s2f1:.5 that:s3f2:.5
+117 hot-:s2f1:.5 line:s2f1:.5 bling:s2f3:1 r:2 /
+118 r:2 That:s3f2:.5 can:s3f2:.5 on-:s3f0:.5 ly:s4f3:.5
+119 mean:s3f0:.5 one:s3f0:.5 thing:s3f2:1 r:2 /
+120 E-:s2f1:.5 ver:s3f2:.5 since:s2f1:.5 I:s3f2:.5 left:s2f1:.5 the:s3f2:.5 ci-:s2f1:.5 ty,:s3f2:.5
+121 #Outro r:4
+122 r:4

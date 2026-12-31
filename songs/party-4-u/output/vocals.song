@@ -1,0 +1,135 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Party 4 U, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Where the tab stacks several voices, the lead is the note without brackets.
+# The words of bars 15-16, 21-22, 34, 40-41, 48-49, 56-57, 64-65, 75-77, 88-89 and 96 are cut off in vocals.pdf and come from the chords page.
+# "1000" and "19th" are written out as words, one syllable to each note. In bar 36 "if you" shares one note, so it is split in two halves.
+# The chords page names no chord for the last "Watch me" (bar 56): the A#m before it is held.
+# slow and soft, so the calmest beat
+title: Party 4 U
+artist: Charli XCX
+bpm: 80
+time: 4/4
+bars: 96
+beat: ballad
+key: F#
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/.75
+I/.25/C#4 on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.75/G#3
+| On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/F4 come/.5/C#4 through/.25/A#3 ~/.75/G#3
+| I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/C#4 come/.5/C#4 through,/.5/G#3 it's/.5/D#4 true,/.5/C#4 it's/.5/F#4 | true/.75/F4 _/.25
+On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.5/G#3
+I/.25/C#4 | on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I'm/.25/D#4 a-/.25/C#4 bout/.25/D#4 to/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you/.5/G#3 _/.5
+| Watch/.25/D#4 me,/.25/C#4 watch/.25/D#4 me/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 yeah/.5/C#4 _/1 |
+
+[Verse 1]
+One/.375/D#4 thou-/.375/D#4 sand/.25/C#4 pink/.25/D#4 bal-/.125/D#4 loons/.25/D#4 _/.375
+D-/.375/F4 J/.375/D#4 with/.125/C#4 your/.125/C#4 favo-/.25/C#4 rite/.125/D#4 tunes/.375/D#4 _/.25
+| Birth-/.25/D#4 day/.25/D#4 cake/.25/D#4 in/.25/C#4 Au-/.5/D#4 gust/.25/D#4
+But/.25/C#4 you/.25/D#4 were/.125/D#4 born/.375/D#4 nine-/.25/C#4 teenth/.25/D#4 of/.125/D#4 June/.375/D#4 _/.25
+| Cham-/.375/F4 pagne/.375/C#4 pou-/.125/C#4 rin'/.125/C#4 in/.25/A#3 your/.125/A#3 mouth/.375/A#3 _/.25
+Called/.25/F4 your/.125/F4 friends/.375/C#4 from/.25/C#4 out/.25/A#3 of/.125/A#3 town/.375/A#3
+Got/.125/A#3 the/.125/A#3 | par-/.125/D#4 ty/.25/D#4 bag/.375/D#4 with/.125/C#4 the/.125/C#4 pur-/.25/D#4 ple/.125/D#4 pills/.375/D#4
+And/.125/C#4 I'm/.125/C#4 wai-/.125/D#4 ting/.125/D#4 for/.25/D#4 you/.25/D#4 by/.125/D#4 the/.125/D#4 win-/.25/D#4 dow,/.25/D#4 yeah/.25/D#4 _/.25
+| Called/.25/D#4 your/.125/D#4 di-/.25/D#4 gits,/.125/D#4 but/.125/C#4 the/.125/C#4 phone/.25/D#4 kept/.25/D#4 rin-/.25/D#4 gin'/.25/D#4 ~/1/D#4 _/1
+| Wish/.25/D#4 I/.125/D#4 knew/.375/D#4 what/.25/C#4 you/.25/D#4 were/.25/D#4 thin-/.25/D#4 king,/1/F4 _/.5 na/.25/D#4 na/.25/D#4 na/.25/D#4
+| One/.375/D#4 thou-/.375/D#4 sand/.25/C#4 pink/.25/D#4 bal-/.125/D#4 loons/.25/D#4 _/.375
+Dan-/.25/D#4 cin'/.125/D#4 on/.375/D#4 to/.125/C#4 your/.125/C#4 favo-/.25/C#4 rite/.125/D#4 tunes/.375/D#4 _/.25
+| Hope/.25/D#4 you/.125/D#4 walk/.375/D#4 in/.125/C#4 the/.125/C#4 par-/.375/D#4 ty/.375/D#4
+'Cause/.125/C#4 I/.125/C#4 threw/.25/D#4 the/.125/D#4 par-/.375/D#4 ty/.25/C#4 just/.25/C#4 for/.25/C#4 you/.25/C#4 like/.25/C#4 |
+
+[Chorus]
+woah/.5/C#4 _/.25
+I/.25/C#4 on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.75/G#3
+| On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/F4 come/.5/C#4 through/.25/A#3 ~/.75/G#3
+| I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/C#4 come/.5/C#4 through,/.5/G#3 it's/.5/D#4 true,/.5/C#4 it's/.5/F#4 | true/.75/F4 _/.25
+On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.5/G#3
+I/.25/C#4 | on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I'm/.25/D#4 a-/.25/C#4 bout/.25/D#4 to/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you/.5/G#3 _/.5
+| Watch/.25/D#4 me,/.25/C#4 watch/.25/D#4 me/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 yeah/.5/C#4
+You/.25/G#4 could/.25/G#4 watch/.25/G#4 me/.25/G#4 |
+
+[Verse 2]
+pull/.25/A#4 up/.25/G#4 on/.25/G#4 your/.25/G#4 bo-/.25/G#4 dy/.25/G#4
+Like/.25/G#4 it's/.25/G#4 sum-/.25/G#4 mer,/.25/G#4 take/.25/G#4 my/.25/G#4 clothes/.25/G#4 off/.25/G#4
+In/.25/G#4 the/.25/G#4 | wa-/.25/A#4 ter,/.25/G#4 splash/.25/G#4 a-/.25/G#4 round/.25/G#4 and/.25/G#4 get/.25/G#4 you/.25/G#4
+blessed/.25/G#4 by/.25/G#4 ho-/.25/G#4 ly/.25/G#4 wa-/.25/G#4 ter/.25/G#4
+I/.25/G#4 don't/.25/G#4 | know/.25/A#4 what/.25/G#4 you/.25/G#4 were/.25/G#4 wai-/.25/G#4 ting/.25/G#4 for/.25/F4
+You/.25/F4 know/.25/F4 that/.25/F4 I've/.25/F4 been/.25/F4 wai-/.25/F#4 ting/.25/F4 for/.25/D#4 you/.25/C#4
+| _/.75 I/.25/C#4 on-/.25/C#4 ly/.25/C#4 threw/.25/C#4 this/.25/C#4 par-/.25/F4 ty/.25/F4 for/.25/F4 you/.25/F4
+Yeah,/.25/G#4 if/.125/G#4 you/.125/G#4 saw/.25/G#4 my/.25/G#4 | tears,/.5/A#4 would/.25/G#4 you/.25/F4 touch/.5/F4 me?/.5/D#4 _/1
+Kiss/.25/C#4 me/.25/C#4 on/.25/D#4 the/.25/F4 | mouth,/.25/F#4 ~/.25/F4 say/.25/D#4 you/.25/C#4 love/.5/D#4 me?/.5/D#4 _/1
+Leave/.25/C#4 a/.25/C#4 mes-/.25/D#4 sage,/.25/F4 | tell/.25/F#4 ~/.25/F4 me/.25/D#4 you're/.25/C#4 sor-/.5/D#4 ry?/.5/D#4
+Hit/.25/A#3 me/.25/A#3 right/.5/D#4 back,/.5/D#4 hit/.25/A#3 me/.25/A#3 | right/.5/D#4 back/.25/D#4 ~/.25/C#4
+Why/.25/F4 you/.25/F4 trea-/.25/F4 ting/.25/F4 me/.25/F4 like/.25/F4 some-/.25/F4 one/.25/F4
+that/.25/C#4 you/.25/C#4 ne-/.25/F4 ver/.25/F4 |
+
+[Chorus]
+loved?/.5/C#4 _/.25
+I/.25/C#4 on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.75/G#3
+| On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/F4 come/.5/C#4 through/.25/A#3 ~/.75/G#3
+| I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/C#4 come/.5/C#4 through,/.5/G#3 it's/.5/D#4 true,/.5/C#4 it's/.5/F#4 | true/.75/F4 _/.25
+On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.5/G#3
+I/.25/C#4 | on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I'm/.25/D#4 a-/.25/C#4 bout/.25/D#4 to/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you/.5/G#3 _/.5
+| Watch/.25/D#4 me,/.25/C#4 watch/.25/D#4 me/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 yeah/.5/C#4 _/1 | _/.75
+I/.25/C#4 on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.75/G#3
+| On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/F4 come/.5/C#4 through/.25/A#3 ~/.75/G#3
+| I/.25/D#4 was/.25/C#4 ho-/.25/D#4 pin'/.25/C#4 you/.25/F4 would/.25/C#4 come/.5/C#4 through,/.5/G#3 it's/.5/D#4 true,/.5/C#4 it's/.5/F#4 | true/.75/F4 _/.25
+On-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you/.25/A#3 ~/.5/G#3
+I/.25/C#4 | on-/.25/D#4 ly/.25/C#4 threw/.25/D#4 this/.25/C#4 par-/.25/F4 ty/.25/C#4 for/.5/C#4 you,/.5/G#3 for/.5/D#4 you,/.5/C#4 for/.5/F#4 | you/.5/F4 _/.5
+I'm/.25/D#4 a-/.25/C#4 bout/.25/D#4 to/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you/.5/G#3 _/.5
+| Watch/.25/D#4 me,/.25/C#4 watch/.25/D#4 me/.25/C#4 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 yeah/.5/C#4 _/1 |
+
+[Break]
+Par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F4 ty/.25/F4 on/.5/D#4 you,/.5/C#4 par-/.25/D#4 ty/.25/D#4 on/.5/C#4
+| Par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F4 ty/.25/F4 on/.5/D#4 you,/.5/C#4 par-/.25/D#4 ty/.25/D#4 on/.5/C#4
+| Par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F4 ty/.25/F4 on/.5/D#4 you,/.5/C#4 par-/.25/D#4 ty/.25/D#4 on/.5/C#4
+| Par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F4 ty/.25/F4 on/.5/D#4 you,/.5/C#4 par-/.25/D#4 ty/.25/D#4 on/.5/C#4
+| Par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F4 ty/.25/F4 on/.5/D#4 you,/.5/C#4 par-/.25/D#4 ty/.25/D#4 on/.5/C#4
+| Par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F#4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/C#4 par-/.25/F4 ty/.25/F4 on/.5/D#4 you,/.5/C#4
+Come/.25/F4 to/.25/F4 my/.25/F4 par-/.25/A#4 | ~/.5/A#4
+
+[Bridge]
+ty/3/G#4 ~/.25/A#4 ~/.25/F4 | ~/.5/F4 ~/2.5/G#4
+Come/.25/F4 to/.25/F4 my/.25/F4 par-/.25/A#4 | ~/.5/A#4 ty/3/G#4 ~/.25/A#4 ~/.25/F4 | ~/.5/F4 ~/2.5/G#4 _/.75
+All/.25/F#4 | ~/.25/F#4 I'm/.5/F4 thin-/.5/D#4 king,/.5/C#4 all/.5/F#4 I/.5/F4 know/.5/D#4 is/.5/C#4
+That/.25/F#4 | ~/.25/F#4 I/.5/F4 hope/.5/D#4 you/.5/C#4 knock/.5/F#4 on/.5/F4 my/.5/D#4 door/.5/C#4
+Ner-/.25/F#4 | ~/.25/F#4 vous/.5/F4 e-/.5/D#4 ner-/.5/C#4 gy/.5/F#4
+My/.5/F4 heart/.5/D#4 rate/.5/C#4 ri-/.25/D#4 | ~/.25/D#4 ses/.5/D#4 high-/.5/D#4 er,/.5/D#4 high-/.5/D#4 er/.25/D#4 up/.5/C#4 _/.25
+I/.5/C#4 wish/.25/F#4 | ~/.25/F#4 you'd/.5/F4 get/.5/D#4 here,/.5/C#4 kiss/.5/F#4 my/.5/F4 face/.5/D#4
+In-/.5/C#4 stead,/.25/F#4 | ~/.25/F#4 you're/.5/F4 some-/.5/D#4 where/.5/C#4 far/.5/F#4 a-/.5/F4 way/.5/D#4
+My/.5/C#4 ner-/.25/F#4 | ~/.25/F#4 vous/.5/F4 e-/.5/D#4 ner-/.5/C#4 gy/.5/F#4 will/.5/F4 stay/.5/D#4
+I/.5/C#4 hope/.25/D#4 | _/.25 you/.5/D#4 re-/.5/D#4 a-/.5/D#4 lize/.5/D#4 one/.25/F4 day,/.5/C#4 uh/.5/F4 ~/.5/C#4
+| _/3 Come/.25/F4 to/.25/F4 my/.25/F4 par-/.25/A#4 | ~/.5/A#4 ty/3/G#4 ~/.25/A#4 ~/.25/F4 | ~/.5/F4 ~/2.5/G#4
+Come/.25/F4 to/.25/F4 my/.25/F4 par-/.25/A#4 | ~/.5/A#4 ty/3/G#4 ~/.25/A#4 ~/.25/F4 | ~/.5/F4 ~/1/D#4 ~/1.5/C#4 _/1
+|
+
+[Outro]
+Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 par-/.25/F4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 par-/.25/F4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 par-/.25/F4 ty/.25/C#4 on/.5/C#4 you,/.5/G#3 par-/.25/F4 ty/.25/C#4 on/.5/C#4
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+| Par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5 you,/.5/C#5 par-/.25/C#5 ty/.25/C#5 on/.5/C#5
+|

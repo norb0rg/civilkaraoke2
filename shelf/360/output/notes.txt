@@ -1,0 +1,64 @@
+// 360, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The second chord of each bar comes half a beat before beat 3 on the chords page. A chart changes chord on whole beats only, so it is on beat 3 here.
+// The words of bars 14-17, 26-29, 41-44, 54-57 and 63-64 are cut off in vocals.pdf and come from the chords page.
+title: 360
+artist: Charli XCX
+bpm: 120
+key: C
+beat: disco
+chords: C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am
+chords: C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am
+chords: C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am
+chords: C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am C/E+F C/E+F C/E+F G+Am Am
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:3 I:F4:.25 ~:G4:.75
+5 #Verse_1 went:C4:.5 my:C4:.5 own:C4:.5 way:C4:.5 and:C4:.5 I:C4:.5 made:C4:.5 it:C4:.5 /
+6 I'm:C4:.5 your:C4:.5 favo-:C4:.5 rite:C4:.5 refe-:C4:.5 rence,:C4:.5 ba-:C4:.5 by:C4:.5 /
+7 Call:C4:.5 me:C4:.5 Gab-:C4:.5 bri-:C4:.5 ette,:C4:.5 you're:C4:.5 so:C4:.5 in-:C4:.5
+8 spired:B3:.5 r:.5 / Ah,:G3:.5 ~:D4:.5 ~:C4:.5 r:.5 ah:G3:.5 ~:D4:.5 /
+9 I'm:C4:.5 tec-:C4:.5 ton-:C4:.5 ic,:C4:.5 moves,:C4:.5 I:C4:.5 make:C4:.5 'em:C4:.5 /
+10 Shock:C4:.5 you:C4:.5 like:C4:.5 de-:C4:.5 fib-:C4:.5 ril-:C4:.5 la-:C4:.5 tors:C4:.5 /
+11 r:.5 No:C4:.5 style,:C4:.5 I:C4:.5 can't:C4:.5 re-:C4:.5 late:C4:.5 / I'll:C4:.5
+12 al-:C4:.5 ways:C4:.5 be:C4:.5 the:C4:.5 one,:C4:.5 r:.5 ah:G3:.5 ~:D4:.5
+13 ~:C4:1 #Pre-Chorus r:.5 / Drop:E4:.5 down,:D4:1.5 yeah:E4:.5 /
+14 r:1.5 Put:C4:.25 the:C4:.25 ca-:C4:.25 mera:A3:.25 flash:C4:1 on:A3:.25 ~:G3:.25 /
+15 r:1.5 So:E4:.5 sty-:D4:1.5 lish:E4:.5 /
+16 r:1.5 Ba-:C4:.25 by:A3:.25 tees:C4:.5 all:C4:.5 gone:F4:.5 ~:E4:.5
+17 ~:C4:1 r:.5 / Drop:E4:.5 down,:C4:.25 ~:D4:1.25 yeah:G3:.5 /
+18 r:1.5 Look-:D4:.25 in':D4:.25 like:D4:.25 an:D4:.25 i-:D4:.5 con:E4:.5 ~:D4:.25 ~:E4:.25 /
+19 r:1.5 Work:E4:.5 an-:D4:1.5 gles,:G3:.5
+20 r:1 yeah:C4:1 r:.5 / Yeah,:B3:.5 three:C4:.5 six-:C4:.5
+21 #Chorus ty:A3:1 / When:C4:.25 you're:C4:.25 in:C4:.25 the:C4:.25 mir-:C4:.25 ror,:C4:.25 do:C4:.25 you:C4:.25 like:C4:.25 what:C4:.25 you:C4:.5
+22 see?:A3:1 / When:C4:.25 you're:C4:.25 in:C4:.25 the:C4:.25 mir-:C4:.25 ror,:C4:.25 you're:C4:.25 just:C4:.25 look-:C4:.25 ing:C4:.25 at:C4:.5
+23 me:A3:1 / I'm:E4:.5 eve-:D4:.25 ry-:D4:.25 where,:D4:.5 I'm:C4:.5 so:G3:.5 Ju-:G3:.25 li-:G3:.25
+24 a:D4:1 r:.5 Ah:C4:.5 ~:G4:1 ah:B3:.5 ~:D4:.5
+25 ~:C4:1 / When:C4:.25 you're:C4:.25 in:C4:.25 the:C4:.25 par-:C4:.25 ty:C4:.25 ~:C4:.25 ~:C4:.25 bump-:C4:.25 in':A3:.25 that:C4:.5
+26 beat:A3:1 / Six:C4:.5 six:C4:.5 six:C4:.5 with:C4:.25 a:A3:.25 prin-:C4:.5 cess:C4:.5
+27 streak:G3:1 / I'm:E4:.5 eve-:D4:.25 ry-:D4:.25 where,:D4:.5 I'm:C4:.5 so:G3:.5 Ju-:G3:.25 li-:G3:.25
+28-28 = 24-24
+29 ~:C4:1 #Post-Chorus r:2 / Bump-:C4:.25 in':A3:.25 that:C4:.5
+30 r:3 Bump-:C4:.25 in':A3:.25 that:C4:.5
+31-31 = 30-30
+32 r:3 / That:G4:1
+33 #Verse_2 ci-:C4:.5 ty:C4:.5 sew-:C4:.5 er:C4:.5 slut's:C4:.5 the:C4:.5 vibe:C4:.5 / In-:C4:.5
+34 ter-:C4:.5 na-:C4:.5 tional-:C4:.5 ly:C4:.5 re-:C4:.5 co-:C4:.5 gnized:C4:.5 / I:C4:.5
+35 set:C4:.5 the:C4:.5 tone,:C4:.5 it's:C4:.5 my:C4:.5 de-:C4:.5 sign:C4:.5 / And:C4:.5
+36 it's:C4:.5 stuck:C4:.5 in:C4:.5 your:C4:.5 mind:C4:1 r:1 /
+37 Le-:C4:.5 ga-:C4:.5 cy:C4:.5 is:C4:.5 un-:C4:.5 de-:C4:.5 ba-:C4:.5 ted:C4:.5 /
+38 You:C4:.5 gon':C4:.5 jump:C4:.5 if:C4:.5 A.:C4:.5 G.:C4:.5 made:C4:.5 it:C4:.5 /
+39 If:C4:.5 you:C4:.5 love:C4:.5 it,:C4:.5 if:C4:.5 you:C4:.5 hate:C4:.5 it:C4:.5 /
+40 I:G3:.5 don't:G3:.5 fuck-:G3:.5 ing:G3:.5 care:G3:.5 what:G3:.5 you:G3:.5 think:G3:.5 /
+41 #Pre-Chorus r:1.5 Drop:E4:.5 down,:D4:1.5 yeah:E4:.5 /
+42-48 = 14-20
+49-56 = 21-28
+57 ~:C4:1 #Outro r:2 / Bump-:C4:.25 in':A3:.25 that:C4:.5
+58-58 = 30-30
+59-59 = 30-30
+60 r:1.5 / Ah:C4:.5 ~:G4:1 ah:B3:.5 ~:D4:.5
+61 ~:C4:1 r:2 / Bump-:C4:.25 in':A3:.25 that:C4:.5
+62-62 = 30-30
+63-63 = 30-30
+64-64 = 60-60
+65 ~:C4:1 r:3

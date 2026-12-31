@@ -1,0 +1,21 @@
+# Digital Love's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E |
+# bars 9-16
+| D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E |
+# bars 17-24
+| D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E |
+# bars 25-32
+| D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E |
+# bars 33-40
+| D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E |
+# bars 41-48
+| D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E | D A | F#m7 D/E |
+# bars 49-56
+| D A | F#m7 D/E | D | D/E | D | D/E | D | D/E |
+# bars 57-64
+| D | D/E | D | D/E | D | D/E | D A | F#m7 D/E |
+# bars 65-66
+| D A | F#m7 D/E |

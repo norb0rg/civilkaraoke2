@@ -1,0 +1,97 @@
+// Someday, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+// The chords page lists seven chords for the nine bars of intro, so the first A is held one bar longer.
+title: Someday
+artist: The Strokes
+bpm: 106
+key: A
+beat: rock
+chords: A A Bm D A A Bm D A A Bm D A A Bm D
+chords: A A Bm D A A Bm D A A+E F#m D A A+E F#m D
+chords: A A+E F#m D A A+E F#m D A E E E E A Bm D
+chords: A A Bm D A A Bm D A A Bm D A A+E F#m D
+chords: A A+E F#m D A A+E F#m D A A+E F#m D A E E E
+chords: E E E
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 r:3.5 In:s4f2:.5
+10 #Verse_1 ma-:s3f2:1 ny:s3f2:1 ways,:s3f2:1.5 they'll:s3f2:.5
+11 miss:s3f1:.5 the:s3f1:.5 good:s3f1:.5 old:s3f2:1 days:s3f1:1.5 /
+12 Some-:s3f6:.75 day,:s3f4:1.75 r:1.5
+13 some-:s3f4:.75 day:s3f2:1.75 r:1 / Yeah,:s3f2:.25 it:s3f2:.25
+14 hurts:s3f2:1 to:s3f2:1 say,:s3f2:1.5 but:s3f2:.5
+15 I:s3f1:.5 want:s3f1:.5 you:s3f1:.5 to:s3f2:1 stay:s3f1:1.5 /
+16 Some-:s3f6:.75 times,:s3f4:1.75 r:1.5
+17 some-:s3f4:.75 times:s3f2:1.75 r:1 / When:s4f2:.5
+18 we:s3f2:1 was:s3f2:1 young,:s3f2:1.5 oh:s3f2:.5
+19 man,:s3f1:.5 did:s3f1:.5 we:s3f1:.5 have:s3f2:1 fun:s3f1:1.5 /
+20 Al-:s3f6:.75 ways,:s3f4:1.75 r:1.5
+21 al-:s3f4:.75 ways:s3f2:1.75 r:1.5 /
+22 Pro-:s3f2:1 mi-:s3f2:1 ses,:s3f2:1.5 they:s3f2:.5
+23 break:s3f1:.5 be-:s3f1:.5 fore:s3f1:.5 they're:s3f2:1 made:s3f1:1.5 /
+24 Some-:s3f6:.75 times,:s3f4:1.75 r:1.5
+25 some-:s3f4:.75 times:s3f2:1.75 r:1 / Oh,:s2f5:.5
+26 #Chorus Ma-:s2f2:.5 ya:s2f2:.5 says:s2f2:.5 I'm:s2f2:.5 lack-:s3f4:.5 ing:s3f2:.5 in:s3f4:.5 depth:s3f6:.5
+27 ~:s3f6:4 /
+28 r:.5 I:s3f2:1 will:s3f4:.5 do:s3f6:.75 my:s3f4:.75 best:s3f2:.5
+29 ~:s3f2:2 r:1.5 / You:s3f4:.5
+30 say:s2f2:.5 you:s2f2:.5 wan-:s2f2:.5 na:s2f2:.5 stay:s3f4:.5 by:s3f2:.5 my:s3f4:.5 side:s3f6:.5
+31 ~:s3f6:4 /
+32 r:.5 Dar-:s3f2:.5 lin',:s3f2:.5 your:s3f4:.5 head's:s3f6:.75 not:s3f4:.75 right:s3f2:.5
+33 ~:s3f2:2 r:1.5 / See,:s2f2:.25 a-:s2f5:.25
+34 lone:s2f2:.25 we:s2f2:.5 stand,:s2f2:.25 to-:s2f2:.25 ge-:s2f2:.5 ther:s2f2:.25 we:s1f0:.25 fall:s1f0:.75 a-:s1f2:1
+35 part:s2f2:.5 r:2 / Yeah,:s2f2:.5 ~:s3f4:.5 ~:s3f2:.5
+36 I:s4f0:1 think:s3f2:.5 I'll:s3f4:.5 be:s2f2:.75 al-:s2f0:.75 ~:s3f2:.5
+37 right:s3f2:2 r:1.5 / I'm:s2f5:.5
+38 work-:s2f2:.5 ing:s2f2:.5 so:s2f2:.5 I:s2f2:.5 won't:s3f4:.5 have:s3f2:.5 to:s3f4:.5 try:s3f6:.5
+39 ~:s3f6:1 so:s1f2:1 hard:s2f2:1 ~:s2f0:1 /
+40 r:.5 Ta-:s3f2:.5 bles,:s3f2:.5 they:s3f4:.5 turn:s3f6:.75 some-:s3f4:.75 times:s3f2:.5
+41 ~:s3f2:2 / Oh,:s3f2:1 some-:s3f2:.5 day:s3f2:.5
+42 ~:s3f2:.5 ~:s4f2:3.5 #Bridge
+43 r:4
+44 r:.5 / No,:s2f2:.5 I:s2f2:.5 ain't:s2f0:.5 was-:s2f2:.5 tin':s2f0:.5 no:s2f2:.5 more:s2f0:.5
+45 ~:s2f0:.5 time:s2f5:.75 ~:s2f3:.75 ~:s2f2:.75 ~:s2f0:.75 ~:s3f2:.5 /
+46 #Break r:4
+47 r:4
+48 r:4
+49 r:4
+50 r:4
+51 r:4
+52 r:4
+53 r:3.5 And:s4f2:.5
+54 #Verse_2 now:s3f2:1 my:s3f2:1 fears:s3f2:1.5 / They:s3f1:.5
+55 come:s3f1:.5 to:s3f1:.5 me:s3f1:.5 in:s3f2:1 threes:s3f1:1.5 /
+56 So,:s3f6:.75 I:s3f4:1.75 r:1.5
+57 Some-:s3f4:.75 times:s3f2:1.75 r:1 / Say,:s3f2:.5
+58 Fate:s3f2:1 my:s3f2:1 friend,:s3f2:1.5 / You:s3f2:.5
+59 say:s3f1:.5 the:s3f1:.5 stran-:s3f1:.5 gest:s3f2:1 things:s3f1:1.5 /
+60 I:s3f6:.75 find,:s3f4:1.75 r:1.5
+61 some-:s3f4:.75 times:s3f2:1.75 r:1 / Oh,:s4f2:.5
+62 #Chorus Ma-:s2f2:.5 ya:s2f2:.5 says:s2f2:.5 I'm:s2f2:.5 lack-:s3f4:.5 ing:s3f2:.5 in:s3f4:.5 depth:s3f6:.5
+63 ~:s3f6:4 /
+64 r:1 I:s3f2:.5 will:s3f4:.5 try:s3f6:.75 my:s3f4:.75 best:s3f2:.5
+65 ~:s3f2:2 r:1.5 / You:s3f4:.5
+66 say:s2f2:.5 you:s2f2:.5 wan-:s2f2:.5 na:s2f2:.5 stay:s3f4:.5 by:s3f2:.5 my:s3f4:.5 side:s3f6:.5
+67 ~:s3f6:4 /
+68 r:.5 Dar-:s3f2:.5 lin',:s3f2:.5 your:s3f4:.5 head's:s3f6:.75 not:s3f4:.75 right:s3f2:.5
+69 ~:s3f2:2 r:1.5 / See,:s2f2:.25 a-:s2f5:.25
+70 lone:s2f2:.25 we:s2f2:.5 stand,:s2f2:.25 to-:s2f2:.25 ge-:s2f2:.5 ther:s2f2:.25 we:s1f0:.25 fall:s1f0:.75 a-:s1f2:1
+71 part:s2f2:.5 r:2 / Yeah,:s2f2:.5 ~:s3f4:.5 ~:s3f2:.5
+72 I:s4f0:1 think:s3f2:.5 I'll:s3f4:.5 be:s2f2:.75 al-:s2f0:.75 ~:s3f2:.5
+73 right:s3f2:2 r:1.5 / I'm:s2f5:.5
+74 work-:s2f2:.5 ing:s2f2:.5 so:s2f2:.5 I:s2f2:.5 won't:s3f4:.5 have:s3f2:.5 to:s3f4:.5 try:s3f6:.5
+75 ~:s3f6:1 so:s1f2:1 hard:s2f2:1 ~:s2f0:1 /
+76 r:.5 Ta-:s3f2:.5 bles,:s3f2:.5 they:s3f4:.5 turn:s3f6:.75 some-:s3f4:.75 times:s3f2:.5
+77 ~:s3f2:2 r:1.5 / Some-:s3f2:.5
+78 ~:s3f2:.5 #Outro day:s4f2:3.5
+79 r:4
+80 r:.5 / No,:s2f2:.5 I:s2f2:.5 ain't:s2f0:.5 was-:s2f2:.5 tin':s2f0:.5 no:s2f2:.5 more:s2f0:.5
+81 ~:s2f0:.5 time:s2f5:.75 ~:s2f3:.75 ~:s2f2:.75 ~:s2f0:.75 ~:s3f2:.5 /
+82 r:4
+83 r:4

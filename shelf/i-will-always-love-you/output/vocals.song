@@ -1,0 +1,85 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# I Will Always Love You, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# The sheet is at 67, and at 61 for bars 13-18. A song here has one tempo, so it is 67 throughout.
+# The sheet has a bar of 2 and a bar of 7 (its 51 and 52), and another bar of 7 (its 67). The player cannot show
+# a bar longer than 4, so the same beats are divided differently: from here on the bar numbers are one
+# higher than the sheet's, and two higher at the end. The short bars get their extra beats in rests.
+# The first 12 bars are sung alone, and the chords page gives them no chords.
+# The song goes up from A to B at the last chorus. The key line can only say A.
+# The words of bars 24-26, 56-59 and 70-72 on the sheet are cut off there and come from the chords page.
+# In the sheet's bar 58, "always" shares one note, which is cut in half. The notes in its bar 64 have no
+# word; "ooh" is put there.
+title: I Will Always Love You
+artist: Whitney Houston
+bpm: 67
+time: 4/4
+bars: 76
+beat: ballad
+key: A
+sheet: lyrics chords.pdf
+
+[Intro]
+If/.25/C#4 ~/1.25/E4 I/.25/B3 ~/.25/C#4 ~/.25/B3 ~/.25/C#4 ~/.25/B3 ~/.25/C#4 ~/.125/B3 ~/.375/C#4 _/.5
+| _/1.5 Should/.5/B3 stay/.75/C#4 ~/.25/E4 ~/.25/C#4 ~/.25/B3 ~/.5/C#4
+| _/3 I/.75/C#4 would/.25/B3 | on-/2/A3 ly/.75/C#4 be/.25/B3 in/1/A3 | _/1 your/.25/E4 ~/.25/F#4 way/1.5/F#4 ~/.25/E4 ~/.125/G#4 ~/.125/F#4 ~/.5/E4 | ~/1/E4 _/1
+So/.25/D4 I'll/.5/E4 ~/.75/F#4 _/.5 | go/.5/A3 ~/1/C#4 _/1
+But/.25/B3 I/.75/C#4 know/.25/E4 ~/.25/B3 | ~/.5/B3 _/2
+I'll/.5/C#4 think/.75/B3 of/.25/A3 | you/1.5/A3 e-/.333/B3 very/.333/C#4 step/.333/B3 of/1/A3 _/.5 | _/1 The/.5/E4 way/1.75/F#4 ~/.25/E4 ~/.25/G#4 ~/.25/F#4 | ~/.167/G#4 ~/.167/F#4 ~/.167/G#4 ~/.25/F#4 ~/3.25/E4 | ~/1/E4 _/2.5
+
+[Chorus]
+And/.5/E4 | I/3.5/A4 ~/.25/A4 ~/.25/B4 | ~/1/A4 _/.5
+Will/.5/A4 al-/.75/G#4 ways/.25/A4 _/.25 Love/.25/A4 ~/.25/B4 ~/.25/A4 | you,/1.25/A4 oohh/.25/C#5 ~/.25/C#5 ~/.25/B4 ~/.25/C#5 ~/.25/B4 ~/1.5/A4 | ~/1/A4 _/.5
+Will/.5/A4 al-/.75/G#4 ways/.5/A4 Love/.25/A4 ~/.5/B4 | you/4/A4 | ~/3/A4 ~/.25/F#4 ~/.25/E4 _/.5
+|
+
+[Bridge]
+_/.5 You/.25/F#4 ~/.25/E4 ~/.25/F#4 ~/.25/E4 ~/1.5/F#4 _/.5
+My/.5/E4 | dar-/.25/G#4 ling/.25/F#4 you/.5/E4 _/3
+| Mmm-/.25/C#4 mm/.25/A3 ~/.5/B3 _/1.75
+
+[Verse 1]
+Bit-/.75/D4 ter-/.5/E4 | sweet/2/C#4 _/1
+Me-/.5/B3 mo-/.5/D4 | ries/2.25/C#4 _/.75
+That/.25/B3 is/.25/C#4 all/.25/B3 ~/.25/A3 | ~/1.25/A3 _/.25 I'm/.25/C#4 ta-/.25/B3 _/.25 king/.75/A3 _/.5 with/.25/F#4 ~/.25/E4 | me/1.25/F#4 ~/.25/E4 ~/.25/F#4 ~/.25/G#4 ~/.25/F#4 ~/.75/E4 _/.5
+So/.25/D4 good-/.25/E4 | bye/.25/B3 ~/.25/C#4 ~/1/E4 _/1.5
+Please/.5/A4 _/.5 | _/.25 don't/.25/A3 ~/.25/B3 cry/.25/C#4 ~/.25/B3 ~/1/A3 _/1
+We/.25/B3 ~/.25/C#4 both/.25/B3 | know/.75/A3 _/.75 I'm/.25/C#4 not/.25/C#4 what/.25/B3 you/.75/A3 _/.5
+You/.25/E4 need/.25/F#4 | ~/.25/E4 ~/1.25/F#4 ~/.25/E4 ~/.25/G#4 ~/.25/F#4 ~/.75/E4 _/.5
+
+[Chorus]
+And/.25/A4 I/.25/A4 | ~/3.25/A4 ~/.25/A4 ~/.25/B4 ~/.25/A4 | ~/1/A4 _/.5
+Will/.5/A4 al-/.5/G#4 ways/.25/A4 _/.25 love/.25/A4 you/.5/B4 ~/.25/A4 | ~/1/A4 ~/.25/B4 ~/.25/C#5 ~/.25/B4 ~/.25/C#5 ~/.25/B4 ~/.25/B4
+I/1.5/A4 | ~/.75/A4 _/.5
+Will/.5/A4 al-/.25/G#4 ways/.5/G#4 love/.5/A4 _/.25 you/.75/B4 | ~/4/A4 | ~/2/A4 ~/1/E5 ~/1/B4
+|
+
+[Solo Sax]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/2.75
+
+[Verse 2]
+I/.25/D4 ~/.75/E4 hope/.25/B3 | ~/1.5/C#4 _/.75 Life/.25/B3 _/.25 treats/.75/B3 you/.25/D4 ~/.25/B3 | kind/2/C#4 _/1
+And/.25/E4 I/.5/F#4 hope/.25/C#4 | ~/1/B3 _/.5 You/.25/C#4 have/.25/B3 all/1/A3 _/.5 you've/.25/E4 _/.25 | dreamed/1/E4 of/.25/F#4 ~/.25/E4 ~/.25/F#4 ~/.25/G#4 ~/.25/F#4 ~/.75/E4 _/.25
+And/.25/E4 I/.25/F#4 wish/.25/A4 | you/.75/A4 joy/.25/B4 ~/.25/C#5 ~/.25/B4 ~/.5/C#5 _/.5
+And/.25/E4 hap-/.25/E4 pi-/.5/F#4 ness/.25/C#4 ~/.25/E4 | ~/.25/C#4 ~/1/A3 _/1.5
+But/.25/E4 above/.25/F#4 all/.75/A4 | ~/.25/A4 this/1/F#4 _/.25 I/.25/A4 wish/.25/F#4 ~/.25/G#4 you/.25/F#4 ~/1/E4 love/.25/C#4 ~/.25/E4 | ~/1.5/F#4 ~/.25/E4 ~/.25/F#4 ~/.25/G#4 ~/.25/F#4 ~/1/E4 _/.5
+| {1/4} _/1 | {4/4} _/3.5
+
+[Chorus]
+And/.5/B4 | I/2/B4 ~/1.5/B4 ~/.25/C#5 ~/.25/B4 | ~/1.5/B4
+Will/.5/B4 al-/.75/A#4 ways/.25/B4 love/.25/B4 you/.75/C#5 | ~/1.25/B4 ~/.25/C#5 ~/.5/D#5 ~/.25/C#5 ~/.25/C#5
+I/1.5/B4 | ~/1.5/B4
+Will/.5/B4 al-/.5/A#4 ways/.5/B4 love/.25/B4 you/.75/C#5 | ~/4/B4 | ~/1.5/B4
+I,/.5/B4 I/.25/B4 will/.5/A#4 al-/.25/B4 ways/.25/B4 love/.25/B4 You/.5/C#5
+| You/2/B4 ~/1/B4 ~/.25/D#5 ~/.5/F#5 ~/.25/C#5 | ~/.25/D#5 ~/1.5/B4
+I/.25/C#5 will/.25/D#5 al-/.25/C#5 ways/.5/B4 _/.5 love/.25/F#4 ~/.25/F#5 | you/4/F#5
+| I/.5/B4 _/.25 will/.5/B4 al-/.25/A#4 ways/.5/A#4 love/.75/B4 you/1.25/C#5 | ~/4/F#5 | ~/.25/F#5 _/.75
+ooh/.25/B4 ~/.25/C#5 ~/.25/B4 ~/.25/A#4 ~/.5/A#4 ~/.25/B4 ~/.25/B4
+
+[Outro]
+I/.5/B4 will/.5/A#4 | all-/1/F#4 ways/1/F#4 _/.75 Love/.25/F#4 ~/.5/G#4 ~/.5/C#5 | ~/.25/D#5 ~/.25/C#5 ~/.5/B4 ~/.25/G#4 ~/.25/F#4 _/2
+You./.25/C#5 ~/.25/B4 | ~/4/B4 | {3/4} ~/3/B4
+| {4/4} You/.25/G#4 ~/.25/F#4 ~/2/G#4 _/.75
+Dar-/.25/F#4 ling/.25/G#4 I/.25/A#4 | love/.5/A#4 you/1/G#4 _/1.75
+Oh/.25/C#4 I'll/.25/D#4 al-/.25/C#4 | ways/.25/D#4 ~/1.25/C#4 _/.25 I'll/.25/C#4 al-/.25/D#4 ways/.25/C#4 ~/.5/B3 ~/.5/G#3 ~/.5/F#3 | ~/.75/F#3 _/.75
+Love/.25/F#4 ~/.5/G#4 ~/.75/D#4 You/1/F#4 | ~/4/F#4 | ~/4/B4 | ~/4/D#5 |

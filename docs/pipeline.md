@@ -77,8 +77,9 @@ a scan of music into notes, and a guess would break the rule that timing comes o
     /chimera-song jolene          ask Claude to read the sheets and write the two files
     python tools/make-song.py jolene    then this finishes the song
 
-It renders the sheets big enough to read, writes `output/vocals.song` and `output/chords.txt`, and the
-song file is refused unless every bar adds up.
+The method is the one in `TRANSCRIBE-SONGS.md`: the pages are looked at and written out as
+`output/notes.txt`, and `tools/transcribe.py <id>` turns that into `output/vocals.song` and
+`output/chords.txt`. It is refused unless every bar adds up.
 
 **4. The chart.** `song-to-songbook.py` puts the song file and the chord file together into
 `output/songbook.txt`.
@@ -126,6 +127,7 @@ Nothing is installed into the system Python, and nothing lands in the repo.
 
 ## Where the store stands
 
-22 songs. 18 have both sheets, 2 have a chords page only, 2 have a recording alone. **One has been
-transcribed** — Dare — so one song can be sung by Chimera. Every other song is waiting on the hand step,
-which is a session of work each and the real cost of this whole arrangement.
+44 songs. Every song with both sheets, 23 of them, has been transcribed and can be sung by Chimera.
+Two have a chords page only (Jag ska fånga en ängel and Livet är en fest) and are waiting for a
+`vocals.pdf`. Two have a recording alone. The rest have only a chart, brought in from the older player,
+and reach only the karaoke player.

@@ -7,6 +7,14 @@ says how to start it and what works where; this file is for working on it.
     python server/serve.py        # Windows, http://localhost:8060
     python3 server/serve.py       # macOS
 
+## Transcribing a song
+
+**Always follow [`TRANSCRIBE-SONGS.md`](TRANSCRIBE-SONGS.md) for every song transcription** — the user's
+rule, and it replaces any other way of doing it, also where the skill or another file here says otherwise.
+Here the notes go in `songs/<id>/output/notes.txt`, and `python3 tools/transcribe.py <id>` runs its script
+(`tools/make_song.py`) on them and writes `vocals.song` and `chords.txt`. For a song that has a `notes.txt`,
+make corrections there: the other two files are made from it.
+
 ## Skills
 
 | Skill | Use it for |
@@ -29,7 +37,7 @@ Every song is one folder in `songs/`, named by the song's **id**, with two halve
 outside, and what we made from it:
 
     songs/<id>/input/    info.txt, vocals.pdf, lyrics chords.pdf, the recording
-    songs/<id>/output/   vocals.song, chords.txt, songbook.txt, heard.txt, text.png, places.json,
+    songs/<id>/output/   notes.txt, vocals.song, chords.txt, songbook.txt, heard.txt, text.png, places.json,
                          lyrics chords.png
 
 The folder's name is the id, so nothing inside it repeats the id. `input/info.txt` is the song's note
@@ -72,21 +80,17 @@ replace — change the song's own files and let it be made again.
 listening scripts only where there is no sheet.
 
 Anything a person decided rather than read off the sheet belongs in the head of the song file, not in a
-command line: `key: Gm` is there because the chords alone hear Dare as G major, and `beat: none` because
-Dare plays along to a record that has drums of its own. The chart is made again from the song's files
+command line: `key: Gm` is there because the chords alone hear Dare as G major, and `beat: disco`
+because that is what suits Dancing Queen. The chart is made again from the song's files
 often, and a decision kept only in a command is lost the first time it is.
 
 **What reaches Logic** is the key (channel 16), the chords (15) and the drum beat (10) — so `key:` and
-`beat:` are the two head lines that change what the night sounds like. A chart with no `{beat:}` in it
-makes the player pick `rock` for any 4/4 song without saying so, which is why `song-to-songbook.py` now
-always writes the line.
+`beat:` are the two head lines that change what the night sounds like. **Every song always has a beat** —
+the user's rule, also when the record has drums of its own. Pick the one that suits the song; a song file
+that names none gets `rock` in 4/4 and `waltz` in 3/4. Do not write `beat: none` unless the user asks for it.
 
-A song file with no `beat:` line of its own gets the plain beat for its time signature — `rock` for 4/4,
-`waltz` for 3/4 — and the run says that it chose rather than was told. It used to get `none`, on the
-grounds that a song played along to its own record wants no drums; but the night is played live as often
-as not, and `none` only meant the player picked `rock` silently a moment later. Writing `beat: none` in
-the song file still means no drums at all, and is the right line for a song that really does play to its
-record. The beats are `rock`, `ballad`, `disco`, `shuffle`, `bossa` and `rumba` for 4/4, `waltz` and
+The run says when it chose the beat rather than was told. `beat: none` in the song file still means no drums
+at all. The beats are `rock`, `ballad`, `disco`, `shuffle`, `bossa` and `rumba` for 4/4, `waltz` and
 `waltzrock` for 3/4. Which one a song wants is a musical judgement, so it belongs in the song file with a
 comment saying why, not in a command line.
 
@@ -107,6 +111,8 @@ songs, `songs/` keeps them.
 | `pages/KaraokePlayer2.html` | the Chimera tab: the 3D singer, the scrolling words, the falling notes over a piano |
 | `pages/KaraokeKeyFollow.js` | the Logic Scripter side, for the night itself |
 | `tools/make-song.py` | **the pipeline**: reads a song's `info.txt` and makes everything that song allows |
+| `tools/make_song.py` | the script from `TRANSCRIBE-SONGS.md`, unchanged: notes into a song file, refused unless every bar adds up. **Not** the same as `make-song.py` above |
+| `tools/transcribe.py` | runs `make_song.py` on a song's `notes.txt` and writes its `vocals.song` and `chords.txt` |
 | `tools/songbook.py` | the song store from the tools' side: `info.txt`, `heard.txt`, one song's chart, and the library of all of them |
 | `tools/listen.py` | listens to a recording. `--no-lyrics --no-chart` writes only `heard.txt`, for a song whose words come from its sheets |
 | `tools/listen-radio.py` | the same, for songs pulled from Civil Radio; installed alone on the radio box |
@@ -117,6 +123,7 @@ songs, `songs/` keeps them.
 | `tools/find-start.py` | listens for the tune to find where bar 1 falls in the recording (`track start:`) |
 | `tools/make-standalone.py` | one HTML file with the songs baked in, needing no server |
 | `songs/<id>/` | one song: `input/` what came in, `output/` what was made |
+| `shelf/<id>/` | a song taken out of the songbook, kept whole. Move the folder back to `songs/` and run `tools/songbook.py` to bring it back |
 | `songs/karaoke-songs.txt` | the library the player reads, made again from every song's chart |
 | `chimera/song.py` | reads a `.song` file, refuses it unless every bar adds up, and knows where everything in the store lives |
 | `chimera/web/` | Chimera itself, vendored: the wasm voice engine, the renderers, `chimera-view.js` |

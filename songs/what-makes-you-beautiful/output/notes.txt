@@ -1,0 +1,86 @@
+// What Makes You Beautiful, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Where several voices are printed together, the one without brackets is written here.
+// Bars 16 and 48: the sheet has a short rest inside "you". It is written as one held word.
+// In the first chorus the chords page gives only E for bars 23-24, and that is what is written.
+// The words of bars 16-19, 32-35, 49-52, 65-67, 82-85 and 98-102 are cut off in vocals.pdf and come from the chords page.
+title: What Makes You Beautiful
+artist: One Direction
+bpm: 123
+key: E
+beat: rock
+chords: E+A B E+A B E+A B E+A B E+A B E+A B
+chords: E+A C#m+B E+A C#m+B
+chords: E+A B E+A B E+A C#m+B E E E+A B E+A B E+A C#m+B E+A B E+A B
+chords: E+A B E+A B E+A B E+A B E+A B
+chords: E+A C#m+B E+A C#m+B
+chords: E+A B E+A B E+A C#m+B E+A C#m+B E+A B E+A B E+A C#m+B E+A C#m+B E+A A+B
+chords: E+A C#m+B E+A C#m+B E+A C#m+B E+A C#m+B
+chords: A B A E/B A B C#m C#m
+chords: E+A B E+A B E+A C#m+B E+A C#m+A E+A B E+A B E+A C#m+B E+A C#m+B E+A C#m+B E+A A+B E
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:2.5 You're:E3:.5 in-:E3:.5 se-:E3:.5
+5 #Verse_1 cure,:E3:1 r:1.5 / Don't:E3:.5 know:E3:.5 what:E3:.5
+6 for,:B2:1 r:1.5 / You're:E3:.5 tur-:E3:.5 ning:E3:.5
+7 heads:E3:1 when:E3:.5 you:E3:.5 walk:E3:1 through:E3:.5 the:E3:.5
+8 door,:F#3:.5 ~:G#3:.5 ~:F#3:1 r:.5 / Don't:E3:.5 need:E3:.5 make-:E3:.5
+9 up,:E3:1 r:1.5 to:E3:.5 co-:E3:.5 ver:E3:.5
+10 up,:B2:1 r:1.5 / Be-:E3:.5 ing:E3:.5 the:E3:.5
+11 way:E3:1 that:E3:.5 you:E3:.5 are:E3:1 is:E3:.5 e-:E3:.5
+12 nough:F#3:.5 ~:G#3:.5 ~:F#3:1 r:2 /
+13 #Pre-Chorus E-:E3:1 very-:G#3:.5 one:B3:.5 else:C#4:1 in:C#4:.5 the:B3:.5
+14 room:G#3:1 can:G#3:.5 see:G#3:1 it,:F#3:1 r:.5 /
+15 E-:E3:1 very-:G#3:.5 one:B3:.5 else:C#4:1 but:C#4:.5 ~:B3:.5
+16 you:G#3:1.5 ~:F#3:1 / Ba-:G#4:.5 by:F#4:.5 you:E4:.5
+17 #Chorus light:E4:.75 up:E4:.75 my:E4:.5 world:E4:.75 like:E4:.75 no-:E4:.5
+18 bo-:F#4:1 dy:G#4:.5 else,:F#4:1 / The:G#4:.5 way:F#4:.5 that:E4:.5
+19 you:E4:.75 flip:E4:.75 your:E4:.5 hair:E4:.75 gets:E4:.75 me:E4:.5
+20 o-:F#4:1 ver-:G#4:.5 whelmed,:F#4:1 / But:G#4:.5 when:F#4:.5 you:E4:.5
+21 smile:E4:.75 at:E4:.75 the:E4:.5 ground:E4:.75 it:E4:.75 ain't:E4:.5
+22 hard:G#4:1 to:F#4:.5 tell,:F#4:1 / You:G#4:.5 don't:F#4:.5 ~:E4:.5
+23 know,:E4:1 r:.5 oh:F#4:.5 oh,:G#4:1.5 r:.5 /
+24 You:G#4:.5 don't:G#4:.5 know:G#4:.5 you're:G#4:.5 beau-:G#4:.75 ti-:F#4:.75 ful,:E4:.5 /
+25 If:E4:.75 on-:E4:.75 ly:E4:.5 you:E4:.75 saw:E4:.75 what:E4:.5
+26 I:F#4:1 can:G#4:.5 see,:F#4:1 / You'll:G#4:.5 un-:F#4:.5 der-:E4:.5
+27 stand:E4:.75 why:E4:.75 I:E4:.5 want:E4:.75 you:E4:.75 so:E4:.5
+28 des-:F#4:1 pera-:G#4:.5 tely,:F#4:1 / Right:G#4:.5 now:F#4:.5 I'm:E4:.5
+29 look-:E4:.75 ing:E4:.75 at:E4:.5 you:E4:.75 and:E4:.75 I:E4:.5
+30 can't:G#4:1 be-:F#4:.5 lieve,:F#4:1 / You:G#4:.5 don't:F#4:.5 ~:E4:.5
+31-31 = 23-23
+32-32 = 24-24
+33 oh:E4:1 r:.5 oh:F#4:.5 oh,:G#4:1.5 r:.5 /
+34 That's:G#4:.5 what:G#4:.5 makes:G#4:.5 you:G#4:.5 beau-:G#4:.75 ti-:F#4:.75 ful:E4:.5
+35 ~:E4:1 #Break r:3 /
+36 r:2.5 So:E4:.5 come:E4:.5 ~:E4:.5
+37 #Verse_2 on,:E4:1 r:1.5 you:E4:.5 got:E4:.5 it:E4:.5
+38 wrong,:B3:1 r:1.5 / To:E4:.5 prove:E4:.5 I'm:E4:.5
+39 right,:E4:.5 r:.5 I:E4:.5 put:E4:.5 it:E4:.5 r:.5 in:E4:.5 a:E4:.5
+40 song,:F#4:.5 ~:G#4:.5 ~:F#4:1 r:.5 / I:E4:.5 don't:E4:.5 know:E4:.5
+41 why,:E4:1 r:1.5 you're:E4:.5 be-:E4:.5 ing:E4:.5
+42 shy,:E4:1 r:1.5 / And:E4:.5 turn:E4:.5 a-:E4:.5
+43 way:E4:.5 r:.5 when:E4:.5 I:E4:.5 look:E4:.5 in-:E4:.5 to:E4:.5 your:E4:.5
+44 eye:F#4:.5 eye:G#4:.5 eyes:F#4:2 r:1 /
+45-48 = 13-16
+49-66 = 17-34
+67 ~:E4:.5 #Post-Chorus Na:E3:.5 na:G#3:.5 na:B3:.5 na:C#4:1 na:C#4:.5 na:B3:.5
+68 na:G#3:1.5 na:G#3:1 na:F#3:.5 r:1 /
+69 Na:E3:1 na:G#3:.5 na:B3:.5 na:C#4:1 na:C#4:.5 na:B3:.5 /
+70 r:4
+71 Na:E3:1 na:G#3:.5 na:B3:.5 na:C#4:1 na:C#4:.5 na:B3:.5
+72-72 = 68-68
+73-73 = 69-69
+74 r:2.5 Ba-:G#3:.5 by:F#3:.5 you:E3:.5
+75 #Bridge light:E3:.75 up:E3:.75 my:E3:.5 world:E3:.75 like:E3:.75 no-:E3:.5
+76 bo-:F#3:1 dy:G#3:.5 else,:F#3:1 / The:G#3:.5 way:F#3:.5 that:E3:.5
+77 you:E3:.75 flip:E3:.75 your:E3:.5 hair:E3:.75 gets:E3:.75 me:E3:.5
+78 o-:F#3:1 ver-:G#3:.5 whelmed,:F#3:1 / But:G#3:.5 when:F#3:.5 you:E3:.5
+79 smile:E3:.75 at:E3:.75 the:E3:.5 ground:E3:.75 it:E3:.75 ain't:E3:.5
+80 hard:G#3:1 to:F#3:.5 tell,:F#3:1 / You:G#4:.5 don't:F#4:.5 ~:E4:.5
+81 know,:E4:1.5 oh:F#4:.5 oh,:G#4:1.5 r:.5 /
+82 r:2.5 Ba-:G#4:.5 by:F#4:.5 you:E4:.5
+83-99 = 17-33
+100-100 = 24-24
+101-101 = 33-33
+102-102 = 34-34
+103 ~:E4:1 r:3

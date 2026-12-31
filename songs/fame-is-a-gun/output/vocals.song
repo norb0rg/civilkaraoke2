@@ -1,0 +1,104 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Fame Is A Gun, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Where the tab has two voices, this is the upper one.
+# Sheet bar 83 is only two beats long and holds nothing but the end of a long note, so it is left out: every bar has four beats.
+# Words cut off in vocals.pdf come from the chords page.
+title: Fame Is A Gun
+artist: Addison Rae
+bpm: 139
+time: 4/4
+bars: 102
+beat: disco
+key: Bbm
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+Tell/.5/G#4 ~/.5/A#4 _/.5 me/.5/A#4 who/.5/G#4 I/.5/A#4 am,/1/A#4
+| _/.5 do/.5/A#4 I/.5/A#4 pro-/.5/A#4 voke/.5/G#4 you/.5/G#4 with/.5/G#4 my/.5/G#4 | tone/.5/G#4 ~/.5/A#4 _/.5 of/.5/G#4 in-/.5/G#4 no-/.5/A#4 cence?/1/A#4
+| _/.5 Don't/.5/A#4 ask/.5/A#4 too/.5/A#4 ma-/.5/G#4 ny/.5/G#4 ques-/.75/C#5 tions,/.25/A#4 | ~/.5/A#4
+that/.5/A#4 is/.5/A#4 my/.5/A#4 one/.5/G#4 sug-/.5/G#4 ges-/.75/C#5 tion/.25/A#4 | ~/.5/A#4 _/1
+You/.5/F4 know/.5/G#4 I/.5/G#4 keep/.5/F4 it/.5/F4 | real,/.5/G#4 ~/.5/F4 _/.5
+I/.5/F4 live/.5/G#4 for/.5/G#4 the/.5/F4 ap-/.5/F4 | peal/.5/G#4 ~/.5/F4 _/3
+| Knew/.5/G#4 ~/.5/A#4 _/.5 it/.5/A#4 from/.5/G#4 the/.5/A#4 start,/1/A#4
+| _/.5 it/.5/A#4 was/.5/A#4 the/.5/A#4 on-/.5/G#4 ly/.5/G#4 way/.5/G#4 to/.5/G#4 | mend/.5/G#4 ~/.5/A#4 _/.5 my/.5/G#4 bro-/.5/G#4 ken/.5/A#4 heart/1/A#4
+| _/.5 Don't/.5/A#4 ask/.5/A#4 too/.5/A#4 ma-/.5/G#4 ny/.5/G#4 ques-/.75/C#5 tions,/.25/A#4 | ~/.5/A#4
+this/.5/A#4 is/.5/A#4 my/.5/A#4 one/.5/G#4 con-/.5/G#4 fes-/.75/C#5 sion/.25/A#4 | ~/.5/A#4 _/1
+It/.5/F4 ne-/.5/G#4 ver/.5/G#4 was/.5/F4 e-/.5/F4 | nough,/.5/G#4 ~/.5/F4 _/.5
+I/.5/F4 al-/.5/G#4 ways/.5/G#4 wan-/.5/F#4 ted/.5/F4 | more/.5/F4 ~/.5/D#4 ~/2/C#4 _/1
+| _/1.5 I/.5/F4 al-/.5/G#4 ways/.5/G#4 wan-/.5/F#4 ted/.5/F4 | more/.5/F4 ~/.5/D#4 ~/3/C#4
+|
+
+[Chorus]
+Fame/1/C#5 is/.5/A#4 a/.5/G#4 gun/.5/G#4 ~/.5/F4
+and/.5/F4 I/.5/F4 | point/1/D#4 it/1/F4 blind/1/G#4 _/1
+| Crash/.5/C#5 and/.5/C#5 burn,/1/A#4 girl,/1/G#4
+ba-/.5/F4 by,/.5/F4 | swal-/.5/D#4 low/.5/D#4 it/1/F4 dry/1/A#4 _/1
+| You/1/C#5 got/.5/A#4 a/.5/G#4 front/1/G#4 row/1/F4 | seat/1/D#4
+and/1/F4 I/1/G#4 _/1
+| I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 of/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+| _/4 | _/4 |
+
+[Verse 2]
+There's/.5/G#4 ~/.5/A#4 _/.5 no/.5/A#4 mys-/.5/G#4 te-/.5/A#4 ry,/1/A#4
+| _/.5 I'm/.5/A#4 gon-/.5/A#4 na/.5/A#4 make/.5/G#4 it,/.5/G#4
+gon-/.5/G#4 na/.5/G#4 | go/.5/G#4 down/.5/A#4 _/.5 in/.5/G#4 his-/.5/G#4 to-/.5/A#4 ry/1/A#4
+| _/.5 Don't/.5/A#4 ask/.5/A#4 too/.5/A#4 ma-/.5/G#4 ny/.5/G#4 ques-/.75/C#5 tions,/.25/A#4 | ~/.5/A#4
+God/.5/A#4 gave/.5/A#4 me/.5/A#4 the/.5/G#4 per-/.5/G#4 mis-/.75/C#5 sion/.25/A#4 | ~/.5/A#4 _/1
+And/.5/A#4 when/.5/G#4 you/.5/G#4 shame/1/F4 | me,/.5/G#4 ~/.5/F4 _/.5
+it/.5/F4 makes/.5/G#4 me/.5/G#4 wan-/.5/F#4 na/.5/F4 | more/.5/F4 ~/.5/D#4 ~/2/C#4 _/1
+| _/1.5 It/.5/F4 makes/.5/G#4 me/.5/G#4 wan-/.5/F#4 na/.5/F4 | more,/.5/F4 more/.5/D#4 ~/1/C#4 ~/.5/F4 ~/.5/D#4 ~/1/C#4
+|
+
+[Chorus]
+Fame/1/C#5 is/.5/A#4 a/.5/G#4 gun/.5/G#4 ~/.5/F4
+and/.5/F4 I/.5/F4 | point/1/D#4 it/1/F4 blind/1/G#4 _/1
+| Crash/.5/C#5 and/.5/C#5 burn,/1/A#4 girl,/1/G#4
+ba-/.5/F4 by,/.5/F4 | swal-/.5/D#4 low/.5/D#4 it/1/F4 dry/1/A#4 _/1
+| You/1/C#5 got/.5/A#4 a/.5/G#4 front/1/G#4 row/1/F4 | seat/1/D#4
+and/1/F4 I/1/G#4 _/1
+| I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 of/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+| Love/1/C#5 is/.5/A#4 a/.5/G#4 drug/.5/G#4 ~/.5/F4 that/.5/F4 I/.5/F4 | can't/1/D#4 de-/1/F4 ny/1/G#4 _/1
+| I'm/.5/C#5 your/.5/C#5 dream/1/A#4 girl,/1/G#4
+but/.5/F4 you're/.5/F4 | not/1/D#4 my/1/F4 type/1/A#4 _/1
+| You/1/C#5 got/.5/A#4 a/.5/G#4 front/1/G#4 row/1/F4 | seat/1/D#4
+and/1/F4 I/1/G#4 _/1
+| I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 of/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+|
+
+[Post-Chorus]
+_/4 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+| _/4 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+| _/4 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+| I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 for/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+|
+
+[Bridge]
+No-/2/D#4 thing/2/C#4 | makes/2/A#3 me/2/F4 | feel/2/D#4 as/2/C#4 | good/2/A#3 _/1
+As/1/F4 | be-/2/D#4 ing/2/C#4 | loved/2/A#3 by/2/G#3 | you/.5/A#3 ~/.5/C#4 ~/3/A#3
+| _/4 | No-/2/D#4 thing/2/C#4 | makes/2/A#3 me/2/F4 | feel/2/D#4 as/2/C#4 | good/2/A#3 _/1
+As/1/F4 | be-/2/D#4 ing/2/C#4 | loved/2/A#3 by/2/G#3 | you/.5/A#3 ~/.5/C#4 ~/3/A#3 | ~/4/A#3
+|
+
+[Chorus]
+Fame/1/C#5 is/.5/A#4 a/.5/G#4 gun/.5/G#4 ~/.5/F4
+and/.5/F4 I/.5/F4 | point/1/D#4 it/1/F4 blind/1/G#4 _/1
+| Crash/.5/C#5 and/.5/C#5 burn,/1/A#4 girl,/1/G#4
+ba-/.5/F4 by,/.5/F4 | swal-/.5/D#4 low/.5/D#4 it/1/F4 dry/1/A#4 _/1
+| You/1/C#5 got/.5/A#4 a/.5/G#4 front/1/G#4 row/1/F4 | seat/1/D#4
+and/1/F4 I/1/G#4 _/1
+| I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 of/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+| Love/1/C#5 is/.5/A#4 a/.5/G#4 drug/.5/G#4 ~/.5/F4 that/.5/F4 I/.5/F4 | can't/1/D#4 de-/1/F4 ny/1/G#4 _/1
+| I'm/1/C#5 your/1/A#4 dream/1/G#4 girl,/.5/F4
+but/.5/F4 | you're/.5/D#4 not/.5/D#4 my/1/F4 type/1/A#4 _/1
+| You/1/C#5 got/.5/A#4 a/.5/G#4 front/1/G#4 row/1/F4 | seat/1/D#4
+and/1/F4 I/1/G#4 _/1
+| I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 of/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+|
+
+[Outro]
+I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 of/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+| I/1/F5 got/.5/D#5 a/.5/C#5 taste/1/C#5 of/.5/D#5 the/.5/F5 | glam-/.5/D#5 or-/.5/D#5 ous/1/C#5 life/1/A#4 _/1
+|

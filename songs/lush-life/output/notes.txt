@@ -1,0 +1,95 @@
+// Lush Life, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Where the tab has two voices, this is the lower one, which is the one that goes on by itself.
+// Words cut off in vocals.pdf come from the chords page.
+title: Lush Life
+artist: Zara Larsson
+bpm: 98
+key: Gm
+beat: disco
+chords: Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F
+chords: Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F
+chords: Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F
+chords: Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F
+chords: Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F Eb+Cm Gm+F
+chords: Eb
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:2.25 I:s2f6:.25 live:s2f6:.25 my:s2f6:.25 day:s2f6:.75 as:s2f6:.25
+5 #Chorus if:s2f6:.5 it:s2f8:.25 was:s2f6:.5 the:s2f3:.25 last:s2f3:1 / Live:s2f3:.25 my:s2f3:.25 day:s2f3:.5 as:s2f3:.5
+6 if:s2f1:.5 there:s2f3:.25 was:s2f1:.5 no:s3f3:.25 past:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+7 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 the:s2f3:.5
+8 way:s2f3:.5 I:s2f3:.5 wan-:s2f3:.25 na:s2f1:.75 r:.25 / Yeah,:s2f6:.25 I'-:s2f6:.25 ma:s2f6:.25 dance:s2f6:.75 my:s2f6:.25
+9 heart:s2f6:.5 out:s2f8:.25 'til:s2f6:.5 the:s2f3:.25 dawn:s2f3:1 / But:s2f3:.25 I:s2f3:.25 won't:s2f3:.5 be:s2f3:.5
+10 done:s2f1:.5 when:s2f3:.25 mor-:s2f1:.5 nin':s3f3:.25 comes:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+11 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Gon-:s2f3:.25 na:s2f3:.25 spend:s2f3:.5 it:s2f3:.5
+12 like:s2f3:.5 no:s2f3:.5 o-:s2f3:.25 ther:s2f1:.75 ~:s3f3:1 r:1 /
+13 #Verse_1 r:.5 It:s2f3:.5 was:s2f3:.5 a:s2f3:.5 crush:s3f0:1 / But:s3f3:.25 I:s2f1:.5 could-:s2f3:.25
+14 ~:s2f3:.25 n't,:s2f3:.25 could-:s2f3:.25 n't:s2f3:.25 get:s2f3:.5 e-:s2f3:.5 nough:s3f0:1 r:1 /
+15 r:.5 It:s2f3:.5 was:s2f3:.5 a:s2f3:.5 rush:s3f0:1 / But:s3f3:.25 I:s2f1:.5 gave:s2f3:.25
+16 ~:s2f3:.25 it:s2f3:.25 up:s2f3:.5 r:3 /
+17 r:.5 It:s2f3:.5 was:s2f3:.5 a:s2f3:.5 crush:s3f0:1 / Now,:s3f3:.25 I:s2f1:.5 might:s2f3:.25
+18 ~:s2f3:.25 've:s2f3:.25 went:s2f3:.25 and:s2f3:.25 said:s2f3:.5 too:s2f3:.5 much:s3f0:1 r:1 /
+19 r:.25 But:s2f3:.25 that's:s2f3:.5 all:s2f3:.5 it:s2f3:.5 was:s3f0:1 / So:s3f3:.25 I:s2f1:.5 gave:s2f3:.25
+20 ~:s2f3:.25 it:s2f3:.25 up:s2f3:.5 r:1.25 / I:s2f6:.25 live:s2f6:.25 my:s2f6:.25 day:s2f6:.75 as:s2f6:.25
+21 #Chorus if:s2f6:.5 it:s2f8:.25 was:s2f6:.5 the:s2f3:.25 last:s2f3:1 / Live:s2f3:.25 my:s2f3:.25 day:s2f3:.5 as:s2f3:.5
+22 if:s2f1:.5 there:s2f3:.25 was:s2f1:.5 no:s3f3:.25 past:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+23 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 the:s2f3:.5
+24 way:s2f3:.5 I:s2f3:.5 wan-:s2f3:.25 na:s2f1:.75 r:.25 / Yeah,:s2f6:.25 I'-:s2f6:.25 ma:s2f6:.25 dance:s2f6:.75 my:s2f6:.25
+25 heart:s2f6:.5 out:s2f8:.25 'til:s2f6:.5 the:s2f3:.25 dawn:s2f3:1 / But:s2f3:.25 I:s2f3:.25 won't:s2f3:.5 be:s2f3:.5
+26 done:s2f1:.5 when:s2f3:.25 mor-:s2f1:.5 nin':s3f3:.25 comes:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+27 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Gon-:s2f3:.25 na:s2f3:.25 spend:s2f3:.5 it:s2f3:.5
+28 like:s2f3:.5 no:s2f3:.5 o-:s2f3:.25 ther:s2f1:.75 ~:s3f3:1 r:1 /
+29 #Verse_2 r:.5 It:s2f3:.5 was:s2f3:.5 a:s2f3:.5 crush:s3f0:1 / I:s3f3:.25 kept:s2f1:.5 say-:s2f3:.25
+30 ~:s2f3:.5 in',:s2f3:.25 I'ma:s2f3:.25 stay:s2f3:.5 in:s2f3:.5 touch:s3f0:1 r:1 /
+31 r:.25 But:s2f3:.25 that:s2f3:.5 thing:s2f3:.5 went:s2f3:.5 bust:s3f0:1 / So:s3f3:.25 I:s2f1:.5 gave:s2f3:.25
+32 ~:s2f3:.25 it:s2f3:.25 up,:s2f3:.5 r:1.5 / ooh:s2f6:.5 ~:s2f4:.5 ~:s2f3:.5 /
+33 r:.5 No:s2f3:.5 tricks,:s3f0:.5 no:s2f3:.5 bluff:s3f0:1 / I'm:s3f3:.25 just:s2f1:.5 bet-:s2f3:.25
+34 ~:s2f3:.25 ter:s2f3:.25 off:s2f3:.25 with-:s2f3:.25 out:s2f3:.5 them:s2f3:.5 cuffs:s3f0:1 / Yeah,:s3f3:.25 the:s2f1:.5 sun:s2f3:.25
+35 ~:s2f3:.5 won't:s2f3:.5 set:s2f3:.5 on:s2f3:.5 us:s3f0:.5 / Ooh,:s1f3:.5 ooh,:s1f3:.5 ooh,:s1f6:.5
+36 ~:s1f6:.5 ~:s1f8:.5 r:1 yeah,:s1f10:1 yeah:s1f8:.25 ~:s1f6:.25 ~:s1f3:.5 /
+37 #Pre-Chorus r:1 Went:s2f11:1 low,:s2f8:1 went:s2f11:1
+38 high:s2f3:1 / Still:s2f11:1 waters:s2f8:1 run:s2f11:1
+39 dry:s2f3:1 r:.5 / Got-:s2f3:.25 ta:s2f3:.25 get:s2f3:.5 back:s2f1:.5 in:s3f3:.5 the:s2f1:.25 groove:s2f3:.25
+40 ~:s2f3:1 r:.75 / I:s2f3:.5 ain't:s2f1:.25 e-:s2f1:.25 ver:s2f1:.25 wor-:s3f3:.25 ried:s3f2:.25 ~:s3f0:.5 /
+41 r:1 Went:s2f11:1 low,:s2f8:1 went:s2f11:1
+42 high:s2f3:1 / What:s2f11:1 mat-:s2f8:.5 ters:s2f8:.5 is:s2f13:1
+43 now:s2f13:.5 ~:s2f11:.25 ~:s2f8:.25 r:.5 / Get-:s2f3:.25 tin':s2f3:.25 right:s2f3:.5 back:s2f1:.5 in:s3f3:.5 the:s2f1:.25 mood:s2f3:.25
+44 ~:s2f3:1 r:1.25 / I:s2f6:.25 live:s2f6:.25 my:s2f6:.25 day:s2f6:.75 as:s2f6:.25
+45 #Chorus if:s2f6:.5 it:s2f8:.25 was:s2f6:.5 the:s2f3:.25 last:s2f3:1 / Live:s2f3:.25 my:s2f3:.25 day:s2f3:.5 as:s2f3:.5
+46 if:s2f1:.5 there:s2f3:.25 was:s2f1:.5 no:s3f3:.25 past:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+47 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 the:s2f3:.5
+48 way:s2f3:.5 I:s2f3:.5 wan-:s2f3:.25 na:s2f1:.75 r:.25 / Yeah,:s2f6:.25 I'-:s2f6:.25 ma:s2f6:.25 dance:s2f6:.75 my:s2f6:.25
+49 heart:s2f6:.5 out:s2f8:.25 'til:s2f6:.5 the:s2f3:.25 dawn:s2f3:1 / But:s2f3:.25 I:s2f3:.25 won't:s2f3:.5 be:s2f3:.5
+50 done:s2f1:.5 when:s2f3:.25 mor-:s2f1:.5 nin':s3f3:.25 comes:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+51 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Gon-:s2f3:.25 na:s2f3:.25 spend:s2f3:.5 it:s2f3:.5
+52 like:s2f3:.5 no:s2f3:.5 o-:s2f3:.25 ther:s2f1:.75 ~:s3f3:1 r:1 /
+53 #Bridge Now:s3f0:.5 I've:s2f3:.5 found:s2f1:.5 a-:s2f3:.5 no-:s2f1:.5 ther:s2f3:.25 crush:s3f0:.25 r:.75 / The:s3f0:.25
+54 lush:s3f0:.5 life's:s2f3:.5 gi-:s2f1:.5 ven:s2f3:.5 me:s2f1:.5 a:s2f3:.25 rush:s3f0:.25 r:1 /
+55 Had:s3f0:.5 one:s2f3:.5 chance:s2f1:.5 to:s2f3:.5 make:s2f1:.5 me:s2f3:.25 blush:s3f0:.25 r:1 /
+56 Se-:s2f3:.25 cond:s2f3:.25 time:s2f3:.25 is:s2f3:.25 one:s2f3:.5 too:s2f6:.25 late:s2f8:.25 r:2 /
+57 Now:s3f0:.5 I've:s2f3:.5 found:s2f1:.5 a-:s2f3:.5 no-:s2f1:.5 ther:s2f3:.25 crush:s3f0:.25 r:.75 / The:s3f0:.25
+58 lush:s3f0:.5 life's:s2f3:.5 gi-:s2f1:.5 ven:s2f3:.5 me:s2f1:.5 a:s2f3:.25 rush:s3f0:.25 r:1 /
+59 Had:s3f0:.5 one:s2f3:.5 chance:s2f1:.5 to:s2f3:.5 make:s2f1:.5 me:s2f3:.25 blush:s3f0:.25 r:1 /
+60 Se-:s2f3:.25 cond:s2f3:.25 time:s2f3:.25 is:s2f3:.25 one:s2f3:.5 too:s2f6:.25 late:s2f8:.25 r:2 /
+61 #Break r:4
+62 r:4
+63 r:4
+64 r:2.25 I:s2f6:.25 live:s2f6:.25 my:s2f6:.25 day:s2f6:.75 as:s2f6:.25
+65 #Chorus if:s2f6:.5 it:s2f8:.25 was:s2f6:.5 the:s2f3:.25 last:s2f3:1 / Live:s2f3:.25 my:s2f3:.25 day:s2f3:.5 as:s2f3:.5
+66 if:s2f1:.5 there:s2f3:.25 was:s2f1:.5 no:s3f3:.25 past:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+67 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 the:s2f3:.5
+68 way:s2f3:.5 I:s2f3:.5 wan-:s2f3:.25 na:s2f1:.75 r:.25 / Yeah,:s2f6:.25 I'-:s2f6:.25 ma:s2f6:.25 dance:s2f6:.75 my:s2f6:.25
+69 heart:s2f6:.5 out:s2f8:.25 'til:s2f6:.5 the:s2f3:.25 dawn:s2f3:1 / But:s2f3:.25 I:s2f3:.25 won't:s2f3:.5 be:s2f3:.5
+70 done:s2f1:.5 when:s2f3:.25 mor-:s2f1:.5 nin':s3f3:.25 comes:s2f1:1 / Do-:s2f3:.25 in':s2f3:.25 it:s2f3:.5 all:s2f3:.5
+71 night,:s2f3:.5 all:s2f3:.5 sum-:s2f3:.25 mer:s2f1:.75 r:.5 / Gon-:s2f3:.25 na:s2f3:.25 spend:s2f3:.5 it:s2f3:.5
+72 like:s2f3:.5 no:s2f3:.5 o-:s2f3:.25 ther:s2f1:.75 ~:s3f3:1 r:1 /
+73 #Outro Now:s3f0:.5 I've:s2f3:.5 found:s2f1:.5 a-:s2f3:.5 no-:s2f1:.5 ther:s2f3:.25 crush:s3f0:.25 r:.75 / The:s3f0:.25
+74 lush:s3f0:.5 life's:s2f3:.5 gi-:s2f1:.5 ven:s2f3:.5 me:s2f1:.5 a:s2f3:.25 rush:s3f0:.25 r:1 /
+75 Had:s3f0:.5 one:s2f3:.5 chance:s2f1:.5 to:s2f3:.5 make:s2f1:.5 me:s2f3:.25 blush:s3f0:.25 r:1 /
+76 Se-:s2f3:.25 cond:s2f3:.25 time:s2f3:.25 is:s2f3:.25 one:s2f3:.5 too:s2f6:.25 late:s2f8:.25 r:2 /
+77 Now:s3f0:.5 I've:s2f3:.5 found:s2f1:.5 a-:s2f3:.5 no-:s2f1:.5 ther:s2f3:.25 crush:s3f0:.25 r:.75 / The:s3f0:.25
+78 lush:s3f0:.5 life's:s2f3:.5 gi-:s2f1:.5 ven:s2f3:.5 me:s2f1:.5 a:s2f3:.25 rush:s3f0:.25 r:1 /
+79 Had:s3f0:.5 one:s2f3:.5 chance:s2f1:.5 to:s2f3:.5 make:s2f1:.5 me:s2f3:.25 blush:s3f0:.25 r:1 /
+80 Se-:s2f3:.25 cond:s2f3:.25 time:s2f3:.25 is:s2f3:.25 one:s2f3:.5 too:s2f6:.25 late:s2f8:.25 r:2 /
+81 r:4

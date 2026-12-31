@@ -1,0 +1,31 @@
+# Heart Of Glass's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| E | - | - | - | - | C# | C#m | E |
+# bars 9-16
+| - | C# | C#m | E | - | - | - | - |
+# bars 17-24
+| C# | C#m | E | - | C# | C#m | E | - |
+# bars 25-32
+| A | - | E | - | A | - | F# | B |
+# bars 33-40
+| - | - | E | - | - | C# | C#m | E |
+# bars 41-48
+| - | C# | C#m | E | - | A | - | E |
+# bars 49-56
+| - | A | - | E | - | A | - | E |
+# bars 57-64
+| - | A | - | E | - | A | - | F# |
+# bars 65-72
+| B | E | - | - | - | - | - | - |
+# bars 73-80
+| - | - | C# | C#m | E | - | C# | C#m |
+# bars 81-88
+| E | - | A | - | E | - | A | - |
+# bars 89-96
+| F# | B | A | - | E | - | A | - |
+# bars 97-104
+| F# | B | A | - | E | - | A | - |
+# bars 105-106
+| F# | B |

@@ -1,0 +1,115 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Murder On The Dancefloor, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+# The chords page does not show which bar the intro chords start in, so bar 1 is given an E of its own.
+title: Murder On The Dancefloor
+artist: Sophie Ellis-Bextor
+bpm: 118
+time: 4/4
+bars: 110
+beat: disco
+key: E
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/3.5 It's/.5/D#4 | mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/B3 bet-/.25/C#4 ter/.25/C#4 not/.5/D#4 kill/.5/E4 the/.25/F#4 groove/.25/G#4 | ~/1/G#4 _/.5
+D-/.5/G#4 J,/1/F#4 _/.5 gon-/.25/F#4 na/.25/E4 | burn/.5/F#4 this/.5/F#4 god-/.5/F#4 damn/.5/F#4 house/.5/F#4 right/.5/F#4 down/1/G#4
+| _/3.5 Oh,/.25/F#4 I/.25/F#4 |
+
+[Verse 1]
+know,/.5/F#4 I/.25/E4 know,/.25/E4 _/.25 I/.25/D#4 know,/.5/D#4
+I/.25/C#4 know,/.5/C#4 I/.25/B3 know,/.5/B3 I/.25/A3 know,/.25/A3 | _/.25 I/.25/G#3 know/.5/G#3 _/1.5
+A-/.25/C#4 bout/.75/E4 your/.5/G#4 | _/1.5 kind/.5/C#4 ~/1/E4 _/1
+| _/3.5 And/.5/F#4 | so,/.5/F#4 and/.25/E4 so,/.25/E4 _/.25 and/.25/D#4 so,/.5/D#4
+and/.25/C#4 so,/.5/C#4 and/.25/B3 so,/.5/B3 and/.25/A3 so,/.25/A3 | _/.25 and/.25/G#3 so/.5/G#3 _/1.25
+I'll/.5/C#4 have/.5/E4 to/.75/F#4 | _/1.5 play/.5/G4 ~/2/F#4 | ~/2/F#4 _/2
+| _/4 |
+
+[Pre-Chorus]
+_/1.5 If/.25/F#4 you/.25/E4 think/.5/F#4 you're/.5/G#4 get-/.25/F#4 ting/.25/E4 a-/.25/E4 way,/.25/F#4 | ~/.25/F#4 ~/.25/E4 ~/1/C#4
+I/1/G#4 will/.5/G#4 prove/.5/F#4 you/.25/E4 wrong/.25/E4
+| _/1.5 I'll/.5/E4 take/.5/F#4 you/.5/G#4 all/.25/F#4 the/.5/E4 way,/.25/F#4 | ~/.25/E4 ~/.75/C#4 _/.5
+boy,/1/F#4 just/.5/G#4 come/.25/F#4 a-/.5/E4 long/.25/E4 | ~/.5/E4 _/1
+Hear/1/F#4 me/.5/G#4 when/.25/F#4 I/.5/E4 say,/.25/F#4 | ~/.25/F#4 ~/.25/E4 ~/1/C#4 hey/2/F#4 ~/.5/G#4
+| _/3.5 It's/.5/C#4 |
+
+[Chorus]
+mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/B3 bet-/.25/C#4 ter/.25/C#4 not/.5/D#4 kill/.5/E4 the/.25/F#4 groove,/.25/G#4 | ~/1/G#4 _/3
+| hey-/1/F#4 hey,/1/E4 hey-/.75/F#4 hey/.75/E4
+It's/.5/D#4 | mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/B3 bet-/.25/C#4 ter/.25/C#4 not/.5/D#4 steal/.5/E4 the/.25/F#4 moves/.25/G#4 | ~/1.5/G#4
+D-/.5/G#4 J,/1/F#4 _/.5 gon-/.25/F#4 na/.25/E4 | burn/.5/F#4 this/.5/F#4 god-/.5/F#4 damn/.5/F#4 house/.5/F#4 right/.5/F#4 down/1/G#4
+| _/3.25 Oh,/.25/F#4 I/.5/F#4 |
+
+[Verse 2]
+know,/.5/F#4 I/.25/E4 know,/.25/E4 _/.25 I/.25/D#4 know,/.5/D#4
+I/.25/C#4 know,/.5/C#4 I/.25/B3 know,/.5/B3 I/.25/A3 know,/.25/A3 | _/.25 I/.25/G#3 know/.5/G#3 _/1.25
+there/.5/C#4 may/.75/E4 be/.5/G#4 | _/1.5 o-/.5/C#4 thers/1/E4 _/1
+| _/3.5 And/.5/F#4 | so,/.5/F#4 and/.25/E4 so,/.25/E4 _/.25 and/.25/D#4 so,/.5/D#4
+and/.25/C#4 so,/.5/C#4 and/.25/B3 so,/.5/B3 and/.25/A3 so,/.25/A3 | _/.25 and/.25/G#3 so/.5/G#3 _/.5
+You'll/.5/G#4 ~/.5/C#4 just/.5/C#4 have/.5/E4 to/.5/F#4 | _/1.5 pray/.5/G4 ~/2/F#4 | ~/2/F#4 _/2
+| _/4 |
+
+[Pre-Chorus]
+_/1.5 If/.25/F#4 you/.25/E4 think/.5/F#4 you're/.5/G#4 get-/.25/F#4 ting/.25/E4 a-/.25/E4 way,/.25/F#4 | ~/.25/F#4 ~/.25/E4 ~/1/C#4
+I/1/G#4 will/.5/G#4 prove/.5/F#4 you/.25/E4 wrong/.25/E4
+| _/1.5 I'll/.5/E4 take/.5/F#4 you/.5/G#4 all/.25/F#4 the/.5/E4 way,/.25/F#4 | ~/.25/E4 ~/.75/C#4 _/.5
+stay/1/F#4 a-/.5/G#4 no-/.25/F#4 ther/.5/E4 song/.25/E4 | ~/.5/E4 _/1
+I'll/.5/E4 blow/.5/F#4 you/.5/G#4 all/.25/F#4 a-/.5/E4 way,/.25/F#4 | ~/.25/F#4 ~/.25/E4 ~/1/C#4 hey/2/F#4 ~/.5/G#4
+| _/3.5 It's/.5/C#4 |
+
+[Chorus]
+mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/B3 bet-/.25/C#4 ter/.25/C#4 not/.5/D#4 kill/.5/E4 the/.25/F#4 groove,/.25/G#4 | ~/1/G#4 _/3
+| hey-/1/F#4 hey,/1/E4 hey-/.75/F#4 hey/.75/E4
+It's/.5/C#4 | mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/B3 bet-/.25/C#4 ter/.25/C#4 not/.5/D#4 steal/.5/E4 the/.25/F#4 moves/.25/G#4 | ~/1.5/G#4
+D-/.5/G#4 J,/1/F#4 _/.5 gon-/.25/F#4 na/.25/E4 | turn/.5/F#4 this/.5/F#4 house/.5/F#4 a-/.5/F#4 round/.5/F#4 some-/.5/F#4 how/1/G#4
+| Mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/G#4 you/.5/G#4 bet-/.25/G#4 ter/.25/G#4 not/.5/G#4 kill/.5/G#4 the/.25/E4 groove,/.25/E4 | ~/.5/E4 ~/.5/C#4 _/3
+| hey-/1/F#4 hey,/.5/E4 ~/.5/C#4 hey-/.75/F#4 hey/.75/E4
+It's/.5/C#4 | mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 ~/1/D#4
+| _/1.25 But/.25/B3 you/.5/F#4 bet-/.25/G#4 ter/.25/G#4 not/.5/G#4 steal/.5/G#4 the/.25/E4 moves/.25/E4 | ~/1.5/E4
+D-/.5/G#4 J,/1/F#4 _/.5 gon-/.25/F#4 na/.25/E4 | burn/.5/F#4 this/.5/F#4 god-/.5/F#4 damn/.5/F#4 house/.5/F#4 right/.5/F#4 down/.75/G#4 ~/.25/E4 | ~/1/E4 _/3
+|
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Pre-Chorus]
+_/1.5 Don't/.5/F#4 think/.5/F#4 you'll/.5/G#4 get/.25/F#4 a-/.75/E4 | way,/.25/F#4 ~/.25/E4 ~/1/C#4
+I/1/G#4 will/.5/G#4 prove/.5/F#4 you/.25/E4 wrong/.25/E4
+| _/1.5 I'll/.5/E4 take/.5/F#4 you/.5/G#4 all/.25/F#4 the/.5/E4 way,/.25/F#4 | ~/.25/E4 ~/.75/C#4 _/.5
+boy,/1/F#4 just/.5/G#4 come/.25/F#4 a-/.5/E4 long/.25/E4 | ~/.5/E4 _/1
+Hear/1/F#4 me/.5/G#4 when/.25/F#4 I/.5/E4 say,/.25/F#4 | ~/.25/F#4 ~/.25/E4 ~/1/C#4 hey/2/F#4 ~/.5/G#4
+| _/3.5 It's/.5/C#4 |
+
+[Interlude]
+mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/C#4 bet-/.25/C#4 ter/.25/C#4 not/.5/D#4 kill/.5/E4 the/.25/F#4 groove/.25/G#4 | ~/1/G#4 _/3
+| _/3.5 It's/.5/C#4 | mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/B3 bet-/.25/C#4 ter/.25/C#4 not/.5/D#4 steal/.5/E4 the/.25/F#4 moves/.25/G#4 | ~/1.5/G#4
+D-/.5/G#4 J,/1/F#4 _/.5 gon-/.25/F#4 na/.25/E4 | burn/.5/F#4 this/.5/F#4 god-/.5/F#4 damn/.5/F#4 house/.5/F#4 right/.5/F#4 down/.5/G#4
+It's/.5/D#4 |
+
+[Chorus]
+mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/B3 bet-/.25/G#4 ter/.25/G#4 not/.5/G#4 kill/.5/G#4 the/.25/E4 groove,/.25/E4 | ~/.5/E4 ~/.5/C#4 _/3
+| hey-/1/F#4 hey,/.5/E4 ~/.5/C#4 hey-/.75/F#4 hey/.75/E4
+It's/.5/C#4 | mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/2/C#4
+| _/1.25 But/.25/B3 you/.5/F#4 bet-/.25/G#4 ter/.25/G#4 not/.5/G#4 steal/.5/G#4 the/.25/E4 moves/.25/E4 | ~/1.5/E4
+D-/.5/G#4 J,/1/F#4 _/.5 gon-/.25/F#4 na/.25/E4 | burn/.5/F#4 this/.5/F#4 god-/.5/F#4 damn/.5/F#4 house/.5/F#4 right/.5/F#4 down/.5/G#4
+It's/.5/D#4 | mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/1/C#4 _/1
+| _/1.25 But/.25/B3 you/.5/G#4 bet-/.25/G#4 ter/.25/G#4 not/.5/G#4 kill/.5/G#4 the/.25/E4 groove,/.25/E4 | ~/.5/E4 ~/1/F#4 _/2.5
+| hey-/1/F#4 hey,/.5/E4 ~/.5/C#4 hey-/.75/F#4 hey/.75/E4
+It's/.5/C#4 |
+
+[Outro]
+mur-/.25/D#4 der/.25/D#4 on/.25/D#4 the/.25/D#4 dance-/1/F#4 floor/2/C#4
+| _/1.25 But/.25/B3 you/.5/F#4 bet-/.25/G#4 ter/.25/G#4 not/.5/G#4 steal/.5/G#4 the/.25/E4 moves/.25/E4 | ~/1.5/E4
+D-/.5/G#4 J,/1/F#4 _/.5 gon-/.25/F#4 na/.25/E4 | burn/.5/F#4 this/.5/F#4 god-/.5/F#4 damn/.5/F#4 house/.5/F#4 right/.5/F#4 down/.5/G#4
+Oh,/.25/F#4 I/.25/F#4 | know,/.5/F#4 I/.25/E4 know,/.5/E4 I/.25/D#4 know,/.5/D#4
+I/.25/C#4 know,/.5/C#4 I/.25/B3 know,/.5/B3 I/.25/A3 know,/.25/A3 | _/.25 I/.25/G#3 know/.5/G#3 _/.25
+But/.25/B3 you/.5/B3 bet-/.25/G#4 ter/.25/G#4 not/.5/G#4 kill/.5/G#4 the/.25/E4 groove/.25/E4 |

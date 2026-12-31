@@ -1,0 +1,132 @@
+// Can't Get You Out Of My Head, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The sheet has 8 bars before the voice. The first 4 are left out here, so the song starts at sheet bar 5.
+// Words cut off in vocals.pdf come from the chords page.
+title: Can't Get You Out Of My Head
+artist: Kylie Minogue
+bpm: 126
+key: Dm
+beat: disco
+chords: Dm Dm Am Am Dm Dm Am Am Dm Dm Am Am Dm Dm Am Am
+chords: Dm Dm Am Am Dm Dm Am Am Dm Dm Am Am Dm Dm Am Am
+chords: Bb A Abdim7 A Gm6 Gm6 Asus4 Asus4 Dm Dm Am Am Dm Dm Am Am
+chords: Bb Bb Asus4 Asus4 Dm Dm Am Am Dm Dm Am Am Dm Dm Am Am
+chords: Dm Dm Am Am Bb A Abdim7 A Gm6 Gm6 Asus4 Asus4 Dm Dm Am Am
+chords: Dm Dm Am Am Dm Dm Am Am Bb Bb Asus4 Asus4 Dm Dm Am Am
+chords: Dm Dm Am Am Dm Dm Am Am Dm Dm Am Am Dm Dm Am Am
+chords: Dm Dm Am Am
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #La_La_La La:s1f1:1 la:s1f1:1 la,:s1f1:1 r:.5 la:s1f1:.5
+6 r:.5 la:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+7 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+8 r:.5 la:s1f0:1 la:s1f0:.5 la:s1f0:1 la:s2f3:1 /
+9 La:s1f1:1 la:s1f1:1 la,:s1f1:1 r:.5 la:s1f1:.5
+10 r:.5 la:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+11 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+12 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1
+13 #Verse_1 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+14 head:s2f3:1 r:1 / Boy,:s2f1:1 your:s2f3:1
+15 lov-:s1f0:1 in':s1f0:.5 is:s2f3:.5 all:s1f0:1 I:s1f1:1
+16 think:s1f0:.5 a-:s2f3:.5 bout:s2f3:1 / I:s2f3:1 just:s1f0:1
+17 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+18 head:s2f3:1 r:1 / Boy,:s2f1:1 it's:s2f3:1
+19 more:s1f0:1 than:s1f0:.5 I:s2f3:.5 dare:s1f0:1 to:s1f1:1
+20 think:s1f0:.5 a-:s2f3:.5 bout:s2f3:1 r:2 /
+21 #La_La_La La:s1f1:1 la:s1f1:1 la,:s1f1:1 r:.5 la:s1f1:.5
+22 r:.5 la:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+23 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+24 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1
+25 #Verse_2 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+26 head:s2f3:1 r:1 / Boy,:s2f1:1 your:s2f3:1
+27 lov-:s1f0:1 in':s1f0:.5 is:s2f3:.5 all:s1f0:1 I:s1f1:1
+28 think:s1f0:.5 a-:s2f3:.5 bout:s2f3:1 / I:s2f3:1 just:s1f0:1
+29 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+30 head:s2f3:1 r:1 / Boy,:s2f1:1 it's:s2f3:1
+31 more:s1f0:1 than:s1f0:.5 I:s2f3:.5 dare:s1f0:1 to:s1f1:1
+32 think:s1f0:.5 a-:s2f3:.5 bout:s2f3:1 r:2 /
+33 #Pre-Chorus E-:s1f1:2 very:s2f3:2
+34 night,:s1f0:4 /
+35 e-:s1f0:2.5 ve-:s2f3:1 ry:s1f1:.5
+36 ~:s1f1:.5 day:s1f0:3 r:.5 /
+37 Just:s1f0:1.5 to:s2f3:1.5 be:s1f1:1
+38 there:s1f0:1.5 in:s2f3:1.5 your:s1f1:1
+39 ~:s1f1:.5 arms:s1f0:3.5
+40 ~:s1f0:1 r:.5 / Won't:s1f5:1 you:s1f7:.5 ~:s1f5:1
+41 ~:s1f5:1 #Chorus stay?:s1f8:3
+42 ~:s1f8:4
+43 ~:s1f7:3 r:1 /
+44 r:2 Won't:s1f5:1 you:s1f7:.5 ~:s1f5:.5
+45 ~:s1f5:1 lay?:s1f8:3
+46 ~:s1f8:3 ~:s1f10:1
+47 ~:s1f10:1 ~:s1f7:3
+48 ~:s1f7:1 r:.5 / Stay:s1f3:1.5 for-:s1f1:1
+49 e-:s1f0:1.5 ver:s2f3:1.5 and:s1f1:1
+50 e-:s1f0:1.5 ver:s2f3:1.5 / and:s1f1:1
+51 e-:s1f0:1.5 ver:s2f3:1.5 and:s1f1:1
+52 e-:s1f0:1.5 ver:s2f3:2.5 /
+53 #La_La_La La:s1f1:1 la:s1f1:1 la,:s1f1:1 r:.5 la:s1f1:.5
+54 r:.5 la:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+55 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+56 r:.5 la:s1f0:1 la:s1f0:.5 la:s1f0:1 la:s2f3:1 /
+57 La:s1f1:1 la:s1f1:1 la,:s1f1:1 r:.5 la:s1f1:.5
+58 r:.5 la:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+59 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+60 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1
+61 #Verse_3 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+62 head:s2f3:1 r:1 / Boy,:s2f1:1 your:s2f3:1
+63 lov-:s1f0:1 in':s1f0:.5 is:s2f3:.5 all:s1f0:1 I:s1f1:1
+64 think:s1f0:.5 a-:s2f3:.5 bout:s2f3:1 / I:s2f3:1 just:s1f0:1
+65 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+66 head:s2f3:1 r:1 / Boy,:s2f1:1 it's:s2f3:1
+67 more:s1f0:1 than:s1f0:.5 I:s2f3:.5 dare:s1f0:1 to:s1f1:1
+68 think:s1f0:.5 a-:s2f3:.5 bout:s2f3:1 r:2 /
+69 #Pre-Chorus There's:s1f1:2 a:s2f3:2
+70 dark:s1f0:4
+71 sec-:s1f0:2.5 ret:s2f3:1 in:s1f1:.5
+72 ~:s1f1:.5 me:s1f0:3 r:.5 /
+73 Don't:s1f0:1.5 leave:s2f3:1.5 me:s1f1:1
+74 locked:s1f0:1.5 in:s2f3:1.5 your:s1f1:1
+75 ~:s1f1:.5 heart:s1f0:3.5
+76 ~:s1f0:1 r:.5 / Set:s1f5:1 me:s1f7:.5 ~:s1f5:1
+77 ~:s1f5:1 #Chorus free,:s1f8:3
+78 ~:s1f8:4
+79 ~:s1f7:3 r:1 /
+80 r:2 feel:s1f5:1 the:s1f7:.5 ~:s1f5:.5
+81 ~:s1f5:1 need:s1f8:3
+82 ~:s1f8:3 in:s1f10:1
+83 ~:s1f10:1 me:s1f7:3
+84 ~:s1f7:1 r:.5 / Set:s1f5:1 me:s1f7:.5 ~:s1f5:1
+85 ~:s1f5:1 free:s1f8:3
+86 ~:s1f8:4
+87 ~:s1f7:4
+88 ~:s1f7:1 r:.5 / Stay:s1f3:1.5 for-:s1f1:1
+89 e-:s1f0:1.5 ver:s2f3:1.5 and:s1f1:1
+90 e-:s1f0:1.5 ver:s2f3:1.5 / and:s1f1:1
+91 e-:s1f0:1.5 ver:s2f3:1.5 and:s1f1:1
+92 e-:s1f0:1.5 ver:s2f3:2.5 /
+93 #Outro La:s1f1:1 la:s1f1:1 la,:s1f1:1 r:.5 la:s1f1:.5
+94 r:.5 la:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+95 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+96 r:.5 la:s1f0:1 la:s1f0:.5 la:s1f0:1 la:s2f3:1 /
+97 La:s1f1:1 la:s1f1:1 la,:s1f1:1 r:.5 la:s1f1:.5
+98 r:.5 la:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+99 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+100 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1
+101 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+102 head:s2f3:.5 / La:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+103 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+104 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1
+105 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+106 head:s2f3:.5 / La:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+107 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+108 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1
+109 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+110 head:s2f3:.5 / La:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+111 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+112 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1
+113 can't:s1f1:1 get:s1f0:.5 you:s2f3:.5 out:s1f0:.5 of:s2f3:.5 my:s1f1:1
+114 head:s2f3:.5 / La:s1f1:1 la:s1f1:.5 la:s1f1:1 la:s1f3:1 /
+115 La:s1f0:1 la:s1f0:1 la,:s1f0:1 r:.5 la:s1f0:.5
+116 r:.5 la:s1f0:1 la:s1f0:1/6 la:s1f0:1/6 la:s1f0:1/6 / I:s1f0:1 just:s2f3:1

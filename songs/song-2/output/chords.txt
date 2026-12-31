@@ -1,0 +1,21 @@
+# Song 2's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 |
+# bars 9-16
+| F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 |
+# bars 17-24
+| F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 |
+# bars 25-32
+| F Eb | Ab Bb C C | F Eb | Ab Bb C C | F Eb | Ab Bb C C | F | Ab |
+# bars 33-40
+| Db | Ab | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 |
+# bars 41-48
+| F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F5 Eb5 | Ab5 Bb5 C5 C5 | F Eb | Ab Bb C C |
+# bars 49-56
+| F Eb | Ab Bb C C | F Eb | Ab Bb C C | F | Ab | Db | Ab |
+# bars 57-64
+| F Eb | Ab Bb C C | F Eb | Ab Bb C C | F Eb | Ab Bb C C | F Eb | Ab Bb C C |
+# bars 65-65
+| - |

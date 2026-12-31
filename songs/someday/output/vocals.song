@@ -1,0 +1,70 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Someday, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+# The chords page lists seven chords for the nine bars of intro, so the first A is held one bar longer.
+title: Someday
+artist: The Strokes
+bpm: 106
+time: 4/4
+bars: 83
+beat: rock
+key: A
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/3.5 In/.5/E3 |
+
+[Verse 1]
+ma-/1/A3 ny/1/A3 ways,/1.5/A3 they'll/.5/A3 | miss/.5/G#3 the/.5/G#3 good/.5/G#3 old/1/A3 days/1.5/G#3
+| Some-/.75/C#4 day,/1.75/B3 _/1.5 | some-/.75/B3 day/1.75/A3 _/1
+Yeah,/.25/A3 it/.25/A3 | hurts/1/A3 to/1/A3 say,/1.5/A3 but/.5/A3 | I/.5/G#3 want/.5/G#3 you/.5/G#3 to/1/A3 stay/1.5/G#3
+| Some-/.75/C#4 times,/1.75/B3 _/1.5 | some-/.75/B3 times/1.75/A3 _/1
+When/.5/E3 | we/1/A3 was/1/A3 young,/1.5/A3 oh/.5/A3 | man,/.5/G#3 did/.5/G#3 we/.5/G#3 have/1/A3 fun/1.5/G#3
+| Al-/.75/C#4 ways,/1.75/B3 _/1.5 | al-/.75/B3 ways/1.75/A3 _/1.5
+| Pro-/1/A3 mi-/1/A3 ses,/1.5/A3 they/.5/A3 | break/.5/G#3 be-/.5/G#3 fore/.5/G#3 they're/1/A3 made/1.5/G#3
+| Some-/.75/C#4 times,/1.75/B3 _/1.5 | some-/.75/B3 times/1.75/A3 _/1
+Oh,/.5/E4 |
+
+[Chorus]
+Ma-/.5/C#4 ya/.5/C#4 says/.5/C#4 I'm/.5/C#4 lack-/.5/B3 ing/.5/A3 in/.5/B3 depth/.5/C#4 | ~/4/C#4
+| _/.5 I/1/A3 will/.5/B3 do/.75/C#4 my/.75/B3 best/.5/A3 | ~/2/A3 _/1.5
+You/.5/B3 | say/.5/C#4 you/.5/C#4 wan-/.5/C#4 na/.5/C#4 stay/.5/B3 by/.5/A3 my/.5/B3 side/.5/C#4 | ~/4/C#4
+| _/.5 Dar-/.5/A3 lin',/.5/A3 your/.5/B3 head's/.75/C#4 not/.75/B3 right/.5/A3 | ~/2/A3 _/1.5
+See,/.25/C#4 a-/.25/E4 | lone/.25/C#4 we/.5/C#4 stand,/.25/C#4 to-/.25/C#4 ge-/.5/C#4 ther/.25/C#4 we/.25/E4 fall/.75/E4 a-/1/F#4 | part/.5/C#4 _/2
+Yeah,/.5/C#4 ~/.5/B3 ~/.5/A3 | I/1/D3 think/.5/A3 I'll/.5/B3 be/.75/C#4 al-/.75/B3 ~/.5/A3 | right/2/A3 _/1.5
+I'm/.5/E4 | work-/.5/C#4 ing/.5/C#4 so/.5/C#4 I/.5/C#4 won't/.5/B3 have/.5/A3 to/.5/B3 try/.5/C#4 | ~/1/C#4 so/1/F#4 hard/1/C#4 ~/1/B3
+| _/.5 Ta-/.5/A3 bles,/.5/A3 they/.5/B3 turn/.75/C#4 some-/.75/B3 times/.5/A3 | ~/2/A3
+Oh,/1/A3 some-/.5/A3 day/.5/A3 | ~/.5/A3 ~/3.5/E3
+
+[Bridge]
+| _/4 | _/.5
+No,/.5/C#4 I/.5/C#4 ain't/.5/B3 was-/.5/C#4 tin'/.5/B3 no/.5/C#4 more/.5/B3 | ~/.5/B3 time/.75/E4 ~/.75/D4 ~/.75/C#4 ~/.75/B3 ~/.5/A3
+|
+
+[Break]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/3.5 And/.5/E3 |
+
+[Verse 2]
+now/1/A3 my/1/A3 fears/1.5/A3
+They/.5/G#3 | come/.5/G#3 to/.5/G#3 me/.5/G#3 in/1/A3 threes/1.5/G#3
+| So,/.75/C#4 I/1.75/B3 _/1.5 | Some-/.75/B3 times/1.75/A3 _/1
+Say,/.5/A3 | Fate/1/A3 my/1/A3 friend,/1.5/A3
+You/.5/A3 | say/.5/G#3 the/.5/G#3 stran-/.5/G#3 gest/1/A3 things/1.5/G#3
+| I/.75/C#4 find,/1.75/B3 _/1.5 | some-/.75/B3 times/1.75/A3 _/1
+Oh,/.5/E3 |
+
+[Chorus]
+Ma-/.5/C#4 ya/.5/C#4 says/.5/C#4 I'm/.5/C#4 lack-/.5/B3 ing/.5/A3 in/.5/B3 depth/.5/C#4 | ~/4/C#4
+| _/1 I/.5/A3 will/.5/B3 try/.75/C#4 my/.75/B3 best/.5/A3 | ~/2/A3 _/1.5
+You/.5/B3 | say/.5/C#4 you/.5/C#4 wan-/.5/C#4 na/.5/C#4 stay/.5/B3 by/.5/A3 my/.5/B3 side/.5/C#4 | ~/4/C#4
+| _/.5 Dar-/.5/A3 lin',/.5/A3 your/.5/B3 head's/.75/C#4 not/.75/B3 right/.5/A3 | ~/2/A3 _/1.5
+See,/.25/C#4 a-/.25/E4 | lone/.25/C#4 we/.5/C#4 stand,/.25/C#4 to-/.25/C#4 ge-/.5/C#4 ther/.25/C#4 we/.25/E4 fall/.75/E4 a-/1/F#4 | part/.5/C#4 _/2
+Yeah,/.5/C#4 ~/.5/B3 ~/.5/A3 | I/1/D3 think/.5/A3 I'll/.5/B3 be/.75/C#4 al-/.75/B3 ~/.5/A3 | right/2/A3 _/1.5
+I'm/.5/E4 | work-/.5/C#4 ing/.5/C#4 so/.5/C#4 I/.5/C#4 won't/.5/B3 have/.5/A3 to/.5/B3 try/.5/C#4 | ~/1/C#4 so/1/F#4 hard/1/C#4 ~/1/B3
+| _/.5 Ta-/.5/A3 bles,/.5/A3 they/.5/B3 turn/.75/C#4 some-/.75/B3 times/.5/A3 | ~/2/A3 _/1.5
+Some-/.5/A3 | ~/.5/A3
+
+[Outro]
+day/3.5/E3 | _/4 | _/.5
+No,/.5/C#4 I/.5/C#4 ain't/.5/B3 was-/.5/C#4 tin'/.5/B3 no/.5/C#4 more/.5/B3 | ~/.5/B3 time/.75/E4 ~/.75/D4 ~/.75/C#4 ~/.75/B3 ~/.5/A3
+| _/4 | _/4 |

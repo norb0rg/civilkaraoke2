@@ -9,6 +9,7 @@
     9   bass + rhythm synth      no script; MIDI In Channel 9
    10   drums, from the player   role: Play as is
    15   chords, from the player  (steers the scale; silent)
+        some songs send a bass line here instead, one note at a time: it does not steer, only the key does
    16   song key, from the player (steers the scale; silent)
 
   Channel 16 also accepts a normal MIDI keyboard as a manual backup:
@@ -102,9 +103,16 @@ function chordNote(pitch, on) {
   for (var p in chordHeld) if (chordHeld[p] - since > 120) { fromHeld(); stale = false; return; }
 }
 
+// One note on its own is a bass line and not a chord. It must not steer: held notes would jump after the bass.
+function harmony() {
+  var n = 0;
+  for (var x in chord) n++;
+  return n > 1 ? chord : {};
+}
+
 // ---------- allowed notes ----------
 function allowedNotes() {
-  var ok = [], i;
+  var ok = [], i, chord = harmony();
   for (i = 0; i < 12; i++) ok.push(false);
   if (!(chordOnly && !isEmpty(chord))) {
     for (i = 0; i < 7; i++) ok[(MAJOR[i] + parentMajor(songKey)) % 12] = true;
@@ -167,7 +175,7 @@ function press(event) {
 // When the chord changes, notes still held move with it. The new note starts
 // just before the old one stops, so a mono synth with glide slides between them.
 function moveHeld() {
-  var name = songKey + ":", ok = [], i, p, n, to, offs = [], stillOn = {};
+  var name = songKey + ":", ok = [], i, p, n, to, offs = [], stillOn = {}, chord = harmony();
   for (i = 0; i < 12; i++) { ok.push(!!chord[i]); if (chord[i]) name += i + ","; }
   if (name === lastChord) return;
   lastChord = name;
@@ -203,7 +211,7 @@ function HandleMIDI(event) {
 
   if (event.channel === KEY_CH) {
     if (isOn) setKey(event.pitch % 12 + (event.pitch >= 60 ? 12 : 0));
-    // controller 20: how the song is sung. 0 Regular, 1 Tuned, 2 Key Chimera
+    // controller 20: how the song is sung. 0 Regular, 1 Tuned, 2 Key Chimera, 3 Chimera
     else if (event instanceof ControlChange && event.number === 20) { inKeyMode = event.value === 2; if (inKeyMode && muteInKey) allOff(); }
     return;
   }

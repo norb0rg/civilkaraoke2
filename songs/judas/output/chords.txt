@@ -1,0 +1,35 @@
+# Judas's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Ab | Fm | Cm | Bb | Ab | Fm | Cm | Bb |
+# bars 9-16
+| Cm | - | - | - | - | - | - | Ab |
+# bars 17-24
+| Cm | - | - | - | - | - | - | Ab |
+# bars 25-32
+| - | Fm | Cm | Bb | Ab | Fm | Cm | Bb |
+# bars 33-40
+| Ab | Bb | Eb | Cm | Ab | Bb | Eb | Cm |
+# bars 41-48
+| Ab | Fm | Cm | Bb | Ab | Fm | Cm | Bb |
+# bars 49-56
+| Cm | - | - | Ab | Cm | - | - | - |
+# bars 57-64
+| - | - | - | Ab | - | Fm | Cm | Bb |
+# bars 65-72
+| Ab | Fm | Cm | Bb | Ab | Bb | Eb | Cm |
+# bars 73-80
+| Ab | Bb | Eb | Cm | Ab | Fm | Cm | Bb |
+# bars 81-88
+| Ab | Fm | Cm | Bb | Cm | - | - | - |
+# bars 89-96
+| - | - | - | - | - | - | - | - |
+# bars 97-104
+| Ab | Fm | Cm | Bb | Ab | Fm | Cm | Bb |
+# bars 105-112
+| Cm | - | Ab | Bb | Eb | Cm | Ab | Bb |
+# bars 113-120
+| Eb | Cm | Ab | Fm | Cm | Bb | Ab | Fm |
+# bars 121-126
+| Cm | Bb | Cm | - | - | Ab |

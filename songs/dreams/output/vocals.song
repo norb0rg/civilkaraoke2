@@ -1,0 +1,75 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Dreams, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Left out to keep the waiting short: 5 of the 9 bars before the voice, 4 of the 8 bars between the first chorus
+# and verse 2 (sheet bars 56, 58, 60, 61), and the very last bar.
+# The page writes the chorus chords as F7M, G7 and Fadd9. Bends are written as the plain fret. Words cut off come from the chords page.
+title: Dreams
+artist: Fleetwood Mac
+bpm: 120
+time: 4/4
+bars: 118
+beat: rock
+key: Am
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/1 Now/1/A3 there/.5/C4 you/1/D4 go/.5/E4 | ~/.5/E4 ~/.5/D4 a-/.5/D4 gain,/1/C4
+You/.5/A3 say/1/C4 | _/1 you/.5/A3 want/1/C4 your/.5/A3 free-/1/D4 | ~/.5/D4 ~/.5/A3 dom./1/A3 _/2
+| _/1 Well/1/A3 who/.5/C4 am/1/D4 I/.5/E4 | ~/.5/E4 ~/.5/D4 to/.5/D4 keep/1/C4 you/.5/D4 down?/1/A3 | ~/1/A3 _/3
+| _/4 | _/1 It's/.5/A4 on-/1/A4 ly/.5/G4 right/.5/C5 ~/.5/B4 | ~/1/B4 that/.5/A4 you/1/A4 should/1.5/G4 | play/1/E4 the/.5/E4 way/1/E4 you/1/E4 feel/.5/E4 | ~/.5/E4 ~/.5/A3 it,/1/A3
+_/1.5 But/.5/A3 | lis-/.5/E4 ten/1.5/D4 care-/1/C4 ful-/.5/A3 ly/.5/E4 | ~/.5/E4 ~/1.5/D4 to/.5/C4 the/.5/A3 sound/1/D4 | ~/1/C4 _/1.5 of/.5/G3 your/.5/G3 lone-/.5/E4 | ~/1/E4 li-/1/D4 ness./1/C4
+Like/.5/C4 a/.5/A3 |
+
+[Pre-Chorus]
+heart-/1/D4 beat/1/C4 drives/1/C4 you/.5/D4 mad,/.5/D4 | ~/.5/D4 ~/1.5/C4
+_/.5 In/.5/A3 the/.5/A3 still-/.5/E4 | ~/.5/E4 ness/1/D4 of/1.5/C4 re-/.5/D4 mem-/.5/E4 | be-/.5/D4 ring,/.5/D4 ~/.5/C4 ~/.5/A3
+What/.5/C4 you/.5/C4 had,/1/D4 | ~/2/C4 _/2 | _/1.5 and/.5/A3 what/.5/C4 you/.5/D4 lost,/1/D4 | ~/2/C4 _/2
+| _/1.5 And/.5/A3 what/.5/C4 you/.5/C4 had,/1/A4 | ~/2/G4 _/2 | _/1.5 and/.5/D4 what/.5/D4 you/.5/E4 lost./.5/D4 ~/.5/C4 | ~/2/C4 _/2
+| _/3 Oh,/1/E4 |
+
+[Chorus]
+thun-/1/E4 der/1/E4 on-/.5/E4 ly/.5/C4 _/.5 hap-/.5/E4 | ~/1/E4 pens/1/D4 when/.5/C4 it's/1/C4 rain-/.5/D4 | ~/1/D4 ing./1/A3 _/2
+| _/4 | Play-/.5/E4 ers/.5/E4 _/1 on-/.5/E4 ly/1/E4 love/.5/A4 | ~/1/A4 you/1/G4 when/.5/E4 they're/1/E4 play-/.5/E4 | ~/1/E4 ing./.5/D4 ~/1.5/C4 _/1
+| _/3 Say,/1/E4 | wo-/.5/E4 men,/.5/A3 _/1 they/.5/E4 will/1/A3 come/.5/E4 | ~/1/E4 and/1/D4 they/.5/C4 will/1/G3 go./.5/B3 | ~/.5/B3 ~/1.5/A3 _/2
+| _/4 | When/1/E4 the/.5/E4 rain/1/E4 wash-/1/E4 es/.5/A4 | ~/1/A4 you/1/G4 clean/1/E4 you'll/1/E4 | know./.5/D4 ~/1.5/C4 _/2
+| _/3 You'll/1/E4 |
+
+[Interlude]
+know./.25/E4 ~/.25/D4 ~/1.5/C4 _/2
+| _/4 | _/4 | _/4 |
+
+[Verse 2]
+_/1 Now/1/A3 here/.5/C4 I/1/D4 go/.5/E4 | ~/.5/E4 ~/.5/D4 a-/.5/D4 gain,/1/C4
+I/.5/A3 see/1/C4 | _/1 the/.5/A3 crys-/1/C4 tal/.5/A3 vi-/1/D4 | ~/.5/D4 ~/.5/A3 sion./1/A3 _/2
+| _/1 I/1/A3 keep/.5/C4 my/1/D4 vi-/.5/E4 | ~/.5/E4 ~/.5/D4 sions/1/D4 to/.5/C4 my-/1/G3 self./.5/A3 | ~/1/A3 _/3
+| _/4 | _/1 It's/.5/A4 on-/1/A4 ly/.5/G4 me/.5/C5 ~/.5/B4 | ~/1/B4 who/.5/A4 wants/1/A4 to/1.5/G4 | wrap/1/E4 a-/.5/D4 round/1/E4 your/1/E4 dreams./.5/E4 | ~/1/E4
+And/1/A3 _/2 | have/1/E4 you/1/D4 a-/.5/C4 ny/1/A3 dreams/.5/E4 | ~/.5/E4 ~/.5/D4 you'd/1/D4 like/1/C4 to/.5/G3 sell?/.5/A3 | ~/1/A3
+_/1.5 Dreams/.5/G3 of/.5/G3 lone-/.5/E4 | ~/1/E4 li-/1/D4 ness./1/C4
+Like/.5/C4 a/.5/A3 |
+
+[Pre-Chorus]
+heart-/1/D4 beat/1/C4 drives/1/C4 you/.5/D4 mad,/.5/D4 | ~/.5/D4 ~/1.5/C4
+_/.5 In/.5/A3 the/.5/A3 still-/.5/E4 | ~/1/E4 ness/1/D4 of/1/C4 re-/.5/D4 mem-/.5/E4 | be-/.5/D4 ring,/.5/D4 ~/.5/C4 ~/.5/A3
+What/.5/C4 you/.5/C4 had,/1/D4 | ~/2/C4 _/2 | _/1.5 and/.5/A3 what/.5/C4 you/.5/D4 lost,/.5/D4 ~/.5/C4 | ~/1/C4 _/3
+| _/1.5 And/.5/A3 what/.5/C4 you/.5/C4 had,/1/A4 | ~/2/G4 _/2 | _/1 and/1/G4 what/.5/D4 you/.5/E4 lost./.5/D4 ~/.5/C4 | ~/2/C4 _/2
+| _/4 |
+
+[Chorus]
+Thun-/1/E4 der/1/E4 on-/.5/E4 ly/.5/C4 _/.5 hap-/.5/E4 | ~/1/E4 pens/1/D4 when/.5/C4 it's/1/C4 rain-/.5/D4 | ~/1/D4 ing./1/C4 _/2
+| _/4 | Play-/.5/E4 ers/.5/E4 _/1 on-/.5/E4 ly/1/E4 love/.5/A4 | ~/1/A4 you/1/G4 when/.5/E4 they're/1/E4 play-/.5/E4 | ~/1/E4 ing./.5/D4 ~/1.5/C4 _/1
+| _/4 | Wo-/.5/E4 men,/.5/A3 _/1 they/.5/E4 will/1/A3 come/.5/E4 | ~/1/E4 and/1/D4 they/.5/C4 will/1/G3 go./.5/B3 | ~/.5/B3 ~/1.5/A3 _/2
+| _/4 | When/1/E4 the/.5/E4 rain/1/E4 wash-/1/E4 es/.5/A4 | ~/1/A4 you/1/G4 clean/1/E4 you'll/1/E4 | know./1/D4 ~/1/C4 _/2
+| _/3 Oh,/1/E4 | thun-/1/E4 der/1/E4 on-/.5/E4 ly/.5/C4 _/.5 hap-/.5/E4 | ~/1/E4 pens/1/D4 when/.5/C4 it's/1/C4 rain-/.5/D4 | ~/1/D4 ing./1/A3 _/2
+| _/4 | Play-/.5/E4 ers/.5/E4 _/1 on-/.5/E4 ly/1/E4 love/.5/A4 | ~/1/A4 you/1/G4 when/.5/E4 they're/1/E4 play-/.5/E4 | ~/1/E4 ing./.5/D4 ~/1.5/C4 _/1
+| _/2.5 They/.5/E4 say/1/E4 | Wo-/.5/E4 men,/.5/A3 _/1 they/.5/E4 will/1/A3 come/.5/E4 | ~/1/E4 and/1/D4 they/.5/C4 will/1/G3 go./.5/B3 | ~/.5/B3 ~/.5/C4 ~/.5/B3 ~/.5/G3 ~/1/A3 _/1
+| _/4 | When/1/E4 the/.5/E4 rain/1/E4 wash-/1/E4 es/.5/A4 | ~/1/A4 you/1/G4 clean/1/E4 you'll/1/E4 | know./1/D4 ~/1/C4 _/2
+| _/2 You'll/2/E4 |
+
+[Outro]
+know./1/D4 ~/1/C4 _/2
+| _/2 You/.5/E4 will/1.5/E4 | know./1/D4 ~/1/C4
+_/1.5 Oh./.5/C5 | ~/.5/C5 ~/.5/B4 ~/.5/A4 ~/.5/A4 ~/.5/G4 ~/.5/G4 You'll/.5/F4 ~/.5/D4 | know./1/D4 ~/1/C4 _/2
+| _/4 |

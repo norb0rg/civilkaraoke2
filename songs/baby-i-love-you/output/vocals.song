@@ -1,0 +1,85 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Baby I Love You, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The sheet has a capo on the first fret, so every note is one semitone above the number in the tab. The chords page is already in the sounding key.
+# The chords page writes G#, C# and D#; the key is Ab, so they are written Ab, Db and Eb here. They are the same chords.
+# The spoken notes (x in the tab) have no pitch there; they are given the note of the word before.
+# The intro lists two rounds of chords for six bars, so the first two bars hold Ab.
+# Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+title: Baby I Love You
+artist: Ramones
+bpm: 108
+time: 4/4
+bars: 100
+beat: rock
+key: Ab
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/2 Have/.5/G#3 I/1/G#3 e-/.5/G#3 | ~/.5/G#3 ver/1/G3 told/1/F3 you/1.5/G3
+| _/1.5 How/.5/C4 good/.5/A#3 it/1/C4 feels/.5/C#4 | ~/.5/C#4 to/1/C#4 hold/1/C4 you?/1.5/A#3
+| _/1.5 It/.5/G#3 is-/.5/G#3 n't/1/G#3 ea-/.5/G#3 | ~/.5/G#3 sy/1/G3 _/.5 to/.5/F3 ex-/1/G3 plain/.5/G3 | ~/1/G#3 _/3 | _/4 |
+
+[Pre-Chorus]
+_/1.5 And/.5/C4 though/.5/A#3 I'm/1/C4 real-/.5/C#4 | ~/.5/C#4 ly/1/C4 try-/1/A#3 ing/1.5/C4
+| _/1.5 I/.5/C#4 think/.5/C#4 I/1/C#4 may/.5/D#4 | ~/.5/D#4 start/1/C#4 cry-/1/G#3 ing/1.5/A#3
+| _/1.5 My/.5/C4 heart/.5/A#3 can't/1/C4 wait/.5/C#4 | ~/.5/C#4 a-/1/C4 no-/1/A#3 ther/1/G#3 day/.5/G#3 | ~/1/A#3 _/1.5
+When/.5/A#3 you/.5/A#3 kiss/.5/C4 | ~/.5/C4 me/.5/A#3 I/.5/A#3 just/.5/A#3 got/.5/A#3 to/1/A#3
+Kiss/.5/C4 | ~/.5/C4 me/.5/C4 I/.5/C4 just/.5/C4 got-/.5/C4 ta/1/C4
+Kiss/.5/C4 | ~/.5/C4 me/.5/C4 I/.5/G#3 just/.5/F3 got-/.5/G#3 ta/1/A#3 say/.5/A#3 | ~/1/G#3
+
+[Chorus]
+Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love,/1/G#3 _/1 I/.5/C4 love/.5/A#3 on-/.5/G#3 ly/.5/A#3 | you/1/G#3 _/3
+| _/4 |
+
+[Verse 2]
+_/2 I/.5/G#3 can't/1.5/G#3 | live/.5/G#3 with-/1/G3 out/1/F3 you/1.5/G3
+| _/1.5 I/.5/C4 love/.5/C4 eve-/.5/C4 ry-/.5/C4 thing/.5/C#4 | ~/.5/C#4 a-/1/C#4 bout/1/C4 you/1.5/G#3
+| _/2 I/.5/G#3 can't/1/G#3 help/.5/G#3 | ~/.5/G#3 it/.5/G3 if/.5/G3 I/.5/F3 feel/.5/F3 this/1/G3 way/.5/G3 | ~/1/G#3 _/3 | _/4 |
+
+[Pre-Chorus]
+_/1.5 Oh,/.5/C4 I'm/.5/A#3 so/1/C4 glad/.5/C#4 | ~/.5/C#4 I/1/C4 found/1/A#3 you/1.5/C4
+| _/1.5 I/.5/C#4 want/.5/C#4 my/1/C#4 arms/.5/D#4 | ~/1/D#4 a-/.5/C#4 round/1/G#3 you/1.5/A#3
+| _/1.5 I/.5/C4 love/.5/A#3 to/1/C4 hear/.5/C#4 | ~/.5/C#4 you/1/C4 call/1/A#3 my/1/G#3 name/.5/G#3 | ~/1/A#3 _/1.5
+Oh,/1/A#3 tell/.5/C4 | ~/.5/C4 me/.5/A#3 that/.5/A#3 you/.5/A#3 feel/1/A#3 _/.5
+Tell/.5/C4 | ~/.5/C4 me/.5/C4 that/.5/C4 you/.5/C4 feel/1/C4 _/.5
+Tell/.5/C4 | ~/.5/C4 me/.5/C4 that/.5/A#3 you/.5/G#3 feel/.5/G#3 the/1/A#3 same/.5/F3 | ~/1/G#3
+
+[Chorus]
+Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love,/1/G#3 _/1 I/.5/C4 love/.5/A#3 on-/.5/G#3 ly/.5/A#3 | you/1/G#3 _/3
+| _/4 |
+
+[Bridge]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Pre-Chorus]
+_/1.5 Oh,/.5/C4 I'm/.5/A#3 so/1/C4 glad/.5/C#4 | ~/.5/C#4 I/1/C4 found/1/A#3 you/1.5/C4
+| _/1.5 I/.5/C#4 want/.5/C#4 my/1/C#4 arms/.5/D#4 | ~/1/D#4 a-/.5/C#4 round/1/G#3 you/1.5/A#3
+| _/1.5 I/.5/C4 love/.5/A#3 to/1/C4 hear/.5/C#4 | ~/.5/C#4 you/1/C4 call/1/A#3 ~/.5/G#3 my/.5/C4 ~/.5/G#3 | name/1/A#3 _/1.5
+Oh,/1/A#3 tell/.5/C4 | ~/.5/C4 me/.5/A#3 that/.5/A#3 you/.5/A#3 feel/1/A#3 _/.5
+Tell/.5/C4 | ~/.5/C4 me/.5/C4 that/.5/C4 you/.5/C4 feel/1/C4 _/.5
+Tell/.5/C4 | ~/.5/C4 me/.5/C4 that/.5/A#3 you/.5/A#3 feel/.5/F4 the/1/C4 same/.5/D#4 | ~/.5/D#4 ~/.5/F4
+
+[Chorus]
+Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+|
+
+[Fade Out]
+_/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+| _/1 Ba-/1.5/C4 by,/.5/C4 I/1/A#3 | love/1.5/G#3 you/1.5/A#3 _/1
+|

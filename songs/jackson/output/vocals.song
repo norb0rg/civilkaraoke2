@@ -1,0 +1,78 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Jackson, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# It is a duet, and the sheet writes both voices where they sing together. Only one can be kept here:
+# the lower one in verse 1, the end of verse 5 and the outro, and the upper one in bars 66-74,
+# because those are the ones that carry the same tune as when each singer is alone.
+# Small notes in brackets are bends (bars 15, 18, 45, 76 and 79); how the time is shared there is a guess.
+# In bar 31 "gonna" shares one note, which is cut in half.
+# The words of bars 30-34, 66-69 and 84-87 are cut off in vocals.pdf and come from the chords page.
+title: Jackson
+artist: Johnny Cash and June Carter
+bpm: 128
+time: 4/4
+bars: 88
+beat: rock
+key: C
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+We/.5/G3 got/1.5/G3 mar-/.5/G3 ried/.5/G3 in/.5/G3 a/.5/E3 | fe-/.75/G3 ver,/.75/A3 _/2.5
+| hot-/.5/G3 ter/.5/G3 than/.5/G3 a/.5/E3 pep-/.5/G3 per/1.5/G3 | sprout,/.5/E3 ~/.5/C3 _/3
+| We've/.5/G3 been/1.5/G3 tal-/.5/G3 kin'/.5/G3 'bout/.5/G3 ~/.5/E3 | _/1 Jack-/1/G3 son/1/A3 _/1
+| e-/.5/A#3 ver/.5/A3 since/.5/G3 the/.5/E3 fire/1/G3 went/1/E3 | out/2/D#3
+I'm/.75/E3 goin'/.75/C3 to/.5/G2 | Jack-/.75/A2 son,/.75/C3 _/2.5
+| _/.5 I'm/.5/G2 gon-/.5/G2 na/.5/A2 mess/.5/A2 a-/1.5/C3 | round,/.5/D3 ~/.25/D#3 ~/.25/D3 _/3
+| _/1 Yeah,/1/D#3 I'm/.75/E3 goin'/.75/C3 to/.5/G2 | Jack-/.75/A2 son,/.75/C3 _/2.5
+| _/.5 Look/.5/G2 out/1/A2 Jack-/1/D3 ~/.25/D#3 ~/.25/D3 son/.5/C3 | town./1/C3 _/2.5
+
+[Verse 2]
+Well,/.5/G4 | go/.5/G4 on/1.5/G4 down/1/G4 to/.5/G4 ~/.5/E4 | Jack-/.75/G4 son;/.75/G4 _/2.5
+| go/.75/G4 ahead/.75/G4 and/.5/G4 wreck/1/G4 your/1/A4 | health./1/E4 _/2.5
+Go/.5/G4 | play/1/G4 your/1/G4 hand/1/G4 you/1/G4 | big-/.75/G4 tal-/.75/G4 kin'/.5/G4 man,/.75/G4
+make/.75/G4 a/.5/G4 | big/1/A#4 fool/1/G4 of/.5/D#4 ~/.5/D4 your-/.5/C4 ~/.5/G3 | self,/2/C4
+Yeah,/.75/D4 go/.75/E4 to/.5/C4 | Jack-/.75/C4 son/.75/C4 _/2.5
+| _/1.5 go/.5/C4 comb/1/D4 your/1/C4 | hair!/1/E4 _/1.5
+Hon-/.5/E3 ey,/.5/E3 I'm/.5/E3 | gon-/.375/E3 na/.375/E3 snow-/.75/E3 ball/1.5/C3 _/1 | Jack-/.75/A2 son./.75/C3 _/2.5
+| _/1 See/1/E4 if/1/E4 I/1/D4 | care./1/C4 _/2.5
+
+[Verse 3]
+When/.5/G3 | I/.5/G3 breeze/1.5/G3 in-/.5/G3 to/.5/G3 that/.5/G3 ~/.5/E3 | ci-/.75/G3 ty,/.75/A3 _/2.5
+| peop-/.5/G3 le/.5/G3 gon-/.5/G3 na/.5/E3 stoop/.5/G3 and/1.5/G3 | bow./.5/E3 ~/.5/C3 _/3
+| All/.5/G3 them/1.5/G3 wo-/.5/G3 men/.5/G3 gon-/.5/G3 na/.5/E3 | make/1/G3 me,/1/A3 _/2
+| teach/.5/A#3 'em/.5/A3 what/.5/G3 they/.5/E3 don't/1/G3 know/1/E3 | how,/2/D#3
+I'm/.75/E3 goin'/.75/C3 to/.5/G2 | Jack-/.75/A2 son,/.75/C3 _/2.5
+| _/.5 you/.5/G2 turn-/.5/G2 a/.5/A2 loose-/.5/A2 a/.5/C3 my/1/C3 | coat./.5/D3 ~/.25/D#3 ~/.25/D3 _/3
+| _/1 'Cos/1/D#3 I'm/.75/E3 goin'/.75/C3 to/.5/G2 | Jack-/.75/A2 son./.75/C3 _/2.5
+| _/.5 Good-/.5/E4 bye,/.5/E4 that's/.5/E4 all/1/E4 she/1/D4 | wrote./1/C4 _/1.5
+
+[Verse 4]
+But/1/G4 they'll/.5/G4 | laugh/1/G4 at/1/G4 you/1/G4 in/.5/G4 ~/.5/E4 | Jack-/.75/G4 son,/.75/G4 _/1
+and/.5/G4 I'll/.5/G4 be/.5/G4 | dancin'/.75/G4 on/.75/G4 a/.5/G4 Po-/1/G4 ny/1/A4 | Keg./1/E4 _/2.5
+They'll/.5/G4 | lead/.5/G4 you/.5/G4 'round/1/G4 town/.75/G4 like/.75/G4 a/.5/G4 | scal-/.75/G4 ded/.75/G4 hound,/1.25/G4
+With/.75/G4 your/.5/G4 | tail/1/A#4 tucked/1/G4 bet-/.5/D#4 ween/.5/D4 your/.5/C4 ~/.5/G3 | legs,/2/C4
+Yeah,/.75/D4 go/.75/E4 to/.5/C4 | Jack-/.75/A3 son,/.75/C4 _/2.5
+| _/1.5 you/.5/C4 big-/1/D4 tal-/.5/C4 kin'/.5/C4 | man./1/E4 _/3
+| _/.5 And/.5/E4 I'll/.5/E4 be/.5/E4 wai-/.75/E4 tin'/.75/D4 in/.5/C4 | Jack-/.75/A3 son,/.75/C4 _/2.5
+| _/.5 be-/.5/A3 hind/.5/G3 my/.5/G3 Jay-/1/E4 pan/1/D4 | Fan,/1/C4 _/3
+|
+
+[Verse 5]
+Well/3/C4 now,/1/C4 | we/.5/G4 got/1.5/G4 mar-/.5/G4 ried/.5/G4 in/.5/G4 a/.5/G4 | fe-/.75/G4 ver,/.75/A4 _/2.5
+| hot-/.5/G4 ter/.5/G4 than/.5/G4 a/.5/E4 pep-/.5/G4 per/1.5/G4 | Sprout,/1/G4 _/3
+| We've/.5/G4 been/1.5/G4 tal-/.5/G4 kin'/.5/G4 'bout/.5/G4 ~/.5/E4 | _/1 Jack-/1/G4 son,/1/G4 _/1
+| e-/.5/A#4 ver/.5/A4 since/.5/G4 the/.5/E4 fire/1/G4 went/1/E4 | out/1/E4 _/1
+I'm/.75/E4 goin'/.75/E4 to/.5/E4 | Jack-/.75/C4 son,/.75/C4 _/2.5
+| _/.5 and/1/G2 that's/.5/A2 a/.5/A2 ~/1.5/C3 | fact./.5/D3 ~/.25/D#3 ~/.25/D3 _/3
+| _/1 Yeah,/1/D#3 we're/.75/E3 goin'/.75/C3 to/.5/G2 | Jack-/.75/A2 son,/.75/C3 _/2.5
+| _/.5 ain't/.5/G2 never/1/A2 co-/1/D3 ~/.25/D#3 ~/.25/D3 min'/.5/C3 | back./1/C3 _/3
+|
+
+[Outro]
+_/2.5 Well,/.5/E3 ~/1/D3 | we/.5/E3 got/1.5/D3 mar-/.5/E3 ried/.5/D3 in/.5/E3 a/.5/D3 | fe-/.5/E3 ver,/1/D3 _/2.5
+| hot-/.25/E3 ter/.25/D3 than/1/E3 a/.5/D3 pep-/.5/E3 per/1.5/E3 | sprout'/1.5/C3 _/2
+And/.5/E3 | we've/.5/E3 been/1/E3 tal-/1/E3 kin'/.5/D3 'bout/.5/E3 ~/.5/D3 | _/1 Jack-/1/E3 son,/1/D3 _/1
+| _/4 |

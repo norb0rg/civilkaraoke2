@@ -1,0 +1,149 @@
+// The Best, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The song goes up a whole step, from F to G, at the sax solo. The key here is the one it starts in.
+// Left out to keep the waiting short: 3 of the 7 bars of sax solo (sheet bars 81, 82, 85) and 6 of the 9 bars of the
+// interlude (107-112). The notes without words in sheet bars 64, 68, 96, 100, 122 and 126 are left as rests.
+// Words cut off in vocals.pdf come from the chords page.
+title: The Best
+artist: Tina Turner
+bpm: 105
+key: F
+beat: rock
+chords: F F F F F F F F F F F F Dm Dm Bb Bb
+chords: F F F F F F F F Dm Dm Bb C F F F F
+chords: Dm Dm C C F F F F Dm Dm C C F F F F
+chords: F F F F Dm Dm Bb C F F F F Dm Dm C C
+chords: F F F F Dm Dm C C Bb Bb Dm Dm Bb Bb C D
+chords: G G Em D D G G G G Em Em D D G G G
+chords: G Em Em D D G G D D G G G G Em Em D
+chords: D G G G G Em Em D D G G G G Em Em D
+chords: D G
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:3.75 I:s3f2:.25
+5 #Verse_1 call:s2f1:.5 you:s2f1:.5 r:.5 when:s2f1:.25 I:s2f1:.25 need:s2f3:.5 you,:s2f3:.5 r:.5 my:s2f3:.5
+6 heart's:s2f5:1 on:s2f5:.5 fire:s2f6:1 ~:s2f3:.25 ~:s2f1:.5 r:.75 /
+7 r:4
+8 r:3.5 You:s3f2:.5
+9 come:s2f1:1 to:s2f1:.5 me,:s2f1:.5 come:s2f3:1 to:s2f3:.5 me:s2f3:.5
+10 wild:s2f5:1 and:s2f5:.5 wired:s2f6:1 ~:s2f3:.25 ~:s2f1:.5 r:.75 /
+11 r:4
+12 r:2 Oh,:s1f1:.5 you:s1f1:.5 come:s1f1:.5 to:s1f1:.5
+13 #Pre-Chorus me,:s1f1:1 r:3 /
+14 r:.5 give:s1f5:.5 me:s1f3:.5 e-:s1f3:.5 very-:s1f1:.5 thing:s1f1:.5 ~:s3f2:.5 I:s3f3:.5
+15 ~:s3f3:.5 need:s3f3:1 r:2.5 /
+16 r:3 Give:s2f1:.25 me:s2f1:.25 a:s2f1:.25 life:s2f1:.25
+17 ~:s2f1:.5 #Verse_2 time:s2f1:.5 r:.5 of:s2f3:.5 prom-:s2f3:.25 i-:s2f3:.25 ses:s2f3:.5 r:.5 and:s2f3:.25 a:s2f3:.25
+18 world:s2f5:1 of:s2f5:.5 dreams:s2f6:1 ~:s2f3:.25 ~:s2f1:.5 r:.75 /
+19 r:4
+20 r:3 Speak:s2f1:.25 the:s2f1:.25 lan-:s2f1:.5
+21 ~:s2f1:.5 guage:s2f1:.5 of:s2f1:.5 love:s2f3:1 like:s2f3:.75 you:s2f3:.75
+22 know:s2f5:.5 what:s2f5:.5 it:s2f6:.5 means:s2f6:1 ~:s2f3:.25 ~:s2f1:.5 r:.75 /
+23 r:4
+24 r:1.5 Mm,:s2f6:1 and:s2f6:.25 it:s2f6:.25 can't:s2f6:.5 be:s2f6:.5
+25 #Pre-Chorus wrong,:s1f1:1 r:3 /
+26 r:.5 take:s1f5:.5 my:s1f3:.5 heart:s1f3:1 and:s1f1:.5 make:s1f1:.5 it:s1f1:.5
+27 strong,:s1f1:.5 ~:s3f3:1 babe:s3f3:.5 r:2 /
+28 r:1.5 You're:s3f5:.5 sim-:s1f6:.5 ply:s1f6:.5 the:s1f6:.5 best,:s1f5:.5
+29 ~:s1f5:1 #Chorus r:3 /
+30 r:2 bet-:s1f5:.5 ter:s1f5:.5 than:s1f5:.5 ~:s1f5:.5
+31 all:s1f5:.5 ~:s1f1:.5 the:s1f1:.5 rest:s1f1:.5 r:2 /
+32 r:2 Bet-:s1f5:.5 ter:s1f5:.5 than:s1f5:.5 ~:s1f5:.5
+33 a-:s1f5:.5 ~:s1f1:.5 ny-:s1f1:.5 one,:s1f1:.5 r:2 /
+34 r:2 a-:s1f1:.5 ny-:s1f1:.5 one:s1f1:.5 I:s1f1:.5
+35 e-:s1f1:.5 ver:s2f1:1 met:s2f1:.5 r:2 /
+36 r:1.5 I'm:s3f5:.5 stuck:s1f6:.5 on:s1f6:.75 your:s1f6:.75
+37 heart,:s1f5:.5 ~:s1f1:1 r:2.5 /
+38 r:1.5 I:s1f1:.5 hang:s1f5:.5 on:s1f5:.5 e-:s1f5:.5 very:s1f5:.5
+39 word:s1f5:.5 ~:s1f3:.5 you:s1f1:.5 say:s1f1:.5 r:2 /
+40 r:2 Tear:s1f1:.5 us:s1f1:.5 a-:s1f1:.5 ~:s1f1:.5
+41 part,:s2f3:.5 r:3.5 /
+42 r:2 ba-:s1f1:.5 by,:s1f1:.5 I:s1f1:.5 would:s1f1:.5
+43 rath-:s2f3:.75 er:s2f1:.75 be:s2f3:.5 dead:s2f1:2 /
+44 r:3 In:s2f1:.25 your:s2f1:.25 heart:s2f1:.5
+45 ~:s2f1:.5 #Verse_3 r:.5 I:s2f1:.25 see:s2f1:.125 the:s2f1:.125 start:s2f3:1 r:.25 of:s2f3:.25 e-:s2f3:.25 very:s2f3:.25 night:s2f5:.5
+46 ~:s2f5:.75 and:s2f5:.25 e-:s2f5:.25 very:s2f5:.25 day:s2f6:1 ~:s2f3:.25 ~:s2f1:.5 r:.75 /
+47 r:4
+48 r:3 In:s2f1:.25 your:s2f1:.25 eyes:s2f1:.5
+49 ~:s2f1:.5 ~:s2f1:.5 r:.25 I:s2f1:.25 get:s2f1:.5 lost,:s2f3:1 r:.25 I:s2f3:.25 get:s2f3:.5
+50 washed:s2f5:1 a-:s2f5:.5 way:s2f6:1 ~:s2f3:.25 ~:s2f1:.5 r:.75 /
+51 r:4
+52 r:2.5 Just:s1f5:.75 as:s1f5:.75
+53 #Pre-Chorus long:s1f5:.75 ~:s1f3:.75 ~:s1f3:.5 here:s1f3:.75 in:s1f1:.75 your:s1f1:.5
+54 arms:s1f1:.75 I:s1f1:.75 could:s1f1:.5 be:s1f1:1 in:s1f1:.5 no:s1f1:.5
+55 ~:s1f1:.5 bet-:s1f1:.5 ter:s3f3:.5 place:s3f3:.5 r:2 /
+56 r:1.5 You're:s3f5:.5 sim-:s1f6:.5 ply:s1f6:.5 the:s1f6:.5 best,:s1f5:.5
+57 ~:s1f5:1 #Chorus r:3 /
+58 r:2 bet-:s1f5:.5 ter:s1f5:.5 than:s1f5:.5 ~:s1f5:.5
+59 all:s1f5:.5 ~:s1f1:.5 the:s1f1:.5 rest:s1f1:.5 r:2 /
+60 r:2 Bet-:s1f5:.5 ter:s1f5:.5 than:s1f5:.5 ~:s1f5:.5
+61 a-:s1f5:.5 ~:s1f1:.5 ny-:s1f1:.5 one,:s1f1:.5 r:2 /
+62 r:2 a-:s1f1:.5 ny-:s1f1:.5 one:s1f1:.5 I:s1f1:.5
+63 e-:s1f1:.5 ver:s2f1:1 met:s2f1:.5 r:2 /
+64 r:2 I'm:s1f6:.5 stuck:s1f6:.5 on:s1f6:.5 your:s1f6:.5
+65 heart,:s1f5:.5 ~:s1f1:1 r:2.5 /
+66 r:1.5 I:s1f1:.5 hang:s1f5:.5 on:s1f5:.5 e-:s1f5:.5 very:s1f5:.5
+67 word:s1f5:.5 ~:s1f3:.5 you:s1f1:.5 say:s1f1:.5 r:2 /
+68 r:2 Tear:s1f5:.5 us:s1f3:.5 a-:s1f1:.5 part,:s1f1:.5
+69 ~:s1f1:.5 ~:s2f1:.5 r:3 /
+70 r:2 ba-:s1f1:.5 by,:s1f1:.5 I:s1f1:.5 would:s1f1:.5
+71 rath-:s2f3:.5 er:s2f1:1 be:s2f3:1 dead:s2f1:1.5 /
+72 r:4
+73 #Bridge r:.5 Each:s1f6:.5 time:s1f6:.5 you:s1f6:.5 leave:s1f6:.5 me:s1f6:.5 I:s1f6:.5 start:s1f6:.5
+74 los-:s1f6:.5 ing:s1f5:.5 con-:s1f3:.5 trol:s1f6:1.5 / r:.5 You're:s2f1:.5
+75 walk-:s1f5:.5 ing:s1f5:.5 a-:s1f5:.5 way:s1f5:1 with:s1f3:.5 my:s1f1:.5 heart:s1f5:.5
+76 ~:s1f5:.5 and:s1f3:.5 my:s1f1:.5 soul:s1f5:1.5 r:1 /
+77 r:1 I:s1f6:.5 can:s1f6:.5 feel:s1f6:.5 you:s1f6:.5 e-:s1f6:.5 ven:s1f6:.5
+78 when:s1f6:.5 I'm:s1f5:.5 a-:s1f3:.5 lone:s1f6:1.5 r:1 /
+79 r:.5 Oh,:s1f8:1 ba-:s1f8:1 by,:s1f5:.5 r:1
+80 r:.5 don't:s1f10:.5 let:s1f10:.5 go:s1f10:1.5 r:1 /
+81 #Sax_Solo r:4
+82 r:4
+83 r:4
+84 r:4
+85 r:.5 You're:s1f10:.5 sim-:s1f10:1.5 ply:s1f8:.5 the:s1f8:.5 best,:s1f7:.5
+86 ~:s1f7:1 #Chorus r:3 /
+87 r:2 bet-:s1f7:.5 ter:s1f7:.5 than:s1f7:.5 ~:s1f7:.5
+88 all:s1f7:.5 ~:s1f3:.5 the:s1f3:.5 rest:s1f3:.5 r:2 /
+89 r:2 Bet-:s1f7:.5 ter:s1f7:.5 than:s1f7:.5 ~:s1f7:.5
+90 a-:s1f7:.5 ~:s1f3:.5 ny-:s1f3:.5 one,:s1f3:.5 r:2 /
+91 r:2 a-:s1f3:.5 ny-:s1f3:.5 one:s1f3:.5 I:s1f3:.5
+92 e-:s1f3:.5 ver:s2f3:1 met:s2f3:.5 r:2 /
+93 r:1.5 I'm:s1f8:.5 stuck:s1f8:.5 on:s1f8:.75 your:s1f8:.75
+94 heart,:s1f7:.5 ~:s1f3:1 r:2.5 /
+95 r:1.5 I:s1f3:.5 hang:s1f7:.5 on:s1f7:.5 e-:s1f7:.5 very:s1f7:.5
+96 word:s1f7:.5 ~:s1f5:.5 you:s1f3:.5 say:s1f3:.5 r:2 /
+97 r:2 Tear:s1f7:.5 us:s1f5:.5 a-:s1f3:.5 part,:s1f3:.5
+98 ~:s1f3:.5 ~:s2f3:.5 r:3 /
+99 r:2 ba-:s1f3:.5 by,:s1f3:.5 I:s1f3:.5 would:s1f3:.5
+100 rath-:s2f5:.5 er:s2f3:1 be:s2f5:1 dead:s2f3:1.5 /
+101 r:2.5 You're:s1f8:.5 the:s1f8:.5 best:s1f7:.5 /
+102 #Interlude r:4
+103 r:4
+104 r:4
+105 r:.5 Oh:s1f10:1 you're:s1f8:.5 sim-:s1f8:.5 ply:s1f8:.5 the:s1f8:.5 best,:s1f7:.5
+106 ~:s1f7:1 #Chorus r:3 /
+107 r:2 bet-:s1f7:.5 ter:s1f7:.5 than:s1f7:.5 ~:s1f7:.5
+108 all:s1f7:.5 ~:s1f3:.5 the:s1f3:.5 rest:s1f3:.5 r:2 /
+109 r:2 Bet-:s1f7:.5 ter:s1f7:.5 than:s1f7:.5 ~:s1f7:.5
+110 a-:s1f7:.5 ~:s1f3:.5 ny-:s1f3:.5 one,:s1f3:.5 r:2 /
+111 r:2 a-:s1f3:.5 ny-:s1f3:.5 one:s1f3:.5 I:s1f3:.5
+112 e-:s1f3:.5 ver:s2f3:1 met:s2f3:.5 r:2 /
+113 r:1.5 I'm:s1f8:.5 stuck:s1f8:.5 on:s1f8:.75 your:s1f8:.75
+114 heart,:s1f7:.5 ~:s1f3:1 r:2.5 /
+115 r:1.5 I:s1f3:.5 hang:s1f7:.5 on:s1f7:.5 e-:s1f7:.5 very:s1f7:.5
+116 word:s1f7:.5 ~:s1f5:.5 you:s1f3:.5 say:s1f3:.5 r:2 /
+117 r:2 Tear:s1f7:.5 us:s1f5:.5 a-:s1f3:.5 part,:s1f3:.5
+118 ~:s1f3:.5 ~:s2f3:.5 r:3 /
+119 r:2 ba-:s1f3:.5 by,:s1f3:.5 I:s1f3:.5 would:s1f3:.5
+120 rath-:s2f5:.5 er:s2f3:1 be:s2f5:1 dead:s2f3:1.5 /
+121 r:2 Oh:s1f8:.5 you're:s1f8:.5 the:s1f8:.5 best,:s1f7:.5
+122 ~:s1f7:1 #Outro_Chorus r:3 /
+123 r:2 bet-:s1f7:.5 ter:s1f7:.5 than:s1f7:.5 ~:s1f7:.5
+124 all:s1f7:.5 ~:s1f3:.5 the:s1f3:.5 rest:s1f3:.5 r:2 /
+125 r:2 Bet-:s1f7:.5 ter:s1f7:.5 than:s1f7:.5 ~:s1f7:.5
+126 a-:s1f7:.5 ~:s1f3:.5 ny-:s1f3:.5 one,:s1f3:.5 r:2 /
+127 r:2 a-:s1f3:.5 ny-:s1f3:.5 one:s1f3:.5 I:s1f3:.5
+128 e-:s1f3:.5 ver:s2f3:1 met:s2f3:.5 r:2 /
+129 r:1 Oh:s1f10:1.5 you're:s1f8:.5 the:s1f8:.5 best:s1f7:.5
+130 ~:s1f7:1 r:3 /

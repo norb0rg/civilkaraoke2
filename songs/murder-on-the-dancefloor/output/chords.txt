@@ -1,0 +1,31 @@
+# Murder On The Dancefloor's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| E | E B | F#m7 Asus2 | E B | F#m7 Asus2 | E B | F#m7 Asus2 | E B |
+# bars 9-16
+| F#m7 Asus2 | - | G#m7 | Gm7 | F#m7 | Gm7 | G#m7 | Gm7 |
+# bars 17-24
+| F#m7 | E | - | E B | F#m7 Asus2 | E B | F#m7 Asus2 | E B |
+# bars 25-32
+| F#m7 Asus2 | - | G#m7 | Gm7 | F#m7 | Gm7 | G#m7 | Gm7 |
+# bars 33-40
+| F#m7 | E | - | G#m7 | Gm7 | F#m7 | Gm7 | G#m7 |
+# bars 41-48
+| Gm7 | F#m7 | E | - | E B | F#m7 Asus2 | E B | F#m7 Asus2 |
+# bars 49-56
+| E B | F#m7 Asus2 | - | G#m7 | Gm7 | F#m7 | Gm7 | G#m7 |
+# bars 57-64
+| Gm7 | F#m7 | E | G#m7 | Gm7 | F#m7 | Gm7 | G#m7 |
+# bars 65-72
+| Gm7 | F#m7 | E | - | G#m7 | Gm7 | F#m7 | Gm7 |
+# bars 73-80
+| G#m7 | Gm7 | F#m7 | E | - | E B | F#m7 Asus2 | E B |
+# bars 81-88
+| F#m7 Asus2 | E B | F#m7 Asus2 | - | E B | F#m7 Asus2 | E B | F#m7 Asus2 |
+# bars 89-96
+| E B | F#m7 Asus2 | E B | F#m7 Asus2 | G#m7 | Gm7 | F#m7 | Gm7 |
+# bars 97-104
+| G#m7 | Gm7 | F#m7 | E | G#m7 | Gm7 | F#m7 | Gm7 |
+# bars 105-110
+| G#m7 | Gm7 | F#m7 | E | G#m7 | - |

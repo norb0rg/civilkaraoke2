@@ -1,0 +1,111 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Toxic, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# The words of bars 40-42, 76-79, 111-113 and 117 are cut off in vocals.pdf and come from the chords page.
+# The sheet squeezes "derWith" under one note in bars 38, 72, 98 and 106. "un-der" is spread over the
+# beat before it instead, which is on the same pitch, so that "With" can have that note to itself.
+# In bar 102 "xic?With" is squeezed the same way, and there the one note is cut in half.
+# Bar 55 has a small note in brackets with no word before "Slowly"; it is left as a rest.
+# The "ah"s in bars 85-91 are marked Violin-Solo on the sheet.
+title: Toxic
+artist: Britney Spears
+bpm: 143
+time: 4/4
+bars: 118
+beat: disco
+key: Cm
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/1 Ba-/.5/C4 by,/.5/D4 can't/.5/D#4 you/.5/D4 see/1/C4 | _/1.5 I'm/.5/C4 call-/.5/D#4 ~/.5/C4 ing?/1/D#4 | ~/1/D#4 _/.5
+A/.5/C4 guy/.5/D#4 like/.5/D4 you/1/C4 | _/.5 should/.5/C4 wear/.5/C4 a/.5/C4 war-/.5/D#4 ~/.5/C4 ning./1/D#4 | ~/1/D#4 _/.5
+It's/.5/A#3 dan-/.5/D4 ger-/.5/C4 ous,/1/A#3 | _/1.5 I'm/.5/G3 fall-/.5/A#3 ~/.5/G3 in'./1/A#3
+| _/4 | _/4 |
+
+[Verse 2]
+_/1.5 There's/.5/C4 no/.5/D#4 es-/.5/D4 cape/1/C4 | _/1.5 I/.5/C4 can't/1/D#4 wait./1/D#4 | ~/1/D#4 _/.5
+I/.5/C4 need/.5/D#4 a/.5/D4 hit,/1/C4 | _/1 ba-/.5/C4 by,/.5/C4 give/.5/D#4 me/.5/C4 it./1/D#4 | ~/1/D#4 _/.5
+You're/.5/A#3 dan-/.5/D4 ger-/.5/C4 ous,/1/A#3 | _/1.5 I'm/.5/G3 lo-/.5/A#3 vin'/.5/G3 it./1/A#3
+| _/4 | _/4 |
+
+[Pre-Chorus]
+_/1 Too/1/G4 high/1/A4 _/1
+| Can't/1/A#4 come/1/F5 down./1/A#4 ~/1/G4
+| _/.5 Los-/.5/G4 ing/.5/G4 my/.5/G4 head/1/A4
+Spin-/.5/A4 ning/.5/A4 | 'round/1/A#4 and/1/F5 'round./1/A#4 ~/1/G4
+| _/4 | _/1 Do/.5/F4 you/.5/G4 feel/.5/A#4 me/.5/G4 now?/1/F4
+| _/4 | _/4 |
+
+[Bridge]
+_/4 | _/3
+
+[Chorus]
+With/.5/G4 a/.5/A#4 | taste/1/D5 of/.5/C5 your/.5/A#4 lips/1/A#4 I'm/1/G4 | on/.5/F4 a/.5/D#4 ride./2/A#4 _/1
+| _/1 You're/1/C5 to-/1/G4 xic/1/C5 | I'm/1/G4 slipp-/.5/C5 ing/.5/C5 un-/.5/G4 der/.5/G4
+With/.5/G4 a/.5/A#4 | taste/1/D5 of/.5/C5 a/.5/A#4 poi-/1/A#4 son/1/G4 | par-/.5/F4 a-/.5/D#4 dise./2/A#4
+I'm/.5/C4 add-/.5/D#4 | ic-/1/F#4 ted/.5/F4 to/.5/D#4 you/1/D#4
+Don't/.5/C4 you/.5/D#4 | know/1/G4 that/.5/F4 you're/.5/D#4 to-/1/F4 xic?/1/G4
+| _/4 | _/3 And/.5/C4 I/.5/D#4 | love/1/F#4 what/.5/F4 you/.5/D#4 do/1/D#4
+Don't/.5/C4 you/.5/D#4 | know/1/F#4 that/.5/F4 you're/.5/D#4 to-/1/F4 xic?/1/G4
+| _/4 | _/4 | _/4 | _/4 |
+
+[Verse 3]
+_/1.5 It's/.5/C4 gett-/.5/D#4 ing/.5/D4 late/1/C4 | _/1.5 to/.5/C4 give/.5/D#4 you/.5/C4 up./1/D#4
+| _/1.5 I/.5/C4 took/.5/D#4 a/.5/D4 sip/1/C4 | _/1 from/.5/C4 my/.5/C4 de-/.5/D#4 vil's/.5/C4 cup./1/D#4 | ~/1/D#4 _/1
+Slow-/.5/D4 ly,/.5/C4 ~/1/A#3 | _/.5 it's/.5/G3 ta-/.5/G3 king/.5/G3 o-/.5/A#3 ver/.5/G3 me./1/A#3
+| _/4 | _/4 |
+
+[Pre-Chorus]
+_/1 Too/1/G4 high/1/A4 _/1
+| Can't/1/A#4 come/1/F5 down./1/A#4 ~/1/G4
+| _/.5 It's/.5/G4 in/.5/G4 the/.5/G4 air/1/A4
+And/.5/A4 it's/.5/A4 | all/1/A#4 a-/1/F5 round./1/A#4 ~/1/G4
+| _/4 | _/1 Can/.5/F4 you/.5/G4 feel/.5/A#4 me/.5/G4 now?/1/F4
+| _/4 | _/4 |
+
+[Bridge]
+_/4 | _/3
+
+[Chorus]
+With/.5/G4 a/.5/A#4 | taste/1/D5 of/.5/C5 your/.5/A#4 lips/1/A#4 I'm/1/G4 | on/.5/F4 a/.5/D#4 ride./2/A#4 _/1
+| _/1 You're/1/C5 to-/1/G4 xic/1/C5 | I'm/1/G4 slipp-/.5/C5 ing/.5/C5 un-/.5/G4 der/.5/G4
+With/.5/G4 a/.5/A#4 | taste/1/D5 of/.5/C5 a/.5/A#4 poi-/1/A#4 son/1/G4 | par-/.5/F4 a-/.5/D#4 dise./2/A#4
+I'm/.5/C4 add-/.5/D#4 | ic-/1/F#4 ted/.5/F4 to/.5/D#4 you/1/D#4
+Don't/.5/C4 you/.5/D#4 | know/1/G4 that/.5/F4 you're/.5/D#4 to-/1/F4 xic?/1/G4
+| _/4 | _/3 And/.5/C4 I/.5/D#4 | love/1/F#4 what/.5/F4 you/.5/D#4 do/1/D#4
+Don't/.5/C4 you/.5/D#4 | know/1/F#4 that/.5/F4 you're/.5/D#4 to-/1/F4 xic?/1/G4
+| _/4 | _/4 | _/3 Don't/.5/C4 you/.5/D#4 | know/1/F#4 that/.5/F4 you're/.5/D#4 to-/1/F4 xic/1/G4
+|
+
+[Interlude]
+Ah/1.5/G5 ah/.5/G#5 ah/2/G5 | ah/2/F#5 ah/2/D#5 | ah/4/C5
+| _/4 | Ah/1.5/G5 ah/.5/G#5 ah/2/G5 | ah/2/F#5 ah/2/D#5 | ah/4/C5
+| _/4 | _/4 | _/4 |
+
+[Chorus]
+Taste/1/D5 of/.5/C5 your/.5/A#4 lips/1/A#4 I'm/1/G4 | on/.5/F4 a/.5/D#4 ride./2/A#4 _/1
+| _/1 You're/1/C5 to-/1/G4 xic/1/C5 | I'm/1/G4 slipp-/.5/C5 ing/.5/C5 un-/.5/G4 der/.5/G4
+With/.5/G4 a/.5/A#4 | taste/1/D5 of/.5/C5 a/.5/A#4 poi-/1/A#4 son/1/G4 | par-/.5/F4 a-/.5/D#4 dise./2/A#4
+I'm/.5/C4 add-/.5/D#4 | ic-/1/F#4 ted/.5/F4 to/.5/D#4 you/1/D#4
+Don't/.5/C4 you/.5/D#4 | know/1/G4 that/.5/F4 you're/.5/D#4 to-/1/F4 xic?/.25/G4
+
+[Chorus]
+With/.25/G4 a/.5/A#4 | taste/1/D5 of/.5/C5 your/.5/A#4 lips/1/A#4 I'm/1/G4 | on/.5/F4 a/.5/D#4 ride./2/A#4 _/1
+| _/1 You're/1/C5 to-/1/G4 xic/1/C5 | I'm/1/G4 slipp-/.5/C5 ing/.5/C5 un-/.5/G4 der/.5/G4
+With/.5/G4 a/.5/A#4 | taste/1/D5 of/.5/C5 a/.5/A#4 poi-/1/A#4 son/1/G4 | par-/.5/F4 a-/.5/D#4 dise./2/A#4
+I'm/.5/C4 add-/.5/D#4 | ic-/1/F#4 ted/.5/F4 to/.5/D#4 you/1/D#4
+Don't/.5/C4 you/.5/D#4 | know/1/G4 that/.5/F4 you're/.5/D#4 to-/1/F4 xic?/1/G4
+|
+
+[Outro]
+_/.5 In-/.5/C4 to-/.5/C4 xic-/.5/C4 ate/.5/D#4 me/.5/C4 now/1/D#4
+| _/1 With/.5/C4 your/.5/C4 lo-/.5/D#4 vin'/.5/C4 now./1/D#4
+| _/.5 I/.5/C4 think/.5/C4 I'm/.5/C4 rea-/.5/D#4 dy/.5/C4 now./1/D#4
+| _/.5 I/.5/A#3 think/.5/A#3 I'm/.5/A#3 rea-/.5/A#3 dy/.5/A#3 now./.5/A#3 ~/.5/C4
+| _/.5 In-/.5/C4 to-/.5/C4 xic-/.5/C4 ate/.5/D#4 me/.5/C4 now/1/D#4
+| _/1 With/.5/C4 your/.5/C4 lo-/.5/D#4 vin'/.5/C4 now./1/D#4
+| _/.5 I/.5/C4 think/.5/C4 I'm/.5/C4 rea-/.5/D#4 dy/.5/C4 now./1/D#4
+| _/4 |

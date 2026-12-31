@@ -1,0 +1,126 @@
+// Heaven Is A Place On Earth, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Three bars on the sheet (10, 46 and 74) are only two beats long. Each is joined with the first two beats of the bar after it,
+// so every bar has four beats; what is lost is two beats of the long note on "earth".
+// Left out to shorten the parts nobody sings: sheet bars 12-15, 76-82, 99-102 and the last repeats, 125-130.
+// The last chorus goes up a whole tone. The key line can only hold one key, so it says C#m all the way.
+// Words cut off in vocals.pdf come from the chords page.
+title: Heaven Is A Place On Earth
+artist: Belinda Carlisle
+bpm: 122
+key: C#m
+beat: rock
+chords: C#m+A B+C#m E+A B+C#m C#m+A B+C#m E+A B+C#m E+A B+C#m C#m+A B+C#m E+A B+C#m C#m E
+chords: B A B E B A B G A A A F#m G E+F#m G+A C#m+A
+chords: B+C#m E+A B+C#m C#m+A B+C#m E+A B+C#m E+A B+C#m C#m E B A B E B
+chords: A B G A A A F#m G E+F#m G+A C#m+A B+C#m E+A B+C#m C#m+A B+C#m
+chords: E+A B+C#m E+A B+E E E C#m C#m A A B B G A A A
+chords: F#m G E+F#m G+A C#m+A B+C#m E+A B D#m+B C#+D#m F#+B C#+D#m D#m+B C#+D#m F#+B C#+D#m
+chords: F#+B C#+D#m F#+B C#+D#m F#+B C#+D#m F#+B C#+D#m F#+B C#+D#m F#m F#m
+1 #Chorus Ooh,:s1f0:1.5 ba-:s1f0:1 by,:s1f0:.5 do:s1f0:.5 you:s1f0:.5
+2 know:s1f2:.5 what:s1f2:.5 that's:s1f4:1 worth?:s1f4:2 /
+3 Ooh:s1f4:1.5 hea-:s1f5:1 ven:s1f4:.5 is:s1f2:.5 a:s1f0:.5
+4 place:s1f2:1 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:.5 r:.5 / They:s2f2:.5
+5 say:s1f0:.5 in:s1f0:1 hea-:s1f0:1 ven:s1f0:1 r:.5
+6 love:s1f2:1 comes:s1f4:1 first:s1f4:1.5 r:.5 /
+7 We'll:s1f4:.5 make:s1f4:1 hea-:s1f5:1 ven:s1f4:.5 a:s1f2:.5 ~:s1f0:.5
+8 place:s1f2:1 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:1 r:.5 /
+9 Ooh:s1f4:1.5 hea-:s1f5:1 ven:s1f4:.5 is:s1f2:.5 a:s1f0:.5
+10 place:s1f2:1 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:1.5 /
+11 #Break r:4
+12 r:4
+13 r:4
+14 r:4
+15 r:3 When:s1f0:.5 the:s1f2:.5
+16 #Verse_1 night:s1f2:2 falls:s1f0:2
+17 down:s2f2:2.5 r:1 / I:s3f1:.5
+18 wait:s2f2:.5 for:s2f0:1 you:s2f0:1 r:.5 / And:s2f0:.5 you:s1f0:.5
+19 come:s2f2:.5 a-:s2f0:1 round:s2f0:1.5 / And:s1f0:.5 the:s1f2:.5
+20 world's:s1f2:2 a-:s1f0:2
+21 live:s2f2:2.5 r:.5 / With:s3f2:.5 the:s3f2:.5
+22 sound:s2f2:.5 of:s2f0:1 kids:s2f0:1 r:.5 / On:s2f0:.5 the:s1f0:.5
+23 street:s2f2:.5 out-:s2f0:1 side:s2f0:1.5 r:1 /
+24 #Bridge r:1 When:s2f3:.5 you:s2f3:.5 walk:s2f3:1 in-:s2f3:1
+25 to:s1f0:1 the:s1f0:1 room:s2f2:1 ~:s2f0:.5 ~:s3f2:.5
+26 ~:s3f2:.5 / You:s1f2:.5 pull:s1f2:.5 me:s1f2:.5 close:s1f2:1 and:s1f2:.5 we:s1f2:.5
+27 start:s1f2:1 to:s1f2:1 move:s1f0:1 ~:s2f3:1 /
+28 r:1 And:s1f5:.5 we're:s1f5:.5 spin-:s1f3:.5 ning:s1f3:.5 with:s1f2:.5 the:s1f2:.5
+29 stars:s1f0:1 a-:s1f2:1 bove:s1f0:.5 ~:s2f3:1 / And:s1f2:.25 you:s1f2:.25
+30 lift:s1f2:.5 me:s1f0:1 up:s1f0:1 r:.5 in:s1f5:.5 a:s1f5:.5
+31 wave:s1f5:.5 of:s1f2:1 love:s1f0:2.25 r:.25 /
+32 #Chorus Ooh,:s1f0:1.5 ba-:s1f0:1 by,:s1f0:.5 do:s1f0:.5 you:s1f0:.5
+33 know:s1f2:.5 what:s1f2:.5 that's:s1f4:1 worth?:s1f4:2 /
+34 Ooh:s1f4:1.5 hea-:s1f5:1 ven:s1f4:.5 is:s1f2:.5 a:s1f0:.5
+35 place:s1f2:1 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:.5 r:.5 / They:s2f2:.5
+36 say:s1f0:.5 in:s1f0:1 hea-:s1f0:1 ven:s1f0:1 r:.5
+37 love:s1f2:1 comes:s1f4:1 first:s1f4:1.5 r:.5 /
+38 We'll:s1f4:.5 make:s1f4:1 hea-:s1f5:1 ven:s1f4:.5 a:s1f2:.5 ~:s1f0:.5
+39 place:s1f2:1 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:1.5 /
+40 Ooh:s1f4:1.5 hea-:s1f5:1 ven:s1f4:.5 is:s1f2:.5 a:s1f0:.5
+41 place:s1f2:.5 r:.5 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:1.5 /
+42 r:3 When:s1f0:.5 I:s1f2:.5
+43 #Verse_2 feel:s1f2:2 a-:s1f0:2
+44 lone:s2f2:2.5 r:1 / I:s3f1:.5
+45 reach:s2f2:.5 for:s2f0:1 you:s2f0:1 r:.5 / And:s2f0:.5 you:s1f0:.5
+46 bring:s2f2:.5 me:s2f0:1 home:s2f0:1.5 / When:s1f0:.5 I'm:s1f2:.5
+47 lost:s1f2:2 at:s1f0:2
+48 sea:s2f2:2.5 r:1 / I:s4f2:.5
+49 hear:s2f2:.5 your:s2f0:1 voice:s2f0:1 r:.5 / And:s2f0:.5 it:s1f0:.5
+50 car-:s2f2:.5 ries:s2f0:1 me:s2f0:1.5 r:1 /
+51 #Bridge r:1 In:s2f3:.5 this:s2f3:.5 world:s2f3:1 we're:s2f3:1
+52 just:s1f0:1 be-:s1f0:1 gin-:s2f2:1 ning:s2f0:.5 ~:s3f2:.5
+53 ~:s3f2:.5 / To:s1f2:.5 un-:s1f2:.5 der-:s1f2:.5 stand:s1f2:1 the:s1f2:1
+54 mir-:s1f2:1 acle:s1f2:.5 of:s1f2:.5 li-:s1f0:1 ving:s2f3:1 /
+55 r:1 Ba-:s1f5:.5 by:s1f5:.5 I:s1f5:1 was:s1f3:.5 a-:s1f2:.5
+56 fraid:s1f0:1 be-:s1f2:1 fore:s1f0:.5 ~:s2f3:1 / But:s1f2:.25 I'm:s1f2:.25
+57 not:s1f2:.5 a-:s1f0:1 fraid:s1f0:1 r:1.5
+58 a-:s1f5:.5 ny-:s1f2:1 more:s1f0:2.25 r:.25 /
+59 #Chorus Ooh,:s1f0:1.5 ba-:s1f0:1 by,:s1f0:.5 do:s1f0:.5 you:s1f0:.5
+60 know:s1f2:.5 what:s1f2:.5 that's:s1f4:1 worth?:s1f4:2 /
+61 Ooh:s1f4:1.5 hea-:s1f5:1 ven:s1f4:.5 is:s1f2:.5 a:s1f0:.5
+62 place:s1f2:1 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:.5 r:.5 / They:s2f2:.5
+63 say:s1f0:.5 in:s1f0:1 hea-:s1f0:1 ven:s1f0:1 r:.5
+64 love:s1f2:1 comes:s1f4:1 first:s1f4:1.5 r:.5 /
+65 We'll:s1f4:.5 make:s1f4:1 hea-:s1f5:1 ven:s1f4:.5 a:s1f2:.5 ~:s1f0:.5
+66 place:s1f2:1 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:1.5 /
+67 Ooh:s1f4:1.5 hea-:s1f5:1 ven:s1f4:.5 is:s1f2:.5 a:s1f0:.5
+68 place:s1f2:.5 r:.5 on:s1f2:.5 ~:s1f0:.5 earth:s1f2:.5 ~:s1f0:1.5 /
+69 #Break r:4
+70 r:4
+71 r:4
+72 r:4
+73 r:4
+74 r:4
+75 r:4
+76 r:4
+77 #Bridge r:1 In:s2f3:.5 this:s2f3:.5 world:s2f3:1 we're:s2f3:1
+78 just:s1f0:1 be-:s1f0:1 gin-:s2f2:1 ning:s2f0:.5 ~:s3f2:.5
+79 ~:s3f2:.5 / To:s1f2:.5 un-:s1f2:.5 der-:s1f2:.5 stand:s1f2:1 the:s1f2:1
+80 mir-:s1f2:.5 a-:s1f2:.5 cle:s1f2:.5 of:s1f2:.5 li-:s1f0:1 ving:s2f3:1 /
+81 r:1 Ba-:s1f5:.5 by:s1f5:.5 I:s1f5:.5 was:s1f3:.5 ~:s1f3:.5 a-:s1f2:.5
+82 fraid:s1f0:1 be-:s1f2:1 fore:s1f0:.5 ~:s2f3:1 / But:s1f2:.5
+83 I'm:s1f2:.5 not:s1f0:.5 a-:s1f0:.5 fraid:s1f0:1 r:1.5
+84 a-:s1f5:.5 ny-:s1f2:1 more:s1f0:2.5 /
+85 #Break r:4
+86 r:4
+87 r:4
+88 r:4
+89 #Chorus Ooh,:s1f2:1.5 ba-:s1f2:1 by,:s1f2:.5 do:s1f2:.5 you:s1f2:.5
+90 know:s1f4:.5 what:s1f4:.5 that's:s1f6:1 worth?:s1f6:2 /
+91 Ooh:s1f6:1.5 hea-:s1f7:1 ven:s1f6:.5 is:s1f4:.5 a:s1f2:.5
+92 place:s1f4:1 on:s1f4:.5 ~:s1f2:.5 earth:s1f4:.5 ~:s1f2:.5 r:.5 / They:s2f4:.5
+93 say:s1f2:.5 in:s1f2:1 hea-:s1f2:1 ven:s1f2:1 r:.5
+94 love:s1f4:1 comes:s1f6:1 first:s1f6:1.5 r:.5 /
+95 We'll:s1f6:.5 make:s1f6:1 hea-:s1f7:1 ven:s1f6:.5 a:s1f4:.5 ~:s1f2:.5
+96 place:s1f4:1 on:s1f4:.5 ~:s1f2:.5 earth:s1f4:.5 ~:s1f2:1.5 /
+97 Ooh:s1f6:1.5 hea-:s1f7:1 ven:s1f6:.5 is:s1f4:.5 a:s1f2:.5
+98 place:s1f4:1 on:s1f4:.5 ~:s1f2:.5 earth:s1f4:.5 ~:s1f2:1 r:.5 /
+99 #Outro Ooh:s1f6:1.5 hea-:s1f7:1 ven:s1f6:.5 is:s1f4:.5 a:s1f2:.5
+100 place:s1f4:1 on:s1f4:.5 ~:s1f2:.5 earth:s1f4:.5 ~:s1f2:1 r:.5 /
+101 Ooh:s1f6:1.5 hea-:s1f7:1 ven:s1f6:.5 is:s1f4:.5 a:s1f2:.5
+102 place:s1f4:1 on:s1f4:.5 ~:s1f2:.5 earth:s1f4:.5 ~:s1f2:1 r:.5 /
+103 Ooh:s1f6:1.5 hea-:s1f7:1 ven:s1f6:.5 is:s1f4:.5 a:s1f2:.5
+104 place:s1f4:1 on:s1f4:.5 ~:s1f2:.5 earth:s1f4:.5 ~:s1f2:1 r:.5 /
+105 Ooh:s1f6:1.5 hea-:s1f7:1 ven:s1f6:.5 is:s1f4:.5 a:s1f2:.5
+106 place:s1f4:1 on:s1f4:.5 ~:s1f2:.5 earth:s1f4:.5 ~:s1f2:1 r:.5 /
+107 r:4
+108 r:4

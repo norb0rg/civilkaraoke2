@@ -1,0 +1,106 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# One More Time, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Left out to keep the waiting and the repeats short, always whole 8-bar rounds so the chords still fit:
+# sheet bars 1-11 (intro), 18-25 and 57-64 (nobody sings but one line), 121-128 and 153-160 (the same lines once more).
+# The sheet says the key is G, but the chords and the tune are in D, so that is the key here.
+# Spoken notes (x in the tab) without words of their own are left as rests. Words cut off in vocals.pdf come from the chords page.
+title: One More Time
+artist: Daft Punk
+bpm: 123
+time: 4/4
+bars: 125
+beat: disco
+key: D
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/2 One/.25/F#4 ~/.75/G4 more/.25/D4 ~/.75/E4 | time/.5/D4 ~/1/B3 _/2.5
+| _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/2 One/.5/F#4 more/.25/F#4 ~/.75/G4 time,/.25/E4 ~/.25/F#4 | ~/.5/F#4 we're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/.5/B3 _/.5
+Oh/.25/D4 ~/.75/E4 yeah,/1/D4 al-/.25/D4 ~/.75/E4 | right,/.5/D4 don't/.5/B3 stop/.5/D4 the/.5/B3 dan-/.25/D4 ~/.75/E4 cing/.5/D4 ~/.5/B3
+| _/2 One/.5/F#4 more/.25/F#4 ~/.75/G4 time,/.25/E4 ~/.25/F#4 | ~/.5/F#4 we're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/.5/B3 _/.5
+Oh/.25/D4 ~/.75/E4 yeah,/1/D4 al-/.25/D4 ~/.75/E4 | right,/.5/D4 don't/.5/B3 stop/.5/D4 the/.5/B3 dan-/.25/D4 ~/.75/E4 cing/.5/D4 ~/.5/B3
+| _/2 One/.5/F#4 more/.25/F#4 ~/.75/G4 time,/.25/E4 ~/.25/F#4 | ~/.5/F#4 we're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/.5/B3 _/.5
+Oh/.25/D4 ~/.75/E4 yeah,/1/D4 al-/.25/D4 ~/.75/E4 | right,/.5/D4 don't/.5/B3 stop/.5/D4 the/.5/B3 dan-/.25/D4 ~/.75/E4 cing/.5/D4 ~/.5/B3
+| _/2 One/.5/F#4 more/.25/F#4 ~/.75/G4 time,/.25/E4 ~/.25/F#4 | ~/.5/F#4 we're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/.5/B3 _/.5
+Oh/.25/D4 ~/.75/E4 yeah/1/D4 _/1
+| _/2 One/.25/F#4 ~/.75/G4 more/.25/D4 ~/.75/E4 | time/.5/D4 ~/1/B3 _/2.5
+|
+
+[Break]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/2 One/.5/F#4 more/.25/F#4 ~/.75/G4 time,/.25/E4 ~/.25/F#4 | ~/.5/F#4 we're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/.5/B3 _/.5
+Oh/.25/D4 ~/.75/E4 yeah,/1/D4 al-/.25/D4 ~/.75/E4 | right,/.5/D4 don't/.5/B3 stop/.5/D4 the/.5/B3 dan-/.25/D4 ~/.75/E4 cing/.5/D4 ~/.5/B3
+| _/2 One/.5/F#4 more/.25/F#4 ~/.75/G4 time,/.25/E4 ~/.25/F#4 | ~/.5/F#4 we're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/.5/B3 _/.5
+Oh/.25/D4 ~/.75/E4 yeah,/.5/D4 don't/.5/B3 stop/.5/D4 the/.5/B3 | dan-/.25/D4 ~/.75/E4 cing/.5/D4 ~/.5/B3
+One/.25/F#4 ~/.75/G4 more/.25/D4 ~/.75/E4 |
+
+[Bridge]
+time,/.5/D4 ~/1/B3 _/2
+mmm/.25/A3 ~/.25/B3 | ~/2/D4 ~/1/B3 _/1
+| _/2 You/.5/F#3 know/.5/A3 I'm/.5/F#3 just/.25/A3 fee-/.25/B3 | ~/.5/B3 lin'/.5/A3 ~/1/F#3 _/1.5
+Ce-/.25/A3 le-/.25/A3 | ~/.25/A3 bra-/.5/B3 tion/1.5/B3 _/.5
+To-/.5/A3 night/.5/A3 ~/.25/E3 | ~/.25/E3 ~/.75/F#3 _/2
+Ce-/.5/A3 le-/.25/A3 brate/.25/B3 | ~/1/B3 _/2.5
+Don't/.5/A3 | wait/1/B3 too/.5/A3 late,/.5/A3 ~/.5/E3 ~/1/F#3 _/.5 | mmm,/4/B3 | no/1/D4 _/3
+| We/.5/B3 don't/1/D4 stop,/1/D4 _/1.5 | _/4 | you/.5/B3 can't/1/D4 stop/1/D4 _/1.5
+| _/.5 We're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/.5/B3 _/3.5
+| _/2 One/.5/B3 more/1/D4 time/.5/D4 | ~/1/B3 _/3
+| _/2 One/.25/F#4 ~/.75/G4 more/.25/D4 ~/.75/E4 | time/.5/D4 ~/1/B3 _/2.5
+| _/2 One/.5/B3 more/1/D4 time,/.5/D4 | ~/.5/D4 ~/.5/B3 _/2 a/.125/A3 ce-/.125/A3 le-/.5/A3 bra-/.25/B3 | ~/.5/B3 tion/1.5/B3 _/1.5
+You/.5/B3 | know/.5/B3 we're/.5/D4 gon-/.5/D4 na/.5/B3 do/.5/D4 it/.5/D4 al-/.5/B3 right/.5/D4 | ~/.5/D4 _/2.5
+To-/.5/D4 night,/.5/D4 | ~/.5/D4 _/1 hey,/1.5/F#4 _/.5 just/.5/D4 | fee-/1/E4 ling/1/D4 _/1.5
+Mu-/.5/E4 | ~/.5/E4 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 the/.5/B3 need/.5/D4 | ~/1/D4 _/2.5
+Need,/.5/F#4 | ~/1/F#4 _/2.5 yeah/.5/E4 | ~/.5/E4 ~/.5/D4 ~/1/B3 _/1.5
+Come/.5/F#4 | on,/1/F#4 _/1.5 al-/1/E4 right/.5/D4 | ~/.5/D4
+We're/.25/A3 ~/.25/B3 gon-/.5/D4 na/.5/D4 ce-/.5/E4 le-/.5/E4 brate/.5/D4 ~/.5/B3 | ~/1/B3 _/1
+One/.5/B3 more/1/D4 time/.5/D4 | ~/.5/D4 _/3.5
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/3
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4
+| _/2 One/.25/F#4 ~/.75/G4 more/.25/D4 ~/.75/E4 |
+
+[Outro]
+Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3 | ~/1/B3 _/3
+| _/2 One/.25/F#4 ~/.75/G4 more/.25/D4 ~/.75/E4 | Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+| Mu-/.5/B3 sic's/.5/D4 got/.5/D4 me/.5/B3 fee-/.5/D4 ling/.5/D4 so/.5/B3 free/.5/D4 | ~/.5/D4
+We're/.5/B3 gon-/.5/B3 na/.5/D4 ce-/.25/D4 ~/.25/E4 le-/.5/E4 brate/.5/D4 ~/.5/A3
+| Ce-/.5/B3 le-/.5/D4 brate/.5/D4 and/.5/B3 dance/1/D4 so/.5/B3 free/.5/D4 | ~/1/D4 _/1
+One/.5/B3 more/1/D4 time/.5/D4
+|

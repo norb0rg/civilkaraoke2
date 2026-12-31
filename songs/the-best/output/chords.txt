@@ -1,0 +1,37 @@
+# The Best's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| F | - | - | - | - | - | - | - |
+# bars 9-16
+| - | - | - | - | Dm | - | Bb | - |
+# bars 17-24
+| F | - | - | - | - | - | - | - |
+# bars 25-32
+| Dm | - | Bb | C | F | - | - | - |
+# bars 33-40
+| Dm | - | C | - | F | - | - | - |
+# bars 41-48
+| Dm | - | C | - | F | - | - | - |
+# bars 49-56
+| - | - | - | - | Dm | - | Bb | C |
+# bars 57-64
+| F | - | - | - | Dm | - | C | - |
+# bars 65-72
+| F | - | - | - | Dm | - | C | - |
+# bars 73-80
+| Bb | - | Dm | - | Bb | - | C | D |
+# bars 81-88
+| G | - | Em | D | - | G | - | - |
+# bars 89-96
+| - | Em | - | D | - | G | - | - |
+# bars 97-104
+| - | Em | - | D | - | G | - | D |
+# bars 105-112
+| - | G | - | - | - | Em | - | D |
+# bars 113-120
+| - | G | - | - | - | Em | - | D |
+# bars 121-128
+| - | G | - | - | - | Em | - | D |
+# bars 129-130
+| - | G |

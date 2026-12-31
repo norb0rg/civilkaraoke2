@@ -17,7 +17,7 @@
 #     a measurement can make.
 #   - The chords page prints D-shape chords with "Capo: 1st fret", which sound E flat, a semitone
 #     above the D flat the notation spells. Ultimate Guitar contradicts itself there. output/chords.txt
-#     writes the chords as the page prints them; key: Db follows the notation.
+#     writes the chords as they have to sound, in D flat with the melody, and not as the page prints them.
 # beat: none because this song is played along to its own record, which has drums of its own.
 #
 # Bar 87 is printed 15/16 and bar 88 returns to 4/4; both are marked on the sheet. That means

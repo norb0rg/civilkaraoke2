@@ -1,0 +1,25 @@
+# Always on My Mind's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| G | - | - | D/F# | Em Em/D | C D | G | D/F# |
+# bars 9-16
+| Em Em/D | A/C# | Cadd9 | G/B | C G/B | Am C/G | D D Am/E D/F# | G G Am G/B |
+# bars 17-24
+| C D7 | G G C D | G | D/F# | Em Em/D | C D | G | D/F# |
+# bars 25-32
+| Em Em/D | A/C# | Cadd9 | G/B | C G/B | Am C/G | D D Am/E D/F# | G G Am G/B |
+# bars 33-40
+| C D7 | G G C D | G D/F# | Em Em/D | C G/B | Am D7 | G D/F# | Em Em/D |
+# bars 41-48
+| C G/B | Am D7 | G | D/F# | Em Em/D | A/C# | Cadd9 | G/B |
+# bars 49-56
+| C G/B | Am C/G | D D Am/E D/F# | G G Am G/B | C | D7 | G D/F# | Em Em/D |
+# bars 57-64
+| C G/B | Am D7 | - | G | - | - | D/F# | Em Em/D |
+# bars 65-72
+| C D | G | D/F# | Em Em/D | C D | G | D/F# | Em Em/D |
+# bars 73-80
+| C D | G | D/F# | Em Em/D | C D | G | D/F# | Em Em/D |
+# bars 81-81
+| C D |

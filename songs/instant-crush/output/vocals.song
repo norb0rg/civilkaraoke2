@@ -1,0 +1,135 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Instant Crush, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The chords page says capo 1. The tab is written as if there were no capo, so every note is raised one semitone to fit the chords.
+# The page says the key is F, but the chords and the tune are in A# minor, so that is the key here.
+# Left out: the first 8 bars of the 12-bar intro, and the last 16 bars of the outro, which nobody sings.
+# The bridge (sheet bars 113-120) is written an octave lower than the tab, which is too high to sing.
+# Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+title: Instant Crush
+artist: Daft Punk feat. Julian Casablancas
+bpm: 110
+time: 4/4
+bars: 132
+beat: rock
+key: A#m
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/.5 I/.5/D#4 did-/.5/D#4 n't/.5/C#4 want/.5/C#4 to/.5/C#4 be/.5/C#4 the/.5/C4 | one/.5/C4 to/.5/C4 for-/.5/C4 get/2.5/C#4
+| _/.5 I/.5/D#4 thought/.5/D#4 of/.5/C#4 e-/.5/C#4 very-/.5/C#4 thing/.5/C#4 I'd/.5/C4 | ne-/.5/C4 ver/.5/C4 re-/.5/C4 gret/2.5/C#4
+| _/.5 A/.5/G#4 lit-/.5/G#4 tle/.5/F#4 time/.5/F#4 with/.5/F#4 you/.5/F#4 is/.5/F4 | all/.5/F4 that/.5/F4 I/.5/F4 get/2.5/F#4
+| _/.5 That's/.5/D#4 all/.5/D#4 we/.5/C#4 need/.5/C#4 be-/.5/C#4 cause/.5/C#4 it's/.5/C4 | all/.5/F#4 we/.5/F#4 can/.5/F#4 take/.5/F#4 ~/2/F4
+| _/.5 One/.5/D#4 thing/.5/D#4 I/.5/C#4 ne-/.5/C#4 ver/.5/C#4 see/.5/C#4 the/.5/C4 | same/.5/C4 when/.5/C4 you're/.5/C4 'round/2.5/C#4
+| _/.5 I/.5/D#4 don't/.5/D#4 be-/.5/C#4 lieve/.5/C#4 in/.5/C#4 him/.5/C#4 his/.5/C4 | lips/.5/C4 on/.5/C4 the/.5/C4 ground/2.5/C#4
+| _/.5 I/.5/G#4 wan-/.5/G#4 na/.5/F#4 take/.5/F#4 you/.5/F#4 to/.5/F#4 that/.5/F4 | place/.5/F4 in/.5/F4 the/.5/F4 Roche/2.5/F#4
+| _/.5 But/.5/D#4 no/.5/D#4 one/.5/C#4 gives/.5/C#4 us/.5/C#4 a-/.5/C#4 ny/.5/C4 | time/.5/F#4 a-/.5/F#4 ny-/.5/F#4 more/.5/F#4 ~/2/F4
+| _/.5 He/.5/D#4 ask/.5/D#4 me/.5/C#4 once/.5/C#4 if/.5/C#4 I'd/.5/C#4 look/.5/C4 | in/.5/C4 on/.5/C4 his/.5/C4 dog/2.5/C#4
+| _/.5 You/.5/F#4 made/.5/F#4 an/.5/F#4 of-/.5/F#4 fer/.5/F4 for/.5/F4 it,/.5/F4 | then/.5/F4 you/.5/D#4 ran/.5/D#4 off/2.5/F#4
+| _/.5 I/.5/G#4 got/.5/G#4 this/.5/F#4 pic-/.5/F#4 ture/.5/F#4 of/.5/F#4 us/.5/F4 | kids/.5/F4 in/.5/F4 my/.5/F4 head/2.5/F#4
+| _/.5 And/.5/D#4 all/.5/D#4 I/.5/C#4 hear/.5/C#4 is/.5/C#4 the/.5/C#4 last/.5/C4 | thing/.5/F#4 that/.5/F#4 you/.5/F#4 said/.5/F#4 ~/1/F4 _/.5
+I/.5/A#4 |
+
+[Pre-Chorus]
+lis-/.5/C#5 tened/.5/A#4 to/.5/A#4 your/.5/A#4 prob-/.5/A#4 lems/1/A#4
+Now/.5/A#4 | lis-/.5/C#5 ten/.5/A#4 to/.5/A#4 mine./1/A#4 _/.5
+I/.5/F4 didn't/.5/F4 | want/.5/F4 to/.5/D#4 a-/.5/F4 ny-/1/F#4 more,/1/F#4 _/.5 | _/1 oh,/.5/G#4 oh,/1.5/F#4 oh/1/F4
+|
+
+[Chorus]
+_/1.25 And/.25/F4 we/.25/F4 will/.25/F4 ne-/.25/F4 ver/.25/D#4 be/.5/D#4 a-/.5/D#4 lone/.25/D#4 a-/.25/C#4 | gain/.25/C4 ~/1/A#3 _/.5
+'Cause/.25/F#4 it/.25/F#4 does-/.25/F#4 n't/.25/F#4 hap-/.25/F#4 pen/.25/F#4 e-/.25/F#4 very/.25/F4 day/.25/F#4 | ~/1/F#4 _/.5
+Kin-/.5/D#4 da/.25/F#4 coun-/.25/F#4 ted/.25/F#4 on/.25/F#4 you/.25/F#4 being/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+Can/.25/C4 I/.25/C4 give/.25/C4 it/.25/C4 up/.25/C4 or/.25/C4 give/.25/C4 it/.25/C#4 a-/.25/C4 way?/.25/A#3
+| _/1.25 Now/.25/F4 I/.25/F4 thought/.25/F4 a-/.25/F4 bout/.25/D#4 what/.5/D#4 I/.25/D#4 wan-/.25/D#4 na/.25/D#4 say/.25/C#4 | ~/.25/C4 ~/1/A#3 _/.25
+But/.25/F#4 I/.25/F#4 ne-/.25/F#4 ver/.25/F#4 real-/.25/F#4 ly/.25/F#4 know/.25/F#4 where/.25/F#4 to/.25/F4 go/.25/F#4 | ~/1/F#4 _/.5
+So/.5/D#4 I/.25/F#4 chained/.5/F#4 my-/.25/F#4 self/.25/F#4 to/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+'Cause/.25/C4 I/.25/C4 know/.25/C4 it/.25/C4 un-/.25/C4 locks/.5/C4 like/.25/C4 a/.25/C#4 door/.25/A#3 | ~/1/A#3 _/.25
+And/.25/F4 we/.25/F4 will/.25/F4 ne-/.25/F4 ver/.25/D#4 be/.5/D#4 a-/.5/D#4 lone/.25/D#4 a-/.25/C#4 | gain/.25/C4 ~/1/A#3 _/.5
+'Cause/.25/F#4 it/.25/F#4 does-/.25/F#4 n't/.25/F#4 hap-/.25/F#4 pen/.25/F#4 e-/.25/F#4 very/.25/F4 day/.25/F#4 | ~/1/F#4 _/.5
+Kin-/.5/D#4 da/.25/F#4 coun-/.25/F#4 ted/.25/F#4 on/.25/F#4 you/.25/F#4 being/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+Can/.25/C4 I/.25/C4 give/.25/C4 it/.25/C4 up/.25/C4 or/.25/C4 give/.25/C4 it/.25/C#4 a-/.25/C4 way?/.25/A#3
+| _/1 Now/.25/F4 I/.25/F4 thought/.25/F4 a-/.25/F4 bout/.25/F4 what/.25/D#4 I/.5/D#4 wan-/.5/D#4 na/.25/D#4 say/.25/C#4 | ~/.25/C4 ~/1/A#3 _/.25
+But/.25/F#4 I/.25/F#4 ne-/.25/F#4 ver/.25/F#4 real-/.25/F#4 ly/.25/F#4 know/.25/F#4 where/.25/F#4 to/.25/F4 go/.25/F#4 | ~/1/F#4 _/.5
+So/.5/D#4 I/.25/F#4 chained/.5/F#4 my-/.25/F#4 self/.25/F#4 to/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/2/D#4 _/1
+Some/1/A#3 |
+
+[Pre-Verse]
+more/1.5/C#4 a-/.5/A#3 gain/2/A#3 | ~/4/A#3
+| _/4 | _/4 |
+
+[Verse 2]
+_/.5 It/.5/D#4 did-/.5/D#4 n't/.5/C#4 mat-/.5/C#4 ter/.5/C#4 what/.5/C#4 they/.5/C4 | wan-/.5/C4 ted/.5/C4 to/.5/C4 see/2.5/C#4
+| _/.5 He/.5/D#4 thought/.5/D#4 he/.5/C#4 saw/.5/C#4 some-/.5/C#4 one/.5/C#4 that/.5/C4 | looked/.5/C4 just/.5/C4 like/.5/C4 me/2.5/C#4
+| _/.5 The/.5/G#4 sum-/.5/G#4 mer/.5/F#4 me-/.5/F#4 mo-/.5/F#4 ry/.5/F#4 that/.5/F4 | just/.5/G#4 ne-/.5/F#4 ver/.5/F4 dies/2.5/F#4
+| _/.5 We/.5/D#4 worked/.5/D#4 too/.5/D#4 long/.5/D#4 and/.5/C#4 hard/.5/C#4 to/.5/C4 | give/.5/F#4 it/.5/F#4 no/.5/F#4 time/.5/F#4 ~/2/F4
+| _/.5 He/.5/D#4 sees/.5/D#4 right/.5/C#4 through/.5/C#4 me,/.5/C#4 it's/.5/C#4 so/.5/C4 | ea-/.5/C4 sy/.5/C4 with/.5/C4 lies/2.5/C#4
+| _/.5 Cracks/.5/D#4 in/.5/D#4 the/.5/C#4 road/.5/C#4 that/.5/C#4 I/.5/C#4 would/.5/C4 | try/.5/C4 and/.5/C4 dis-/.5/C4 guise/2.5/C#4
+| _/.5 He/.5/G#4 runs/.5/G#4 his/.5/F#4 scis-/.5/F#4 sor/.5/F#4 at/.5/F#4 the/.5/F4 | seem/.5/F4 in/.5/F4 the/.5/F4 wall/2.5/F#4
+| _/.5 He/.5/D#4 can-/.5/D#4 not/.5/D#4 break/.5/C#4 it/.5/C#4 down/.5/C#4 or/.5/C4 | else/.5/F#4 he/.5/C4 would/.5/C4 fall/.5/C#4 ~/2/A#3
+| _/.5 One/.5/C#5 thou-/.75/C#5 sand/.75/C#5 lone-/.75/C#5 ly/.75/F4 | ~/.5/F4 stars/3/C5 _/.5
+| hi-/.5/C5 ding/1/C5 in/.5/C5 the/.5/C5 cold/1.5/F4 | ~/2/F4 _/2
+| Take/1.5/G#4 it,/2.5/A#4 | ~/1/A#4 _/.5
+I/1/A#4 don't/.5/G#4 wan-/.5/F#4 na/.5/F4 | sing/1.5/F#4 a-/1.5/G#4 ny-/.5/F4 more/.5/F4 | ~/2/D#4 _/2
+|
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/3.5 I/.5/A#4 |
+
+[Pre-Chorus]
+lis-/.5/C#5 tened/.5/A#4 to/.5/A#4 your/.5/A#4 prob-/.5/A#4 lems/1/A#4
+Now/.5/A#4 | lis-/.5/C#5 ten/.5/A#4 to/.5/A#4 mine./1/A#4 _/.5
+I/.5/F4 didn't/.5/F4 | want/.5/F4 to/.5/D#4 a-/.5/F4 ny-/1/F#4 more,/1.5/F#4 | _/1 oh,/.5/G#4 oh,/1.5/F#4 oh/1/F4
+|
+
+[Chorus]
+_/1.25 And/.25/F4 we/.25/F4 will/.25/F4 ne-/.25/F4 ver/.25/D#4 be/.5/D#4 a-/.5/D#4 lone/.25/D#4 a-/.25/C#4 | gain/.25/C4 ~/1/A#3 _/.5
+'Cause/.25/F#4 it/.25/F#4 does-/.25/F#4 n't/.25/F#4 hap-/.25/F#4 pen/.25/F#4 e-/.25/F#4 very/.25/F4 day/.25/F#4 | ~/1/F#4 _/.5
+Kin-/.5/D#4 da/.25/F#4 coun-/.25/F#4 ted/.25/F#4 on/.25/F#4 you/.25/F#4 being/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+Can/.25/C4 I/.25/C4 give/.25/C4 it/.25/C4 up/.25/C4 or/.25/C4 give/.25/C4 it/.25/C#4 a-/.25/C4 way?/.25/A#3
+| _/1.25 Now/.25/F4 I/.25/F4 thought/.25/F4 a-/.25/F4 bout/.25/D#4 what/.5/D#4 I/.25/D#4 wan-/.25/D#4 na/.25/D#4 say/.25/C#4 | ~/.25/C4 ~/1/A#3 _/.25
+But/.25/F#4 I/.25/F#4 ne-/.25/F#4 ver/.25/F#4 real-/.25/F#4 ly/.25/F#4 know/.25/F#4 where/.25/F#4 to/.25/F4 go/.25/F#4 | ~/1/F#4 _/.5
+So/.5/D#4 I/.25/F#4 chained/.5/F#4 my-/.25/F#4 self/.25/F#4 to/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+'Cause/.25/C4 I/.25/C4 know/.25/C4 it/.25/C4 un-/.25/C4 locks/.5/C4 like/.25/C4 a/.25/C#4 door/.25/A#3 | ~/1/A#3 _/.25
+And/.25/F4 we/.25/F4 will/.25/F4 ne-/.25/F4 ver/.25/D#4 be/.5/D#4 a-/.5/D#4 lone/.25/D#4 a-/.25/C#4 | gain/.25/C4 ~/1/A#3 _/.5
+'Cause/.25/F#4 it/.25/F#4 does-/.25/F#4 n't/.25/F#4 hap-/.25/F#4 pen/.25/F#4 e-/.25/F#4 very/.25/F4 day/.25/F#4 | ~/1/F#4 _/.5
+Kin-/.5/D#4 da/.25/F#4 coun-/.25/F#4 ted/.25/F#4 on/.25/F#4 you/.25/F#4 being/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+Can/.25/C4 I/.25/C4 give/.25/C4 it/.25/C4 up/.25/C4 or/.25/C4 give/.25/C4 it/.25/C#4 a-/.25/C4 way?/.25/A#3
+| _/1 Now/.25/F4 I/.25/F4 thought/.25/F4 a-/.25/F4 bout/.25/F4 what/.25/D#4 I/.5/D#4 wan-/.5/D#4 na/.25/D#4 say/.25/C#4 | ~/.25/C4 ~/1/A#3 _/.25
+But/.25/F#4 I/.25/F#4 ne-/.25/F#4 ver/.25/F#4 real-/.25/F#4 ly/.25/F#4 know/.25/F#4 where/.25/F#4 to/.25/F4 go/.25/F#4 | ~/1/F#4 _/.5
+So/.5/D#4 I/.25/F#4 chained/.5/F#4 my-/.25/F#4 self/.25/F#4 to/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+'Cause/.25/C4 I/.25/C4 know/.25/C4 it/.25/C4 un-/.25/C4 locks/.5/C4 like/.25/C4 a/.25/C#4 _/.25
+|
+
+[Bridge]
+I/1/G#4 ~/1/A#4 don't/.5/A#4 un-/.5/G#4 der-/.5/G#4 stand,/.5/G#4 | ~/2/A#4
+don't/.5/A#4 get/.5/A#4 up-/.5/C#5 set/.5/C#5 | ~/2/D#5
+I'm/.5/D#5 not/.5/D#5 with/.5/F5 you/.5/D#5 | ~/2/D#5 _/2
+| We're/1/G#4 ~/1/A#4 swim-/.5/A#4 ming/.5/G#4 a-/.5/G#4 round,/.5/G#4 | ~/2/A#4
+It's/.5/A#4 all/.5/A#4 I/.5/C#5 do,/.5/C#5 | ~/2/D#5
+when/.5/D#5 I'm/.5/D#5 with/.5/F5 you/.5/D#5 | ~/2/D#5 _/2
+|
+
+[Chorus]
+_/1.25 And/.25/F4 we/.25/F4 will/.25/F4 ne-/.25/F4 ver/.25/D#4 be/.5/D#4 a-/.5/D#4 lone/.25/D#4 a-/.25/C#4 | gain/.25/C4 ~/1/A#3 _/.5
+'Cause/.25/F#4 it/.25/F#4 does-/.25/F#4 n't/.25/F#4 hap-/.25/F#4 pen/.25/F#4 e-/.25/F#4 very/.25/F4 day/.25/F#4 | ~/1/F#4 _/.5
+Kin-/.5/D#4 da/.25/F#4 coun-/.25/F#4 ted/.25/F#4 on/.25/F#4 you/.25/F#4 being/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+Can/.25/C4 I/.25/C4 give/.25/C4 it/.25/C4 up/.25/C4 or/.25/C4 give/.25/C4 it/.25/C#4 a-/.25/C4 way?/.25/A#3
+| _/1.25 Now/.25/F4 I/.25/F4 thought/.25/F4 a-/.25/F4 bout/.25/D#4 what/.5/D#4 I/.25/D#4 wan-/.25/D#4 na/.25/D#4 say/.25/C#4 | ~/.25/C4 ~/1/A#3 _/.25
+But/.25/F#4 I/.25/F#4 ne-/.25/F#4 ver/.25/F#4 real-/.25/F#4 ly/.25/F#4 know/.25/F#4 where/.25/F#4 to/.25/F4 go/.25/F#4 | ~/1/F#4 _/.5
+So/.5/D#4 I/.25/F#4 chained/.5/F#4 my-/.25/F#4 self/.25/F#4 to/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+'Cause/.25/C4 I/.25/C4 know/.25/C4 it/.25/C4 un-/.25/C4 locks/.5/C4 like/.25/C4 a/.25/C#4 door/.25/A#3 | ~/1/A#3 _/.25
+And/.25/F4 we/.25/F4 will/.25/F4 ne-/.25/F4 ver/.25/D#4 be/.5/D#4 a-/.5/D#4 lone/.25/D#4 a-/.25/C#4 | gain/.25/C4 ~/1/A#3 _/.5
+'Cause/.25/F#4 it/.25/F#4 does-/.25/F#4 n't/.25/F#4 hap-/.25/F#4 pen/.25/F#4 e-/.25/F#4 very/.25/F4 day/.25/F#4 | ~/1/F#4 _/.5
+Kin-/.5/D#4 da/.25/F#4 coun-/.25/F#4 ted/.25/F#4 on/.25/F#4 you/.25/F#4 being/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+Can/.25/C4 I/.25/C4 give/.25/C4 it/.25/C4 up/.25/C4 or/.25/C4 give/.25/C4 it/.25/C#4 a-/.25/C4 way?/.25/A#3
+| _/1 Now/.25/F4 I/.25/F4 thought/.25/F4 a-/.25/F4 bout/.25/F4 what/.25/D#4 I/.5/D#4 wan-/.5/D#4 na/.25/D#4 say/.25/C#4 | ~/.25/C4 ~/1/A#3 _/.25
+But/.25/F#4 I/.25/F#4 ne-/.25/F#4 ver/.25/F#4 real-/.25/F#4 ly/.25/F#4 know/.25/F#4 where/.25/F#4 to/.25/F4 go/.25/F#4 | ~/1/F#4 _/.5
+So/.5/D#4 I/.25/F#4 chained/.5/F#4 my-/.25/F#4 self/.25/F#4 to/.25/F#4 a/.25/G#4 friend/.25/D#4 | ~/1.5/D#4
+'Cause/.25/C4 I/.25/C4 know/.25/C4 it/.25/C4 un-/.25/C4 locks/.5/C4 like/.25/C4 a/.25/C#4 door/.25/A#3 | ~/1/A#3
+
+[Outro]
+_/3
+| _/4 | _/4 | _/4 |

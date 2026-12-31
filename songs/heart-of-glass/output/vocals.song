@@ -1,0 +1,116 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Heart Of Glass, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Left out to shorten the parts nobody sings: sheet bars 1-4, 37-44 and 66-77.
+# The "la da da" at the end goes round seven times on the sheet (bars 115-170); here it goes round twice.
+# Where the tab has two voices, this is the upper one. Words cut off in vocals.pdf come from the chords page.
+title: Heart Of Glass
+artist: Blondie
+bpm: 116
+time: 4/4
+bars: 106
+beat: disco
+key: E
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+Once/.25/C#5 I/.25/C#5 had/.25/C#5 a/.25/C#5 love/.5/C#5 ~/1/B4
+and/.25/B4 it/.5/B4 was/.25/C#5 a/.25/B4 gas/.25/G#4 | ~/1/G#4 _/3
+| Soon/.5/G#4 turned/.5/G#4 out/1/G#4 _/.5
+had/.25/F#4 a/.25/F#4 heart/.5/F#4 of/.25/F#4 glass/.25/E4 | ~/1/E4 _/2.75
+Seemed/.25/C#5 | ~/.25/C#5 like/.5/C#5 the/.25/B4 real/.5/C#5 thing,/1/C#5 on-/.75/B4 ly/.25/C#5 to/.5/B4 | find/1.5/G#4 ~/.5/F4 ~/1/C#4 _/1
+| Mu-/.25/G#4 cho/.25/G#4 mis-/.5/G#4 trust,/1/G#4 _/.5
+love's/.5/F#4 gone/.5/F#4 be-/.25/F#4 hind/.25/E4 | ~/1/E4 _/3
+| _/4 | _/4 | _/4 |
+
+[Verse 2]
+Once/.25/C#5 I/.25/C#5 had/.25/C#5 a/.25/C#5 love/.5/C#5 ~/1/B4
+and/.25/B4 it/.5/B4 was/.25/C#5 di-/.25/B4 vine/.25/G#4 | ~/1/G#4 _/3
+| Soon/.5/G#4 found/.5/G#4 out/1/G#4 _/.5
+I/.25/F#4 was/.25/F#4 lo-/.25/F#4 sing/.25/F#4 my/.5/F#4 | mind/1/E4 _/2.75
+Seemed/.25/C#5 | ~/.25/C#5 like/.5/C#5 the/.25/B4 real/.5/C#5 thing/1/C#5 but/.25/B4 I/.583/B4 was/.333/C#5 so/.333/B4 | blind/1.5/G#4 ~/.5/F4 ~/1/C#4 _/1
+| Mu-/.25/G#4 cho/.25/G#4 mis-/.5/G#4 trust,/1/G#4 _/.5
+love's/.5/F#4 gone/.5/F#4 be-/.25/F#4 hind/.25/E4 | ~/1/E4 _/3
+| _/4 |
+
+[Chorus]
+In/1/F#4 be-/.5/E4 tween/1.5/C#4 _/1
+| What/.25/F#4 I/.5/E4 find/.75/F#4 is/.25/E4 plea-/.75/F#4 sing/.5/G#4
+and/.5/F#4 I'm/.5/E4 | fee-/1/F#4 ling/.5/E4 fine/1.5/B3 _/1
+| Love/.25/F#4 is/.5/E4 so/.75/F#4 con-/.25/E4 fu-/.75/F#4 sing/.5/G#4
+there's/.5/F#4 no/.5/E4 | _/.5 peace/.75/F#4 of/.75/E4 mind/1/C#4 _/1
+| If/.25/F#4 I/.75/E4 fear/.5/F#4 I'm/.5/E4 lo-/.5/F#4 sing/.25/G#4 you/.75/F#4
+it's/.5/E4 | just/1/F#4 _/.5 no/.5/E4 good/1/F#4 _/.5
+You/.5/E4 | tea-/.5/F#4 sing/.25/E4 like/.5/F#4 you/.25/E4 do/.25/F#4 ~/.25/G#4 ~/.25/F#4 ~/.75/E4 _/1
+|
+
+[Break]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 3]
+Once/.25/C#5 I/.25/C#5 had/.25/C#5 a/.25/C#5 love/.5/C#5 ~/1/B4
+and/.25/B4 it/.5/B4 was/.25/C#5 a/.25/B4 gas/.25/G#4 | ~/1/G#4 _/3
+| Soon/.5/G#4 turned/.5/G#4 out/1/G#4 _/.5
+had/.25/F#4 a/.25/F#4 heart/.5/F#4 of/.25/F#4 glass/.25/E4 | ~/1/E4 _/2.75
+Seemed/.25/C#5 | ~/.25/C#5 like/.5/C#5 the/.25/B4 real/.5/C#5 thing,/1/C#5 on-/.75/B4 ly/.25/C#5 to/.5/B4 | find/1.5/G#4 ~/.5/F4 ~/1/C#4 _/1
+| Mu-/.25/G#4 cho/.25/G#4 mis-/.5/G#4 trust,/1/G#4 _/.5
+love's/.5/F#4 gone/.5/F#4 be-/.25/F#4 hind/.25/E4 | ~/1/E4 _/3
+| _/4 |
+
+[Chorus]
+Lost/1/F#4 in-/.5/E4 side/1.5/C#4 _/.5
+A-/.5/E4 | do-/.25/F#4 ra-/.5/E4 ble/.75/F#4 il-/.25/C#4 lu-/.75/F#4 sion/.5/G#4
+and/.5/F#4 I/.5/E4 | can-/.75/F#4 not/.75/E4 hide/1.5/B3 _/1
+| I'm/.25/F#4 the/.5/E4 one/.75/F#4 you're/.25/E4 u-/.75/F#4 sing,/.5/G#4
+please/.5/F#4 don't/.5/E4 | _/.5 push/.5/F#4 me/.25/F#4 a-/.5/E4 side/1.25/C#4 _/.5
+We/.5/E4 | could/.25/F#4 've/.5/E4 made/.5/F#4 it/.5/E4 crui-/.75/F#4 sing,/.5/G#4 yeah/.5/F#4 ~/.5/E4 | ~/1/E4 _/3
+| _/4 |
+
+[Break]
+_/4 | _/4 | _/4 | _/4 |
+
+[La Da Da]
+La/1/F#3 da/.5/E3 da/1.5/C#3 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| La/1/F#3 da/.5/E3 da/1.5/B2 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| La/1/F#3 da/.5/E3 da/1.5/C#3 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3
+Yeah,/.5/E3 | ri-/1/F#4 ~/.5/E4 ding/.5/E4 high/.5/F#4 ~/.5/E4 _/.5 on/.5/E4 | love's/.5/F#4 ~/.5/E4 true/.25/F#4 ~/.5/E4 blu-/.25/F#4 ish/.5/G#4 light/.25/F#4 ~/1.25/E4
+|
+
+[Break]
+_/1 Oo-/1/C#5 oo/1/B4 _/.5 woah/.5/D#4 | ~/1/E4 ~/1/B3 _/2
+| _/1 Oo-/1/C#5 oo/1/B4 _/.5 woah/.5/D#4 | ~/1/E4 _/3
+| _/1 Oo-/1/C#5 oo/1/B4 _/.5 woah/.5/D#4 | ~/1/E4 _/3
+| _/1 Oo-/1/C#5 oo/1/B4 _/.5 woah/.5/D#4 | ~/1/E4 _/3
+|
+
+[Verse 4]
+Once/.25/C#5 I/.25/C#5 had/.25/C#5 a/.25/C#5 love/.5/C#5 ~/1/B4
+and/.25/B4 it/.5/B4 was/.25/C#5 a/.25/B4 gas/.25/G#4 | ~/1/G#4 _/3
+| Soon/.5/G#4 turned/.5/G#4 out/1/G#4 _/.25
+to/.25/F#4 be/.25/F#4 a/.25/F#4 pain/.25/F#4 in/.25/F#4 the/.5/F#4 | ass/1/E4 _/3
+| Seemed/.25/C#5 like/.5/C#5 the/.25/B4 real/.5/C#5 thing/1/C#5 on-/.75/B4 ly/.25/C#5 to/.5/B4 | find/1.5/G#4 ~/.5/F4 ~/1/C#4 _/1
+| Mu-/.25/G#4 cho/.25/G#4 mis-/.5/G#4 trust,/1/G#4 _/.5
+love's/.5/F#4 gone/.5/F#4 be-/.25/F#4 hind/.25/E4 | ~/1/E4 _/3
+| _/4 |
+
+[Chorus]
+In/1/F#4 be-/.5/E4 tween/1.5/C#4 _/1
+| What/.25/F#4 I/.5/E4 find/.75/F#4 is/.25/E4 plea-/.75/F#4 sing/.5/G#4
+and/.5/F#4 I'm/.5/E4 | fee-/1/F#4 ling/.5/E4 fine/1.5/B3 _/1
+| Love/.25/F#4 is/.5/E4 so/.75/F#4 con-/.25/E4 fu-/.75/F#4 sing/.5/G#4
+there's/.5/F#4 no/.5/E4 | _/.5 peace/.75/F#4 of/.75/E4 mind/1/C#4 _/1
+| If/.25/F#4 I/.75/E4 fear/.5/F#4 I'm/.5/E4 lo-/.5/F#4 sing/.25/G#4 you/.75/F#4
+it's/.5/E4 | just/1/F#4 _/.5 no/.5/E4 good/1/F#4 _/.5
+You/.5/E4 | tea-/.5/F#4 sing/.25/E4 like/.5/F#4 you/.25/E4 do/.25/F#4 ~/.25/G#4 ~/.25/F#4 ~/.75/E4 _/1
+|
+
+[La Da Da]
+La/1/F#3 da/.5/E3 da/1.5/C#3 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| La/1/F#3 da/.5/E3 da/1.5/B2 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| La/1/F#3 da/.5/E3 da/1.5/C#3 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| _/4 | _/4 | La/1/F#3 da/.5/E3 da/1.5/C#3 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| La/1/F#3 da/.5/E3 da/1.5/B2 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| La/1/F#3 da/.5/E3 da/1.5/C#3 _/.5 la/.5/E3 | la/.5/F#3 da/.5/E3 la/.5/F#3 da/.25/E3 la/.75/F#3 da/.5/G#3 da/.5/F#3 da/.5/E3
+| _/4 | _/4 |

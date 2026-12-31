@@ -1,0 +1,83 @@
+// Baby One More Time, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Bars 47-49 have notes with no words. They are written as "ooh".
+// In bar 26 a very short note just before "The" is left out, so that the word has one note.
+// The bent notes in bars 17 and 37 are written at the height they are bent to.
+// The words of bars 18-21, 34-37, 54-55, 69-71 and 81 are cut off in vocals.pdf and come from the chords page.
+title: Baby One More Time
+artist: Britney Spears
+bpm: 93
+key: Cm
+beat: rock
+chords: Cm Cm Cm Cm Cm
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+G+G7 Eb Fm+G
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+Ab+Bb Eb Fm+G
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+G+G7 Eb Fm+G
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+Ab+Bb Eb Fm+G
+chords: Cm Cm Cm Cm
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Ab Bb Fm7 Ab+Bb
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Ab Bb Ab Fm7+Fm7+Bb+G7/B
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+Ab+Bb Eb Fm+G
+chords: Cm G7/B+G7/B+G+G7 Eb Fm+G Cm G7/B+G7/B+Ab+Bb Eb Fm+G Cm
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 #Verse_1 r:.5 Oh,:Bb3:.5 ba-:C4:.5 by,:C4:.5 ba-:C4:.5 by,:C4:.5 r:.5 / How:C4:.5
+7 was:D4:.5 I:B3:.5 sup-:G3:.5 posed:G3:1 r:.5 to:F3:.5 know:G3:.5
+8 ~:G3:.5 r:3 / That:G3:.5
+9 some-:C4:.5 thing:C4:.5 was-:D4:.5 n't:Eb4:.5 right:D4:1 here?:C4:1 /
+10 r:.5 Oh,:Bb3:.5 ba-:C4:.5 by,:C4:.5 ba-:C4:.5 by,:C4:.5 r:.5 / I:C4:.5
+11 should-:D4:.5 n't:B3:.5 have:G3:.5 let:G3:1 r:.5 you:Bb3:.5 go:Bb3:.5
+12 ~:Bb3:.5 ~:Eb3:1 ~:G3:.25 ~:F3:.25 ~:G3:1 r:.5 / And:G3:.5
+13 now:C4:.5 you're:C4:.5 out:D4:.5 of:Eb4:.5 sight,:D4:1 yeah:C4:1 /
+14 #Pre-Chorus Show:Eb4:1 me:Eb4:1 how:Eb4:.5 you:Eb4:.5 want:F4:.5 it:Eb4:.5
+15 to:D4:1 be:D4:1 r:1 / Tell:C4:.5 me,:D4:.5
+16 ba-:Eb4:1 by,:Eb4:1 'Cause:Eb4:.5 I:Eb4:.5 need:F4:.5 to:Eb4:.5
+17 know:G4:1 now,:G4:1 oh,:C5:.5 be-:G4:.5 cause:F4:.5 ~:Eb4:.5 /
+18 #Chorus r:.5 My:Eb4:.5 lone-:Eb4:.5 li-:Eb4:.5 ness:Eb4:1 r:.5 / Is:Eb4:.5
+19 kill-:D4:.5 ing:Eb4:.5 me:F4:1 r:2 /
+20 r:.5 I:G4:.5 must:G4:.5 con-:G4:.5 fess:G4:1 r:.5 / I:G4:.5
+21 still:Ab4:.5 be-:Bb4:.5 lieve,:C5:.5 ~:B4:.5 r:2 /
+22 r:.5 When:Eb4:.5 I'm:Eb4:.5 not:Eb4:.25 ~:Eb4:.25 with:Eb4:.5 you:Eb4:.5 I:Eb4:.5 lose:D4:.5
+23 my:Eb4:.5 mind:F4:1 r:.5 / Give:Eb4:.5 me:F4:.5 a:G4:.5 sign:G4:.5
+24 ~:G4:1.5 ~:F4:.25 ~:Eb4:.25 ~:F4:.25 ~:Eb4:.75 r:1 /
+25 Hit:G4:.5 me,:Ab4:.5 ba-:G4:.5 by,:Ab4:.5 one:G4:.5 more:Ab4:.5 time:G4:1 /
+26 #Verse_2 r:.5 Oh,:Bb3:.5 ba-:C4:.5 by,:C4:.5 ba-:C4:.5 by:C4:.5 r:.5 / The:C4:.5
+27 rea-:D4:.5 son:B3:.5 I:G3:.5 breathe:G3:1 r:.5 is:F3:.5 you:G3:.5
+28 ~:G3:.5 r:3.5 /
+29 Boy,:C4:.5 you:C4:.5 got:D4:.5 me:Eb4:.5 blind-:D4:1 ed:C4:1 /
+30 r:.5 Oh,:Bb3:.5 pret-:C4:.5 ty:C4:.5 ba-:C4:.5 by,:C4:.5 / There's:C4:.5 noth-:D4:.5
+31 r:.5 ing:B3:.5 r:.5 that:G3:.5 r:.5 I:F3:.5 r:.5 would-:F3:.5
+32 n't:G3:.5 do:G3:1 r:2 / It's:G3:.5
+33 not:C4:.5 the:C4:.5 way:D4:.5 I:Eb4:.5 planned:D4:1 it:C4:1 /
+34-41 = 14-21
+42 r:.5 When:Eb4:.25 ~:Eb4:.25 I'm:Eb4:.5 not:Eb4:.25 ~:Eb4:.25 with:Eb4:.5 you:Eb4:.5 I:Eb4:.5 lose:D4:.5
+43-45 = 23-25
+46 #Interlude r:4
+47 r:3 ooh:C4:.5 ~:C5:.5
+48 ~:C5:.5 r:2.5 ooh:F#4:.5 ~:F4:.5
+49 ~:F4:.5 ~:Eb4:.5 ~:C4:1 r:2 /
+50 #Bridge_1 r:.5 Oh,:Bb3:.5 ba-:C4:.5 by,:C4:.5 ba-:C4:.5 by,:C4:.5 r:.5 / How:C4:.5
+51 was:D4:.5 I:B3:.5 sup-:G3:.5 posed:G3:1 r:.5 to:F3:.5 know?:G3:.5
+52-52 = 28-28
+53 r:4
+54 r:.5 Oh,:Bb3:.5 pret-:C4:.5 ty:C4:.5 ba-:C4:.5 by,:C4:.5 r:.5 / I:C4:.5
+55 should-:D4:.5 n't:D4:.5 have:D4:.25 ~:D4:.25 let:D4:1 you:C4:1 go:Eb4:.5
+56 ~:Eb4:.5 ~:C4:.5 ~:D4:.25 ~:Eb4:.25 ~:D4:1 ~:C4:.75 ~:G3:.25 ~:F3:.25 ~:G3:.25
+57 ~:C4:.25 ~:D4:.25 ~:C4:1 r:.5 / I:Eb4:.5 must:F4:.5 con-:G4:.5 fess:G4:.5
+58 ~:G4:.5 ~:Eb4:.5 ~:Eb4:.5 #Bridge_2 That:Eb4:.5 my:Eb4:.5 lone-:F4:.5 li-:G4:.5 ness:G4:.5
+59 ~:G4:.5 r:1 / Is:Eb4:.5 kill-:Eb4:.5 ing:F4:.5 me:G4:.5 now:G4:.5
+60 ~:G4:.5 ~:Ab4:.5 ~:G4:.5 ~:Ab4:.5 ~:G4:.5 r:.5 / Don't:Eb4:.5 you:Eb4:.5
+61 know:Bb4:.5 r:.5 I:Ab4:1 still:G4:1 be-:F4:.5 lieve:G4:.5
+62 ~:G4:.5 r:1 / That:Eb4:.5 you:Eb4:.5 will:F4:.5 be:G4:.5 here:G4:.5
+63 ~:G4:.5 r:1 / And:Eb4:.5 give:Eb4:.5 me:F4:.5 a:G4:.5 sign?:G4:.5
+64-64 = 24-24
+65-65 = 25-25
+66 #Outro r:.5 My:Eb4:.5 lone-:Eb4:.5 li-:Eb4:.5 ness:Eb4:1 r:.5 / Is:Eb4:.5
+67-69 = 19-21
+70-72 = 42-44
+73 Hit:G4:.5 me,:Ab4:.5 ba-:G4:.5 by,:Ab4:.5 / I:Eb4:.5 must:F4:.5 con-:G4:.5 fess:G4:.5
+74 ~:G4:.5 ~:Eb4:.5 ~:Eb4:.5 / That:Eb4:.5 my:Eb4:.5 lone-:F4:.5 li-:G4:.5 ness:G4:.5
+75-81 = 59-65
+82 r:4

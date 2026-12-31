@@ -1,0 +1,29 @@
+# Fame Is A Gun's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 9-16
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 17-24
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 25-32
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 33-40
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 41-48
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 49-56
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 57-64
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 65-72
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 73-80
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 81-88
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Absus2 | Ebsus2 |
+# bars 89-96
+| Gbmaj7 Absus2 | Ebsus2 | Gbmaj7 Fsus4 | Ebsus2 | Bbm Fsus4/C | Ebsus2 | Gbmaj7 Fsus4 | Ebsus2 |
+# bars 97-102
+| Bbm Fsus4/C | Ebsus2 | Bbm Fsus4/C | Ebsus2 | Bbm Fsus4/C | Ebsus2 |

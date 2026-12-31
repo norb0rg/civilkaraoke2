@@ -1,0 +1,91 @@
+// Let It Be, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The words of bars 13-16, 27-30, 53-54 and 66-67 are cut off in vocals.pdf and come from the chords page.
+// Bars 28, 60, 64 and 68 have a high C with no word. It is written as "ooh".
+// The run F Em Dm C has two chords inside one beat, and a chart changes chord on whole beats only: the Dm is left out.
+// Bars 34, 36 and 70 are Bb Am G F C on the chords page. The G is left out there, and the places of the rest are a guess.
+title: Let It Be
+artist: The Beatles
+bpm: 72
+key: C
+beat: ballad
+chords: C+G Am+F C+G F+Em+C+C
+chords: C+G Am+F C+G F+Em+C+C C+G Am+F C+G F+Em+C+C
+chords: Am+C/G F+C C+G F+Em+C+C
+chords: C+G Am+F C+G F+Em+C+C C+G Am+F C+G F+Em+C+C
+chords: Am+C/G F+C C+G F+Em+C+C Am+G F+C C+G F+Em+C+C
+chords: F+Em+C+C Bb+Am+F+C F+Em+C+C Bb+Am+F+C
+chords: C+G Am+F C+G F+Em+C+C C+G Am+F C+G F+Em+C+C
+chords: Am+C/G F+C C+G F+Em+C+C
+chords: C+G Am+F C+G F+Em+C+C C+G Am+F C+G F+Em+C+C
+chords: Am+C/G F+C C+G F+Em+C+C Am+G F+C C+G F+Em+C+C
+chords: Am+G F+C C+G F+Em+C+C F+C+G+C Bb+Am+F+C
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:3.5 When:A3:.25 I:E3:.25
+5 #Verse_1 find:G3:.5 my-:G3:.25 self:A3:.5 in:E3:.5 ti-:G3:.75 mes:G3:.5 of:C4:.25 trouble:D4:.75 /
+6 Mo-:D4:.25 ther:E4:.25 Ma-:E4:1 ry:D4:.25 comes:D4:.5 to:C4:.25 me:C4:1.5 /
+7 Spea-:E4:.25 king:E4:.75 words:E4:.25 ~:F4:.25 of:E4:.25 wis-:E4:.5 dom:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+8 ~:C4:1 r:2.75 / And:G3:.25
+9 in:G3:.25 my:G3:.75 hour:A3:.5 of:C4:.25 dark-:G3:.5 ness:G3:.75 / She:C4:.25 ~:D4:.5 is:D4:.25
+10 stan-:D4:.25 ding:E4:.75 right:E4:.75 in:D4:.25 front:D4:1/3 of:C4:1/3 me:C4:1/3 ~:C4:1 /
+11-11 = 7-7
+12 ~:C4:1 r:2 / Let:E4:.25 it:D4:.25 be,:C4:.5
+13 ~:C4:1 #Chorus let:E4:.25 it:G4:.25 be,:A4:.5 r:1 / let:G4:.25 it:G4:.25 be,:E4:1/6 ~:D4:1/6 ~:C4:1/6
+14 ~:C4:1 let:A3:.25 it:G3:.5 be:E4:1.25 r:1 /
+15 r:.25 Whis-:E4:.25 per:E4:.25 words:E4:.5 ~:F4:.25 of:E4:.25 wis-:E4:.5 dom:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+16 ~:C4:1 r:2.75 / And:E3:.25
+17 #Verse_2 when:G3:.5 the:G3:.25 bro-:A3:.5 ken:C4:.5 hear-:G3:.5 ted:G3:.5 peo-:C4:.5 ple:D4:.75 /
+18 Li-:D4:.25 ving:E4:.25 in:E4:1 the:D4:.25 world:D4:.5 a-:C4:.25 gree:C4:1.5 /
+19 There:E4:.75 will:E4:.25 be:E4:.25 ~:F4:.25 an:E4:.25 an-:E4:.5 swer:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+20 ~:C4:1 r:2.75 / For:E3:.25
+21 though:G3:.5 they:G3:.25 may:A3:.5 be:C4:.25 par-:A3:.5 ted:G3:.5 r:.75 / there:C4:.25 is:D4:.5
+22 still:D4:.25 a:E4:.25 chance:E4:.75 ~:C4:.5 ~:A4:.5 that:E4:.25 they:D4:.25 will:C4:.25 see:C4:1 /
+23 There:E4:.25 will:E4:.75 be:E4:.25 ~:F4:.25 an:E4:.25 an-:E4:.5 swer:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+24 ~:C4:1 r:2 / Let:E4:.25 it:D4:.25 be,:C4:.5
+25 ~:C4:1 #Chorus let:E4:.25 it:G4:.25 be,:A4:.5 r:1 / let:G4:.25 it:G4:.25 be,:E4:1/6 ~:D4:1/6 ~:C4:1/6
+26 ~:C4:.5 ~:D4:.5 let:A3:.25 it:G3:.25 be:E4:1.5 r:.75 / Yeah,:G3:.25
+27 there:E4:.5 will:E4:.5 be:G4:.5 an:E4:.25 an-:E4:.5 swer:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+28 ~:D4:1.5 ooh:C5:1.5 r:.25 / Let:E4:.25 it:D4:.25 be,:C4:.25
+29 ~:C4:1 let:E4:.25 it:G4:.25 be,:A4:.5 ~:E4:.5 r:.5 / let:G4:.25 it:G4:.25 be,:E4:1/6 ~:D4:1/6 ~:C4:1/6
+30 ~:C4:1 let:A3:.25 it:G3:.5 be:E4:.25 ~:E4:1 r:1 /
+31 Whis-:E4:.5 per:E4:.25 words:E4:.25 ~:F4:.5 of:E4:.25 wis-:E4:.5 dom:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+32 ~:D4:.25 ~:C4:1.75 r:2 /
+33 #Bridge r:4
+34 r:4
+35 r:4
+36 r:4
+37 #Solo r:4
+38 r:4
+39 r:4
+40 r:4
+41 r:4
+42 r:4
+43 r:4
+44 r:3 Let:E4:.25 it:D4:.25 be,:C4:.5
+45-45 = 25-25
+46 ~:C4:.5 ~:D4:.5 let:A3:.25 it:G3:.5 be:E4:1.25 r:1 /
+47 Whis-:E4:.5 per:E4:.25 words:E4:.25 ~:F4:.75 of:E4:.25 wis-:E4:.25 dom:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+48 ~:C4:1 ~:C5:2 r:.75 / And:G3:.25
+49 #Verse_3 when:G3:.5 the:G3:.25 night:A3:.5 is:E3:.5 clou-:G3:.75 dy:G3:.5 / There:C4:.25 is:D4:.75
+50 still:D4:.25 a:E4:.25 light:E4:1 that:D4:.25 shines:D4:.5 on:C4:.25 me:C4:1.5 /
+51 Shine:E4:.25 ~:E4:.75 un-:E4:.25 til:F4:.25 to-:E4:.25 mor-:E4:.5 row:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+52 ~:C4:1 r:2.75 / I:G3:.25
+53 wake:G3:.25 up:G3:.75 to:A3:.5 the:C4:.25 sound:G3:.5 of:G3:.75 mu-:C4:.25 sic:D4:.5 / Mo-:D4:.25
+54 ~:D4:.25 ther:E4:.75 Ma-:E4:.75 ry:D4:.25 comes:D4:1/3 to:C4:1/3 me:C4:1/3 ~:C4:1 /
+55-55 = 7-7
+56-56 = 12-12
+57 ~:C4:1 #Chorus let:E4:.25 it:G4:.25 be,:A4:.5 r:1 / let:G4:.25 it:G4:.25 be,:E4:1/6 ~:D4:1/6 yeah,:C4:1/6
+58-58 = 14-14
+59 r:.25 There:E4:.25 will:E4:.25 be:E4:.5 an:F4:.25 an-:E4:.25 swer:E4:.5 ~:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+60-60 = 28-28
+61 ~:C4:1 let:E4:.25 it:G4:.25 be,:A4:.5 ~:E4:.5 r:.5 / let:G4:.25 it:G4:.25 be,:E4:1/6 ~:D4:1/6 yeah,:C4:1/6
+62-62 = 30-30
+63 There:E4:.5 will:E4:.25 be:E4:.25 ~:F4:.5 an:E4:.25 an-:E4:.5 swer:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+64 ~:D4:.25 ~:C4:1.25 ooh:C5:1.5 / Let:E4:.25 it:D4:.5 be,:C4:.25
+65 ~:C4:1 #Outro let:E4:.25 it:G4:.25 be,:A4:.5 r:1 / let:G4:.25 it:G4:.25 be,:E4:1/6 ~:D4:1/6 yeah,:C4:1/6
+66-66 = 46-46
+67 Whis-:E4:.5 per:E4:.25 words:E4:.25 of:F4:.5 wis-:G4:.25 dom:D4:.25 ~:E4:.25 ~:D4:.75 / r:.25 Let:E4:.25 it:D4:.25 be:D4:.25
+68 ~:D4:.25 ~:C4:.5 ooh:C5:2.25 r:1 /
+69 r:4
+70 r:4

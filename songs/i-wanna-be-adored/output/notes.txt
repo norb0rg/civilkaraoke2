@@ -1,0 +1,101 @@
+// I Wanna Be Adored, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// SHORTENED: the sheet has 32 bars before the first word. The first 24 are left out, so bar 1 here is bar 25 of the sheet: add 24 to find a bar in vocals.pdf.
+// The sheet slows from 110 to 95 over the last four bars; a chart has one tempo, so it stays at 110.
+// Long stretched words ("adoooored") are written once and held. Words cut off in vocals.pdf come from the chords page.
+title: I Wanna Be Adored
+artist: The Stone Roses
+bpm: 110
+key: G
+beat: rock
+chords: G+D G+D Em Em G+D G+D Em Em G+D G+D Em Em G+D G+D Em Em
+chords: G+D G+D Em Em G+D G+D Em Em G+D G+D Em Em G+D G+D Em Em
+chords: G+D G+D Em Em G+D G+D Em Em G+D G+D Em Em D+C D+C D+C D+C
+chords: D+C D+C D+C D+C D D G+D G+D Em Em G+D G+D Em Em G+D G+D
+chords: Em Em G+D G+D Em Em G+D G+D Em Em G+D G+D Em Em G+D G+D
+chords: Em Em G+D G+D Em Em
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 #Verse_1 r:1 I:s3f0:.5 don't:s2f3:1 have:s2f0:1.5
+10 ~:s2f0:1 to:s3f0:.5 sell:s2f3:1 my:s2f1:1 soul:s2f0:.5
+11 ~:s2f0:3 r:.5 / He's:s2f0:.5
+12 al-:s2f1:.5 rea-:s2f0:.5 dy:s2f0:.5 in:s3f2:1 me:s2f0:1.5 /
+13 r:1 I:s3f0:.5 don't:s2f3:1 need:s2f0:1.5
+14 ~:s2f0:1 to:s1f0:.5 sell:s2f3:1 my:s2f1:1 soul:s3f4:.5
+15 ~:s2f0:3 r:.5 / He's:s2f0:.5
+16 al-:s2f1:.5 rea-:s2f0:.5 dy:s2f0:.5 in:s2f3:1 me:s2f0:1.5 /
+17 #Chorus r:4
+18 r:.5 I:s1f0:.5 want:s2f3:.5 to:s2f3:.5 be:s2f0:.5 a-:s2f1:1 dored:s2f0:.5
+19 ~:s2f0:4
+20 ~:s2f0:1 r:3 /
+21 r:4
+22 r:.5 I:s1f0:.5 want:s2f3:.5 to:s2f3:.5 be:s2f0:.5 a-:s2f1:1 dored:s2f0:.5
+23 ~:s2f0:4
+24 ~:s2f0:1 r:3 /
+25 r:4
+26 r:4
+27 r:4
+28 r:4
+29 #Verse_2 r:1 I:s3f0:.5 don't:s2f3:1 have:s2f0:1.5
+30 ~:s2f0:1 to:s3f0:.5 sell:s2f3:1 my:s2f1:1 soul:s2f0:.5
+31 ~:s2f0:3 r:.5 / He's:s2f0:.5
+32 al-:s2f1:.5 rea-:s2f0:.5 dy:s2f0:.5 in:s3f2:1 me:s2f0:1.5 /
+33 r:1 I:s3f0:.5 don't:s2f3:1 need:s2f0:1.5
+34 ~:s2f0:1 to:s1f0:.5 sell:s2f3:1 my:s2f1:1 soul:s3f4:.5
+35 ~:s2f0:3 r:.5 / He's:s2f0:.5
+36 al-:s2f1:.5 rea-:s2f0:.5 dy:s2f0:.5 in:s2f3:1 me:s2f0:1.5 /
+37 #Chorus r:4
+38 r:.5 I:s2f3:.5 want:s2f3:.5 to:s2f3:.5 be:s2f3:.5 a-:s2f3:1 dored:s1f2:.5
+39 ~:s1f2:.5 ~:s1f0:3.5
+40 ~:s1f0:3.5 ~:s2f3:.5
+41 ~:s2f3:.5 ~:s2f0:3.5 /
+42 r:.5 I:s2f3:.5 want:s2f3:.5 to:s2f3:.5 be:s2f3:.5 a-:s2f3:1 dored:s1f2:.5
+43 ~:s1f2:2 ~:s1f0:2
+44 ~:s1f0:4 /
+45 #Bridge r:4
+46 r:4
+47 r:4
+48 r:4
+49 r:4
+50 r:4
+51 r:4
+52 r:4
+53 r:4
+54 r:3.5 A-:s2f1:.5
+55 dored:s2f3:4
+56 ~:s2f3:3.5 ~:s2f1:.5
+57 ~:s2f3:4 /
+58 r:4
+59 #Chorus r:4
+60 r:.5 I:s2f3:.5 want:s2f3:.5 to:s2f3:.5 be:s2f3:.5 a-:s2f3:1 dored:s1f2:.5
+61 ~:s1f2:.5 ~:s1f0:3.5
+62 ~:s1f0:2.5 / You:s2f3:.5 a-:s2f5:.5 dore:s2f5:.5
+63 ~:s2f5:.5 #Interlude me:s2f3:3.5
+64 ~:s2f3:1 r:1.5 / You:s3f4:.5 a-:s3f5:.5 dore:s3f5:.5
+65 ~:s3f5:.5 me:s3f4:3.5
+66 ~:s3f4:1 r:1.5 / You:s3f4:.5 a-:s3f5:.5 dore:s3f5:.5
+67 ~:s3f5:.5 me:s3f4:1 / I:s3f5:.5 want:s3f5:.5 to:s3f4:.5 r:.5 / I:s3f5:.5
+68 want:s3f5:.5 to:s3f4:.5 r:.5 / I:s3f5:.5 want:s3f5:.5 to:s3f4:.5 be:s3f2:.5 a-:s3f4:.5
+69 dored:s3f4:1 r:.5 / I:s3f5:.5 want:s3f5:.5 to:s3f4:.5 r:.5 / I:s3f5:.5
+70 want:s3f5:.5 to:s3f4:.5 r:.5 / I:s3f5:.5 want:s3f5:.5 to:s3f4:.5 be:s3f2:.5 a-:s3f4:.5
+71 dored:s3f4:1 r:.5 / I:s3f5:.5 want:s3f5:.5 to:s3f4:.5 / I:s3f5:.5 want:s3f5:.5
+72 ~:s3f5:.5 to:s3f4:.5 / I:s3f5:.5 want:s3f5:1 to:s3f4:.5 be:s3f2:.5 a-:s3f4:.5
+73 dored:s3f4:1 r:.5 / I:s3f5:.5 want:s3f5:.5 to:s3f4:.5 r:.5 / I:s3f5:.5
+74 want:s3f5:.5 to:s3f4:.5 r:.5 / I:s3f5:.5 want:s3f5:.5 to:s3f4:.5 be:s3f2:.5 a-:s3f4:.5
+75 #Solo dored:s3f4:4
+76 ~:s3f4:4 /
+77 r:4
+78 r:4
+79 r:4
+80 r:4
+81 r:4
+82 r:4
+83 #Outro r:4
+84 r:.5 I:s1f0:.5 want:s2f3:.5 to:s2f3:.5 be:s2f0:.5 a-:s2f1:1 dored:s3f4:.5
+85 ~:s2f0:4
+86 ~:s2f0:4

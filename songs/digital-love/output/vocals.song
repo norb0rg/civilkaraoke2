@@ -1,0 +1,53 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Digital Love, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The page says the key is D, but the chords (D A F#m7, and C# later) and the tune have G# and no G, so the key here is A.
+# Left out to keep the waiting short: 6 of the 10 bars before the voice, most of the main theme, the bridge and the interlude
+# (sheet bars 57-96), and the guitar solo (109-134). The last 4 bars are the start of the fade out.
+# Words cut off in vocals.pdf come from the chords page.
+title: Digital Love
+artist: Daft Punk
+bpm: 125
+time: 4/4
+bars: 66
+beat: disco
+key: A
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/1 Last/1/D4 night/1/C#4 _/.5 I/.5/A3 | had/.5/B3 a/.5/A3 dream/.5/B3 a-/.5/A3 bout/1/C#4 you/.5/B3 ~/.5/A3
+| _/.5 In/.667/C#4 this/.667/E4 dream/.666/F#4 ~/.5/F#4 _/.5 I'm/.5/A3 | dan-/.5/B3 cing/.5/A3 right/.5/B3 be-/.5/A3 side/1/C#4 you/.5/B3 ~/.5/A3
+| _/.5 And/.5/C#4 it/.5/E4 looked/.5/F#4 _/1 _/.5 like/.5/A3 | e-/.5/B3 very-/.5/A3 one/.5/B3 was/.5/A3 ha-/.5/B3 ving/.5/A3 fun/1/C#4
+| _/.5 the/.5/F#3 kind/.5/A3 of/.5/F#3 fee-/.5/A3 ling/.5/A3 _/.5 I've/.5/F#3 | wai-/.5/A3 ted/.5/F#3 so/1/A3 long/1/F#3 ~/1/E3
+| _/1 Don't/1/D4 stop/1/C#4 _/1 | come/.5/B3 a/.5/A3 lit-/.5/B3 tle/.5/A3 clo-/1/C#4 ser/.5/B3 ~/.5/A3
+| _/.5 As/.667/C#4 we/.667/E4 jam/.666/F#4 ~/.5/F#4 _/.5 the/.5/A3 | rhy-/.5/B3 thm/.5/A3 gets/.5/B3 ~/.5/A3 stron-/1/C#4 ger/.5/B3 ~/.5/A3
+| _/.5 There's/.5/A3 no-/.5/D4 thing/.5/D4 wrong/1/C#4 _/.5 with/.5/A3 | just/.5/B3 a/.5/A3 lit-/.5/B3 tle/.5/A3 lit-/.5/B3 tle/.5/A3 fun/1/C#4
+| _/1 We/.5/A3 were/.5/F#3 dan-/.5/A3 cing/.5/A3 _/1 | all/1/A3 night/1/A3 long/1/F#3 ~/1/E3
+| _/.5 The/.5/A3 time/.5/C#4 is/.5/E4 right/1/F#4 _/.5 to/.5/A3 | put/.5/B3 my/.5/A3 arms/.5/B3 a-/.5/A3 round/1/C#4 you/.5/B3 ~/.5/A3
+| _/.5 You're/.5/A3 fee-/.5/C#4 ling/.5/E4 right/1/F#4 _/.5
+You/.5/A3 | wrap/.5/B3 your/.5/A3 arms/.5/B3 a-/.5/A3 round/1/C#4 too/.5/B3 ~/.5/A3
+| _/.5 But/.5/A3 sud-/.5/D4 den-/.5/D4 ly/1/C#4 _/1 | _/.5 I/.5/A3 feel/.5/B3 the/.5/A3 shi-/.5/B3 ning/.5/A3 sun/1/C#4
+| _/.5 Be-/.5/A3 fore/.5/A3 I/.5/A3 knew/.5/A3 it/.5/A3 _/.5 this/.5/F#3 | dream/.5/A3 was/.5/F#3 all/1/A3 gone/1/F#3 ~/1/E3
+|
+
+[Verse 2]
+Ooh/1/C#4 _/3 | _/.5 I/.5/D4 don't/.5/D4 know/1/D4 what/.5/D4 to/.5/D4 do/.5/C#4 | ~/.5/C#4 _/3.5
+| _/.5 A-/.5/A3 bout/.5/B3 this/.5/A3 dream/.5/B3 and/1/C#4 you/.5/C#4 | ~/.5/C#4 _/3.5
+| _/.5 I/.5/F#3 wish/.5/A3 this/.5/A3 dream/1/A3 comes/1/A3 | true/1/A3 _/3
+| _/4 | Ooh/1/C#4 _/3 | _/.5 I/.5/D4 don't/.5/D4 know/1/D4 what/.5/D4 to/.5/D4 do/.5/C#4 | ~/.5/C#4 _/3.5
+| _/.5 A-/.5/A3 bout/.5/B3 this/.5/A3 dream/.5/B3 and/1/C#4 you/.5/C#4 | ~/.5/C#4 _/3.5
+| _/.5 We'll/.5/F#3 make/.5/A3 this/.5/A3 dream/1/A3 come/1/A3 | true/4/A3 | ~/4/A3 | ~/4/A3
+| _/4 |
+
+[Main Theme]
+_/4 | _/4 | _/4 | _/4 |
+
+[Interlude]
+_/4 | _/4 | _/4 | _/4 | Why/.5/E3 don't/.5/F#3 you/.5/A3 play/1/F#3 the/.5/A3 game?/1/E4 | ~/2/E4 _/2
+| _/4 | _/4 | Why/.5/E3 don't/.5/F#3 you/.5/A3 play/1/F#3 the/.5/A3 game?/1/E4 | ~/2/E4 _/2
+| _/4 | _/4 |
+
+[Fade Out]
+_/4 | _/4 | _/4 | _/4 |

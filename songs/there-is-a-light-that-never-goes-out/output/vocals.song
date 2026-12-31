@@ -1,0 +1,94 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# There Is A Light That Never Goes Out, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The chords page says capo 4. The tab is written as if there were no capo, so every note is raised four semitones to fit the chords.
+# A few notes in the tab have no words; they are left as rests. The last 13 bars, which nobody sings, are left out.
+# Words cut off in vocals.pdf come from the chords page.
+title: There Is A Light That Never Goes Out
+artist: The Smiths
+bpm: 132
+time: 4/4
+bars: 122
+beat: rock
+key: C#m
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 |
+
+[Verse 1]
+_/2 Take/1/E3 me/.25/F#3 ~/.25/G#3 out/.5/G#3 | ~/3/G#3 to-/.5/E3 night/.5/E3 | ~/.25/E3 ~/.25/F#3 ~/3.5/G#3
+| _/3 Where/.5/E3 there's/.5/F#3 | mu-/.5/G#3 sic/.5/G#3 and/.5/E3 there's/.5/E3 peo-/.5/G#3 ple/.5/G#3
+And/.5/E3 they're/.5/E3 | young/.5/G#3 and/.5/G#3 a-/.5/G#3 live/1.5/A3 ~/.25/G#3 ~/.25/F#3 ~/.5/E3 | ~/3/E3 _/1
+| _/4 | Dri-/1/B3 ving/1/G#3 in/.5/G#3 your/1/B3 car/.5/G#3 | ~/2/G#3 _/.5
+I/1/B3 ne-/.5/B3 | ~/.5/B3 ver/.5/B3 ne-/.5/B3 ver/.5/B3 want/.5/B3 to/.5/A3 go/.5/G#3 home/.5/G#3 | ~/1/G#3 _/.5
+Be-/.5/F#3 cause/.5/E3 I/.5/E3 ha-/.5/E3 ven't/.5/F#3 | got/1/A3 one/3/G#3 | _/2.5 a-/.5/E3 ny-/.5/E3 more/.5/E3 | ~/.5/E3 ~/.25/F#3 ~/.25/E3 ~/3/C#3
+| _/4 |
+
+[Verse 2]
+_/2 Take/1/E3 me/.5/G#3 out/.5/G#3 | ~/3/G#3 to-/.5/E3 night/.5/E3 | ~/4/C#3
+| _/2.5 Be-/.5/E3 cause/.5/E3 I/.5/E3 | want/.5/G#3 to/.5/G#3 see/1/E3 peo-/.5/G#3 ple/.5/G#3
+and/.5/E3 I/.5/E3 | Want/.5/G#3 to/.5/G#3 see/.5/G#3 life/1/G#3 ~/1.5/E3 | ~/2/E3 _/2
+| _/4 | Dri-/1/B3 ving/1/G#3 in/.5/G#3 your/1/B3 car/.5/G#3 | ~/2/G#3 _/.5
+Oh,/1/B3 please/.5/B3 | ~/1/B3 don't/1/B3 drop/1/B3 me/.5/A3 home/.5/G#3 | ~/1.5/G#3
+Be-/.5/G#3 cause/.5/F#3 it's/.5/F#3 not/1/F#3 | my/1/G#3 home,/.5/E3
+it's/.5/E3 their/.5/G#3 home,/.5/E3
+and/.5/E3 I'm/.5/E3 | wel-/.5/G#3 come/.5/G#3 no/.5/G#3 more/1/G#3 ~/1.5/E3
+| _/4 | _/4 | _/4 | _/2.5 And/.5/B3 if/.5/B3 a/.5/B3 |
+
+[Chorus]
+dou-/.5/B3 ble-/1/B3 de-/1/B3 cker/1/A3 bus/.5/G#3 | ~/3/G#3 _/1
+| Cra-/1/B3 shes/.5/C#4 in-/1.5/B3 to/.5/A3 us/.5/G#3 | ~/4/G#3
+| _/1 To/.5/D#4 die/1/D#4 by/1/B3 your/.5/E4 | ~/.5/E4 side/2/B3
+Is/.5/B3 such/.5/B3 a/.5/B3 | hea-/.5/C#4 ven-/.5/B3 ly/.5/A3 way/1/G#3 to/.5/E3 die/1/F#3 | ~/2/F#3 _/.5
+And/.5/B3 if/.5/B3 a/.5/B3 | ten/1.5/B3 tonne/1.5/A3 truck/1/G#3 | ~/3/G#3 _/1
+| Kills/1/B3 the/.5/C#4 both/1.5/B3 of/.5/A3 us/.5/G#3 | ~/3/G#3 _/1
+| _/1 To/.5/D#4 die/1/D#4 by/1/B3 your/.5/E4 | ~/.5/E4 side/2/B3
+Well,/1/B3 the/.5/B3 | plea-/.5/C#4 sure/1/B3 the/.5/A3 privi-/.5/G#3 lege/.5/F#3 is/.5/E3 mine/.25/F#3 ~/.25/A3 | ~/3/F#3 _/1
+|
+
+[Verse 3]
+_/2 Take/1/E3 me/.5/G#3 out/.5/G#3 | ~/2/G#3 _/1 to-/.5/E3 night/.5/E3 | ~/.5/E3 ~/.25/F#3 ~/3.25/G#3
+| _/1.5 Take/1/A3 me/1.5/G#3 | a-/.25/A3 ny-/.25/G#3 where,/1/G#3
+I/.333/G#3 don't/.333/G#3 care/.833/G#3
+I/.5/G#3 don't/.5/G#3 | care,/.5/G#3
+I/.5/G#3 don't/.5/G#3 care/2.5/G#3 | ~/2/G#3 _/2
+| _/2.5 And/.5/G#3 in/.5/G#3 the/.5/G#3 | dar-/.5/G#3 kened/.5/B3 un-/1/G#3 der-/1/G#3 pass/.5/B3 ~/.5/G#3 | ~/.5/G#3
+I/1/B3 thought/1/B3 oh/1/B3 god,/.5/B3 | ~/.5/B3
+my/.5/A3 chance/.5/G#3 has/.5/F#3 come/.5/G#3 at/.5/A3 last/1/G#3 | ~/1/G#3 _/1.5
+But/.5/E3 then/.25/E3 a/.75/E3 | strange/1/G#3 fear/1/E3 gripped/.5/G#3 me/.5/E3
+and/.5/E3 I/.5/E3 | just/.5/G#3 could-/.25/G#3 n't/.75/G#3 ask/.5/G#3 ~/2/E3
+| _/4 | _/4 |
+
+[Verse 4]
+_/2 Take/1/E3 me/.5/G#3 out/.5/G#3 | ~/3/G#3 to-/.5/E3 night/.5/E3 | ~/4/C#3
+| _/.5 Oh,/1/G#3 take/1/A3 me/1.5/G#3 | a-/.25/G#3 ny-/.25/G#3 where,/1/G#3
+I/.333/G#3 don't/.333/G#3 care/.833/G#3
+I/.5/G#3 don't/.5/G#3 | care,/.5/G#3
+I/.5/G#3 don't/.5/G#3 care/2.5/A3 | ~/2/G#3 _/2
+| _/3.5 Dri-/.5/G#3 | ~/1/B3 ving/1/G#3 in/.5/G#3 your/1/B3 car/.5/G#3 | ~/2/G#3 _/.5
+I/1/B3 ne-/.5/B3 | ~/.5/B3 ver/.5/B3 ne-/.5/B3 ver/.5/B3 want/.5/B3 to/.5/A3 go/.5/G#3 home/.5/G#3 | ~/1.5/G#3
+Be-/.5/G#3 cause/.5/F#3 I/.5/F#3 ha-/.5/F#3 ven't/.5/F#3 | got/1/A3 one,/1/G#3 oh/.75/E3 ~/.25/F#3 ~/1/G#3 | ~/1.5/G#3
+Oh,/1/E3 I/.5/E3 ha-/.5/E3 ven't/.5/E3 | got/1/E3 one/2/C#3 _/1
+| _/4 | _/4 | _/2.5 And/.5/B3 if/.5/B3 a/.5/B3 |
+
+[Chorus]
+dou-/.5/B3 ble-/1/B3 de-/1/B3 cker/1/A3 bus/.5/G#3 | ~/3/G#3 _/1
+| Cra-/1/B3 shes/.5/C#4 in-/1.5/B3 to/.5/A3 us/.5/G#3 | ~/4/G#3
+| _/1 To/.5/D#4 die/1/D#4 by/1/B3 your/.5/E4 | ~/.5/E4 side/2/B3
+Is/.5/B3 such/.5/B3 a/.5/B3 | hea-/.5/C#4 ven-/.5/B3 ly/.5/A3 way/1/G#3 to/.5/E3 die/1/F#3 | ~/2/F#3 _/.5
+And/.5/B3 if/.5/B3 a/.5/B3 | ten/1.5/B3 tonne/1.5/A3 truck/1/G#3 | ~/3/G#3 _/1
+| Kills/1/B3 the/.5/C#4 both/1.5/B3 of/.5/A3 us/.5/G#3 | ~/3/G#3 _/1
+| _/1 To/.5/D#4 die/1/D#4 by/1/B3 your/.5/E4 | ~/.5/E4 side/2/B3
+Well,/1/B3 the/.5/B3 | plea-/.5/C#4 sure/1/B3 the/.5/A3 privi-/.5/G#3 lege/.5/F#3 is/.5/E3 mine/.25/F#3 ~/.25/A3 | ~/2/F#3 _/.5
+Oh,/1.5/G#3 |
+
+[Outro]
+There/1/B3 is/.5/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| There/1/B3 is/.5/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| There/1/B3 is/.5/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| There/1/B3 is/.5/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| There/1/B3 is/.5/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| There/1/B3 is/.5/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| There/.5/G#3 is/1/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| There/1/B3 is/.5/B3 a/.5/B3 light/1/G#3 and/.5/G#3 it/.5/G#3 | ne-/.5/B3 ver/.5/B3 goes/.5/B3 out/2.5/G#3
+| _/4 | _/4 | _/4 | _/4 |

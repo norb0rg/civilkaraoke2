@@ -1,0 +1,29 @@
+# What Makes You Beautiful's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| E A | B | E A | B | E A | B | E A | B |
+# bars 9-16
+| E A | B | E A | B | E A | C#m B | E A | C#m B |
+# bars 17-24
+| E A | B | E A | B | E A | C#m B | E | - |
+# bars 25-32
+| E A | B | E A | B | E A | C#m B | E A | B |
+# bars 33-40
+| E A | B | E A | B | E A | B | E A | B |
+# bars 41-48
+| E A | B | E A | B | E A | C#m B | E A | C#m B |
+# bars 49-56
+| E A | B | E A | B | E A | C#m B | E A | C#m B |
+# bars 57-64
+| E A | B | E A | B | E A | C#m B | E A | C#m B |
+# bars 65-72
+| E A | A B | E A | C#m B | E A | C#m B | E A | C#m B |
+# bars 73-80
+| E A | C#m B | A | B | A | E/B | A | B |
+# bars 81-88
+| C#m | - | E A | B | E A | B | E A | C#m B |
+# bars 89-96
+| E A | C#m A | E A | B | E A | B | E A | C#m B |
+# bars 97-103
+| E A | C#m B | E A | C#m B | E A | A B | E |

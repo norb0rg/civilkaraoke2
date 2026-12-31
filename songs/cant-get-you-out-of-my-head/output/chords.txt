@@ -1,0 +1,33 @@
+# Can't Get You Out Of My Head's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 9-16
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 17-24
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 25-32
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 33-40
+| Bb | A | Abdim7 | A | Gm6 | - | Asus4 | - |
+# bars 41-48
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 49-56
+| Bb | - | Asus4 | - | Dm | - | Am | - |
+# bars 57-64
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 65-72
+| Dm | - | Am | - | Bb | A | Abdim7 | A |
+# bars 73-80
+| Gm6 | - | Asus4 | - | Dm | - | Am | - |
+# bars 81-88
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 89-96
+| Bb | - | Asus4 | - | Dm | - | Am | - |
+# bars 97-104
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 105-112
+| Dm | - | Am | - | Dm | - | Am | - |
+# bars 113-116
+| Dm | - | Am | - |

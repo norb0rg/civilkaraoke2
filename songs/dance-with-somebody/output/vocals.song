@@ -1,0 +1,91 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Dance With Somebody, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Where the tab has two voices, this is the upper one.
+# Left out to keep the waiting and the repeats short: 41 of the 49 bars before the voice, most of the wordless part before the
+# last choruses (sheet bars 126-149), and one of the four last choruses, which are all the same (162-169).
+# The notes without words in sheet bars 150-152 are left as rests. "Dance, dance, dance" is sung with the same rhythm each time.
+# Words cut off in vocals.pdf come from the chords page.
+title: Dance With Somebody
+artist: Mando Diao
+bpm: 151
+time: 4/4
+bars: 113
+beat: rock
+key: C#m
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+Break/1/D#4 your/.5/E4 hap-/1/D#4 py/1/C#4 home/.5/C#4 | ~/4/C#4
+| Learn/1/D#4 to/.5/E4 sing/1/D#4 a-/1/C#4 long/.5/C#4 | ~/2/C#4
+_/.5 To/.5/G#3 the/.5/G#3 mu-/.5/B3 | sic,/2/B3 ~/2/G#3 | _/2 _/.5 to/.5/G#3 the/.5/G#3 mu-/.5/B3 | sic/2/B3 ~/2/G#3
+| _/4 | Clap/1/D#4 your/.5/E4 hands/1/D#4 and/1/C#4 shake/.5/C#4 | ~/2/C#4 _/2
+| On/1/D#4 a/.5/E4 sum-/1/D#4 mer's/1/C#4 day/.5/C#4 | ~/2/C#4
+_/.5 To/.5/G#3 the/.5/G#3 mu-/.5/B3 | sic,/2/B3 ~/2/G#3 | _/2 _/.5 to/.5/G#3 the/.5/G#3 mu-/.5/B3 | sic/2/B3 ~/2/F#3
+|
+
+[Chorus]
+_/1.5 I'm/.5/E4 fal-/.5/G#4 ling/.5/F#4 in/.5/E4 love/.5/F#4 | ~/1/F#4 with/.5/F#4 your/.5/E4 fa-/.5/F#4 vourite/.5/E4 _/.5 song/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/G#4 gon-/.5/F#4 na/.5/E4 sing/.5/F#4 | ~/1/F#4 it/.5/E4 all/1/F#4 night/1/E4 long/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/C#4 gon-/.5/E4 na/.5/F#4 dance/.5/G#4 | ~/.5/G#4 ~/.5/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance/.5/G#4 | ~/.5/G#4 ~/.5/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance,/.5/G#4 | ~/1/G#4 _/.5 dance,/1.5/G#4 _/.5 dance/.5/G#4 | ~/.5/G#4 ~/1/E4
+I'm/.5/E4 fal-/.5/G#4 ling/.5/F#4 in/.5/E4 love/.5/F#4 | ~/1/F#4 with/.5/F#4 your/.5/E4 fa-/.5/F#4 vourite/.5/E4 _/.5 song/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/G#4 gon-/.5/F#4 na/.5/E4 sing/.5/F#4 | ~/1/F#4 it/.5/E4 all/1/F#4 night/1/E4 long/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/C#4 gon-/.5/E4 na/.5/F#4 dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance,/.5/G4 | ~/1/G4 _/.5 dance,/1/G4 _/1 dance/.5/G4 | ~/2/G4 ~/2/E4 | ~/3/C#4 _/1
+|
+
+[Bridge]
+_/2 _/.5 I'm/.5/C#4 gon-/.5/C#4 na/.5/C#4 | dance/1/E4 with/.5/C#4 some-/.5/C#4 bo-/.5/C#4 dy/1.5/C#4
+| _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+When/1/D#4 you're/.5/E4 all/1/D#4 a-/1/C#4 lone/.5/C#4 | ~/4/C#4
+| We/1/D#4 be-/.5/E4 come/1/D#4 your/1/C#4 home/.5/C#4 | ~/2/C#4 ~/.5/C#4
+We're/.5/F#3 the/.5/G#3 mu-/.5/B3 | sic,/1.5/B3 ~/2.5/G#3 | _/2 _/.5 we're/.5/G#3 the/.5/G#3 mu-/.5/B3 | sic/2/B3 ~/2/G#3
+| _/4 | When/.5/D#4 your/1/E4 love's/1/D#4 a-/1/C#4 way/.5/C#4 | ~/3/C#4 _/1
+| And/.5/D#4 you/1/E4 feel/1/D#4 be-/1/C#4 trayed/.5/C#4 | ~/2/C#4 ~/.5/C#4
+We're/.5/G#3 the/.5/G#3 mu-/.5/B3 | sic,/2/B3 ~/2/G#3 | ~/1/G#3 _/1.5 sweet/1/G#3 mu-/.5/B3 | sic/1/B3 ~/1/F#3 ~/2/F#3
+|
+
+[Chorus]
+_/1.5 I'm/.5/E4 fal-/.5/G#4 ling/.5/F#4 in/.5/E4 love/.5/F#4 | ~/1/F#4 with/.5/F#4 your/.5/E4 fa-/.5/F#4 vourite/.5/E4 _/.5 song/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/G#4 gon-/.5/F#4 na/.5/E4 sing/.5/F#4 | ~/1/F#4 it/.5/E4 all/1/F#4 night/1/E4 long/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/C#4 gon-/.5/E4 na/.5/F#4 dance/.5/G#4 | ~/.5/G#4 ~/.5/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance/.5/G#4 | ~/.5/G#4 ~/.5/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance,/.5/G#4 | ~/1/G#4 _/.5 dance,/1.5/G#4 _/.5 dance/.5/G#4 | ~/.5/G#4 ~/1/E4
+I'm/.5/E4 fal-/.5/G#4 ling/.5/F#4 in/.5/E4 love/.5/F#4 | ~/1/F#4 with/.5/F#4 your/.5/E4 fa-/.5/F#4 vourite/.5/E4 _/.5 song/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/G#4 gon-/.5/F#4 na/.5/E4 sing/.5/F#4 | ~/1/F#4 it/.5/E4 all/1/F#4 night/1/E4 long/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/C#4 gon-/.5/E4 na/.5/F#4 dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance,/.5/G#4 | ~/1/G#4 _/.5 dance,/1/G#4 _/1 dance/.5/G#4 | ~/2/G#4 ~/2/E4 | ~/3/C#4
+_/.5 Dance/.5/C#4 | ~/1/C#4 _/.5 dance/1.5/C#4 _/.5 dance/.5/C#4 | ~/1/C#4 _/.5 dance/1.5/C#4 _/.5 dance/.5/C#4 | ~/1/C#4 _/.5 dance/1.5/C#4 _/1
+|
+
+[Bridge]
+_/4 | _/4 | _/4 |
+
+[Chorus]
+_/1.5 I'm/.5/E4 fal-/.5/G#4 ling/.5/F#4 in/.5/E4 love/.5/F#4 | ~/1/F#4 with/.5/F#4 your/.5/E4 fa-/.5/F#4 vourite/.5/E4 _/.5 song/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/G#4 gon-/.5/F#4 na/.5/E4 sing/.5/F#4 | ~/1/F#4 it/.5/E4 all/1/F#4 night/1/E4 long/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/C#4 gon-/.5/E4 na/.5/F#4 dance/.5/G#4 | ~/.5/G#4 ~/.5/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance/.5/G#4 | ~/.5/G#4 ~/.5/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance,/.5/G#4 | ~/1/G#4 _/.5 dance,/1.5/G#4 _/.5 dance/.5/G#4 | ~/.5/G#4 ~/1/E4
+I'm/.5/E4 fal-/.5/G#4 ling/.5/F#4 in/.5/E4 love/.5/F#4 | ~/1/F#4 with/.5/F#4 your/.5/E4 fa-/.5/F#4 vourite/.5/E4 _/.5 song/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/G#4 gon-/.5/F#4 na/.5/E4 sing/.5/F#4 | ~/1/F#4 it/.5/E4 all/1/F#4 night/1/E4 long/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/C#4 gon-/.5/E4 na/.5/F#4 dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance,/.5/G#4 | ~/1/G#4 _/.5 dance,/1.5/G#4 _/.5 dance/.5/G#4 | ~/.5/G#4 ~/1/E4
+I'm/.5/E4 fal-/.5/G#4 ling/.5/F#4 in/.5/E4 love/.5/F#4 | ~/1/F#4
+
+[Outro]
+with/.5/F#4 your/.5/E4 fa-/.5/F#4 vourite/.5/E4 _/.5 song/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/G#4 gon-/.5/F#4 na/.5/E4 sing/.5/F#4 | ~/1/F#4 it/.5/E4 all/1/F#4 night/1/E4 long/.5/F#4 | ~/.5/F#4 ~/.5/G#4
+_/1 I'm/.5/C#4 gon-/.5/E4 na/.5/F#4 dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance/.5/G#4 | ~/1/C#4 with/.5/C#4 some-/.5/B3 bo-/.5/C#4 dy/.5/E4
+_/.5 Dance,/.5/G4 | ~/1/G4 _/.5 dance,/1.5/G4 _/.5 dance/.5/G4 | ~/2/G4 ~/2/E4 | ~/3/C#4 _/1
+|

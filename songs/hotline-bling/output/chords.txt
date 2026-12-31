@@ -1,0 +1,35 @@
+# Hotline Bling's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Bbmaj7 | - | - | - | - | - | - | - |
+# bars 9-16
+| - | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 17-24
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 25-32
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 33-40
+| Bbmaj7 | - | Am7 | - | C | - | D | - |
+# bars 41-48
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 49-56
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 57-64
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 65-72
+| Bbmaj7 | - | Am7 | - | C | - | D | - |
+# bars 73-80
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 81-88
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 89-96
+| Bb | - | Dm | - | C | - | - | - |
+# bars 97-104
+| Bb | - | Dm | - | C | - | - | - |
+# bars 105-112
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 113-120
+| Bbmaj7 | - | Am7 | - | Bbmaj7 | - | Am7 | - |
+# bars 121-122
+| Bbmaj7 | - |

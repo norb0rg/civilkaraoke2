@@ -96,7 +96,7 @@ than by `--help`, so expect the first song to be slow.
 |---|---|
 | A picture in `songs/<id>/output/` looks blank | It is white ink on nothing, for a dark screen. Opened on white it is invisible. That is the picture being right. |
 | A song plays but is silent | Its mp3 is missing — see the end of step 1. |
-| Tuned and Key Chimera are greyed out | That song's chart has no `{melody:}`, because it has no `vocals.song`. Only a transcribed song gets those modes. |
+| Tuned, Chimera and Key Chimera are greyed out | That song's chart has no `{melody:}`, because it has no `vocals.song`. Only a transcribed song gets those modes. |
 | The Chimera tab works, the karaoke tab's Chimera does not | A Permissions Policy problem in `pages/index.html`: a nested iframe only gets what its parent iframe was granted. |
 | `python` not found | On macOS it is `python3`. Every command in the docs is written both ways for this reason. |
 

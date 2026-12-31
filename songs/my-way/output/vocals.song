@@ -1,0 +1,66 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# My Way, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# Small notes at the end of a bracket are bends: the voice slides up to them, but the sheet does not say
+# when, so the note is shared about evenly between the two pitches (bars 7, 11, 22, 23, 26, 27, 51 and 55).
+# The sheet slows to 67 at bar 72 and to 60 at bar 82. A song here has one tempo, so that is not kept.
+# The words of bars 22-26, 51-55 and 81-83 are cut off in vocals.pdf and come from the chords page.
+title: My Way
+artist: Frank Sinatra
+bpm: 76
+time: 4/4
+bars: 84
+beat: ballad
+key: D
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/3.25
+
+[Verse 1]
+And/.75/A2 | now,/2/F#3 _/.5 the/.5/A2 end/.75/F#3 is/.25/A2 | near/1/F#3 _/1.25
+And/.75/A2 so/.25/F#3 I/.75/A2 | face/2/F#3 _/.5 the/.5/A2 fi-/.75/F#3 nal/.25/E3 | cur-/.25/E3 tain/.75/D#3 _/2.5
+My/.5/A#2 | ~/.5/B2 friend,/.75/F#3 ~/.75/G3 _/.75 I'll/.75/B2 say/.25/G3 it/.25/F#3 | clear/1/G3 _/1.5
+I'll/.5/B2 state/.5/G3 my/.5/F#3 | case,/1/G3 _/1.5 of/.5/A2 which/.25/A3 I'm/.75/E3 | cer-/.25/G3 tain/.75/F#3 _/2.5
+I've/.5/C3 | ~/.5/D3 lived/.75/G3 ~/.75/A3 _/.75 a/.25/A3 life/.75/A3 that's/.25/A3 | full/1/A3 _/2
+I/.333/A3 travel-/.333/A3 ed/.333/B3 | _/.25 each/.75/G3 _/.5 and/1.5/G3 eve-/.333/G3 ry/.667/F#3 | high-/.5/A3 way/1.5/G3 _/1
+And/1/A3 | more,/1/F#3 _/1.5 much/.5/A2 more/.75/G3 than/.25/F#3 | this,/.5/E3 _/1.5 I/1/C#3 did/.25/D3 it/.75/E3 | _/.5 my/3.5/E3 | way/2/D3 _/1.5
+
+[Verse 2]
+Re-/.5/A2 | grets,/1/F#3 _/1.25 I've/.75/A3 had/.25/F#3 a/.25/E3 few/.5/F#3 | ~/1/F#3 _/1.5
+But/.5/A2 then/.25/F#3 a-/.25/E3 gain,/.5/F#3 | ~/2/F#3 _/.5 too/.5/F#3 few/.75/F#3 to/.25/E3 | men-/.25/E3 tion/.75/D#3 _/2.25
+I/.5/A#2 ~/.25/B2 | did/.5/F#3 ~/.5/G3 _/1.25 what/.25/G3 I/.75/F#3 had/.5/G3 to/.25/G3 | do/1/G3 _/1.5
+and/.5/B2 saw/.25/G3 it/.75/F#3 | through/1/G3 _/1.25 with-/.25/A3 out/.75/A3 ex-/.75/E3 | emp-/.25/G3 tion/.75/F#3 _/2.5
+I/.25/C3 ~/.25/D3 | planned/.5/G3 ~/.5/A3 _/1.5 each/.75/A3 char-/.5/A3 ted/.25/A3 | course,/1/A3 _/1.5
+each/.5/B3 care-/.5/F#3 ful/.5/A3 | step/1/G3 _/1.75 a-/.25/G3 long/.667/G3 the/.333/F#3 | by-/.5/A3 way/1.5/G3 _/1.5
+And/.5/A2 | more,/1/F#3 _/1.25 much/.75/A2 more/.75/G3 than/.25/F#3 | this,/.5/E3 _/1.5 I/1/C#3 did/.25/D3 it/.75/E3 | _/.5 my/3.5/E3 | way/2/D3
+
+[Chorus]
+Yes,/.667/F#3 there/.667/G3 were/.667/A3 | times,/1/A3 _/1 I'm/.75/B3 sure/.75/A3 you/.5/G#3 | knew/1/A3 _/2
+When/.25/G3 I/.5/A3 bit/.25/B3 | off/1/B3 _/1 more/.75/C4 than/.25/C4 I/.75/B3 could/.25/A3 | chew/1/B3 _/1 _/.333
+But/.667/B3 through/.25/C#4 it/.25/D4 all,/.5/D4 | ~/2/D4 _/1 when/.333/B3 there/.333/D4 was/.333/B3 | doubt/1/C#4 _/2
+I/.333/C#4 ate/.333/D4 it/.333/E4 | up/.5/E4 _/2 and/.5/F#4 spit/.333/C#4 it/.5/E4 out/.167/D4 | ~/1/D4 _/1.5
+I/.75/D4 faced/.5/D4 it/.25/C#4 | all/1/D4 _/1.75 and/.25/B3 I/.75/E4 stood/.25/D4 | tall/2/C#4 _/1
+and/.333/C#4 did/.167/D4 it/.5/E4 | my/4/E4 | way/2.5/D4
+
+[Verse 3]
+I've/1.5/A2 | loved,/2/F#3 _/.5 I've/.5/A2 laughed/.75/F#3 and/.25/A2 | cried/1/F#3 _/1.5
+I've/.5/A2 had/.5/F#3 my/.5/E3 | fill,/2/F#3 _/1 my/.5/A2 share/.25/F#3 of/.25/E3 | ~/.5/E3 _/.5 los-/.333/E3 ing/.667/D#3 _/1.5
+And/.5/A#2 | ~/.5/B2 now,/.75/F#3 ~/.75/G3 _/.75 as/.25/B2 tears/.75/G3 sub-/.25/F#3 | ~/.25/F#3 side,/1.75/G3 _/.75
+I/.5/B2 find/.375/G3 it/.375/F#3 | all/.333/F#3 ~/.667/G3 _/1.5 so/1.25/A3 a-/.25/E3 | mu-/1/G3 sing/1/F#3 _/1 _/.667
+To/.333/D3 | think/.5/G3 ~/.5/A3 _/1.5 I/.5/A3 did/.25/A3 all/.75/G#3 | that/.5/A3 _/2.5
+And/.5/B3 may/.25/F#3 I/.25/A3 | ~/.5/A3 say,/.5/G3 _/2 not/.333/G3 in/.333/G3 a/.333/F#3 | shy/.5/A3 way/1.5/G3 _/1.75
+Oh,/.25/A3 | ~/.25/A3 no,/.75/F#3 _/1.5 oh,/.5/A2 no,/.75/G3 not/.25/F#3 | me,/.5/E3 _/2.5 _/.167 I/.333/C#3 did/.333/D3 it/.167/E3 | _/1 my/3/E3 | way/1.5/D3
+
+[Chorus]
+For/.5/F#3 what/.75/F#3 is/.75/G3 a/.5/A3 | man,/1/A3 _/2 what/.333/B3 has/.333/A3 he/.333/G#3 | got?/1/A3 _/2
+If/.333/G3 not/.333/A3 him-/.333/B3 | self,/1/B3 _/2 then/.375/C4 he/.375/B3 has/.25/A3 | naught/1/B3 _/1
+To/.667/B3 say/.667/C#4 the/.667/D4 | things/2/D4 _/1 he/.375/D4 tru-/.25/E4 ly/.375/D4 | feels/1/C#4 _/2
+and/.333/C#4 not/.333/D4 the/.333/E4 | words/2/E4 _/.5 of/.5/E4 one/.5/F#4 who/.5/E4 | kneels/1/D4 _/2.25
+The/.25/D4 re-/.25/D4 cord/.25/D4 | shows/1/D4 _/2 I/.5/D4 took/.25/D4 the/.25/E4 | blows/2/C#4 _/.5
+and/.5/C#4 did/.25/D4 it/.75/E4 | my/4/E4 | way/4/D4
+| _/4 | _/4 | _/4 | _/4 |
+
+[Outro]
+_/4 | _/3.75 Yes,/.25/C#3 | ~/2/C#3 it/.5/D3 was/1.5/E3 | my/4/E3 | way/2/D3 _/2
+| _/4 |

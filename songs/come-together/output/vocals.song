@@ -1,0 +1,95 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Come Together, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Where two voices are printed together, the upper one is written here, because it goes on from the single voice of verse 1.
+# The words of bars 20-23, 39, 40, 53, 71-75 and 87 are cut off in vocals.pdf and come from the chords page.
+# Bars 70-78 and 85-86 have a cross for "Yeah": it is spoken, and D4 is a guess.
+# The chords page says only "Dm A" for the solo. Four bars of each is a guess.
+title: Come Together
+artist: The Beatles
+bpm: 84
+time: 4/4
+bars: 88
+beat: rock
+key: Dm
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/.5 Here/.5/F4 come/.25/F4 old/.75/F4 flat/.5/F4 top/.5/D4
+He/.5/C4 come/.5/D4 | _/.5 groo-/.5/F4 ~/.25/F4 ving/.25/F4 up/.5/F4 slow-/.5/F4 ly/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 joo/1/F4 joo/.5/F4 eye-/.5/F4 ball/.5/D4
+He/.5/C4 one/.5/D4 | _/.5 ho-/1/F4 ly/.5/D4 rol-/.5/F4 ler/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 hair/1.5/E4 down/1/E4 _/1 | to/1/E4 his/.5/D4 knee/.5/E4 _/2
+| Got/.5/F4 to/.5/F4 be/.5/F4 a/.5/F4 jo-/.5/F4 ker/.5/F4 he/.5/F4 just/.5/F4 | do/.5/F4 what/.5/F4 you/.5/F4 please/1.5/F4 _/1
+|
+
+[Interlude]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+_/.5 He/.5/F4 wear/.5/F4 no/.5/F4 shoe/.5/F4 shine/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 toe/1/F4 jam/.5/F4 foot-/.5/F4 ball/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 mon-/1/F4 key/.5/D4 fin-/.5/F4 ger/.5/D4
+He/.5/C4 shoot/.5/D4 | _/.5 Co-/1/F4 ca-/.5/D4 Co-/.5/F4 la/.5/D4
+He/.5/C4 say/.5/D4 | _/.5 I/.5/E4 know/.5/E4 you,/.25/D4 ~/.25/E4 _/2 | you/.5/E4 know/.5/E4 me/.5/D4 ~/.5/E4 _/2
+| One/.5/F4 thing/.5/F4 I/.5/F4 can/.5/F4 tell/.5/F4 you/.5/F4 is/.5/F4 you/.5/F4 | got/.5/F4 to/.5/F4 be/.5/F4 free/1/F4 _/.5
+Come/.5/D4 to-/.25/D4 geth-/.25/A4 | ~/.25/A4
+
+[Chorus]
+er/.25/E4 ~/.5/F#4 _/2 right/1/F#4 | now/.25/E4 ~/.25/D4 ~/.5/B3 _/2 o-/.5/B3 ver/.25/D4 me/.25/D4
+|
+
+[Interlude]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 3]
+_/.5 He/.5/F4 bag/.5/F4 pro-/.5/F4 duc-/.5/F4 tion/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 wal-/1/F4 rus/.5/F4 gum-/.5/F4 boot/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 O-/1/F4 no/.5/D4 side-/.5/F4 board/.5/D4
+He/.5/C4 one/.5/D4 | _/.5 spi-/1/F4 nal/.5/D4 cra-/.5/F4 cker/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 feet/.5/E4 _/1 down/1/E4 be-/.5/D4 low/.5/E4 | ~/1/E4 his/.5/D4 knee/.5/E4 _/2
+| Hold/.5/F4 you/.5/F4 in/.5/F4 his/.5/F4 arm-/.5/F4 chair/.5/F4 you/.5/F4 can/.5/F4 | feel/.5/F4 his/.5/F4 di-/.5/F4 sease/1/F4 _/.5
+Come/.5/D4 to-/.25/D4 geth-/.25/A4 | ~/.25/A4
+
+[Chorus]
+er/.25/E4 ~/.5/F#4 _/2 right/1/F#4 | now/.25/E4 ~/.25/D4 ~/.5/B3 _/2 o-/.5/B3 ver/.25/D4 me/.25/D4
+|
+
+[Interlude]
+_/4 | _/4 |
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Interlude]
+_/4 | _/4 |
+
+[Verse 4]
+_/.5 He/.5/F4 rol-/.5/F4 ler/.5/F4 coas-/.5/F4 ter/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 ear-/1/F4 ly/.5/F4 war-/.5/F4 ning/.5/D4
+He/.5/C4 got/.5/D4 | _/.5 Mud-/1/F4 dy/.5/D4 Wa-/.5/F4 ter/.5/D4
+He/.5/C4 one/.5/D4 | _/.5 Mo-/1/F4 jo/.5/D4 fil-/.5/F4 ter/.5/D4
+He/.5/C4 say/.5/D4 | _/.5 One/1/E4 and/.5/D4 one/1/E4 and/.5/D4 one/.5/E4 | ~/1/E4 is/.5/D4 three/.5/E4 _/2
+| Got/.5/F4 to/.5/F4 be/.5/F4 good/.5/F4 look-/.5/F4 ing/.5/F4 'cause/.5/F4 he/.5/F4 | so/.5/F4 hard/.5/F4 to/.5/F4 see/1/F4 _/.5
+Come/.5/D4 to-/.25/D4 geth-/.25/A4 | ~/.25/A4
+
+[Chorus]
+er/.25/E4 ~/.5/F#4 _/2 right/1/F#4 | now/.25/E4 ~/.25/D4 ~/.5/B3 _/2 o-/.5/B3 ver/.25/D4 me/.25/D4
+|
+
+[Interlude]
+_/4 | _/4 | _/4 | _/4 |
+
+[Outro]
+_/4 | _/4 | _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/1 | _/1 Yeah/1/D4 _/2
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/1 | Yeah/1/D4 _/3
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/1 | Yeah/1/D4 _/3
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/1 | Yeah/1/D4 _/3
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/1 | Yeah/1/D4 _/3
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/.75 Yeah/.25/D5 | ~/3/D5 _/1
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/.75 Yeah/.25/D5 | ~/3/D5 _/1
+| _/1 Ahh/3/D3 | ~/3/D3 _/1
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/.75 Yeah/.25/D4 | ~/1/D4 _/3
+| _/1 Come/.5/E4 to-/.25/F4 geth-/.5/E4 er/.75/D4 _/.75 Yeah/.25/D5 | ~/4/D5 |

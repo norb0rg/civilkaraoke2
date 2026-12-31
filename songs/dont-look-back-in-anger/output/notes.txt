@@ -1,0 +1,113 @@
+// Don't Look Back in Anger, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The sheet has two bars of 2 near the end (its 95 and 96). They are written here as one bar of 4, so
+// the song has 96 bars and not 97. The sheet slows to 60 there; a song here has one tempo.
+// In bars 28-29 the sheet puts "Her" on the long note. It is moved to the short note before it, the way
+// the same line stands in bars 59-60 and 79-80.
+// The words of bars 25-28 and 52-56 are cut off in vocals.pdf and come from the chords page.
+title: Don't Look Back in Anger
+artist: Oasis
+bpm: 81
+key: C
+octave: -1
+beat: rock
+chords: C F C F
+chords: C+G Am+E F+G C+C+Am+G C+G Am+E F+G C+C+Am+G
+chords: F+Fm7add13 C F+Fm7add13 C F+Fm7add13 C G E7/G# Am+G F G G
+chords: C+Cadd9/B Am+E F+G C+C+Am+G C+Cadd9/B Am+E F+G C+G
+chords: Am+E F+G C+C+Am+G
+chords: C+G Am+E F+G C+C+Am+G C+G Am+E F+G C+C+Am+G
+chords: F+Fm7add13 C F+Fm7add13 C F+Fm7add13 C G E7/G# Am+G F G G
+chords: C+Cadd9/B Am+E F+G C+C+Am+G C+Cadd9/B Am+E F+G C+C+Am+G
+chords: F+Fm7add13 C F+Fm7add13 C F+Fm7add13 C G E7/G# Am+G F G G
+chords: C+Cadd9/B Am+E F+G C+C+Am+G C+Cadd9/B Am+E F+G C+C+Am+G
+chords: C+Cadd9/B Am+E F+G C+C+Am+G C+Cadd9/B Am F Fm Fm C+G Am+E F+Fm C
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 Slip:E5:.25 in-:D5:.5 side:D5:1 the:C5:.25 eye:D5:.5 of:C5:.25 your:E5:.75 mind:D5:.5
+6 ~:D5:.25 ~:C5:.25 ~:A4:.5 r:.5 / Don't:D5:.25 you:C5:.25 know:D5:.5 you:C5:.25 might:E5:.75 find:D5:.5
+7 ~:D5:.25 ~:C5:.25 ~:A4:.5 r:1.25 / A:A4:.25 bet-:C5:.25 ter:A4:.25 place:C5:.5 to:A4:.25 play:C5:.25
+8 ~:C5:.25 ~:A4:.25 ~:G4:.5 r:3 /
+9 You:E5:.5 said:D5:1 r:.25 that:C5:.25 you'd:D5:.5 ne-:C5:.5 ver:E5:.5 been:D5:.5
+10 ~:D5:.25 ~:C5:.25 ~:A4:.5 r:.25 / But:C5:.25 all:D5:.25 the:C5:.25 things:D5:.5 that:C5:.25 you've:E5:.75 seen:D5:.5
+11 ~:D5:.25 ~:E5:.25 ~:C5:.5 r:1.5 / Slow-:C5:.25 ly:A4:.25 fade:C5:.5 a-:A4:.25 way:C5:.25
+12 ~:C5:.5 r:3.5 /
+13 #Pre-Chorus r:.5 So:D5:.25 I:C5:.25 start:D5:.25 a:C5:.25 re-:D5:.25 vo-:C5:.25 lu-:D5:.5 tion:C5:.25 from:D5:.75 my:C5:.5
+14 ~:C5:.5 bed:G4:1 r:2 / 'Cause:G4:.25 you:G4:.25
+15 said:D5:.5 the:C5:.25 brains:D5:.75 I:C5:.25 had:D5:.75 went:C5:.5 to:D5:.25 my:C5:.75
+16 ~:C5:.5 head:G4:1 r:2.5 /
+17 Step:D5:.25 out-:C5:.5 side:D5:1 r:.25 sum-:D5:.25 mer-:D#5:.25 time's:D5:1 in:C5:.5
+18 ~:C5:.5 bloom:G4:1 r:2.5 /
+19 Stand:D5:.25 up:D5:.5 be-:C5:.25 side:D5:.5 the:C5:.25 fi-:D5:.5 re-:C5:.25 place:D5:1 r:.5 /
+20 Take:E5:.5 that:D5:.5 look:D5:.5 from:C5:.25 off:D5:.5 your:E5:.25 face:C5:1 r:.5 /
+21 You:E5:.5 ain't:D5:.5 e-:D5:.25 ver:C5:.75 gon-:D5:.5 na:C5:.25 burn:D5:.75 my:E5:.5
+22 ~:E5:.5 heart:C5:.25 ~:A4:.25 out:C5:3
+23 ~:A4:.25 ~:G4:1.25 r:2.5 /
+24 r:3.5 #Chorus And:G4:.5
+25 so:G5:2 Sal-:F5:.5 ly:G5:.5 can:F5:.5 wait,:E5:.5
+26 ~:E5:1 r:.5 she:D5:.5 knows:D5:.5 its:E5:.5 too:D5:.5 late:C5:.5
+27 ~:C5:.5 / As:D5:.5 were:D5:.5 walk-:D5:1 ing:C5:.25 on:E5:.75 by:C5:.5
+28 ~:C5:.25 ~:A4:.25 ~:G4:1 r:2 / Her:G4:.5
+29 soul:G5:2 slides:F5:1 a-:G5:.5 way,:E5:.5
+30 ~:E5:1 r:1.75 / but:E5:.25 don't:A5:.5 look:E5:.25 back:G5:.25
+31 ~:G5:.5 in:E5:.25 an-:D5:.5 ger:C5:1 r:.5 / I:C5:.25 heard:D5:.5 you:E5:.25 say:C5:.25
+32 ~:C5:1 r:3 /
+33 #Bridge r:4
+34 r:4
+35 r:4
+36 #Verse_2 Take:E5:.5 me:D5:.25 to:D5:1 the:C5:.25 place:D5:.5 where:C5:.25 you:E5:.75 go:D5:.5
+37 ~:D5:.25 ~:C5:.25 ~:A4:.5 r:.5 / Where:D5:.5 no-:D5:.5 bo-:C5:.5 dy:E5:.5 knows:D5:.5
+38 ~:D5:.25 ~:E5:.25 ~:C5:.5 r:1.5 / If:C5:.25 it's:A4:.25 night:C5:.25 or:C5:.5 day:C5:.25
+39 ~:C5:.25 ~:A4:.25 ~:G4:.5 r:3 /
+40 Please:E5:.5 don't:D5:.5 put:D5:.5 your:C5:.5 life:D5:.5 in:C5:.5 the:E5:.5 hands:D5:.5
+41 ~:D5:.25 ~:C5:.25 ~:A4:.5 r:.5 / Of:D5:.25 a:C5:.25 Rock-:D5:.5 'n'-:C5:.25 Roll:E5:.75 band:D5:.5
+42 ~:D5:.25 ~:E5:.25 ~:C5:.5 r:1.25 / Who'll:A4:.25 throw:C5:.25 it:A4:.25 all:C5:.5 a-:A4:.25 way:C5:.25
+43 ~:C5:.5 r:3.5 /
+44 #Pre-Chorus r:.5 Gon-:D5:.25 na:C5:.25 start:D5:.25 a:C5:.25 re-:D5:.25 vo-:C5:.25 lu-:D5:.5 tion:C5:.25 from:D5:.75 my:C5:.5
+45 ~:C5:.5 bed:G4:1 r:2 / 'Cause:G4:.25 you:G4:.25
+46 said:D5:.5 the:C5:.25 brains:D5:.75 I:C5:.25 have:D5:.75 went:C5:.5 to:D5:.25 my:C5:.75
+47 ~:C5:.5 head:G4:1 r:2.5 /
+48 Step:D5:.25 out-:C5:.5 side:D5:.75 r:.25 the:D5:.25 sum-:D5:.25 mer-:E5:.25 time's:D5:1 in:C5:.5
+49 bloom:G4:1 r:3 /
+50 Stand:D5:.25 up:D5:.5 be-:C5:.25 side:D5:.5 the:C5:.25 fi-:D5:.5 re-:C5:.25 place:D5:1 r:.5 /
+51 Take:G#5:.5 that:D5:.5 look:D5:.5 from:C5:.25 off:D5:.5 your:E5:.25 face:C5:1 r:.25 / 'Cause:C5:.25
+52 you:A5:.5 ain't:E5:.5 e-:D5:.25 ver:C5:.75 gon-:D5:.5 na:C5:.25 burn:D5:.75 my:E5:.5
+53-54 = 22-23
+55 r:4
+56 #Chorus So:G5:2 Sal-:F5:.5 ly:G5:.5 can:F5:.5 wait,:E5:.5
+57 ~:E5:1 r:.5 she:D5:.5 knows:D5:.5 its:E5:.5 too:D5:.5 late:C5:.5
+58 ~:C5:.5 / As:D5:.5 she's:D5:.5 wal-:D5:1 king:C5:.25 on:E5:.75 by:C5:.5
+59 ~:C5:.25 ~:A4:.25 ~:G4:1 r:2 / My:G4:.5
+60 soul:G5:2 slides:F5:1 a-:G5:.5 way,:E5:.5
+61 ~:E5:1 r:1.75 / but:E5:.25 don't:A5:.5 look:E5:.25 back:G5:.25
+62 ~:G5:.5 in:E5:.25 an-:D5:.75 ger:C5:1 r:.25 / I:C5:.25 heard:D5:.5 you:E5:.25 say:C5:.25
+63 ~:C5:1 r:3 /
+64 #Solo r:4
+65 r:4
+66 r:4
+67 r:4
+68 r:4
+69 r:4
+70 r:4
+71 r:4
+72 r:4
+73 r:4
+74 r:4
+75 r:4
+76-77 = 56-57
+78 ~:C5:.5 / As:D5:.5 were:E5:.5 walk-:D5:1 ing:C5:.25 on:E5:.75 by:C5:.5
+79 ~:C5:.25 ~:A4:.25 ~:G4:1 r:2 / Her:G4:.5
+80-83 = 60-63
+84-84 = 56-56
+85 ~:E5:1 r:.5 she:C5:.5 knows:D5:.5 its:E5:.5 too:D5:.5 late:C5:.5
+86-88 = 58-60
+89 ~:E5:2 r:.75 / but:E5:.25 don't:A5:.5 look:E5:.25 back:G5:.25
+90 ~:G5:.5 in:E5:.25 an-:D5:.75 ger:C5:1 r:.5 / Don't:A5:.5 look:E5:.25 back:G5:.25
+91 ~:G5:.5 in:E5:.25 an-:D5:.75 ger:C5:1 r:1.5 /
+92 r:2.75 I:C5:.25 heard:D5:.5 you:E5:.25 say:C5:.25
+93 ~:C5:1 r:3 /
+94 r:4
+95 r:2.25 At:C5:.25 least:C5:.5 not:C5:.5 to-:D5:.25 day.:C5:.25
+96 ~:C5:2 r:2

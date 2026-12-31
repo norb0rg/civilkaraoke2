@@ -1,0 +1,70 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Don't Let Me Down, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The sheet's tempo wanders between 70 and 79; the chart has one tempo, 76.
+# Four bars are 5/4 on the sheet (10, 14, 42, 46), each one the way into a line of the verse. The extra beat is taken from the pause
+# before the line, so that the beat is 4/4 all the way. Each line then starts at the end of the bar before.
+# Where the tab has two voices, this is the lower one, which carries the tune. 6 of the 10 bars of outro are left out.
+# Words cut off in vocals.pdf come from the chords page.
+title: Don't Let Me Down
+artist: The Beatles
+bpm: 76
+time: 4/4
+bars: 62
+beat: ballad
+key: E
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 |
+
+[Chorus]
+_/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/2/F#4
+_/2 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/1/B3 _/2
+| _/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/.75/F#4 ~/.25/E4 ~/1/C#4
+_/2 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/1/B3
+_/1.5 No-/.5/G#3 |
+
+[Verse 1]
+bo-/.5/B3 dy/.5/C#4 e-/.5/E4 ver/.5/C#4 loved/.5/B3 me/.5/G#3 like/.5/F#3 she/.5/E3 | does/.5/F#3 ~/1.5/C#3
+_/1 Oh,/.5/G#3 she/.25/E3 does,/.25/F#3 | ~/.25/F#3 ~/.25/E3 ~/1.5/C#3 _/1 yeah,/.5/F#3 she/.25/F#3 does/.25/E3 | ~/3/E3
+_/.5 And/.5/G#3 | if/.5/B3 some-/.5/C#4 bo-/.5/E4 dy/.5/C#4 loved/.5/B3 me/.5/G#3 like/.5/F#3 she/.5/E3 | do/.5/F#3 me/1.5/C#3
+_/1 Oh,/.5/G#3 she/.25/E3 do/.25/F#3 | ~/.25/F#3 me,/.25/E3 ~/1.5/C#3 _/1 yes,/.5/F#3 she/.25/F#3 does/.25/E3 | ~/3/E3 _/1
+|
+
+[Chorus]
+_/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/3/F#4
+_/1 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/3/B3
+| _/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/.75/F#4 ~/.25/E4 ~/2/C#4
+_/1 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/3/B3
+|
+
+[Bridge]
+_/1 I'm/.5/B3 in/.5/G#3 love/1/B3 for/.5/B3 the/.25/G#3 first/.25/B3 | ~/.5/B3 time/1.5/B3 _/2
+| _/1 Don't/.5/B3 you/.25/C#4 know/.25/E4 ~/.5/E4 it's/.5/C#4 gon-/.5/B3 na/.25/G#3 last/.25/B3 | ~/1/B3 _/3
+| _/1 It's/.5/B3 a/.25/B3 love/.25/A4 ~/.5/A4 that/.25/A4 lasts/.25/G#4 ~/.25/G#4 for-/.25/F#4 ever/.5/F#4 | ~/.5/F#4 _/3.5
+| _/1 It's/.5/B3 a/.25/B3 love/.25/A4 ~/.5/A4 that/.25/A4 had/.25/G#4 ~/.5/G#4 no/.5/A4 | ~/.75/G#4 past/.75/G#4 _/2.5
+|
+
+[Chorus]
+_/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/2/F#4
+_/2 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/1/B3 _/2
+| _/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/.75/F#4 ~/.25/C#5 ~/1/C#5
+_/2 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/1/B3
+_/1.5 And/.5/G#3 |
+
+[Verse 2]
+from/.5/B3 the/.5/C#4 first/.5/E4 time/.5/C#4 that/.5/B3 she/.5/G#3 real-/.5/F#3 ly/.5/E3 | done/.5/F#3 me/1.5/C#3
+_/1 Oh,/.5/G#3 she/.25/E3 done/.25/F#3 | ~/.25/F#3 me,/.25/E3 ~/.5/C#3 _/2 she/.25/F#3 done/.5/F#3 me/.25/F#3 | good/3/E3
+_/.5 I/.5/G#3 | guess/.5/B3 no-/.5/C#4 bo-/.5/E4 dy/.5/C#4 ev-/.5/B3 er/.5/G#3 real-/.5/F#3 ly/.5/E3 | done/.5/F#3 me/1.5/C#3
+_/1 Oh,/.5/G#3 she/.25/E3 done/.25/F#3 | ~/.25/F#3 me,/.25/E3 ~/.5/C#3 _/2 she/.25/E3 done/.5/F#3 me/.25/F#3 | good/3/E3 _/1
+|
+
+[Chorus]
+_/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/2/F#4
+_/2 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/1/B3 _/2
+| _/2 Don't/.667/G#4 let/.333/F#4 ~/.5/F#4 me/.5/E4 | down,/.75/F#4 ~/.25/E4 ~/1/C#4
+_/2 | _/2 don't/.667/G#4 let/.333/G#4 ~/.5/G#4 me/.5/G#4 | down/.75/E4 ~/.25/C#4 ~/1/B3 _/2
+| _/4 |
+
+[Outro]
+_/4 | _/4 | _/4 | _/4 |

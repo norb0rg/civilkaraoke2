@@ -1,0 +1,29 @@
+# Baby I Love You's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Ab | - | - | Bbm Eb | Ab | Bbm Eb | Ab | Bbm Eb |
+# bars 9-16
+| Ab | Bbm Eb | Ab | Bbm Eb | Ab | Bbm Eb | Ab | Ab7 |
+# bars 17-24
+| Db | Dbm | Ab | - | Bbm | Eb | - | - |
+# bars 25-32
+| Ab | Db Eb | Ab | Db Eb | Ab | Db Eb | Ab | Db Eb |
+# bars 33-40
+| Ab | Bbm Eb | Ab | Bbm Eb | Ab | Bbm Eb | Ab | Bbm Eb |
+# bars 41-48
+| Ab | Ab7 | Db | Dbm | Ab | - | Bbm | Eb |
+# bars 49-56
+| - | - | Ab | Db Eb | Ab | Db Eb | Ab | Db Eb |
+# bars 57-64
+| Ab | Db Eb | Ab | Bbm Eb | Ab | Bbm Eb | Ab | Bbm Eb |
+# bars 65-72
+| Ab | Bbm Eb | Ab | Ab7 | Db | Dbm | Ab | - |
+# bars 73-80
+| Bbm | Eb | - | - | Ab | Db Eb | Ab | Db Eb |
+# bars 81-88
+| Ab | Db Eb | Ab | Db Eb | Ab | Db Eb | Ab | Db Eb |
+# bars 89-96
+| Ab | Db Eb | Ab | Db Eb | Ab | Db Eb | Ab | Db Eb |
+# bars 97-100
+| Ab | Db Eb | Ab | Db Eb |

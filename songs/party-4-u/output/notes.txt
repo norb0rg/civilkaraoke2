@@ -1,0 +1,114 @@
+// Party 4 U, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Where the tab stacks several voices, the lead is the note without brackets.
+// The words of bars 15-16, 21-22, 34, 40-41, 48-49, 56-57, 64-65, 75-77, 88-89 and 96 are cut off in vocals.pdf and come from the chords page.
+// "1000" and "19th" are written out as words, one syllable to each note. In bar 36 "if you" shares one note, so it is split in two halves.
+// The chords page names no chord for the last "Watch me" (bar 56): the A#m before it is held.
+title: Party 4 U
+artist: Charli XCX
+bpm: 80
+key: F#
+// slow and soft, so the calmest beat
+beat: ballad
+chords: F# F# F# F# F# F# F# F# F# G# A#m C# F# G# A#m C#
+chords: F# G# A#m C# F# G# A#m C# F# G# A#m C# F# G# A#m C#
+chords: F# G# A#m C# F# G# A#m C#
+chords: F# Fm A#m Gm7b5 F# Fm A#m G#dim/D F# Fm A#m Gm7b5 F# Fm A#m A#m
+chords: D#m C#/F D#m C#/F+G# D#m C#/F D#m C#/F+G# D#m C#/F D#m C#/F+G#
+chords: D#m C#/F D#m C#/F+G# D#m C#/F D#m C#/F+G# D#m C#/F D#m C#/F+G# D#m C#/F D#m C#/F+G#
+chords: D#m C#/F D#m C#/F+G# D#m C#/F D#m C#/F+G# D#m C#/F D#m C#/F
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 #Chorus r:.75 / I:C#4:.25 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.75 /
+10 On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+11 you:F4:.5 r:.5 / I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:F4:.25 come:C#4:.5 through:A#3:.25 ~:G#3:.75 /
+12 I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:C#4:.25 come:C#4:.5 through,:G#3:.5 it's:D#4:.5 true,:C#4:.5 it's:F#4:.5
+13 true:F4:.75 r:.25 / On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.5 / I:C#4:.25
+14 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+15 you:F4:.5 r:.5 / I'm:D#4:.25 a-:C#4:.25 bout:D#4:.25 to:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you:G#3:.5 r:.5 /
+16 Watch:D#4:.25 me,:C#4:.25 watch:D#4:.25 me:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 yeah:C#4:.5 r:1
+25 #Chorus woah:C#4:.5 r:.25 / I:C#4:.25 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.75 /
+26 On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+27 you:F4:.5 r:.5 / I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:F4:.25 come:C#4:.5 through:A#3:.25 ~:G#3:.75 /
+28 I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:C#4:.25 come:C#4:.5 through,:G#3:.5 it's:D#4:.5 true,:C#4:.5 it's:F#4:.5
+29 true:F4:.75 r:.25 / On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.5 / I:C#4:.25
+30 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+31 you:F4:.5 r:.5 / I'm:D#4:.25 a-:C#4:.25 bout:D#4:.25 to:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you:G#3:.5 r:.5 /
+32 Watch:D#4:.25 me,:C#4:.25 watch:D#4:.25 me:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 yeah:C#4:.5 / You:G#4:.25 could:G#4:.25 watch:G#4:.25 me:G#4:.25
+41 #Chorus loved?:C#4:.5 r:.25 / I:C#4:.25 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.75 /
+42 On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+43 you:F4:.5 r:.5 / I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:F4:.25 come:C#4:.5 through:A#3:.25 ~:G#3:.75 /
+44 I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:C#4:.25 come:C#4:.5 through,:G#3:.5 it's:D#4:.5 true,:C#4:.5 it's:F#4:.5
+45 true:F4:.75 r:.25 / On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.5 / I:C#4:.25
+46 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+47 you:F4:.5 r:.5 / I'm:D#4:.25 a-:C#4:.25 bout:D#4:.25 to:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you:G#3:.5 r:.5 /
+48 Watch:D#4:.25 me,:C#4:.25 watch:D#4:.25 me:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 yeah:C#4:.5 r:1
+49 r:.75 / I:C#4:.25 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.75 /
+50 On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+51 you:F4:.5 r:.5 / I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:F4:.25 come:C#4:.5 through:A#3:.25 ~:G#3:.75 /
+52 I:D#4:.25 was:C#4:.25 ho-:D#4:.25 pin':C#4:.25 you:F4:.25 would:C#4:.25 come:C#4:.5 through,:G#3:.5 it's:D#4:.5 true,:C#4:.5 it's:F#4:.5
+53 true:F4:.75 r:.25 / On-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you:A#3:.25 ~:G#3:.5 / I:C#4:.25
+54 on-:D#4:.25 ly:C#4:.25 threw:D#4:.25 this:C#4:.25 par-:F4:.25 ty:C#4:.25 for:C#4:.5 you,:G#3:.5 for:D#4:.5 you,:C#4:.5 for:F#4:.5
+55 you:F4:.5 r:.5 / I'm:D#4:.25 a-:C#4:.25 bout:D#4:.25 to:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you:G#3:.5 r:.5 /
+56 Watch:D#4:.25 me,:C#4:.25 watch:D#4:.25 me:C#4:.25 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 yeah:C#4:.5 r:1
+17 #Verse_1 One:D#4:.375 thou-:D#4:.375 sand:C#4:.25 pink:D#4:.25 bal-:D#4:.125 loons:D#4:.25 r:.375 / D-:F4:.375 J:D#4:.375 with:C#4:.125 your:C#4:.125 favo-:C#4:.25 rite:D#4:.125 tunes:D#4:.375 r:.25 /
+18 Birth-:D#4:.25 day:D#4:.25 cake:D#4:.25 in:C#4:.25 Au-:D#4:.5 gust:D#4:.25 / But:C#4:.25 you:D#4:.25 were:D#4:.125 born:D#4:.375 nine-:C#4:.25 teenth:D#4:.25 of:D#4:.125 June:D#4:.375 r:.25 /
+19 Cham-:F4:.375 pagne:C#4:.375 pou-:C#4:.125 rin':C#4:.125 in:A#3:.25 your:A#3:.125 mouth:A#3:.375 r:.25 / Called:F4:.25 your:F4:.125 friends:C#4:.375 from:C#4:.25 out:A#3:.25 of:A#3:.125 town:A#3:.375 / Got:A#3:.125 the:A#3:.125
+20 par-:D#4:.125 ty:D#4:.25 bag:D#4:.375 with:C#4:.125 the:C#4:.125 pur-:D#4:.25 ple:D#4:.125 pills:D#4:.375 / And:C#4:.125 I'm:C#4:.125 wai-:D#4:.125 ting:D#4:.125 for:D#4:.25 you:D#4:.25 by:D#4:.125 the:D#4:.125 win-:D#4:.25 dow,:D#4:.25 yeah:D#4:.25 r:.25 /
+21 Called:D#4:.25 your:D#4:.125 di-:D#4:.25 gits,:D#4:.125 but:C#4:.125 the:C#4:.125 phone:D#4:.25 kept:D#4:.25 rin-:D#4:.25 gin':D#4:.25 ~:D#4:1 r:1 /
+22 Wish:D#4:.25 I:D#4:.125 knew:D#4:.375 what:C#4:.25 you:D#4:.25 were:D#4:.25 thin-:D#4:.25 king,:F4:1 r:.5 na:D#4:.25 na:D#4:.25 na:D#4:.25 /
+23 One:D#4:.375 thou-:D#4:.375 sand:C#4:.25 pink:D#4:.25 bal-:D#4:.125 loons:D#4:.25 r:.375 / Dan-:D#4:.25 cin':D#4:.125 on:D#4:.375 to:C#4:.125 your:C#4:.125 favo-:C#4:.25 rite:D#4:.125 tunes:D#4:.375 r:.25 /
+24 Hope:D#4:.25 you:D#4:.125 walk:D#4:.375 in:C#4:.125 the:C#4:.125 par-:D#4:.375 ty:D#4:.375 / 'Cause:C#4:.125 I:C#4:.125 threw:D#4:.25 the:D#4:.125 par-:D#4:.375 ty:C#4:.25 just:C#4:.25 for:C#4:.25 you:C#4:.25 like:C#4:.25
+33 #Verse_2 pull:A#4:.25 up:G#4:.25 on:G#4:.25 your:G#4:.25 bo-:G#4:.25 dy:G#4:.25 / Like:G#4:.25 it's:G#4:.25 sum-:G#4:.25 mer,:G#4:.25 take:G#4:.25 my:G#4:.25 clothes:G#4:.25 off:G#4:.25 / In:G#4:.25 the:G#4:.25
+34 wa-:A#4:.25 ter,:G#4:.25 splash:G#4:.25 a-:G#4:.25 round:G#4:.25 and:G#4:.25 get:G#4:.25 you:G#4:.25 / blessed:G#4:.25 by:G#4:.25 ho-:G#4:.25 ly:G#4:.25 wa-:G#4:.25 ter:G#4:.25 / I:G#4:.25 don't:G#4:.25
+35 know:A#4:.25 what:G#4:.25 you:G#4:.25 were:G#4:.25 wai-:G#4:.25 ting:G#4:.25 for:F4:.25 / You:F4:.25 know:F4:.25 that:F4:.25 I've:F4:.25 been:F4:.25 wai-:F#4:.25 ting:F4:.25 for:D#4:.25 you:C#4:.25 /
+36 r:.75 I:C#4:.25 on-:C#4:.25 ly:C#4:.25 threw:C#4:.25 this:C#4:.25 par-:F4:.25 ty:F4:.25 for:F4:.25 you:F4:.25 / Yeah,:G#4:.25 if:G#4:.125 you:G#4:.125 saw:G#4:.25 my:G#4:.25
+37 tears,:A#4:.5 would:G#4:.25 you:F4:.25 touch:F4:.5 me?:D#4:.5 r:1 / Kiss:C#4:.25 me:C#4:.25 on:D#4:.25 the:F4:.25
+38 mouth,:F#4:.25 ~:F4:.25 say:D#4:.25 you:C#4:.25 love:D#4:.5 me?:D#4:.5 r:1 / Leave:C#4:.25 a:C#4:.25 mes-:D#4:.25 sage,:F4:.25
+39 tell:F#4:.25 ~:F4:.25 me:D#4:.25 you're:C#4:.25 sor-:D#4:.5 ry?:D#4:.5 / Hit:A#3:.25 me:A#3:.25 right:D#4:.5 back,:D#4:.5 hit:A#3:.25 me:A#3:.25
+40 right:D#4:.5 back:D#4:.25 ~:C#4:.25 / Why:F4:.25 you:F4:.25 trea-:F4:.25 ting:F4:.25 me:F4:.25 like:F4:.25 some-:F4:.25 one:F4:.25 / that:C#4:.25 you:C#4:.25 ne-:F4:.25 ver:F4:.25
+57 #Break Par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 /
+58 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F4:.25 ty:F4:.25 on:D#4:.5 you,:C#4:.5 par-:D#4:.25 ty:D#4:.25 on:C#4:.5 /
+59 Par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 /
+60 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F4:.25 ty:F4:.25 on:D#4:.5 you,:C#4:.5 par-:D#4:.25 ty:D#4:.25 on:C#4:.5 /
+61 Par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 /
+62 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F4:.25 ty:F4:.25 on:D#4:.5 you,:C#4:.5 par-:D#4:.25 ty:D#4:.25 on:C#4:.5 /
+63 Par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 /
+64 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F4:.25 ty:F4:.25 on:D#4:.5 you,:C#4:.5 par-:D#4:.25 ty:D#4:.25 on:C#4:.5 /
+65 Par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 /
+66 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F4:.25 ty:F4:.25 on:D#4:.5 you,:C#4:.5 par-:D#4:.25 ty:D#4:.25 on:C#4:.5 /
+67 Par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F#4:.25 ty:C#4:.25 on:C#4:.5 /
+68 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:C#4:.5 par-:F4:.25 ty:F4:.25 on:D#4:.5 you,:C#4:.5 / Come:F4:.25 to:F4:.25 my:F4:.25 par-:A#4:.25
+69 ~:A#4:.5 #Bridge ty:G#4:3 ~:A#4:.25 ~:F4:.25
+71 ~:A#4:.5 ty:G#4:3 ~:A#4:.25 ~:F4:.25
+82 ~:A#4:.5 ty:G#4:3 ~:A#4:.25 ~:F4:.25
+84 ~:A#4:.5 ty:G#4:3 ~:A#4:.25 ~:F4:.25
+70 ~:F4:.5 ~:G#4:2.5 / Come:F4:.25 to:F4:.25 my:F4:.25 par-:A#4:.25
+83 ~:F4:.5 ~:G#4:2.5 / Come:F4:.25 to:F4:.25 my:F4:.25 par-:A#4:.25
+72 ~:F4:.5 ~:G#4:2.5 r:.75 / All:F#4:.25
+73 ~:F#4:.25 I'm:F4:.5 thin-:D#4:.5 king,:C#4:.5 all:F#4:.5 I:F4:.5 know:D#4:.5 is:C#4:.5 / That:F#4:.25
+74 ~:F#4:.25 I:F4:.5 hope:D#4:.5 you:C#4:.5 knock:F#4:.5 on:F4:.5 my:D#4:.5 door:C#4:.5 / Ner-:F#4:.25
+75 ~:F#4:.25 vous:F4:.5 e-:D#4:.5 ner-:C#4:.5 gy:F#4:.5 / My:F4:.5 heart:D#4:.5 rate:C#4:.5 ri-:D#4:.25
+76 ~:D#4:.25 ses:D#4:.5 high-:D#4:.5 er,:D#4:.5 high-:D#4:.5 er:D#4:.25 up:C#4:.5 r:.25 / I:C#4:.5 wish:F#4:.25
+77 ~:F#4:.25 you'd:F4:.5 get:D#4:.5 here,:C#4:.5 kiss:F#4:.5 my:F4:.5 face:D#4:.5 / In-:C#4:.5 stead,:F#4:.25
+78 ~:F#4:.25 you're:F4:.5 some-:D#4:.5 where:C#4:.5 far:F#4:.5 a-:F4:.5 way:D#4:.5 / My:C#4:.5 ner-:F#4:.25
+79 ~:F#4:.25 vous:F4:.5 e-:D#4:.5 ner-:C#4:.5 gy:F#4:.5 will:F4:.5 stay:D#4:.5 / I:C#4:.5 hope:D#4:.25
+80 r:.25 you:D#4:.5 re-:D#4:.5 a-:D#4:.5 lize:D#4:.5 one:F4:.25 day,:C#4:.5 uh:F4:.5 ~:C#4:.5 /
+81 r:3 Come:F4:.25 to:F4:.25 my:F4:.25 par-:A#4:.25
+85 ~:F4:.5 ~:D#4:1 ~:C#4:1.5 r:1 /
+86 #Outro Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 par-:F4:.25 ty:C#4:.25 on:C#4:.5 /
+87 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 par-:F4:.25 ty:C#4:.25 on:C#4:.5 /
+88 Par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 par-:F4:.25 ty:C#4:.25 on:C#4:.5 you,:G#3:.5 par-:F4:.25 ty:C#4:.25 on:C#4:.5 /
+89 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /
+90 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /
+91 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /
+92 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /
+93 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /
+94 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /
+95 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /
+96 Par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 you,:C#5:.5 par-:C#5:.25 ty:C#5:.25 on:C#5:.5 /

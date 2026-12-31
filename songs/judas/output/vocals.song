@@ -1,0 +1,122 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Judas, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Left out to shorten the parts nobody sings: sheet bars 13-16 and 89-92 (there is one shout, "Ew", in bar 92).
+# The spoken part (x in the tab, sheet bars 96-104) has no pitch there, so it all gets one note, G.
+# Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+title: Judas
+artist: Lady Gaga
+bpm: 131
+time: 4/4
+bars: 126
+beat: disco
+key: Eb
+sheet: lyrics chords.pdf
+
+[Intro]
+Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/1/F4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+| Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/.5/F4 ~/.5/D#4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ga-/.75/C4 ga/.5/G#4 ~/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ga-/.75/C4 ga/.5/G#4 ~/.75/G4
+|
+
+[Verse 1]
+When/.5/D#4 he/.5/D#4 calls/.5/D#4 to/.5/D#4 me,/.5/D#4
+I/.5/D#4 am/.5/D#4 rea-/.5/D#4 | dy/1/D#4 _/2.5
+I'll/.5/D#4 | wash/.5/D#4 his/.5/D#4 feet/.5/D#4 with/.5/D#4 my/.5/D#4 hair/.5/D#4 if/.5/D#4 he/.5/D#4 | needs/1/D#4 _/2.5
+For-/.5/D#4 | give/.5/D#4 him/.5/D#4 when/.5/D#4 his/.5/D#4 tongue/.5/D#4 lies/.5/D#4 through/.5/D#4 his/.5/D#4 | brain/1/D#4 _/2.5
+E-/.5/D#4 | ven/.5/D#4 af-/.5/D#4 ter/.5/D#4 three/.5/D#4 times/.5/D#4 he/.5/D#4 be-/.5/D#4 trays/.5/D#4 | me/1/D#4 _/3
+|
+
+[Pre-Chorus]
+Ah-/1.5/C5 ah,/.5/G4 ah-/1/A#4 ah-/1/G4 | ah-/1.5/C5 ah,/.5/G4 ah-/1/A#4 ah,/.5/G4
+I'll/.5/D#4 | bring/.25/D#4 him/.5/D#4 down,/1.25/D#4 _/1 bring/.25/D#4 him/.75/D#4 | down,/1/D#4 down/1/D#4 _/2
+| Ah-/1.5/C5 ah,/.5/G4 ah-/1/A#4 ah-/1/G4 | ah-/1.5/C5 ah,/.5/G4 ah/.5/A#4
+A/.5/D#4 king/.5/D#4 with/.5/D#4 | no/.75/D#4 crown,/1.25/D#4 _/1 king/.5/D#4 with/.5/D#4 | no/.75/D#4 crown/1.25/D#4 _/1
+I'm/1/F4 |
+
+[Chorus]
+just/.5/G#4 a/.5/G#4 Ho-/.5/G#4 ly/.5/G#4 Fool,/.5/G#4 ~/.5/G4 oh/.5/G4 ba-/.5/F4 | ~/.5/F4 by/.5/F4
+It's/.5/F4 so/.5/D#4 cruel,/1/F4 but/.5/D#4 I'm/.5/D#4 | still/.5/G4 in/.5/G4 love/.5/G4 with/.5/G4 Ju-/1/A#4 das,/.5/C5 ba-/.5/F4 | ~/.5/F4 by/1.5/G4 _/1
+I'm/.5/G4 ~/.5/G#4 | just/.5/G#4 a/.5/G#4 Ho-/.5/G#4 ly/.5/G#4 Fool,/.5/G#4 ~/.5/G4 oh/.5/G4 ba-/.5/F4 | ~/.5/F4 by/.5/F4
+It's/.5/F4 so/.5/D#4 cruel,/1/F4 but/.5/D#4 I'm/.5/D#4 | still/.5/G4 in/.5/G4 love/.5/G4 with/.5/G4 Ju-/1/A#4 das,/.5/A#4 ba-/.5/F4 | ~/.5/F4 by/1.5/D#4 _/2
+| Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/.5/F4 ~/.5/D#4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+| Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/.5/F4 ~/.5/D#4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+|
+
+[Judas]
+Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ga-/.75/C4 ga/.5/G#4 ~/.25/G4
+I/.5/D#4 |
+
+[Verse 2]
+could-/.5/D#4 n't/.5/D#4 love/.5/D#4 a/.5/D#4 man/1/D#4 so/.5/D#4 pure-/.5/D#4 | ly/1/D#4 _/2.5
+E-/.5/D#4 | ven/.5/D#4 pro-/.5/D#4 phets/.5/D#4 for-/.5/D#4 gave/.5/D#4 his/.5/D#4 goo-/.5/D#4 fy/.5/D#4 | way/1/D#4 _/3
+| I've/.5/D#4 learned/.5/D#4 love/.5/D#4 is/.5/D#4 like/.5/D#4 a/.5/D#4 brick/.5/D#4
+You/.5/D#4 | can/1/D#4 _/3 | build/.5/D#4 a/.5/D#4 house/.5/D#4 or/.5/D#4 sink/.5/D#4 a/.5/D#4 dead/.5/D#4 bo-/.5/D#4 | dy/1/D#4 _/3
+|
+
+[Pre-Chorus]
+Ah-/1.5/C5 ah,/.5/G4 ah-/1/A#4 ah-/1/G4 | ah-/1.5/C5 ah,/.5/G4 ah-/1/A#4 ah,/.5/G4
+I'll/.5/D#4 | bring/.25/D#4 him/.5/D#4 down,/1.25/D#4 _/1 bring/.25/D#4 him/.75/D#4 | down,/1/D#4 down/1/D#4 _/2
+| Ah-/1.5/C5 ah,/.5/G4 ah-/1/A#4 ah-/1/G4 | ah-/1.5/C5 ah,/.5/G4 ah/.5/A#4
+A/.5/D#4 king/.5/D#4 with/.5/D#4 | no/.75/D#4 crown,/1.25/D#4 _/1 king/.5/D#4 with/.5/D#4 | no/.75/D#4 crown/1.25/D#4 _/1
+I'm/1/F4 |
+
+[Chorus]
+just/.5/G#4 a/.5/G#4 Ho-/.5/G#4 ly/.5/G#4 Fool,/.5/G#4 ~/.5/G4 oh/.5/G4 ba-/.5/F4 | ~/.5/F4 by/.5/F4
+It's/.5/F4 so/.5/D#4 cruel,/1/F4 but/.5/D#4 I'm/.5/D#4 | still/.5/G4 in/.5/G4 love/.5/G4 with/.5/G4 Ju-/1/A#4 das,/.5/C5 ba-/.5/F4 | ~/.5/F4 by/1.5/G4 _/1
+I'm/.5/G4 ~/.5/G#4 | just/.5/G#4 a/.5/G#4 Ho-/.5/G#4 ly/.5/G#4 Fool,/.5/G#4 ~/.5/G4 oh/.5/G4 ba-/.5/F4 | ~/.5/F4 by/.5/F4
+It's/.5/F4 so/.5/D#4 cruel,/1/F4 but/.5/D#4 I'm/.5/D#4 | still/.5/G4 in/.5/G4 love/.5/G4 with/.5/G4 Ju-/1/A#4 das,/.5/A#4 ba-/.5/F4 | ~/.5/F4 by/1.5/D#4 _/2
+| Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/.5/F4 ~/.5/D#4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+| Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/.5/F4 ~/.5/D#4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+|
+
+[Interlude]
+_/4 | _/4 | _/4 | _/2.5 In/.5/G3 the/.5/G3 most/.5/G3 | Bi-/.5/G3 bli-/.5/G3 cal/.5/G3 sense,/.5/G3 _/.5
+I/.5/G3 am/.5/G3 be-/.5/G3 | yond/.5/G3 re-/.5/G3 pen-/.5/G3 tance/.5/G3 _/.5
+Fame/.5/G3 hoo-/.5/G3 ker,/.5/G3 | pros-/.5/G3 ti-/.5/G3 tute,/.5/G3 wench/.5/G3 _/.5 vo-/.5/G3 mits/.5/G3 her/.5/G3 | mind/1/G3 _/1.5
+But/.5/G3 in/.5/G3 the/.5/G3 | cul-/.5/G3 tu-/.5/G3 ral/.5/G3 sense,/.5/G3 _/.5
+I/.5/G3 just/.5/G3 speak/.5/G3 | in/.5/G3 fu-/.5/G3 ture/.5/G3 tense/.5/G3 _/.5
+Ju-/.5/G3 das,/.5/G3 kiss/.5/G3 | me,/.5/G3 if/.5/G3 of-/.5/G3 fensed,/.5/G3 _/.5
+or/.5/G3 wear/.5/G3 ear/.5/G3 | con-/.5/G3 dom/.5/G3 next/.5/G3 time/.5/G3 _/2
+|
+
+[Bridge]
+I/2/C4 _/1 wan-/.5/D4 na/.5/D#4 | love/1/D#4 you/1/C4 _/1.5
+But/.5/G3 | some-/.75/C4 thing's/.75/C4 pul-/1/C4 ling/1/D#4 me/.5/G4 | ~/.5/G4 a-/.5/F4 way/1/F4 from/1/G4 you/1/F4
+| Je-/1/C4 sus/1/C4 is/1/D4 my/.5/D#4 vir-/.5/D4 | _/.5 tue,/1.5/A#3 _/1.5
+and/.5/G3 | Ju-/.75/C4 das/.75/C4 is/1/C4 the/1/D#4 de-/.5/G4 | ~/.5/G4 mon/.5/F4 I/1/F4 cling/1/G4 to/1/F4
+| _/4 | _/1 I/1/G4 cling/1/C5 to/1/A#4
+|
+
+[Chorus]
+just/.5/G#4 a/.5/G#4 Ho-/.5/G#4 ly/.5/G#4 Fool,/.5/G#4 ~/.5/G4 oh/.5/G4 ba-/.5/F4 | ~/.5/F4 by/.5/F4
+It's/.5/F4 so/.5/D#4 cruel,/1/F4 but/.5/D#4 I'm/.5/D#4 | still/.5/G4 in/.5/G4 love/.5/G4 with/.5/G4 Ju-/1/A#4 das,/.5/C5 ba-/.5/F4 | ~/.5/F4 by/1.5/G4 _/1
+I'm/.5/G4 ~/.5/G#4 | just/.5/G#4 a/.5/G#4 Ho-/.5/G#4 ly/.5/G#4 Fool,/.5/G#4 ~/.5/G4 oh/.5/G4 ba-/.5/F4 | ~/.5/F4 by/.5/F4
+It's/.5/F4 so/.5/D#4 cruel,/1/F4 but/.5/D#4 I'm/.5/D#4 | still/.5/G4 in/.5/G4 love/.5/G4 with/.5/G4 Ju-/1/A#4 das,/.5/A#4 ba-/.5/F4 | ~/.5/F4 by/1.5/D#4 _/2
+| Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/.5/F4 ~/.5/D#4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+| Whoa-/1/C4 whoa-/1/D4 whoa-/1/D#4 whoa-/.5/F4 ~/.5/D#4 | whoa/1/G4
+I'm/.5/F4 in/.5/F4 love/1/D#4 with/1/D4 | Ju-/1/G4 da-/1/D#4 as,/1/C4 _/.5 Ju-/.5/F4 | ~/.5/F4 da-/1/D4 as/1/A#3 _/1.5
+|
+
+[Outro]
+Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ju-/.5/C4 da-/.25/C4 ah-/.25/G#4 _/.25 ah/.75/G4
+| Ju-/1/C4 das,/1/C5 Ga-/.75/C4 ga/.5/G#4 ~/.75/G4
+|

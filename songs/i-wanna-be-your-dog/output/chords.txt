@@ -1,0 +1,27 @@
+# I Wanna Be Your Dog's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 | E5 |
+# bars 9-16
+| G5 F#5 | E5 | - | - | - | - | - | G5 F#5 |
+# bars 17-24
+| E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 |
+# bars 25-32
+| E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 |
+# bars 33-40
+| F#5 E5 E5 E5 | G5 F#5 | F#5 E5 E5 E5 | G5 F#5 | F#5 E5 E5 E5 | G5 | E5 | D5 |
+# bars 41-48
+| C5 | E5 | - | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 |
+# bars 49-56
+| E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 |
+# bars 57-64
+| E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 |
+# bars 65-72
+| E5 | G5 F#5 | E5 | G5 F#5 | F#5 E5 E5 E5 | G5 F#5 | F#5 E5 E5 E5 | G5 F#5 |
+# bars 73-80
+| F#5 E5 E5 E5 | G5 | E5 | D5 | C5 | E5 | - | G5 F#5 |
+# bars 81-88
+| E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 | E5 | G5 F#5 |
+# bars 89-92
+| E5 | G5 F#5 | E5 | G5 F#5 |

@@ -1,0 +1,101 @@
+// I Will Always Love You, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The sheet is at 67, and at 61 for bars 13-18. A song here has one tempo, so it is 67 throughout.
+// The sheet has a bar of 2 and a bar of 7 (its 51 and 52), and another bar of 7 (its 67). The player cannot show
+// a bar longer than 4, so the same beats are divided differently: from here on the bar numbers are one
+// higher than the sheet's, and two higher at the end. The short bars get their extra beats in rests.
+// The first 12 bars are sung alone, and the chords page gives them no chords.
+// The song goes up from A to B at the last chorus. The key line can only say A.
+// The words of bars 24-26, 56-59 and 70-72 on the sheet are cut off there and come from the chords page.
+// In the sheet's bar 58, "always" shares one note, which is cut in half. The notes in its bar 64 have no
+// word; "ooh" is put there.
+title: I Will Always Love You
+artist: Whitney Houston
+bpm: 67
+key: A
+octave: -1
+beat: ballad
+chords: N.C. N.C. N.C. N.C. N.C. N.C. N.C. N.C. N.C. N.C. N.C. N.C.
+chords: A+F#m D+E A+F#m D+E A A
+chords: D C#m D+E A+A+A+Asus4 A F#m+C#m/E D+E A+E/A A F#m+C#m/E D+E
+chords: A+F#m D+E A+F#m D+E A A
+chords: A+Asus4 A F#m+C#m/E D+E A+Asus4 A+C#m7 F#m+E D+E
+chords: A+A+A+Asus4 A F#m+E D+E A+E/A A F#m+C#m/E D+E E E
+chords: B+G#m E+F# B+G#m E+F# B+G#m E+F# B+G#m E+F# B+G#m E+F# B+G#m E+F#
+chords: F# F# F# F# E D#m E+F# F# B B B
+1 #Intro If:C#5:.25 ~:E5:1.25 I:B4:.25 ~:C#5:.25 ~:B4:.25 ~:C#5:.25 ~:B4:.25 ~:C#5:.25 ~:B4:.125 ~:C#5:.375 r:.5 /
+2 r:1.5 Should:B4:.5 stay:C#5:.75 ~:E5:.25 ~:C#5:.25 ~:B4:.25 ~:C#5:.5 /
+3 r:3 I:C#5:.75 would:B4:.25
+4 on-:A4:2 ly:C#5:.75 be:B4:.25 in:A4:1
+5 r:1 your:E5:.25 ~:F#5:.25 way:F#5:1.5 ~:E5:.25 ~:G#5:.125 ~:F#5:.125 ~:E5:.5
+6 ~:E5:1 r:1 / So:D5:.25 I'll:E5:.5 ~:F#5:.75 r:.5
+7 go:A4:.5 ~:C#5:1 r:1 / But:B4:.25 I:C#5:.75 know:E5:.25 ~:B4:.25
+8 ~:B4:.5 r:2 / I'll:C#5:.5 think:B4:.75 of:A4:.25
+9 you:A4:1.5 e-:B4:1/3 very:C#5:1/3 step:B4:1/3 of:A4:1 r:.5
+10 r:1 The:E5:.5 way:F#5:1.75 ~:E5:.25 ~:G#5:.25 ~:F#5:.25
+11 ~:G#5:1/6 ~:F#5:1/6 ~:G#5:1/6 ~:F#5:.25 ~:E5:3.25
+12 ~:E5:1 r:2.5 #Chorus And:E5:.5
+13 I:A5:3.5 ~:A5:.25 ~:B5:.25
+14 ~:A5:1 r:.5 / Will:A5:.5 al-:G#5:.75 ways:A5:.25 r:.25 Love:A5:.25 ~:B5:.25 ~:A5:.25
+15 you,:A5:1.25 oohh:C#6:.25 ~:C#6:.25 ~:B5:.25 ~:C#6:.25 ~:B5:.25 ~:A5:1.5
+16 ~:A5:1 r:.5 / Will:A5:.5 al-:G#5:.75 ways:A5:.5 Love:A5:.25 ~:B5:.5
+17 you:A5:4
+18 ~:A5:3 ~:F#5:.25 ~:E5:.25 r:.5 /
+19 #Bridge r:.5 You:F#5:.25 ~:E5:.25 ~:F#5:.25 ~:E5:.25 ~:F#5:1.5 r:.5 / My:E5:.5
+20 dar-:G#5:.25 ling:F#5:.25 you:E5:.5 r:3 /
+21 Mmm-:C#5:.25 mm:A4:.25 ~:B4:.5 r:1.75 #Verse_1 Bit-:D5:.75 ter-:E5:.5
+22 sweet:C#5:2 r:1 / Me-:B4:.5 mo-:D5:.5
+23 ries:C#5:2.25 r:.75 / That:B4:.25 is:C#5:.25 all:B4:.25 ~:A4:.25
+24 ~:A4:1.25 r:.25 I'm:C#5:.25 ta-:B4:.25 r:.25 king:A4:.75 r:.5 with:F#5:.25 ~:E5:.25
+25 me:F#5:1.25 ~:E5:.25 ~:F#5:.25 ~:G#5:.25 ~:F#5:.25 ~:E5:.75 r:.5 / So:D5:.25 good-:E5:.25
+26 bye:B4:.25 ~:C#5:.25 ~:E5:1 r:1.5 / Please:A5:.5 r:.5
+27 r:.25 don't:A4:.25 ~:B4:.25 cry:C#5:.25 ~:B4:.25 ~:A4:1 r:1 / We:B4:.25 ~:C#5:.25 both:B4:.25
+28 know:A4:.75 r:.75 I'm:C#5:.25 not:C#5:.25 what:B4:.25 you:A4:.75 r:.5 / You:E5:.25 need:F#5:.25
+29 ~:E5:.25 ~:F#5:1.25 ~:E5:.25 ~:G#5:.25 ~:F#5:.25 ~:E5:.75 r:.5 #Chorus And:A5:.25 I:A5:.25
+30 ~:A5:3.25 ~:A5:.25 ~:B5:.25 ~:A5:.25
+31 ~:A5:1 r:.5 / Will:A5:.5 al-:G#5:.5 ways:A5:.25 r:.25 love:A5:.25 you:B5:.5 ~:A5:.25
+32 ~:A5:1 ~:B5:.25 ~:C#6:.25 ~:B5:.25 ~:C#6:.25 ~:B5:.25 ~:B5:.25 / I:A5:1.5
+33 ~:A5:.75 r:.5 / Will:A5:.5 al-:G#5:.25 ways:G#5:.5 love:A5:.5 r:.25 you:B5:.75
+34 ~:A5:4
+35 ~:A5:2 ~:E6:1 ~:B5:1 /
+36 #Solo_Sax r:4
+37 r:4
+38 r:4
+39 r:4
+40 r:4
+41 r:4
+42 r:4
+43 r:2.75 #Verse_2 I:D5:.25 ~:E5:.75 hope:B4:.25
+44 ~:C#5:1.5 r:.75 Life:B4:.25 r:.25 treats:B4:.75 you:D5:.25 ~:B4:.25
+45 kind:C#5:2 r:1 / And:E5:.25 I:F#5:.5 hope:C#5:.25
+46 ~:B4:1 r:.5 You:C#5:.25 have:B4:.25 all:A4:1 r:.5 you've:E5:.25 r:.25
+47 dreamed:E5:1 of:F#5:.25 ~:E5:.25 ~:F#5:.25 ~:G#5:.25 ~:F#5:.25 ~:E5:.75 r:.25 / And:E5:.25 I:F#5:.25 wish:A5:.25
+48 you:A5:.75 joy:B5:.25 ~:C#6:.25 ~:B5:.25 ~:C#6:.5 r:.5 / And:E5:.25 hap-:E5:.25 pi-:F#5:.5 ness:C#5:.25 ~:E5:.25
+49 ~:C#5:.25 ~:A4:1 r:1.5 / But:E5:.25 above:F#5:.25 all:A5:.75
+50 ~:A5:.25 this:F#5:1 r:.25 I:A5:.25 wish:F#5:.25 ~:G#5:.25 you:F#5:.25 ~:E5:1 love:C#5:.25 ~:E5:.25
+51 ~:F#5:1.5 ~:E5:.25 ~:F#5:.25 ~:G#5:.25 ~:F#5:.25 ~:E5:1 r:.5 /
+52 1/4 r:1
+53 r:3.5 #Chorus And:B5:.5
+54 I:B5:2 ~:B5:1.5 ~:C#6:.25 ~:B5:.25
+55 ~:B5:1.5 / Will:B5:.5 al-:A#5:.75 ways:B5:.25 love:B5:.25 you:C#6:.75
+56 ~:B5:1.25 ~:C#6:.25 ~:D#6:.5 ~:C#6:.25 ~:C#6:.25 / I:B5:1.5
+57 ~:B5:1.5 / Will:B5:.5 al-:A#5:.5 ways:B5:.5 love:B5:.25 you:C#6:.75
+58 ~:B5:4
+59 ~:B5:1.5 / I,:B5:.5 I:B5:.25 will:A#5:.5 al-:B5:.25 ways:B5:.25 love:B5:.25 You:C#6:.5 /
+60 You:B5:2 ~:B5:1 ~:D#6:.25 ~:F#6:.5 ~:C#6:.25
+61 ~:D#6:.25 ~:B5:1.5 / I:C#6:.25 will:D#6:.25 al-:C#6:.25 ways:B5:.5 r:.5 love:F#5:.25 ~:F#6:.25
+62 you:F#6:4 /
+63 I:B5:.5 r:.25 will:B5:.5 al-:A#5:.25 ways:A#5:.5 love:B5:.75 you:C#6:1.25
+64 ~:F#6:4
+65 ~:F#6:.25 r:.75 / ooh:B5:.25 ~:C#6:.25 ~:B5:.25 ~:A#5:.25 ~:A#5:.5 ~:B5:.25 ~:B5:.25 #Outro I:B5:.5 will:A#5:.5
+66 all-:F#5:1 ways:F#5:1 r:.75 Love:F#5:.25 ~:G#5:.5 ~:C#6:.5
+67 ~:D#6:.25 ~:C#6:.25 ~:B5:.5 ~:G#5:.25 ~:F#5:.25 r:2 / You.:C#6:.25 ~:B5:.25
+68 ~:B5:4
+69 3/4 ~:B5:3 /
+70 You:G#5:.25 ~:F#5:.25 ~:G#5:2 r:.75 / Dar-:F#5:.25 ling:G#5:.25 I:A#5:.25
+71 love:A#5:.5 you:G#5:1 r:1.75 / Oh:C#5:.25 I'll:D#5:.25 al-:C#5:.25
+72 ways:D#5:.25 ~:C#5:1.25 r:.25 I'll:C#5:.25 al-:D#5:.25 ways:C#5:.25 ~:B4:.5 ~:G#4:.5 ~:F#4:.5
+73 ~:F#4:.75 r:.75 / Love:F#5:.25 ~:G#5:.5 ~:D#5:.75 You:F#5:1
+74 ~:F#5:4
+75 ~:B5:4
+76 ~:D#6:4

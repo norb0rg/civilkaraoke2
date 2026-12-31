@@ -1,0 +1,82 @@
+// In The Midnight Hour, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The sheet's tempo wanders between 111 and 116; the chart has one tempo, 112. Nothing is left out.
+// Words cut off in vocals.pdf come from the chords page.
+title: In The Midnight Hour
+artist: Wilson Pickett
+bpm: 112
+key: E
+beat: rock
+chords: D B A G E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A B
+chords: A B A E+A E+A E+A D+B B E+A E+A E+A E+A E+A E+A E+A E+A
+chords: B A B A E+A E+A E+A D B E+A E+A E+D B E+A E+A E+A
+chords: B E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A E+A
+chords: E+A E+A E+A E+A E+A
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:2.5 I'm:s2f5:.5 gon-:s2f5:.5 na:s2f5:.5
+8 #Verse_1 wait:s1f4:.5 r:.5 'till:s2f5:.5 the:s2f5:.5 mid-:s2f5:.5 night:s2f5:1 hour:s3f6:.25 ~:s3f4:.25 /
+9 r:2.5 That's:s2f5:.5 when:s2f5:.5 my:s2f5:.5
+10 love:s1f4:1 comes:s1f4:1 tum-:s2f5:.333 ~:s2f7:.333 bling:s2f5:.334 ~:s2f7:.333 down:s2f5:.667
+11 ~:s2f2:.5 / r:2 I'm:s2f5:.5 gon-:s2f5:.5 na:s2f5:.5
+12 wait:s1f4:.5 r:.5 'till:s1f4:.5 the:s1f4:.5 mid-:s2f7:.5 night:s2f5:1 hour:s3f6:.25 ~:s3f4:.25 /
+13 r:2.5 When:s2f5:.5 there's:s2f5:1
+14 no:s1f4:1 one:s1f4:1 else:s2f5:1 a-:s2f7:.5 round:s2f5:.5
+15 ~:s2f5:.5 ~:s2f2:.5 / r:1.5 I'm:s2f5:.5 gon-:s2f5:.5 na:s2f5:.5
+16 take:s2f7:.5 you,:s2f7:.5 r:1 girl,:s2f7:.5 ~:s2f5:.5 and:s2f5:.5 hold:s1f4:.5
+17 ~:s1f4:.5 you:s2f5:.25 ~:s2f2:.25 / r:2.5 And:s2f2:.5
+18 do:s1f4:.5 all:s1f7:1 the:s1f7:.5 things:s2f7:.5 ~:s2f5:.5 I:s2f5:.5 told:s1f4:.5
+19 ~:s1f4:.5 you:s2f2:.5 / In:s2f5:.5 the:s2f2:.5 mid-:s2f5:.5 night:s2f5:1 hour:s3f6:.25 ~:s3f4:.25 /
+20 r:2.5 Yes:s2f5:.5 I:s3f6:.5 am,:s3f6:.5
+21 r:.5 oh,:s1f5:1 ~:s1f7:.5 yes:s2f7:.5 I:s2f5:1 am:s2f5:.5 /
+22 r:2.667 One:s1f4:.333 more:s1f4:.333 thing:s1f4:.667
+23 I:s2f2:.333 just:s2f5:.333 want:s2f5:.334 to:s2f2:.333 say:s2f5:.333 right:s2f5:.334 here:s2f2:.5 / r:1.5
+24 r:2.5 I'm:s2f5:.5 gon-:s2f5:.5 na:s2f5:.5
+25 #Verse_2 wait:s1f4:.5 r:.5 till:s2f5:.25 the:s2f5:.75 stars:s1f4:1 come:s2f5:.5 out:s1f4:.5 /
+26 r:2.5 And:s2f5:.5 see:s2f5:.25 that:s2f5:.25 r:.5
+27 twin-:s1f4:.5 kle:s1f4:.5 r:1 in:s2f5:.5 your:s2f5:1 eyes:s2f5:.5 /
+28 r:2.5 I'm:s2f5:.5 gon-:s2f5:.5 na:s2f5:.5
+29 wait:s1f4:.5 r:.5 till:s2f5:.5 the:s2f5:.5 mid-:s2f5:.5 night:s2f5:1 hour:s2f5:.5
+30 ~:s3f6:.25 ~:s3f4:.25 / r:2 That:s2f5:.5 when:s2f5:.5 my:s2f5:.5
+31 love:s1f4:1 r:.5 be-:s1f4:.5 gins:s2f7:.25 ~:s2f5:.75 to:s2f2:.5 shine:s2f5:.5
+32 ~:s3f6:.5 ~:s3f4:.5 / r:2 You're:s3f6:.5 the:s2f5:.5
+33 on-:s2f7:.5 ly:s2f7:.5 r:1 girl:s2f7:.5 I:s2f7:.5 r:.5 know:s1f4:.5
+34 ~:s1f4:.5 ~:s1f9:.5 / r:2.5 That:s3f6:.25 ~:s3f4:.25
+35 real-:s1f7:.25 ly:s1f7:1.75 love:s2f7:.5 ~:s2f5:.5 me:s2f5:.5 so:s2f5:.5 /
+36 r:1 In:s2f5:.5 the:s2f2:.5 mid-:s2f5:.5 night:s2f5:1 hour:s2f5:.5 /
+37 r:2.5 Oh:s1f7:.75 yeah,:s1f4:.75
+38 r:1 in:s2f5:.5 the:s2f2:.5 mid-:s2f5:.5 night:s2f5:1 hour:s2f5:.5 /
+39 r:3.5 Yeah,:s1f7:.5
+40 r:3.25 all:s1f5:.75
+41 right,:s2f7:.25 ~:s2f4:.25 r:1 play:s1f4:.25 it:s1f4:.25 for:s1f7:.25 me:s1f4:.25 one:s1f4:.5 time:s2f2:.5 r:.5 /
+42 #Bridge r:4
+43 r:4
+44 r:4
+45 r:4
+46 r:4
+47 r:4
+48 r:4
+49 r:2.5 I'm:s1f4:.5 gon-:s1f5:.5 na:s1f4:.5
+50 #Verse_3 wait:s1f7:.5 r:1 till:s1f5:.25 the:s1f4:.25 mid-:s1f5:.5 night:s1f5:.5 hour:s1f4:1 /
+51 r:2.5 That's:s1f4:.5 when:s1f5:.5 my:s1f4:.5
+52 love:s1f7:1 r:.5 comes:s2f5:.5 tum-:s2f5:.5 bling:s2f5:.5 down:s3f6:.5 ~:s3f4:.5 /
+53 r:2 I'm:s1f4:.5 gon-:s1f5:.5 na:s1f4:.25 wait,:s1f7:.75
+54 r:1.5 way:s1f4:.75 in:s2f5:.25 the:s2f5:.5 mid-:s2f5:.5 night:s2f5:.5
+55 hour:s3f4:.5 / r:1.5 That's:s3f6:.5 when:s2f5:.5 my:s2f5:.5 love:s1f4:.5
+56 ~:s1f4:.5 r:1 be-:s3f6:.5 gins:s2f5:1 to:s2f5:.5 shine:s2f5:.5 /
+57 r:1 Just:s2f5:.5 r:.5 you:s2f5:.25 and:s2f5:.25 I:s2f5:.5 r:1 /
+58 #Outro r:1.5 Oh:s1f4:.75 ba-:s1f4:.5 by,:s2f5:.25 r:.5 huh,:s2f5:.25 r:.25
+59 r:1 just:s2f5:1 you:s2f5:.5 and:s2f5:1 I:s2f5:.5 /
+60 r:2.5 No-:s1f7:.5 bo-:s1f5:.25 dy:s1f4:.25 a-:s1f4:.25 round:s1f5:.25
+61 ~:s1f5:.5 ba-:s2f5:.25 ~:s2f3:.25 by,:s2f3:.25 r:.25 just:s2f5:.5 you:s2f5:.5 and:s2f5:.5 I:s2f2:.5 r:.5 /
+62 r:1.5 All:s2f5:.75 right:s2f2:.25 r:1.5 /
+63 r:.25 You:s1f4:.25 know:s1f4:.25 what,:s2f5:.25 r:1 I'm:s1f4:.5 gon-:s1f5:.5 na:s1f4:.5 hold:s1f5:.5
+64 ~:s1f4:.5 you:s1f5:.25 ~:s1f7:.75 r:1 in:s2f5:.5 my:s2f5:.5 arms:s2f5:.5 /
+65 r:1 Just:s2f5:1 you:s2f5:.5 and:s2f5:1 I,:s2f5:.5
+66 r:1.5 oh:s1f4:2 yeah:s2f7:.5
+67 ~:s2f5:.25 ~:s2f2:.25 / r:.5 In:s2f5:.5 the:s2f2:.5 mid-:s2f5:.5 night:s2f5:1 hour:s3f6:.25 ~:s3f4:.25 /
+68 r:2.75 Oh,:s1f5:.75 ba-:s1f5:.5
+69 by,:s1f7:.5 r:.5 in:s2f5:.5 the:s2f2:.5 mid-:s2f5:.5 night:s2f5:.5 hour:s3f6:.25 ~:s3f4:.25 r:.5 /

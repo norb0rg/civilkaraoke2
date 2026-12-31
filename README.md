@@ -37,7 +37,8 @@ through this computer — no Logic and no audio interface needed, because the en
 browser. The head on the right moves with the voice. Without Sound the guide still works in full;
 it just stays silent.
 
-Plug the APC Key 25 into the computer and it is found on its own. The computer keyboard works too:
+Plug the APC Key 25 into the computer and it is found on its own. Chimera listens to **MIDI channel 1**
+only, so a keyboard set to another channel, such as the chord synth on 8, never makes it sing. The computer keyboard works too:
 `a w s e d f t g y h u j k` is one octave from C4, `z` and `x` shift the octave, `space` plays and
 stops. **Lead** sets how many beats ahead you can see.
 
@@ -82,7 +83,7 @@ The player sends the key, the chords and the drum beat to Logic over a virtual M
 Pick it under Settings, then press **Send test** — a kick and a snare should reach Logic once
 the drum track is armed. With no port at all the player still runs; only the MIDI goes nowhere.
 
-Channels, so nothing collides: **1** topline synth, **2–7** guitar (one per string), **8** chord
+Channels, so nothing collides: **1** topline synth (the only one that plays Chimera), **2–7** guitar (one per string), **8** chord
 synth, **9** bass and rhythm, **10** drums, **15** chords and **16** key for the script. Keep
 instruments off 15 and 16.
 
@@ -111,6 +112,7 @@ songs — linked to the script with *Learn Plug-in Parameter*.
 | `pages/KaraokeKeyFollow.js` | the note-correcting script | Logic's Scripter, Mac only |
 | `server/serve.py` | serves the pages, opens the page | Python 3, either system |
 | `songs/<id>/` | one folder per song: what came in, and what was made | the song store |
+| `shelf/<id>/` | songs taken out of the songbook, kept in case they are wanted again | moved here from `songs/` |
 | `chimera/song.py` | reads a `.song`, checks its bars, and knows the store | Python 3 |
 | `chimera/web/` | Chimera's engine for the browser (wasm) and the head | served under `/karaoke/` |
 | `tools/listen-radio.py` | turns recordings into songs | needs [uv](https://docs.astral.sh/uv/); `uv run tools/listen-radio.py song.mp3` |

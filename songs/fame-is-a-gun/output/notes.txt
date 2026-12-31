@@ -1,0 +1,118 @@
+// Fame Is A Gun, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Where the tab has two voices, this is the upper one.
+// Sheet bar 83 is only two beats long and holds nothing but the end of a long note, so it is left out: every bar has four beats.
+// Words cut off in vocals.pdf come from the chords page.
+title: Fame Is A Gun
+artist: Addison Rae
+bpm: 139
+key: Bbm
+beat: disco
+chords: Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2
+chords: Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2
+chords: Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2
+chords: Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2
+chords: Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2
+chords: Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Absus2 Ebsus2 Gbmaj7+Fsus4 Ebsus2 Bbm+Fsus4/C Ebsus2 Gbmaj7+Fsus4 Ebsus2
+chords: Bbm+Fsus4/C Ebsus2 Bbm+Fsus4/C Ebsus2 Bbm+Fsus4/C Ebsus2
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 Tell:s1f4:.5 ~:s1f6:.5 r:.5 me:s1f6:.5 who:s1f4:.5 I:s1f6:.5 am,:s1f6:1 /
+6 r:.5 do:s1f6:.5 I:s1f6:.5 pro-:s1f6:.5 voke:s1f4:.5 you:s1f4:.5 with:s1f4:.5 my:s1f4:.5
+7 tone:s1f4:.5 ~:s1f6:.5 r:.5 of:s1f4:.5 in-:s1f4:.5 no-:s1f6:.5 cence?:s1f6:1 /
+8 r:.5 Don't:s1f6:.5 ask:s1f6:.5 too:s1f6:.5 ma-:s1f4:.5 ny:s1f4:.5 ques-:s1f9:.75 tions,:s1f6:.25
+9 ~:s1f6:.5 / that:s1f6:.5 is:s1f6:.5 my:s1f6:.5 one:s1f4:.5 sug-:s1f4:.5 ges-:s1f9:.75 tion:s1f6:.25
+10 ~:s1f6:.5 r:1 / You:s2f6:.5 know:s2f9:.5 I:s2f9:.5 keep:s2f6:.5 it:s2f6:.5
+11 real,:s2f9:.5 ~:s2f6:.5 r:.5 / I:s2f6:.5 live:s2f9:.5 for:s2f9:.5 the:s2f6:.5 ap-:s2f6:.5
+12 peal:s2f9:.5 ~:s2f6:.5 r:3 /
+13 Knew:s1f4:.5 ~:s1f6:.5 r:.5 it:s1f6:.5 from:s1f4:.5 the:s1f6:.5 start,:s1f6:1 /
+14 r:.5 it:s1f6:.5 was:s1f6:.5 the:s1f6:.5 on-:s1f4:.5 ly:s1f4:.5 way:s1f4:.5 to:s1f4:.5
+15 mend:s1f4:.5 ~:s1f6:.5 r:.5 my:s1f4:.5 bro-:s1f4:.5 ken:s1f6:.5 heart:s1f6:1 /
+16 r:.5 Don't:s1f6:.5 ask:s1f6:.5 too:s1f6:.5 ma-:s1f4:.5 ny:s1f4:.5 ques-:s1f9:.75 tions,:s1f6:.25
+17 ~:s1f6:.5 / this:s1f6:.5 is:s1f6:.5 my:s1f6:.5 one:s1f4:.5 con-:s1f4:.5 fes-:s1f9:.75 sion:s1f6:.25
+18 ~:s1f6:.5 r:1 / It:s2f6:.5 ne-:s2f9:.5 ver:s2f9:.5 was:s2f6:.5 e-:s2f6:.5
+19 nough,:s2f9:.5 ~:s2f6:.5 r:.5 / I:s2f6:.5 al-:s2f9:.5 ways:s2f9:.5 wan-:s2f7:.5 ted:s2f6:.5
+20 more:s2f6:.5 ~:s2f4:.5 ~:s2f2:2 r:1 /
+21 r:1.5 I:s2f6:.5 al-:s2f9:.5 ways:s2f9:.5 wan-:s2f7:.5 ted:s2f6:.5
+22 more:s2f6:.5 ~:s2f4:.5 ~:s2f2:3 /
+23 #Chorus Fame:s1f9:1 is:s1f6:.5 a:s1f4:.5 gun:s1f4:.5 ~:s2f6:.5 / and:s2f6:.5 I:s2f6:.5
+24 point:s2f4:1 it:s2f6:1 blind:s1f4:1 r:1 /
+25 Crash:s1f9:.5 and:s1f9:.5 burn,:s1f6:1 girl,:s1f4:1 / ba-:s2f6:.5 by,:s2f6:.5
+26 swal-:s2f4:.5 low:s2f4:.5 it:s2f6:1 dry:s1f6:1 r:1 /
+27 You:s1f9:1 got:s1f6:.5 a:s1f4:.5 front:s1f4:1 row:s2f6:1
+28 seat:s2f4:1 / and:s2f6:1 I:s1f4:1 r:1 /
+29 I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 of:s1f11:.5 the:s1f13:.5
+30 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+31 r:4
+32 r:4
+33 #Verse_2 There's:s1f4:.5 ~:s1f6:.5 r:.5 no:s1f6:.5 mys-:s1f4:.5 te-:s1f6:.5 ry,:s1f6:1 /
+34 r:.5 I'm:s1f6:.5 gon-:s1f6:.5 na:s1f6:.5 make:s1f4:.5 it,:s1f4:.5 / gon-:s1f4:.5 na:s1f4:.5
+35 go:s1f4:.5 down:s1f6:.5 r:.5 in:s1f4:.5 his-:s1f4:.5 to-:s1f6:.5 ry:s1f6:1 /
+36 r:.5 Don't:s1f6:.5 ask:s1f6:.5 too:s1f6:.5 ma-:s1f4:.5 ny:s1f4:.5 ques-:s1f9:.75 tions,:s1f6:.25
+37 ~:s1f6:.5 / God:s1f6:.5 gave:s1f6:.5 me:s1f6:.5 the:s1f4:.5 per-:s1f4:.5 mis-:s1f9:.75 sion:s1f6:.25
+38 ~:s1f6:.5 r:1 / And:s1f6:.5 when:s2f9:.5 you:s2f9:.5 shame:s2f6:1
+39 me,:s2f9:.5 ~:s2f6:.5 r:.5 / it:s2f6:.5 makes:s2f9:.5 me:s2f9:.5 wan-:s2f7:.5 na:s2f6:.5
+40 more:s2f6:.5 ~:s2f4:.5 ~:s2f2:2 r:1 /
+41 r:1.5 It:s2f6:.5 makes:s2f9:.5 me:s2f9:.5 wan-:s2f7:.5 na:s2f6:.5
+42 more,:s2f6:.5 more:s2f4:.5 ~:s2f2:1 ~:s2f6:.5 ~:s2f4:.5 ~:s2f2:1 /
+43 #Chorus Fame:s1f9:1 is:s1f6:.5 a:s1f4:.5 gun:s1f4:.5 ~:s2f6:.5 / and:s2f6:.5 I:s2f6:.5
+44 point:s2f4:1 it:s2f6:1 blind:s1f4:1 r:1 /
+45 Crash:s1f9:.5 and:s1f9:.5 burn,:s1f6:1 girl,:s1f4:1 / ba-:s2f6:.5 by,:s2f6:.5
+46 swal-:s2f4:.5 low:s2f4:.5 it:s2f6:1 dry:s1f6:1 r:1 /
+47 You:s1f9:1 got:s1f6:.5 a:s1f4:.5 front:s1f4:1 row:s2f6:1
+48 seat:s2f4:1 / and:s2f6:1 I:s1f4:1 r:1 /
+49 I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 of:s1f11:.5 the:s1f13:.5
+50 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+51 Love:s1f9:1 is:s1f6:.5 a:s1f4:.5 drug:s1f4:.5 ~:s2f6:.5 that:s2f6:.5 I:s2f6:.5
+52 can't:s2f4:1 de-:s2f6:1 ny:s1f4:1 r:1 /
+53 I'm:s1f9:.5 your:s1f9:.5 dream:s1f6:1 girl,:s1f4:1 / but:s2f6:.5 you're:s2f6:.5
+54 not:s2f4:1 my:s2f6:1 type:s1f6:1 r:1 /
+55 You:s1f9:1 got:s1f6:.5 a:s1f4:.5 front:s1f4:1 row:s2f6:1
+56 seat:s2f4:1 / and:s2f6:1 I:s1f4:1 r:1 /
+57 I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 of:s1f11:.5 the:s1f13:.5
+58 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+59 #Post-Chorus r:4
+60 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+61 r:4
+62 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+63 r:4
+64 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+65 I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 for:s1f11:.5 the:s1f13:.5
+66 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+67 #Bridge No-:s2f4:2 thing:s2f2:2
+68 makes:s3f3:2 me:s2f6:2
+69 feel:s2f4:2 as:s2f2:2
+70 good:s3f3:2 r:1 / As:s1f1:1
+71 be-:s2f4:2 ing:s2f2:2
+72 loved:s3f3:2 by:s3f1:2
+73 you:s3f3:.5 ~:s3f6:.5 ~:s3f3:3 /
+74 r:4
+75 No-:s2f4:2 thing:s2f2:2
+76 makes:s3f3:2 me:s2f6:2
+77 feel:s2f4:2 as:s2f2:2
+78 good:s3f3:2 r:1 / As:s1f1:1
+79 be-:s2f4:2 ing:s2f2:2
+80 loved:s3f3:2 by:s3f1:2
+81 you:s3f3:.5 ~:s3f6:.5 ~:s3f3:3
+82 ~:s3f3:4 /
+83 #Chorus Fame:s1f9:1 is:s1f6:.5 a:s1f4:.5 gun:s1f4:.5 ~:s2f6:.5 / and:s2f6:.5 I:s2f6:.5
+84 point:s2f4:1 it:s2f6:1 blind:s1f4:1 r:1 /
+85 Crash:s1f9:.5 and:s1f9:.5 burn,:s1f6:1 girl,:s1f4:1 / ba-:s2f6:.5 by,:s2f6:.5
+86 swal-:s2f4:.5 low:s2f4:.5 it:s2f6:1 dry:s1f6:1 r:1 /
+87 You:s1f9:1 got:s1f6:.5 a:s1f4:.5 front:s1f4:1 row:s2f6:1
+88 seat:s2f4:1 / and:s2f6:1 I:s1f4:1 r:1 /
+89 I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 of:s1f11:.5 the:s1f13:.5
+90 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+91 Love:s1f9:1 is:s1f6:.5 a:s1f4:.5 drug:s1f4:.5 ~:s2f6:.5 that:s2f6:.5 I:s2f6:.5
+92 can't:s2f4:1 de-:s2f6:1 ny:s1f4:1 r:1 /
+93 I'm:s1f9:1 your:s1f6:1 dream:s1f4:1 girl,:s2f6:.5 / but:s2f6:.5
+94 you're:s2f4:.5 not:s2f4:.5 my:s2f6:1 type:s1f6:1 r:1 /
+95 You:s1f9:1 got:s1f6:.5 a:s1f4:.5 front:s1f4:1 row:s2f6:1
+96 seat:s2f4:1 / and:s2f6:1 I:s1f4:1 r:1 /
+97 I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 of:s1f11:.5 the:s1f13:.5
+98 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+99 #Outro I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 of:s1f11:.5 the:s1f13:.5
+100 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /
+101 I:s1f13:1 got:s1f11:.5 a:s1f9:.5 taste:s1f9:1 of:s1f11:.5 the:s1f13:.5
+102 glam-:s1f11:.5 or-:s1f11:.5 ous:s1f9:1 life:s1f6:1 r:1 /

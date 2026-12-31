@@ -1,0 +1,67 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# I Want You Back, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Left out to keep the waiting short: the first 9 bars, the calls without words in sheet bars 9-12, 2 of the 3 bars before
+# "All I want", and sheet bars 61-62 near the end.
+# Sheet bars 29 and 66 are half bars (2/4). They are filled up with the first half of the next bar, so that the beat never
+# changes; bar 30 is then a whole bar without singing, and bar 67 is not needed.
+# The chords page names no chords for the bridge; the bass stays on Ab there. Words cut off come from the chords page.
+title: I Want You Back
+artist: The Jackson 5
+bpm: 98
+time: 4/4
+bars: 54
+beat: rock
+key: Ab
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+When/.25/D#4 I/.5/F4 had/.25/G#4 _/.25 you/.25/A#4 _/.25 to/.25/A#4 _/.25 my-/.25/F4 _/.25 self,/.75/F4
+_/.25 I/.25/F4 | did-/.25/D#4 n't/.25/D#4 want/.25/F4 _/.25 you/.25/G#4 a-/.5/A#4 round/.25/C5 ~/1/C5
+_/.5 Those/.5/C5 | pret-/.25/D#5 ty/.25/C5 _/.25 fac-/.25/C5 _/.25 es/.5/A#4 al-/.25/C5 ~/.5/C5 ways/.5/G#4 make/.5/F4 you/.5/F4 | stand/.5/G#4 out/.5/F4 in/.25/G#4 a/.5/G#4 crowd/.5/F4 ~/.75/D#4
+_/.5 But/.25/D#4 _/.25 | some-/.25/D#4 one/.25/D#4 pick-/.25/F4 _/.25 ed/.25/G#4 _/.25 you/.25/A#4 from/.25/A#4 _/.25 the/.25/F4 _/.25 bunch,/.75/F4
+_/.25 one/.25/F4 | glance/.25/D#4 is/.25/D#4 all/.25/F4 _/.25 it/.25/G#4 took/.5/A#4 ~/.25/C5 ~/1/C5 _/1
+| Now/.25/D#5 it's/.25/C5 _/.25 much/.25/C5 _/.25 too/.5/A#4 late/.25/C5 ~/.5/C5 for/.5/G#4 me/.5/F4 to/.5/F4 | take/.5/G#4 a/.5/F4 sec-/.25/G#4 ond/.5/G#4 look/.5/F4 ~/.75/D#4 _/1
+|
+
+[Chorus]
+Oh/1/D#5 ba-/.25/C5 by,/.5/A#4 give/.25/G#4 _/.25 me/.25/A#4 _/.25 one/.25/C5 _/.25 more/.25/G#4 _/.25 chance/.25/A#4 | ~/2/A#4 _/2
+| Won't/.5/C5 _/.5 you/.5/C5 _/.5 please/.5/C5 _/.5 let/.5/C5 _/.5 | me/.75/C5 ~/.25/A#4 ~/.75/G#4 back/.25/C5 ~/.25/C5 in/.25/G#4 your/.5/A#4 heart/.5/G#4 _/.5
+| Oh/1/D#5 dar-/.25/C5 lin',/.5/A#4 I/.25/G#4 _/.25 was/.25/A#4 _/.25 blind/.25/C5 _/.75 to/.25/G#4 | let/.5/A#4 you/.25/G#4 go/.25/F4 ~/1/F4
+_/1.5 But/.5/G#4 | now/.5/C5 _/.5 since/.5/C5 _/.5 I've/.5/C5 _/.5 seen/.5/C5 _/.5 | you/1/C5 it/.25/G#4 is/.5/A#4 on/.25/G#4 ~/.25/G#4
+(I/.25/G#4 want/.25/G#4 you/.25/G#4 back)/.25/G#4 _/.75
+|
+
+[Interlude]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+Try-/.25/D#5 ing/.5/C5 to/.25/C5 live/.5/A#4 with-/.25/A#4 out/.25/G#4 _/.25 your/.25/F4 _/.25 love/.75/F4 _/.25 is/.25/F4 | one/.25/D#4 long/.25/D#4 ~/.25/F4 _/.25 sleep-/.25/G#4 less/.5/A#4 night/.25/C5 ~/1/C5 _/1
+| Let/.25/D#5 me/.25/C5 _/.25 show/.25/C5 _/.25 you,/.5/A#4 girl,/.25/C5 ~/.5/C5 _/1 that/.5/F4 | I/.5/G#4 know/.5/F4 wrong/.25/G#4 from/.5/G#4 right/.5/F4 ~/.75/D#4 _/1
+| Ev-/.25/D#4 ery/.25/D#4 street/.25/F4 _/.25 you/.25/G#4 _/.25 walk/.25/A#4 on,/.25/A#4
+_/.25 I/.25/F4 _/.25 leave/.75/F4 _/.25 tear/.25/F4 | stains/.25/D#4 ~/.25/D#4 ~/.25/F4 _/.25 on/.25/G#4 the/.5/A#4 ground/.25/C5 ~/1/C5 _/1
+| Fol-/.25/D#5 low-/.25/C5 _/.25 ing/.25/C5 _/.25 the/.5/A#4 girl/.25/C5 ~/.5/C5 I/.5/G#4 did-/.5/F4 n't/.5/F4 | e-/.5/G#4 ven/.5/F4 want/.25/G#4 a-/.5/G#4 round/.25/F4
+_/.5 Let/.25/C5 me/.25/C5 tell/.25/C5 ya/.25/G#4 now/.5/A#4
+|
+
+[Chorus]
+Oh/1/D#5 ba-/.25/C5 by,/.5/A#4 give/.25/G#4 _/.25 me/.25/A#4 _/.25 one/.25/C5 _/.25 more/.25/G#4 _/.25 chance/.25/A#4 | ~/2/A#4 _/2
+| Won't/.5/C5 _/.5 you/.5/C5 _/.5 please/.5/C5 _/.5 let/.5/C5 _/.5 | me/.75/C5 ~/.25/A#4 ~/.75/G#4 back/.25/C5 ~/.25/C5 in/.25/G#4 your/.5/A#4 heart/.5/G#4 _/.5
+| Oh/1/D#5 dar-/.25/C5 lin',/.5/A#4 I/.25/G#4 _/.25 was/.25/A#4 _/.25 blind/.25/C5 _/.75 to/.25/G#4 | let/.5/A#4 you/.25/G#4 go/.25/F4 ~/1/F4
+_/1.5 But/.5/G#4 | now/.5/C5 _/.5 since/.5/C5 _/.5 I've/.5/C5 _/.5 seen/.5/C5 _/.5 |
+
+[Bridge]
+you/.25/D#5 it/.25/C5 is/.25/C5 on/.25/G#4 ~/1/G#4 _/2
+| _/4 | _/1 All/.25/D#5 I/.5/C5 want/.25/A#4 _/2
+| _/1 All/.25/D#5 I/.5/C5 need/.25/A#4 _/2
+| _/1 All/.25/D#5 I/.5/C5 want!/.25/A#4 _/2
+| _/2.75 All/.5/F#5 I/.5/F#5 need!/.25/G#5 | ~/1/G#5
+
+[Outro]
+_/3
+| _/4 | _/4 | _/4 | Oh/1/D#5 ba-/.25/C5 by,/.5/A#4 I/.25/G#4 _/.25 was/.25/A#4 _/.25 blind/.25/C5 _/.25 to/.25/G#4 _/.25 let/.25/A#4 | ~/.25/A#4 you/.5/G#4 go/.75/A#4 _/2
+But/.5/G#4 | now/.5/C5 _/.5 since/.5/C5 _/.5 I've/.5/C5 _/.5 seen/.5/C5 _/.5 | you/1/C5 it/.25/G#4 is/.5/A#4 on/.25/G#4 ~/.25/G#4
+(I/.25/G#4 want/.25/G#4 you/.25/G#4 back)/.25/G#4 _/.75
+| _/4 |

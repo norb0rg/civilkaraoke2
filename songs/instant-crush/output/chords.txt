@@ -1,0 +1,37 @@
+# Instant Crush's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 9-16
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 17-24
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 25-32
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 33-40
+| A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm | A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm |
+# bars 41-48
+| A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm | A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm |
+# bars 49-56
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 57-64
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 65-72
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 73-80
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 81-88
+| F# | - | D#m | - | A#m | - | C#sus2 | - |
+# bars 89-96
+| A#m | F# | D#m | G# | A#m | F# | D#m | G# |
+# bars 97-104
+| A#m | F# | D#m | G# | A#m | F# | D#m | G# |
+# bars 105-112
+| A#m | F# | D#m | G# | A#m | F# | D#m | G# |
+# bars 113-120
+| A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm | A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm |
+# bars 121-128
+| A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm | A#m A#m A#m G# | F# Fm | D#m A#m | G# Fm |
+# bars 129-132
+| A#m G# | F# Fm | D#m A#m | G# Fm |

@@ -1,0 +1,102 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Even Flow, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# Bars 5, 23, 27 and 57 are bars of 2. The player fills them out to 4, so the chart falls behind the record there.
+# The guitar riff changes chord between the beats (D5/A, C at 1¾, D at 2½). A chord can only change on a beat
+# here, so C is put on beat 2 and D on beat 3.
+# The chords page lists six rounds of the riff for the seven bars of the intro; which bar is left out is a guess.
+# Bars 91-95 have half-spoken noises with no words, left as rests. Bars 36, 66, 112 and 126 have sung notes
+# with no words; "ooh" is put there, and the sheet does not say it.
+# The words of bars 38-42, 72-76 and 123-125 are cut off in vocals.pdf and come from the chords page.
+title: Even Flow
+artist: Pearl Jam
+bpm: 103
+time: 4/4
+bars: 131
+beat: rock
+key: D
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | {2/4} _/2 | {4/4} _/4 | _/4 |
+
+[Verse 1]
+Free-/2/F#4 zin'/2/C4 | Rests/.5/C4 his/.5/B3 head/.5/C4 on/.25/C4 a/.25/B3 pi-/.25/C4 llow/.75/A3 made/.5/A3 of/.25/B3 conc-/.25/C4 | ~/.5/C4 rete,/1/D4 _/2
+a-/.5/G3 | gain/1/A3 _/2
+Oh,/1/D4 | fee-/2/F#4 lin'/2/C4
+| May-/.25/C4 be/.25/B3 he'll/.5/C4 see/.25/C4 a/.25/B3 lit-/.25/C4 tle/.25/B3 bet-/.25/C4 ter,/.5/B3 _/.25 set/.5/A3 of/.25/B3 days,/.25/C4 | ~/.25/C4 ~/.5/A3 _/2.75
+ooh/.5/D4 | yeah/1/A3 _/1.75
+Oh,/.25/A3 ~/.25/C4 ~/.75/D4 | hand/2/F#4 out/2/C4
+| Fa-/.25/C4 ces/.25/C4 that/.25/C4 he/.25/B3 sees/.5/C4 time/.25/C4 a-/.25/B3 gain/.25/C4 ain't/.75/B3 that/.5/A3 fa-/.25/B3 mi-/.25/C4 | ~/.5/C4 liar,/.75/D4 _/2
+oh/.75/D4 | yeah/.75/A3 _/2
+Oh,/.25/A3 ~/.25/C4 ~/.75/D4 | dark/2/F#4 grin/2/C4
+| He/.5/C4 can't/.5/C4 help,/.5/C4 when/.25/C4 he's/.25/B3 hap-/.25/C4 py/.75/B3 looks/.25/A3 in-/.5/B3 sane,/.25/C4 | ~/.25/C4 ~/.5/B3 _/2.75
+oh/.5/E4 | {2/4} yeah/.75/D4 _/1.25
+| {4/4}
+
+[Bridge]
+_/4 | _/4 | _/4 | {2/4} _/2 | {4/4} _/4 |
+
+[Chorus]
+E-/.75/F#4 ven/.75/D4 flow,/1/C4 ~/1.5/A#3 | _/1 thoughts/.5/A#3 ar-/.5/C4 rive/1/G4 like/1/F#4 | but-/.5/G4 ter-/1/F#4 flies/1.5/C4 _/1
+| _/3.25 Oh,/.75/G4 | he/.5/G4 don't/1/F#4 know,/1/C4 ~/.5/D4 ~/1/C4 | _/1 so/.5/C4 he/.5/D4 cha-/.5/G4 ses/.5/F#4 them/.5/G4 a-/.25/F#4 way/.25/G4 | ~/.25/G4 ~/.25/A4 ~/.5/G4 ~/.5/D4 ~/.5/E4 ~/1/D4 _/1
+| _/1 ooh/1/D5 _/1.25
+Oh,/.75/G4 | some-/.5/G4 day/1/F#4 yet,/1/C4 ~/.5/D4 ~/1/C4 | _/1 he'll/.5/C4 be-/.5/D4 gin/.5/G4 ~/.5/F#4 his/.5/G4 ~/.5/F#4 | life/.5/A4 a-/1/G4 gain/.5/F#4 ~/1/D4 _/1
+| Life/.75/F#4 a-/.75/D4 gain,/1.5/C4 _/1
+| life/.75/F#4 a-/.75/D4 gain/.5/C4 ~/2/D4
+|
+
+[Verse 2]
+Knee-/2/F#4 lin'/2/C4
+| Loo-/.25/C4 king/.25/B3 through/.25/C4 the/.25/B3 pa-/.25/C4 per/.25/B3 though/.25/C4 he/.25/B3 does-/.25/C4 n't/.75/A3 know/.5/A3 to/.25/B3 read,/.25/C4 | ~/.25/C4 ~/.5/D4 _/2.75
+oh/.5/D4 | yeah/.5/A3 _/2.5
+Oh,/1/D4 | pray-/2/F#4 in'/2/C4
+| Now/.25/C4 to/.25/B3 some-/.25/C4 thing/.25/B3 that/.25/C4 has/.25/B3 ne-/.25/C4 ver/.25/B3 sho-/.25/C4 wed/.25/B3 him/.5/A3 a-/.5/A3 ny-/.25/B3 thing/.25/C4 | ~/.25/C4 ~/.5/A3 _/3.25
+| _/2.75 Oh,/1.25/G4 | fee-/2/F#4 lin'/2/C4
+| Un-/.25/C4 der-/.25/B3 stands/.25/C4 the/.25/B3 wea-/.25/C4 ther/.25/B3 of/.25/C4 the/.25/B3 win-/.25/C4 ters/.75/B3 on/.5/A3 its/.25/B3 way/.25/C4 | ~/.5/C4 ~/.75/D4 _/2.75
+| _/3.25 Oh,/.75/G4 | cei-/2/F#4 lings/2/C4
+| Few/.25/C4 and/.25/B3 far/.25/C4 bet-/.25/B3 ween/.5/C4 all/.25/C4 the/.25/B3 le-/.25/C4 gal/.75/B3 halls/.25/A3 of/.5/B3 shame,/.25/C4 | ~/.25/C4 ~/.5/B3 _/2.75
+hey/.5/D4
+| {2/4} _/2 | {4/4} _/4 |
+
+[Chorus]
+E-/.75/F#4 ven/.75/D4 flow,/1/C4 ~/1.5/A#3 | _/1 thoughts/.5/A#3 ar-/.5/C4 rive/1/G4 like/1/F#4 | but-/.5/G4 ter-/1/F#4 flies/1.5/C4 _/1
+| _/3.25 Oh,/.75/G4 | he/.5/G4 don't/1/F#4 know,/1/C4 ~/.5/D4 ~/1/C4 | _/1 so/.5/C4 he/.5/D4 cha-/.5/G4 ses/.5/F#4 them/.5/G4 a-/.25/F#4 way/.25/G4 | ~/.25/G4 ~/.25/A4 ~/.5/G4 ~/.5/D4 ~/.5/E4 ~/1/D4 _/1
+| _/1 ooh/1.5/D5 _/.75
+Oh,/.75/F#4 | some-/.5/G4 day/1/F#4 yet,/1/C4 ~/.5/D4 ~/1/C4 | _/1 he'll/.5/C4 be-/.5/D4 gin/.5/G4 ~/.5/F#4 his/.5/G4 ~/.5/F#4 | life/.5/A4 a-/1/G4 gain/.5/F#4 ~/1/D4 _/1
+| _/2 Oh,/2/F#4 | whis-/.5/G4 pering/1/F#4 paths,/1/C4 ~/.5/D4 ~/1/C4
+| _/1 gen-/.5/C4 tly/.5/C4 lead/.5/C4 _/.5 him/.5/C4 a-/.25/B3 way/.25/C4 | ~/.5/C4 ~/.75/D4 _/2.75
+| Him/.75/F#4 a-/.75/D4 way,/1.5/C4 _/1
+| him/.75/F#4 a-/.75/D4 way/.5/C4 ~/1/D4 _/1
+| _/3 Yeah!/1/D5
+|
+
+[Pre-Solo]
+_/3 woo,/1/A4
+| _/3 ah/1/C4 | yeah/.5/F#4 _/3.5
+| _/2.5 fuck/.25/C4 it/.25/C4 up/.5/C4 _/.5
+|
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Bridge]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+E-/.75/F#4 ven/.75/D4 flow,/1/C4 ~/1.5/A#3 | _/1 thoughts/.5/A#3 ar-/.5/C4 rive/1/G4 like/1/F#4 | but-/.5/G4 ter-/1/F#4 flies/1.5/C4 _/1
+| _/2 Oh,/1.25/D4 ~/.75/G4 | he/.5/G4 don't/1/F#4 know,/1/C4 ~/.5/D4 ~/1/C4 | _/1 so/.5/C4 he/.5/D4 cha-/.5/G4 ses/.5/F#4 them/.5/G4 a-/.25/F#4 way/.25/G4 | ~/.25/G4 ~/.25/A4 ~/.5/G4 ~/.5/D4 ~/.5/E4 ~/1/D4 _/1
+| _/1 ooh/2/D5 _/.25
+Oh,/.75/F#4 | some-/.5/G4 day/1/F#4 yet,/1/C4 ~/.5/D4 ~/1/C4 | _/1 he'll/.5/C4 be-/.5/D4 gin/.5/G4 ~/.5/F#4 his/.5/G4 ~/.5/F#4 | life/.5/A4 a-/1/G4 gain/.5/E4 ~/.5/D4 ~/1.5/E4 | ~/.5/E4 ~/1/F#4 _/1.75
+Oh,/.75/F#4 | whis-/.5/G4 pering/1/F#4 hands,/1/C4 ~/.5/D4 ~/1/C4
+| _/1 gen-/.5/C4 tly/.5/C4 lead/.5/A3 _/.5 him/.5/C4 a-/.25/B3 way/.25/C4 | ~/.5/C4 ~/.75/D4 _/2.75
+| Him/.75/F#4 a-/.75/D4 way,/1.5/C4 _/1
+| him/.75/F#4 a-/.75/D4 way/.5/C4 ~/1/D4 _/1
+| _/3 Yeah!/1/D5
+|
+
+[Outro]
+_/3 woo,/1/A4
+| _/3 ah/1/C4 | yeah/1/G4 _/3
+| _/.75 ooh/.5/F#4 ~/.25/E4 ~/.75/F#4 _/.25 ooh/.25/C4 ~/.25/C4 ~/.5/C4 ~/.5/D4
+| _/4 | _/4 | _/4 | _/4 | _/4 |

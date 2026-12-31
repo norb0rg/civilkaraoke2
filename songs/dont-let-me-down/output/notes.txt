@@ -1,0 +1,77 @@
+// Don't Let Me Down, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The sheet's tempo wanders between 70 and 79; the chart has one tempo, 76.
+// Four bars are 5/4 on the sheet (10, 14, 42, 46), each one the way into a line of the verse. The extra beat is taken from the pause
+// before the line, so that the beat is 4/4 all the way. Each line then starts at the end of the bar before.
+// Where the tab has two voices, this is the lower one, which carries the tune. 6 of the 10 bars of outro are left out.
+// Words cut off in vocals.pdf come from the chords page.
+title: Don't Let Me Down
+artist: The Beatles
+bpm: 76
+key: E
+beat: ballad
+chords: E E F#m F#m7 E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7
+chords: E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7 E+Esus4 E E E B7 B7 B7 B7
+chords: E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7
+chords: E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7 E+Esus4 E F#m F#m7 E+Esus4 E
+1 #Intro r:4
+2 #Chorus r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+3 down,:s2f7:2 / r:2
+4 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+5 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:1 r:2 /
+6 r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+7 down,:s2f7:.75 ~:s2f5:.25 ~:s3f6:1 / r:2
+8 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+9 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:1 / r:1.5 No-:s3f1:.5
+10 #Verse_1 bo-:s2f0:.5 dy:s2f2:.5 e-:s1f0:.5 ver:s2f2:.5 loved:s2f0:.5 me:s3f1:.5 like:s4f4:.5 she:s4f2:.5
+11 does:s4f4:.5 ~:s5f4:1.5 / r:1 Oh,:s3f1:.5 she:s4f2:.25 does,:s4f4:.25
+12 ~:s4f4:.25 ~:s4f2:.25 ~:s5f4:1.5 r:1 yeah,:s4f4:.5 she:s4f4:.25 does:s4f2:.25
+13 ~:s4f2:3 / r:.5 And:s3f1:.5
+14 if:s2f0:.5 some-:s2f2:.5 bo-:s1f0:.5 dy:s2f2:.5 loved:s2f0:.5 me:s3f1:.5 like:s4f4:.5 she:s4f2:.5
+15 do:s4f4:.5 me:s5f4:1.5 / r:1 Oh,:s3f1:.5 she:s4f2:.25 do:s4f4:.25
+16 ~:s4f4:.25 me,:s4f2:.25 ~:s5f4:1.5 r:1 yes,:s4f4:.5 she:s4f4:.25 does:s4f2:.25
+17 ~:s4f2:3 r:1 /
+18 #Chorus r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+19 down,:s2f7:3 / r:1
+20 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+21 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:3 /
+22 r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+23 down,:s2f7:.75 ~:s2f5:.25 ~:s3f6:2 / r:1
+24 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+25 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:3 /
+26 #Bridge r:1 I'm:s2f0:.5 in:s3f1:.5 love:s2f0:1 for:s2f0:.5 the:s3f1:.25 first:s2f0:.25
+27 ~:s2f0:.5 time:s2f0:1.5 r:2 /
+28 r:1 Don't:s2f0:.5 you:s2f2:.25 know:s1f0:.25 ~:s1f0:.5 it's:s2f2:.5 gon-:s2f0:.5 na:s3f1:.25 last:s2f0:.25
+29 ~:s2f0:1 r:3 /
+30 r:1 It's:s2f0:.5 a:s2f0:.25 love:s1f5:.25 ~:s1f5:.5 that:s1f5:.25 lasts:s1f4:.25 ~:s1f4:.25 for-:s1f2:.25 ever:s1f2:.5
+31 ~:s1f2:.5 r:3.5 /
+32 r:1 It's:s2f0:.5 a:s2f0:.25 love:s1f5:.25 ~:s1f5:.5 that:s1f5:.25 had:s1f4:.25 ~:s1f4:.5 no:s1f5:.5
+33 ~:s1f4:.75 past:s1f4:.75 r:2.5 /
+34 #Chorus r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+35 down,:s2f7:2 / r:2
+36 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+37 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:1 r:2 /
+38 r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+39 down,:s2f7:.75 ~:s2f14:.25 ~:s2f14:1 / r:2
+40 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+41 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:1 / r:1.5 And:s3f1:.5
+42 #Verse_2 from:s2f0:.5 the:s2f2:.5 first:s1f0:.5 time:s2f2:.5 that:s2f0:.5 she:s3f1:.5 real-:s4f4:.5 ly:s4f2:.5
+43 done:s4f4:.5 me:s5f4:1.5 / r:1 Oh,:s3f1:.5 she:s4f2:.25 done:s4f4:.25
+44 ~:s4f4:.25 me,:s4f2:.25 ~:s5f4:.5 r:2 she:s4f4:.25 done:s4f4:.5 me:s4f4:.25
+45 good:s4f2:3 / r:.5 I:s3f1:.5
+46 guess:s2f0:.5 no-:s2f2:.5 bo-:s1f0:.5 dy:s2f2:.5 ev-:s2f0:.5 er:s3f1:.5 real-:s4f4:.5 ly:s4f2:.5
+47 done:s4f4:.5 me:s5f4:1.5 / r:1 Oh,:s3f1:.5 she:s4f2:.25 done:s4f4:.25
+48 ~:s4f4:.25 me,:s4f2:.25 ~:s5f4:.5 r:2 she:s4f2:.25 done:s4f4:.5 me:s4f4:.25
+49 good:s4f2:3 r:1 /
+50 #Chorus r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+51 down,:s2f7:2 / r:2
+52 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+53 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:1 r:2 /
+54 r:2 Don't:s2f9:.667 let:s2f7:.333 ~:s2f7:.5 me:s2f5:.5
+55 down,:s2f7:.75 ~:s2f5:.25 ~:s3f6:1 / r:2
+56 r:2 don't:s2f9:.667 let:s2f9:.333 ~:s2f9:.5 me:s2f9:.5
+57 down:s2f5:.75 ~:s3f6:.25 ~:s4f9:1 r:2 /
+58 r:4
+59 #Outro r:4
+60 r:4
+61 r:4
+62 r:4

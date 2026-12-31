@@ -1,0 +1,27 @@
+# Tears Dry On Their Own's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| E6/B | - | C#m6/A# | A A/G# | F#m | E6/B | C#m6/A# | A A/G# |
+# bars 9-16
+| F#m | E6/B | C#m6/A# | A A/G# | F#m | E6/B | C#m6/A# | A A/G# |
+# bars 17-24
+| F#m G#m | A F#m7 | G#m7 C#m | A F#m7 | G#m7 C#m | A F#m7 | G#m7 C#m | F# |
+# bars 25-32
+| A | E6/B | C#m6/A# | A A/G# | F#m | E6/B | C#m6/A# | A A/G# |
+# bars 33-40
+| F#m | E6/B | C#m6/A# | A A/G# | F#m | E6/B | C#m6/A# | A A/G# |
+# bars 41-48
+| F#m G#m | A F#m7 | G#m7 C#m | A F#m7 | G#m7 C#m | A F#m7 | G#m7 C#m | F# |
+# bars 49-56
+| A | Bsus4 | - | - | B/A | G#7 | C#m | A |
+# bars 57-64
+| - | Bsus4 | - | - | - | E6/B | C#m6/A# | A A/G# |
+# bars 65-72
+| F#m | E6/B | C#m6/A# | A A/G# | F#m G#m | A F#m7 | G#m7 C#m | A F#m7 |
+# bars 73-80
+| G#m7 C#m | A F#m7 | G#m7 C#m | F# | A | A F#m7 | G#m7 C#m | A F#m7 |
+# bars 81-88
+| G#m7 C#m | A F#m7 | G#m7 C#m | A F#m7 | G#m7 C#m | A F#m7 | G#m7 C#m | A F#m7 |
+# bars 89-94
+| G#m7 C#m | A F#m7 | G#m7 C#m | A F#m7 | G#m7 C#m | - |

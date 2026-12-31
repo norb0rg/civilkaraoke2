@@ -1,0 +1,101 @@
+// Come Together, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Where two voices are printed together, the upper one is written here, because it goes on from the single voice of verse 1.
+// The words of bars 20-23, 39, 40, 53, 71-75 and 87 are cut off in vocals.pdf and come from the chords page.
+// Bars 70-78 and 85-86 have a cross for "Yeah": it is spoken, and D4 is a guess.
+// The chords page says only "Dm A" for the solo. Four bars of each is a guess.
+title: Come Together
+artist: The Beatles
+bpm: 84
+key: Dm
+beat: rock
+chords: Dm Dm Dm Dm Dm Dm Dm Dm A A G G Dm Dm Dm Dm
+chords: Dm Dm Dm Dm A A G G Bm+A G+A Dm Dm Dm Dm
+chords: Dm Dm Dm Dm A A G G Bm+A G+A Dm Dm
+chords: Dm Dm Dm Dm A A A A Dm Dm
+chords: Dm Dm Dm Dm A A G G Bm+A G+A Dm Dm Dm Dm
+chords: Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 r:.5 Here:F4:.5 come:F4:.25 old:F4:.75 flat:F4:.5 top:D4:.5 / He:C4:.5 come:D4:.5
+6 r:.5 groo-:F4:.5 ~:F4:.25 ving:F4:.25 up:F4:.5 slow-:F4:.5 ly:D4:.5 / He:C4:.5 got:D4:.5
+7 r:.5 joo:F4:1 joo:F4:.5 eye-:F4:.5 ball:D4:.5 / He:C4:.5 one:D4:.5
+8 r:.5 ho-:F4:1 ly:D4:.5 rol-:F4:.5 ler:D4:.5 / He:C4:.5 got:D4:.5
+9 r:.5 hair:E4:1.5 down:E4:1 r:1
+10 to:E4:1 his:D4:.5 knee:E4:.5 r:2 /
+11 Got:F4:.5 to:F4:.5 be:F4:.5 a:F4:.5 jo-:F4:.5 ker:F4:.5 he:F4:.5 just:F4:.5
+12 do:F4:.5 what:F4:.5 you:F4:.5 please:F4:1.5 r:1 /
+13 #Interlude r:4
+14 r:4
+15 r:4
+16 r:4
+17 #Verse_2 r:.5 He:F4:.5 wear:F4:.5 no:F4:.5 shoe:F4:.5 shine:D4:.5 / He:C4:.5 got:D4:.5
+18 r:.5 toe:F4:1 jam:F4:.5 foot-:F4:.5 ball:D4:.5 / He:C4:.5 got:D4:.5
+19 r:.5 mon-:F4:1 key:D4:.5 fin-:F4:.5 ger:D4:.5 / He:C4:.5 shoot:D4:.5
+20 r:.5 Co-:F4:1 ca-:D4:.5 Co-:F4:.5 la:D4:.5 / He:C4:.5 say:D4:.5
+21 r:.5 I:E4:.5 know:E4:.5 you,:D4:.25 ~:E4:.25 r:2
+22 you:E4:.5 know:E4:.5 me:D4:.5 ~:E4:.5 r:2 /
+23 One:F4:.5 thing:F4:.5 I:F4:.5 can:F4:.5 tell:F4:.5 you:F4:.5 is:F4:.5 you:F4:.5
+24 got:F4:.5 to:F4:.5 be:F4:.5 free:F4:1 r:.5 / Come:D4:.5 to-:D4:.25 geth-:A4:.25
+25 ~:A4:.25 #Chorus er:E4:.25 ~:F#4:.5 r:2 right:F#4:1
+26 now:E4:.25 ~:D4:.25 ~:B3:.5 r:2 o-:B3:.5 ver:D4:.25 me:D4:.25 /
+27 #Interlude r:4
+28 r:4
+29 r:4
+30 r:4
+31 #Verse_3 r:.5 He:F4:.5 bag:F4:.5 pro-:F4:.5 duc-:F4:.5 tion:D4:.5 / He:C4:.5 got:D4:.5
+32 r:.5 wal-:F4:1 rus:F4:.5 gum-:F4:.5 boot:D4:.5 / He:C4:.5 got:D4:.5
+33 r:.5 O-:F4:1 no:D4:.5 side-:F4:.5 board:D4:.5 / He:C4:.5 one:D4:.5
+34 r:.5 spi-:F4:1 nal:D4:.5 cra-:F4:.5 cker:D4:.5 / He:C4:.5 got:D4:.5
+35 r:.5 feet:E4:.5 r:1 down:E4:1 be-:D4:.5 low:E4:.5
+36 ~:E4:1 his:D4:.5 knee:E4:.5 r:2 /
+37 Hold:F4:.5 you:F4:.5 in:F4:.5 his:F4:.5 arm-:F4:.5 chair:F4:.5 you:F4:.5 can:F4:.5
+38 feel:F4:.5 his:F4:.5 di-:F4:.5 sease:F4:1 r:.5 / Come:D4:.5 to-:D4:.25 geth-:A4:.25
+39-40 = 25-26
+41 #Interlude r:4
+42 r:4
+43 #Solo r:4
+44 r:4
+45 r:4
+46 r:4
+47 r:4
+48 r:4
+49 r:4
+50 r:4
+51 #Interlude r:4
+52 r:4
+53 #Verse_4 r:.5 He:F4:.5 rol-:F4:.5 ler:F4:.5 coas-:F4:.5 ter:D4:.5 / He:C4:.5 got:D4:.5
+54 r:.5 ear-:F4:1 ly:F4:.5 war-:F4:.5 ning:D4:.5 / He:C4:.5 got:D4:.5
+55 r:.5 Mud-:F4:1 dy:D4:.5 Wa-:F4:.5 ter:D4:.5 / He:C4:.5 one:D4:.5
+56 r:.5 Mo-:F4:1 jo:D4:.5 fil-:F4:.5 ter:D4:.5 / He:C4:.5 say:D4:.5
+57 r:.5 One:E4:1 and:D4:.5 one:E4:1 and:D4:.5 one:E4:.5
+58 ~:E4:1 is:D4:.5 three:E4:.5 r:2 /
+59 Got:F4:.5 to:F4:.5 be:F4:.5 good:F4:.5 look-:F4:.5 ing:F4:.5 'cause:F4:.5 he:F4:.5
+60 so:F4:.5 hard:F4:.5 to:F4:.5 see:F4:1 r:.5 / Come:D4:.5 to-:D4:.25 geth-:A4:.25
+61-62 = 25-26
+63 #Interlude r:4
+64 r:4
+65 r:4
+66 r:4
+67 #Outro r:4
+68 r:4
+69 r:1 Come:E4:.5 to-:F4:.25 geth-:E4:.5 er:D4:.75 r:1
+70 r:1 Yeah:D4:1 r:2 /
+71-71 = 69-69
+72 Yeah:D4:1 r:3 /
+73-73 = 69-69
+74-74 = 72-72
+75-75 = 69-69
+76-76 = 72-72
+77-77 = 69-69
+78-78 = 72-72
+79 r:1 Come:E4:.5 to-:F4:.25 geth-:E4:.5 er:D4:.75 r:.75 Yeah:D5:.25
+80 ~:D5:3 r:1 /
+81-82 = 79-80
+83 r:1 Ahh:D3:3
+84 ~:D3:3 r:1 /
+85 r:1 Come:E4:.5 to-:F4:.25 geth-:E4:.5 er:D4:.75 r:.75 Yeah:D4:.25
+86 ~:D4:1 r:3 /
+87-87 = 79-79
+88 ~:D5:4

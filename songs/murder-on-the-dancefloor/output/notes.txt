@@ -1,0 +1,125 @@
+// Murder On The Dancefloor, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+// The chords page does not show which bar the intro chords start in, so bar 1 is given an E of its own.
+title: Murder On The Dancefloor
+artist: Sophie Ellis-Bextor
+bpm: 118
+key: E
+beat: disco
+chords: E E+B F#m7+Asus2 E+B F#m7+Asus2 E+B F#m7+Asus2 E+B F#m7+Asus2 Asus2 G#m7 Gm7 F#m7 Gm7 G#m7 Gm7
+chords: F#m7 E E E+B F#m7+Asus2 E+B F#m7+Asus2 E+B F#m7+Asus2 Asus2 G#m7 Gm7 F#m7 Gm7 G#m7 Gm7
+chords: F#m7 E E G#m7 Gm7 F#m7 Gm7 G#m7 Gm7 F#m7 E E E+B F#m7+Asus2 E+B F#m7+Asus2
+chords: E+B F#m7+Asus2 Asus2 G#m7 Gm7 F#m7 Gm7 G#m7 Gm7 F#m7 E G#m7 Gm7 F#m7 Gm7 G#m7
+chords: Gm7 F#m7 E E G#m7 Gm7 F#m7 Gm7 G#m7 Gm7 F#m7 E E E+B F#m7+Asus2 E+B
+chords: F#m7+Asus2 E+B F#m7+Asus2 Asus2 E+B F#m7+Asus2 E+B F#m7+Asus2 E+B F#m7+Asus2 E+B F#m7+Asus2 G#m7 Gm7 F#m7 Gm7
+chords: G#m7 Gm7 F#m7 E G#m7 Gm7 F#m7 Gm7 G#m7 Gm7 F#m7 E G#m7 G#m7
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:3.5 It's:s2f4:.5
+6 mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s2f7:1 floor:s3f6:1 r:1 /
+7 r:1.25 But:s3f4:.25 you:s3f4:.5 bet-:s2f2:.25 ter:s2f2:.25 not:s2f4:.5 kill:s2f5:.5 the:s1f2:.25 groove:s1f4:.25
+8 ~:s1f4:1 r:.5 / D-:s1f4:.5 J,:s1f2:1 r:.5 gon-:s1f2:.25 na:s1f0:.25
+9 burn:s1f2:.5 this:s1f2:.5 god-:s1f2:.5 damn:s1f2:.5 house:s1f2:.5 right:s1f2:.5 down:s1f4:1 /
+10 r:3.5 Oh,:s1f2:.25 I:s1f2:.25
+11 #Verse_1 know,:s1f2:.5 I:s1f0:.25 know,:s1f0:.25 r:.25 I:s2f4:.25 know,:s2f4:.5 / I:s2f2:.25 know,:s2f2:.5 I:s2f0:.25 know,:s2f0:.5 I:s3f2:.25 know,:s3f2:.25
+12 r:.25 I:s3f1:.25 know:s3f1:.5 r:1.5 / A-:s2f2:.25 bout:s1f0:.75 your:s1f4:.5
+13 r:1.5 kind:s2f2:.5 ~:s2f5:1 r:1 /
+14 r:3.5 And:s1f2:.5
+15 so,:s1f2:.5 and:s1f0:.25 so,:s1f0:.25 r:.25 and:s2f4:.25 so,:s2f4:.5 / and:s2f2:.25 so,:s2f2:.5 and:s2f0:.25 so,:s2f0:.5 and:s3f2:.25 so,:s3f2:.25
+16 r:.25 and:s3f1:.25 so:s3f1:.5 r:1.25 / I'll:s2f2:.5 have:s1f0:.5 to:s1f2:.75
+17 r:1.5 play:s1f3:.5 ~:s1f2:2
+18 ~:s1f2:2 r:2 /
+19 r:4
+20 #Pre-Chorus r:1.5 If:s1f2:.25 you:s1f0:.25 think:s1f2:.5 you're:s1f4:.5 get-:s1f2:.25 ting:s1f0:.25 a-:s1f0:.25 way,:s1f2:.25
+21 ~:s1f2:.25 ~:s1f0:.25 ~:s2f2:1 / I:s1f4:1 will:s1f4:.5 prove:s1f2:.5 you:s1f0:.25 wrong:s1f0:.25 /
+22 r:1.5 I'll:s1f0:.5 take:s1f2:.5 you:s1f4:.5 all:s1f2:.25 the:s1f0:.5 way,:s1f2:.25
+23 ~:s1f0:.25 ~:s2f2:.75 r:.5 / boy,:s1f2:1 just:s1f4:.5 come:s1f2:.25 a-:s1f0:.5 long:s1f0:.25
+24 ~:s1f0:.5 r:1 / Hear:s1f2:1 me:s1f4:.5 when:s1f2:.25 I:s1f0:.5 say,:s1f2:.25
+25 ~:s1f2:.25 ~:s1f0:.25 ~:s2f2:1 hey:s1f2:2 ~:s1f4:.5 /
+26 r:3.5 It's:s2f2:.5
+27 #Chorus mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+28 r:1.25 But:s3f4:.25 you:s3f4:.5 bet-:s2f2:.25 ter:s2f2:.25 not:s2f4:.5 kill:s1f0:.5 the:s1f2:.25 groove,:s1f4:.25
+29 ~:s1f4:1 r:3 /
+30 hey-:s1f2:1 hey,:s1f0:1 hey-:s1f2:.75 hey:s1f0:.75 / It's:s2f4:.5
+31 mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+32 r:1.25 But:s2f0:.25 you:s2f0:.5 bet-:s2f2:.25 ter:s2f2:.25 not:s2f4:.5 steal:s2f5:.5 the:s1f2:.25 moves:s1f4:.25
+33 ~:s1f4:1.5 / D-:s1f4:.5 J,:s1f2:1 r:.5 gon-:s1f2:.25 na:s1f0:.25
+34 burn:s1f2:.5 this:s1f2:.5 god-:s1f2:.5 damn:s1f2:.5 house:s1f2:.5 right:s1f2:.5 down:s1f4:1 /
+35 r:3.25 Oh,:s1f2:.25 I:s1f2:.5
+36 #Verse_2 know,:s1f2:.5 I:s1f0:.25 know,:s1f0:.25 r:.25 I:s2f4:.25 know,:s2f4:.5 / I:s2f2:.25 know,:s2f2:.5 I:s2f0:.25 know,:s2f0:.5 I:s3f2:.25 know,:s3f2:.25
+37 r:.25 I:s3f1:.25 know:s3f1:.5 r:1.25 / there:s2f2:.5 may:s1f0:.75 be:s1f4:.5
+38 r:1.5 o-:s2f2:.5 thers:s2f5:1 r:1 /
+39 r:3.5 And:s1f2:.5
+40 so,:s1f2:.5 and:s1f0:.25 so,:s1f0:.25 r:.25 and:s2f4:.25 so,:s2f4:.5 / and:s2f2:.25 so,:s2f2:.5 and:s2f0:.25 so,:s2f0:.5 and:s3f2:.25 so,:s3f2:.25
+41 r:.25 and:s3f1:.25 so:s3f1:.5 r:.5 / You'll:s1f4:.5 ~:s2f2:.5 just:s2f2:.5 have:s1f0:.5 to:s1f2:.5
+42 r:1.5 pray:s1f3:.5 ~:s1f2:2
+43 ~:s1f2:2 r:2 /
+44 r:4
+45 #Pre-Chorus r:1.5 If:s1f2:.25 you:s1f0:.25 think:s1f2:.5 you're:s1f4:.5 get-:s1f2:.25 ting:s1f0:.25 a-:s1f0:.25 way,:s1f2:.25
+46 ~:s1f2:.25 ~:s1f0:.25 ~:s2f2:1 / I:s1f4:1 will:s1f4:.5 prove:s1f2:.5 you:s1f0:.25 wrong:s1f0:.25 /
+47 r:1.5 I'll:s1f0:.5 take:s1f2:.5 you:s1f4:.5 all:s1f2:.25 the:s1f0:.5 way,:s1f2:.25
+48 ~:s1f0:.25 ~:s2f2:.75 r:.5 / stay:s1f2:1 a-:s1f4:.5 no-:s1f2:.25 ther:s1f0:.5 song:s1f0:.25
+49 ~:s1f0:.5 r:1 / I'll:s1f0:.5 blow:s1f2:.5 you:s1f4:.5 all:s1f2:.25 a-:s1f0:.5 way,:s1f2:.25
+50 ~:s1f2:.25 ~:s1f0:.25 ~:s2f2:1 hey:s1f2:2 ~:s1f4:.5 /
+51 r:3.5 It's:s2f2:.5
+52 #Chorus mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+53 r:1.25 But:s3f4:.25 you:s3f4:.5 bet-:s2f2:.25 ter:s2f2:.25 not:s2f4:.5 kill:s1f0:.5 the:s1f2:.25 groove,:s1f4:.25
+54 ~:s1f4:1 r:3 /
+55 hey-:s1f2:1 hey,:s1f0:1 hey-:s1f2:.75 hey:s1f0:.75 / It's:s2f2:.5
+56 mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+57 r:1.25 But:s2f0:.25 you:s2f0:.5 bet-:s2f2:.25 ter:s2f2:.25 not:s2f4:.5 steal:s2f5:.5 the:s1f2:.25 moves:s1f4:.25
+58 ~:s1f4:1.5 / D-:s1f4:.5 J,:s1f2:1 r:.5 gon-:s1f2:.25 na:s1f0:.25
+59 turn:s1f2:.5 this:s1f2:.5 house:s1f2:.5 a-:s1f2:.5 round:s1f2:.5 some-:s1f2:.5 how:s1f4:1 /
+60 Mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+61 r:1.25 But:s1f4:.25 you:s1f4:.5 bet-:s1f4:.25 ter:s1f4:.25 not:s1f4:.5 kill:s1f4:.5 the:s1f0:.25 groove,:s1f0:.25
+62 ~:s1f0:.5 ~:s2f2:.5 r:3 /
+63 hey-:s1f2:1 hey,:s1f0:.5 ~:s2f2:.5 hey-:s1f2:.75 hey:s1f0:.75 / It's:s2f2:.5
+64 mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s2f2:1 ~:s2f4:1 /
+65 r:1.25 But:s2f0:.25 you:s1f2:.5 bet-:s1f4:.25 ter:s1f4:.25 not:s1f4:.5 steal:s1f4:.5 the:s1f0:.25 moves:s1f0:.25
+66 ~:s1f0:1.5 / D-:s1f4:.5 J,:s1f2:1 r:.5 gon-:s1f2:.25 na:s1f0:.25
+67 burn:s1f2:.5 this:s1f2:.5 god-:s1f2:.5 damn:s1f2:.5 house:s1f2:.5 right:s1f2:.5 down:s1f4:.75 ~:s1f0:.25
+68 ~:s1f0:1 r:3 /
+69 #Solo r:4
+70 r:4
+71 r:4
+72 r:4
+73 r:4
+74 r:4
+75 r:4
+76 r:4
+77 r:4
+78 #Pre-Chorus r:1.5 Don't:s1f2:.5 think:s1f2:.5 you'll:s1f4:.5 get:s1f2:.25 a-:s1f0:.75
+79 way,:s1f2:.25 ~:s1f0:.25 ~:s2f2:1 / I:s1f4:1 will:s1f4:.5 prove:s1f2:.5 you:s1f0:.25 wrong:s1f0:.25 /
+80 r:1.5 I'll:s1f0:.5 take:s1f2:.5 you:s1f4:.5 all:s1f2:.25 the:s1f0:.5 way,:s1f2:.25
+81 ~:s1f0:.25 ~:s2f2:.75 r:.5 / boy,:s1f2:1 just:s1f4:.5 come:s1f2:.25 a-:s1f0:.5 long:s1f0:.25
+82 ~:s1f0:.5 r:1 / Hear:s1f2:1 me:s1f4:.5 when:s1f2:.25 I:s1f0:.5 say,:s1f2:.25
+83 ~:s1f2:.25 ~:s1f0:.25 ~:s2f2:1 hey:s1f2:2 ~:s1f4:.5 /
+84 r:3.5 It's:s2f2:.5
+85 #Interlude mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+86 r:1.25 But:s3f4:.25 you:s2f2:.5 bet-:s2f2:.25 ter:s2f2:.25 not:s2f4:.5 kill:s1f0:.5 the:s1f2:.25 groove:s1f4:.25
+87 ~:s1f4:1 r:3 /
+88 r:3.5 It's:s2f2:.5
+89 mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+90 r:1.25 But:s2f0:.25 you:s2f0:.5 bet-:s2f2:.25 ter:s2f2:.25 not:s2f4:.5 steal:s2f5:.5 the:s1f2:.25 moves:s1f4:.25
+91 ~:s1f4:1.5 / D-:s1f4:.5 J,:s1f2:1 r:.5 gon-:s1f2:.25 na:s1f0:.25
+92 burn:s1f2:.5 this:s1f2:.5 god-:s1f2:.5 damn:s1f2:.5 house:s1f2:.5 right:s1f2:.5 down:s1f4:.5 / It's:s2f4:.5
+93 #Chorus mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+94 r:1.25 But:s3f4:.25 you:s3f4:.5 bet-:s1f4:.25 ter:s1f4:.25 not:s1f4:.5 kill:s1f4:.5 the:s1f0:.25 groove,:s1f0:.25
+95 ~:s1f0:.5 ~:s2f2:.5 r:3 /
+96 hey-:s1f2:1 hey,:s1f0:.5 ~:s2f2:.5 hey-:s1f2:.75 hey:s1f0:.75 / It's:s2f2:.5
+97 mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:2 /
+98 r:1.25 But:s2f0:.25 you:s1f2:.5 bet-:s1f4:.25 ter:s1f4:.25 not:s1f4:.5 steal:s1f4:.5 the:s1f0:.25 moves:s1f0:.25
+99 ~:s1f0:1.5 / D-:s1f4:.5 J,:s1f2:1 r:.5 gon-:s1f2:.25 na:s1f0:.25
+100 burn:s1f2:.5 this:s1f2:.5 god-:s1f2:.5 damn:s1f2:.5 house:s1f2:.5 right:s1f2:.5 down:s1f4:.5 / It's:s2f4:.5
+101 mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:1 r:1 /
+102 r:1.25 But:s3f4:.25 you:s1f4:.5 bet-:s1f4:.25 ter:s1f4:.25 not:s1f4:.5 kill:s1f4:.5 the:s1f0:.25 groove,:s1f0:.25
+103 ~:s1f0:.5 ~:s1f2:1 r:2.5 /
+104 hey-:s1f2:1 hey,:s1f0:.5 ~:s2f2:.5 hey-:s1f2:.75 hey:s1f0:.75 / It's:s2f2:.5
+105 #Outro mur-:s2f4:.25 der:s2f4:.25 on:s2f4:.25 the:s2f4:.25 dance-:s1f2:1 floor:s3f6:2 /
+106 r:1.25 But:s2f0:.25 you:s1f2:.5 bet-:s1f4:.25 ter:s1f4:.25 not:s1f4:.5 steal:s1f4:.5 the:s1f0:.25 moves:s1f0:.25
+107 ~:s1f0:1.5 / D-:s1f4:.5 J,:s1f2:1 r:.5 gon-:s1f2:.25 na:s1f0:.25
+108 burn:s1f2:.5 this:s1f2:.5 god-:s1f2:.5 damn:s1f2:.5 house:s1f2:.5 right:s1f2:.5 down:s1f4:.5 / Oh,:s1f2:.25 I:s1f2:.25
+109 know,:s1f2:.5 I:s1f0:.25 know,:s1f0:.5 I:s2f4:.25 know,:s2f4:.5 / I:s2f2:.25 know,:s2f2:.5 I:s2f0:.25 know,:s2f0:.5 I:s3f2:.25 know,:s3f2:.25
+110 r:.25 I:s3f1:.25 know:s3f1:.5 r:.25 / But:s2f0:.25 you:s2f0:.5 bet-:s1f4:.25 ter:s1f4:.25 not:s1f4:.5 kill:s1f4:.5 the:s1f0:.25 groove:s1f0:.25

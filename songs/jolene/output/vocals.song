@@ -1,0 +1,59 @@
+# Jolene, from jolene.song, which was written from the Ultimate Guitar sheets in input/ (vocal tab and chords).
+# The vocal tab names no capo but the chords page says 4th fret, so the melody was moved up to match it:
+# that is why it fits the C#m, E and B chords.
+# The choruses have short bars of two beats, so the player's drums run half a bar off for part of each one.
+title: Jolene
+artist: Dolly Parton
+key: C#m
+bpm: 111
+time: 4/4
+bars: 74
+beat: rock
+sheet: lyrics chords.pdf
+
+
+[Intro]
+_/4 | _/4 | _/4 |
+
+[Chorus]
+_/3.5 Jo-/.5/B3 | lene,/1/C#4 _/.5 Jo-/.5/E4 lene,/1/E4 _/.5 Jo-/.5/F#4 | {2/4} lene,/1/F#4 Jo-/1/B4 | {4/4} lene/1/C#5 ~/2/G#4 _/.5
+I'm/.5/G#4 | be-/.5/G#4 gging/.25/F#4 of/.5/F#4 you/.5/F#4 please/.75/F#4 don't/.5/D#4 take/.5/D#4 my/.5/D#4 | ~/.5/D#4 man/1.5/C#4 _/2 | _/3.5
+Jo-/.5/B3 | lene,/1/C#4 _/.5 Jo-/.5/E4 lene,/1/E4 _/.5 Jo-/.5/F#4 | {2/4} lene,/1/F#4 Jo-/1/B4 | {4/4} lene/1/C#5 ~/2/G#4
+_/1 | Please/.5/F#4 don't/.5/F#4 take/.5/F#4 him/.5/F#4 just/.5/F#4 be-/.25/D#4 cause/.5/D#4 you/.75/D#4 | can/3/C#4 ~/.25/D#4 ~/.25/C#4 ~/.25/B3 ~/.25/C#4 | ~/1/C#4
+
+[Verse 1]
+_/2.5 Your/.5/B3 | beau-/.5/C#4 ty/.25/C#4 is/.75/C#4 be-/.25/E4 yond/.75/E4 com-/.5/E4 pare/.5/E4
+With/.5/G#4 | fla-/.5/F#4 ming/.5/F#4 locks/.5/F#4 of/.25/F#4 au-/.75/G#4 burn/.5/G#4 hair/.5/G#4
+With/.5/F#4 | i-/.5/F#4 vory/.5/F#4 skin/.5/F#4 _/.5 and/.25/F#4 eyes/.5/F#4 of/.25/D#4 eme-/.5/D#4 rald/.5/D#4 | green/2/C#4 _/2 | _/3.5
+Your/.5/B3 | smile/.5/C#4 is/.25/C#4 like/.75/C#4 a/.25/E4 breath/.75/E4 of/.5/E4 spring/.5/E4
+Your/.5/G#4 | voice/.5/F#4 is/.5/F#4 soft/.5/F#4 like/.25/F#4 sum-/.75/G#4 mer/.5/G#4 rain/.5/G#4 _/.25
+And/.25/F#4 | I/.5/F#4 can-/.5/F#4 not/.5/F#4 com-/.25/F#4 pete/.75/G#4 with/.25/D#4 you,/.5/D#4 _/.75 | Jo-/.5/C#4 lene/2/C#4 _/1.5 | _/3.5
+He/.5/B3 | talks/.5/C#4 a-/.25/C#4 bout/.75/C#4 you/.25/E4 in/.75/E4 his/.5/E4 sleep/.5/E4
+There's/.5/G#4 | no-/.5/F#4 thing/.5/F#4 I/.5/F#4 can/.25/F#4 do/.75/G#4 to/.5/G#4 keep/.5/G#4
+From/.5/G#4 | cry-/.5/G#4 ing/.5/F#4 _/.5 when/.25/F#4 he/.25/F#4 calls/.5/F#4 your/.5/D#4 name,/.5/D#4 _/.5 | Jo-/.5/D#4 lene/1/D#4 ~/1/C#4 _/1.5 | _/3.5
+And/.5/B3 | I/.5/C#4 can/.25/C#4 easi-/.75/C#4 ly/.25/E4 un-/.75/E4 der-/.5/E4 stand/.5/B3
+How/.5/F#4 | you/.5/F#4 could/.5/F#4 easi-/.5/F#4 ly/.25/F#4 take/.75/G#4 my/.5/G#4 man/.5/G#4
+But/.25/F#4 you/.25/F#4 | don't/.5/F#4 know/.5/F#4 what/.25/F#4 he/.5/G#4 means/.5/F#4 to/.25/D#4 me,/1/D#4 Jo-/.5/C#4 | ~/.5/C#4 lene/1/C#4 _/2.5 |
+
+[Chorus]
+_/3.5 Jo-/.5/B3 | lene,/1/C#4 _/.5 Jo-/.5/E4 lene,/1/E4 _/.5 Jo-/.5/F#4 | {2/4} lene,/1/F#4 Jo-/1/B4 | {4/4} lene/1/C#5 ~/2/G#4 _/.5
+I'm/.5/G#4 | be-/.5/G#4 gging/.25/F#4 of/.5/F#4 you/.5/F#4 please/.75/F#4 don't/.5/D#4 take/.5/D#4 my/.5/D#4 | ~/.5/D#4 man/1.5/C#4 _/2 | _/3.5
+Jo-/.5/B3 | lene,/1/C#4 _/.5 Jo-/.5/E4 lene,/1/E4 _/.5 Jo-/.5/F#4 | {2/4} lene,/1/F#4 Jo-/1/B4 | {4/4} lene/1/C#5 ~/2/G#4
+_/1 | Please/.5/F#4 don't/.5/F#4 take/.5/F#4 him/.5/F#4 just/.5/F#4 be-/.25/D#4 cause/.5/D#4 you/.75/D#4 | can/3/C#4 ~/.25/D#4 ~/.25/C#4 ~/.25/B3 ~/.25/C#4 | ~/1/C#4 _/3 |
+
+[Verse 2]
+You/.5/C#4 could/.25/C#4 have/.75/C#4 your/.25/E4 choice/.75/E4 of/.5/E4 men/.75/E4
+But/.25/G#4 | I/.5/F#4 could/.5/F#4 ne-/.5/F#4 ver/.25/F#4 love/.75/G#4 a-/.5/G#4 gain/.5/G#4
+_/.5 | He's/.5/F#4 the/.5/F#4 on-/.5/F#4 ly/.25/G#4 one/.75/F#4 for/.5/D#4 me,/.5/D#4 _/.5 | Jo-/.5/C#4 lene/1.5/C#4 _/2 | _/3.5
+I/.5/B3 | had/.5/C#4 to/.25/C#4 have/.75/C#4 this/.25/E4 talk/.75/E4 with/.5/E4 you/.5/E4
+My/.5/G#4 | hap-/.5/F#4 pi-/.5/F#4 ness/.5/F#4 de-/.25/F#4 pends/.75/G#4 on/.5/G#4 you/.5/G#4
+And/.333/F#4 wha-/.167/F#4 | te-/.5/F#4 ver/.5/F#4 _/.5 you/.25/F#4 de-/.25/G#4 cide/.5/F#4 to/.25/D#4 do,/.5/D#4 _/.25 Jo-/.5/B3 | lene/2/C#4 _/2 |
+
+[Chorus]
+_/3.5 Jo-/.5/B3 | lene,/1/C#4 _/.5 Jo-/.5/E4 lene,/1/E4 _/.5 Jo-/.5/F#4 | {2/4} lene,/1/F#4 Jo-/1/B4 | {4/4} lene/1/C#5 ~/2/G#4 _/.5
+I'm/.5/G#4 | be-/.5/G#4 gging/.25/F#4 of/.5/F#4 you/.5/F#4 please/.75/F#4 don't/.5/D#4 take/.5/D#4 my/.5/D#4 | ~/.5/D#4 man/1.5/C#4 _/2 | _/3.5
+Jo-/.5/B3 | lene,/1/C#4 _/.5 Jo-/.5/E4 lene,/1/E4 _/.5 Jo-/.5/F#4 | {2/4} lene,/1/F#4 Jo-/1/B4 | {4/4} lene/1/C#5 ~/2/G#4
+_/1 | Please/.5/F#4 don't/.5/F#4 take/.5/F#4 him/.5/F#4 e-/.5/F#4 ven/.25/D#4 though/.5/D#4 you/.75/D#4 | can/3/C#4 ~/.25/D#4 ~/.25/C#4 ~/.25/B3 ~/.25/C#4 | ~/1/C#4 _/3 |
+
+[Outro]
+Jo-/.5/B3 lene,/1.5/C#4 _/1.5 Jo-/.5/C#5 | lene/1/D#5 ~/.333/C#5 ~/.333/B4 ~/.333/C#5 ~/2/C#5 | _/4 | _/4 |

@@ -1,0 +1,81 @@
+// Song 2, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The two pages disagree by a semitone: the melody is in F minor, and the chords page also says "Key: Fm", but its chords are written round Gb (the shapes of a guitar tuned down).
+// So every chord is one semitone lower here: Gb E A B Db D on the page are F Eb Ab Bb C Db.
+// The page's three chords in the second bar of the riff get one beat each, and the last is held for two.
+// In bars 31 and 53 the sheet's tiny tied notes are rounded to whole and half beats.
+// Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+title: Song 2
+artist: Blur
+bpm: 130
+key: Fm
+beat: rock
+chords: F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5
+chords: F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F+Eb Ab+Bb+C+C F+Eb Ab+Bb+C+C F+Eb Ab+Bb+C+C F Ab
+chords: Db Ab F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F5+Eb5 Ab5+Bb5+C5+C5 F+Eb Ab+Bb+C+C
+chords: F+Eb Ab+Bb+C+C F+Eb Ab+Bb+C+C F Ab Db Ab F+Eb Ab+Bb+C+C F+Eb Ab+Bb+C+C F+Eb Ab+Bb+C+C F+Eb Ab+Bb+C+C
+chords: C
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:3 Woo-:s1f11:1
+9 hoo:s1f8:1 ~:s1f1:1 r:2 /
+10 r:3 Woo-:s1f11:1
+11 hoo:s1f8:1 ~:s1f1:1 r:2 /
+12 r:3 Woo-:s1f11:1
+13 hoo:s1f8:1 ~:s1f1:1 r:2 /
+14 r:3 Woo-:s1f11:1
+15 hoo:s1f8:1 ~:s1f1:1 r:2 /
+16 #Verse_1 r:2.5 I:s3f3:.5 got:s3f3:.5 my:s4f6:.5
+17 head:s4f8:.5 ~:s4f10:.5 checked:s5f11:1 r:2 /
+18 r:2.5 By:s3f3:.5 a:s3f3:.5 jum-:s4f6:.5
+19 bo:s4f8:.5 ~:s4f10:.5 jet:s5f11:1 r:2 /
+20 r:2.5 It:s3f3:.5 was:s3f3:.5 not:s4f6:.5
+21 ea-:s4f8:.5 ~:s4f10:.5 sy:s5f11:1 r:2 /
+22 r:2.5 But:s3f3:.5 no-:s3f3:.5 thing:s4f6:.5
+23 is:s4f8:.5 ~:s4f10:.5 ~:s5f11:1 r:2 /
+24 r:1.5 No:s5f8:1 r:.5 / Woo-:s1f11:1
+25 hoo:s1f8:1 ~:s1f1:1 #Chorus r:1 / When:s1f1:.5 I:s1f1:.5
+26 feel:s1f1:.5 hea-:s1f1:.5 vy:s1f1:.5 me-:s1f1:.5 tal:s1f1:1 / Woo-:s1f11:1
+27 hoo:s1f8:1 ~:s1f1:1 r:1 / And:s1f1:.5 I'm:s1f1:.5
+28 pins:s1f1:.5 and:s1f1:.5 I'm:s1f1:.5 nee-:s1f1:.5 dles:s1f1:1 / Woo-:s1f11:1
+29 hoo:s1f8:1 ~:s1f1:1 r:1 / Well,:s1f1:.5 I:s1f1:.5
+30 lie:s1f1:.5 and:s1f1:.5 I'm:s1f1:.5 ea-:s1f1:1 sy:s2f1:1 r:.5 /
+31 All:s1f1:1 the:s2f1:1 time:s1f1:1 but:s2f1:.5 I'm:s2f1:.5
+32 ne-:s1f1:.5 ver:s2f1:1 sure:s1f1:.5 r:.5 / Why:s2f1:.5 I:s2f1:.5 need:s2f1:.5
+33 you:s3f1:1.5 r:2.5 /
+34 r:.5 Pleased:s1f1:.5 to:s1f1:.5 meet:s1f1:1 you:s3f3:1.5
+35 ~:s3f3:1 r:3 /
+36 r:4
+37 r:4
+38 #Verse_2 r:2.5 I:s3f3:.5 got:s3f3:.5 my:s4f6:.5
+39 head:s4f8:.5 ~:s4f10:.5 down:s5f11:1 r:2 /
+40 r:2.5 When:s3f3:.5 I:s3f3:.5 was:s4f6:.5
+41 young:s4f8:.5 ~:s4f10:.5 ~:s5f11:1 r:2 /
+42 r:2.5 It's:s3f3:.5 not:s3f3:.5 my:s4f6:.5
+43 pro-:s4f8:.5 ~:s4f10:.5 blem:s5f11:1 r:2 /
+44 r:2.5 It's:s3f3:.5 not:s3f3:.5 my:s4f6:.5
+45 r:1 pro-:s3f3:.5 ~:s3f5:.5 blem:s5f11:2
+46 ~:s5f8:2.5 r:.5 / Woo-:s1f11:1
+47 hoo:s1f8:1 ~:s1f1:1 #Chorus r:1 / When:s1f1:.5 I:s1f1:.5
+48 feel:s1f1:.5 hea-:s1f1:.5 vy:s1f1:.5 me-:s1f1:.5 tal:s1f1:1 / Woo-:s1f11:1
+49 hoo:s1f8:1 ~:s1f1:1 r:1 / And:s1f1:.5 I'm:s1f1:.5
+50 pins:s1f1:.5 and:s1f1:.5 I'm:s1f1:.5 nee-:s1f1:.5 dles:s1f1:1 / Woo-:s1f13:1
+51 hoo:s1f8:1 ~:s1f1:1 r:1 / Well,:s1f1:.5 I:s1f1:.5
+52 lie:s1f1:.5 and:s1f1:.5 I'm:s1f1:.5 ea-:s1f1:1 sy:s2f1:1 r:.5 /
+53 All:s1f1:1 the:s2f1:1 time:s1f1:1 but:s2f1:.5 I:s2f1:.25 am:s2f1:.25
+54 ne-:s1f1:.5 ver:s2f1:1 sure:s1f1:.5 r:.5 / Why:s2f1:.5 I:s2f1:.5 need:s2f1:.5
+55 you:s3f1:1.5 r:2.5 /
+56 r:.5 Pleased:s1f1:.5 to:s1f1:.5 meet:s1f4:1 you:s2f1:1.5
+57 ~:s2f1:1 #Outro r:3 /
+58 r:3 Yeah:s2f6:.5 yeah:s2f6:.5
+59 ~:s2f1:1 r:3 /
+60 r:3 Yeah:s2f6:.5 yeah:s2f6:.5
+61 ~:s2f1:1 r:3 /
+62 r:3 Yeah:s2f6:.5 yeah:s2f6:.5
+63 ~:s2f1:1 r:3 /
+64 r:3 Oh:s1f1:1
+65 ~:s1f1:.5 yeah:s4f3:1 r:2.5

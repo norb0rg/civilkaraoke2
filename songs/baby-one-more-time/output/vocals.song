@@ -1,0 +1,102 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Baby One More Time, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Bars 47-49 have notes with no words. They are written as "ooh".
+# In bar 26 a very short note just before "The" is left out, so that the word has one note.
+# The bent notes in bars 17 and 37 are written at the height they are bent to.
+# The words of bars 18-21, 34-37, 54-55, 69-71 and 81 are cut off in vocals.pdf and come from the chords page.
+title: Baby One More Time
+artist: Britney Spears
+bpm: 93
+time: 4/4
+bars: 82
+beat: rock
+key: Cm
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/.5 Oh,/.5/A#3 ba-/.5/C4 by,/.5/C4 ba-/.5/C4 by,/.5/C4 _/.5
+How/.5/C4 | was/.5/D4 I/.5/B3 sup-/.5/G3 posed/1/G3 _/.5 to/.5/F3 know/.5/G3 | ~/.5/G3 _/3
+That/.5/G3 | some-/.5/C4 thing/.5/C4 was-/.5/D4 n't/.5/D#4 right/1/D4 here?/1/C4
+| _/.5 Oh,/.5/A#3 ba-/.5/C4 by,/.5/C4 ba-/.5/C4 by,/.5/C4 _/.5
+I/.5/C4 | should-/.5/D4 n't/.5/B3 have/.5/G3 let/1/G3 _/.5 you/.5/A#3 go/.5/A#3 | ~/.5/A#3 ~/1/D#3 ~/.25/G3 ~/.25/F3 ~/1/G3 _/.5
+And/.5/G3 | now/.5/C4 you're/.5/C4 out/.5/D4 of/.5/D#4 sight,/1/D4 yeah/1/C4
+|
+
+[Pre-Chorus]
+Show/1/D#4 me/1/D#4 how/.5/D#4 you/.5/D#4 want/.5/F4 it/.5/D#4 | to/1/D4 be/1/D4 _/1
+Tell/.5/C4 me,/.5/D4 | ba-/1/D#4 by,/1/D#4 'Cause/.5/D#4 I/.5/D#4 need/.5/F4 to/.5/D#4 | know/1/G4 now,/1/G4 oh,/.5/C5 be-/.5/G4 cause/.5/F4 ~/.5/D#4
+|
+
+[Chorus]
+_/.5 My/.5/D#4 lone-/.5/D#4 li-/.5/D#4 ness/1/D#4 _/.5
+Is/.5/D#4 | kill-/.5/D4 ing/.5/D#4 me/1/F4 _/2
+| _/.5 I/.5/G4 must/.5/G4 con-/.5/G4 fess/1/G4 _/.5
+I/.5/G4 | still/.5/G#4 be-/.5/A#4 lieve,/.5/C5 ~/.5/B4 _/2
+| _/.5 When/.5/D#4 I'm/.5/D#4 not/.25/D#4 ~/.25/D#4 with/.5/D#4 you/.5/D#4 I/.5/D#4 lose/.5/D4 | my/.5/D#4 mind/1/F4 _/.5
+Give/.5/D#4 me/.5/F4 a/.5/G4 sign/.5/G4 | ~/1.5/G4 ~/.25/F4 ~/.25/D#4 ~/.25/F4 ~/.75/D#4 _/1
+| Hit/.5/G4 me,/.5/G#4 ba-/.5/G4 by,/.5/G#4 one/.5/G4 more/.5/G#4 time/1/G4
+|
+
+[Verse 2]
+_/.5 Oh,/.5/A#3 ba-/.5/C4 by,/.5/C4 ba-/.5/C4 by/.5/C4 _/.5
+The/.5/C4 | rea-/.5/D4 son/.5/B3 I/.5/G3 breathe/1/G3 _/.5 is/.5/F3 you/.5/G3 | ~/.5/G3 _/3.5
+| Boy,/.5/C4 you/.5/C4 got/.5/D4 me/.5/D#4 blind-/1/D4 ed/1/C4
+| _/.5 Oh,/.5/A#3 pret-/.5/C4 ty/.5/C4 ba-/.5/C4 by,/.5/C4
+There's/.5/C4 noth-/.5/D4 | _/.5 ing/.5/B3 _/.5 that/.5/G3 _/.5 I/.5/F3 _/.5 would-/.5/F3 | n't/.5/G3 do/1/G3 _/2
+It's/.5/G3 | not/.5/C4 the/.5/C4 way/.5/D4 I/.5/D#4 planned/1/D4 it/1/C4
+|
+
+[Pre-Chorus]
+Show/1/D#4 me/1/D#4 how/.5/D#4 you/.5/D#4 want/.5/F4 it/.5/D#4 | to/1/D4 be/1/D4 _/1
+Tell/.5/C4 me,/.5/D4 | ba-/1/D#4 by,/1/D#4 'Cause/.5/D#4 I/.5/D#4 need/.5/F4 to/.5/D#4 | know/1/G4 now,/1/G4 oh,/.5/C5 be-/.5/G4 cause/.5/F4 ~/.5/D#4
+|
+
+[Chorus]
+_/.5 My/.5/D#4 lone-/.5/D#4 li-/.5/D#4 ness/1/D#4 _/.5
+Is/.5/D#4 | kill-/.5/D4 ing/.5/D#4 me/1/F4 _/2
+| _/.5 I/.5/G4 must/.5/G4 con-/.5/G4 fess/1/G4 _/.5
+I/.5/G4 | still/.5/G#4 be-/.5/A#4 lieve,/.5/C5 ~/.5/B4 _/2
+| _/.5 When/.25/D#4 ~/.25/D#4 I'm/.5/D#4 not/.25/D#4 ~/.25/D#4 with/.5/D#4 you/.5/D#4 I/.5/D#4 lose/.5/D4 | my/.5/D#4 mind/1/F4 _/.5
+Give/.5/D#4 me/.5/F4 a/.5/G4 sign/.5/G4 | ~/1.5/G4 ~/.25/F4 ~/.25/D#4 ~/.25/F4 ~/.75/D#4 _/1
+| Hit/.5/G4 me,/.5/G#4 ba-/.5/G4 by,/.5/G#4 one/.5/G4 more/.5/G#4 time/1/G4
+|
+
+[Interlude]
+_/4 | _/3 ooh/.5/C4 ~/.5/C5 | ~/.5/C5 _/2.5 ooh/.5/F#4 ~/.5/F4 | ~/.5/F4 ~/.5/D#4 ~/1/C4 _/2
+|
+
+[Bridge 1]
+_/.5 Oh,/.5/A#3 ba-/.5/C4 by,/.5/C4 ba-/.5/C4 by,/.5/C4 _/.5
+How/.5/C4 | was/.5/D4 I/.5/B3 sup-/.5/G3 posed/1/G3 _/.5 to/.5/F3 know?/.5/G3 | ~/.5/G3 _/3.5
+| _/4 | _/.5 Oh,/.5/A#3 pret-/.5/C4 ty/.5/C4 ba-/.5/C4 by,/.5/C4 _/.5
+I/.5/C4 | should-/.5/D4 n't/.5/D4 have/.25/D4 ~/.25/D4 let/1/D4 you/1/C4 go/.5/D#4 | ~/.5/D#4 ~/.5/C4 ~/.25/D4 ~/.25/D#4 ~/1/D4 ~/.75/C4 ~/.25/G3 ~/.25/F3 ~/.25/G3 | ~/.25/C4 ~/.25/D4 ~/1/C4 _/.5
+I/.5/D#4 must/.5/F4 con-/.5/G4 fess/.5/G4 | ~/.5/G4 ~/.5/D#4 ~/.5/D#4
+
+[Bridge 2]
+That/.5/D#4 my/.5/D#4 lone-/.5/F4 li-/.5/G4 ness/.5/G4 | ~/.5/G4 _/1
+Is/.5/D#4 kill-/.5/D#4 ing/.5/F4 me/.5/G4 now/.5/G4 | ~/.5/G4 ~/.5/G#4 ~/.5/G4 ~/.5/G#4 ~/.5/G4 _/.5
+Don't/.5/D#4 you/.5/D#4 | know/.5/A#4 _/.5 I/1/G#4 still/1/G4 be-/.5/F4 lieve/.5/G4 | ~/.5/G4 _/1
+That/.5/D#4 you/.5/D#4 will/.5/F4 be/.5/G4 here/.5/G4 | ~/.5/G4 _/1
+And/.5/D#4 give/.5/D#4 me/.5/F4 a/.5/G4 sign?/.5/G4 | ~/1.5/G4 ~/.25/F4 ~/.25/D#4 ~/.25/F4 ~/.75/D#4 _/1
+| Hit/.5/G4 me,/.5/G#4 ba-/.5/G4 by,/.5/G#4 one/.5/G4 more/.5/G#4 time/1/G4
+|
+
+[Outro]
+_/.5 My/.5/D#4 lone-/.5/D#4 li-/.5/D#4 ness/1/D#4 _/.5
+Is/.5/D#4 | kill-/.5/D4 ing/.5/D#4 me/1/F4 _/2
+| _/.5 I/.5/G4 must/.5/G4 con-/.5/G4 fess/1/G4 _/.5
+I/.5/G4 | still/.5/G#4 be-/.5/A#4 lieve,/.5/C5 ~/.5/B4 _/2
+| _/.5 When/.25/D#4 ~/.25/D#4 I'm/.5/D#4 not/.25/D#4 ~/.25/D#4 with/.5/D#4 you/.5/D#4 I/.5/D#4 lose/.5/D4 | my/.5/D#4 mind/1/F4 _/.5
+Give/.5/D#4 me/.5/F4 a/.5/G4 sign/.5/G4 | ~/1.5/G4 ~/.25/F4 ~/.25/D#4 ~/.25/F4 ~/.75/D#4 _/1
+| Hit/.5/G4 me,/.5/G#4 ba-/.5/G4 by,/.5/G#4
+I/.5/D#4 must/.5/F4 con-/.5/G4 fess/.5/G4 | ~/.5/G4 ~/.5/D#4 ~/.5/D#4
+That/.5/D#4 my/.5/D#4 lone-/.5/F4 li-/.5/G4 ness/.5/G4 | ~/.5/G4 _/1
+Is/.5/D#4 kill-/.5/D#4 ing/.5/F4 me/.5/G4 now/.5/G4 | ~/.5/G4 ~/.5/G#4 ~/.5/G4 ~/.5/G#4 ~/.5/G4 _/.5
+Don't/.5/D#4 you/.5/D#4 | know/.5/A#4 _/.5 I/1/G#4 still/1/G4 be-/.5/F4 lieve/.5/G4 | ~/.5/G4 _/1
+That/.5/D#4 you/.5/D#4 will/.5/F4 be/.5/G4 here/.5/G4 | ~/.5/G4 _/1
+And/.5/D#4 give/.5/D#4 me/.5/F4 a/.5/G4 sign?/.5/G4 | ~/1.5/G4 ~/.25/F4 ~/.25/D#4 ~/.25/F4 ~/.75/D#4 _/1
+| Hit/.5/G4 me,/.5/G#4 ba-/.5/G4 by,/.5/G#4 one/.5/G4 more/.5/G#4 time/1/G4
+| _/4 |

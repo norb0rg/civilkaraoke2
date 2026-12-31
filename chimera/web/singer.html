@@ -449,11 +449,7 @@ function pcSend(type, note) {
                         body: JSON.stringify({type, note, velocity: 100})}).catch(() => {});
     return;
   }
-  if (kit.mode !== "key" && kit.mode !== "solo") return;
-  if (kit.mode === "solo") {
-    if (!TAKEOVER) return;            // the song is singing itself; the keys are quiet until this is fixed
-    if (type === "on") kit.hand.add(note); else kit.hand.delete(note);
-  }
+  if (kit.mode !== "key") return;
   kit.press(type === "on", note);
 }
 function pcKey(e) {                               // what this key press should do; exported for testing
@@ -474,31 +470,18 @@ const pcUp = code => { if (code in pcDown) { pcSend("off", pcDown[code]); delete
 addEventListener("keyup", e => pcUp(e.code)); addEventListener("blur", () => Object.keys(pcDown).forEach(pcUp));
 
 // Inside the karaoke player (kit.js). mode "key": sung on the keyboard, heard. mode "tuned": the written melody presses the keys by itself
-// and nothing is heard here; the player sends the same notes to Logic, where they tune the singer's microphone.
-// mode "solo": the same keys pressed by the written melody, but heard - Chimera sings the song by itself,
-// every syllable at its own beat, with nobody playing. Nothing is sent to the microphone in that mode,
-// because there is no singer to tune: Chimera is the singer.
-let kitClock = null, kitNote = -1, kitKey = null, kitNotes = [];
-// Two numbers decide how the singing joins up, and both are meant to be tried by ear.
-//
-// A note is pressed a little BEFORE its written beat, as a singer puts a word's consonant before the
-// beat so the vowel lands on it; pressing exactly on the beat puts the whole syllable late, which is
-// part of what sounds mechanical. It also buys the one thing that helps two different words on the
-// same note, which is the only join the engine cannot glide: a key that is already down cannot be
-// pressed again, so the voice has to be let go and taken again. But the engine does not let go at
-// once - it waits out whatever is left of the written note, and if another key goes down in that time
-// it does not let go at all. Pressing early puts the new key inside exactly that wait. The engine
-// only waits when more than 30 ms is left, so this has to stay comfortably above .03 to do any good.
+// and nothing is heard here; the player sends the same notes to Logic, where they tune the singer's microphone. mode "chimera": he sings
+// the written melody by himself, heard, and no keyboard is listened to - the engine walks the song's
+// own notes, so the words keep step with the melody however many notes a syllable is sung across.
+let kitClock = null, kitNote = -1, kitKey = null, kitNotes = [], kitVoice = "";
+// Two numbers decide how the Tuned melody joins up, and both are meant to be tried by ear. A note is
+// pressed a little BEFORE its written beat, as a singer puts a word's consonant before the beat so
+// the vowel lands on it. The key before it is then held a moment longer, which is what a player does
+// by hand: let go while another key is down and the engine carries the note over instead of starting
+// again. The engine only waits out a release when more than 30 ms is left, so the lead-in has to stay
+// comfortably above .03 to do any good.
 const LEAD_IN_SEC = .05;    // how far before its written beat a note is pressed, in seconds
 const HOLD_OVER = 110;      // how long the key before it stays down after, in milliseconds
-const SETTLE = .16;         // how long the song waits after a hand leaves the keys, in seconds
-// TEMPORARY, 2026-12-31. Playing a key while the song sings itself hands the song over to the hand
-// and picks it up again when the hand leaves. It has a bug: the voice can stick on one word and sing
-// it over and over. Until that is found, the song ignores the keys while it is singing by itself --
-// they still work in Key Chimera, where the song is not playing itself. Put this back to true for
-// the takeover again.
-const TAKEOVER = false;
-let handFree = 0;           // when the keys came free, by the song's own clock; 0 while a hand is on them
 const kitOpen = on => { document.documentElement.classList.toggle("open", on); $("kit-set").textContent = on ? "Close settings" : "Settings"; if (!on) $("stage").focus?.(); };
 const kitShift = (base, low, high) => { let k = Math.ceil((base - low) / 12); if (high + 12 * k > base + 24 && low + 12 * (k - 1) >= base - 6) k -= 1; return 12 * k; };      // as songShift in the Voice lab
 async function kitPrepare(one) {                    // the song is ready to start when this is done
@@ -509,40 +492,23 @@ async function kitPrepare(one) {                    // the song is ready to star
   if (liveMod.status().bad) throw new Error(liveMod.status().text);
 }
 function kitStart(mode, clock) {                     // clock(): seconds in the song's silent recording, by the player
-  kit.release(); kit.mode = mode; kitClock = clock; kitNote = -1; kitKey = null; handFree = 0; kitOpen(false);
+  kit.release(); kit.mode = mode; kitClock = clock; kitNote = -1; kitKey = null; kitOpen(false);
   pcHome();                                       // and when the Chimera tab starts a song, before a key is touched
-  liveMod.follow(clock, () => liveMod.heldKeys()); liveMod.play(true); kit.follow(clock); focus();
+  // A song can name the voice that sings it, and that beats the one chosen on the page.
+  const alone = mode === "chimera"; kitVoice = kit.voice || set.voice; liveMod.setVoice(kitVoice);
+  liveMod.follow(clock, () => alone ? liveMod.aloneKeys() : liveMod.heldKeys()); liveMod.singAlone(alone); liveMod.play(true); kit.follow(clock); focus();
 }
-function kitStop() { kit.follow(null); kit.release(); kit.mode = ""; kitClock = null; kitKey = null; handFree = 0; $("count").hidden = true; liveMod?.sleep(); }
+function kitStop() { liveMod?.singAlone(false); kit.follow(null); kit.release(); kit.mode = ""; kitClock = null; kitKey = null; $("count").hidden = true; liveMod?.sleep(); }
 function kitTick(m) {
   const who = kit.voice || set.voice;   // the song's own voice, or the one chosen on the page
-  m.setLevels(kit.mode === "key" || kit.mode === "solo" ? set["v-voice"] : 0, null); m.setVoice(who);
+  m.setLevels(kit.mode === "key" || kit.mode === "chimera" ? set["v-voice"] : 0, null); m.setVoice(who);
+  if (kitVoice !== who) { kitVoice = who; if (kit.mode === "chimera") m.singAlone(true); }      // a man and a woman sing in different octaves, so the phrase starts over
   const s = m.status(), note = !kitClock ? "" : s.bad ? s.text : kit.mode === "key" && kit.midi ? kit.midi : kit.mode === "key" && !kit.keyboards.length ? "No MIDI keyboard found. Plug one in." : "";
   if ($("kit-note").textContent !== note) $("kit-note").textContent = note;
   if (!kitClock) return;
   const t = kitClock(), beat = (t - song.trackStart) / sec(), n = song.bars[0]?.beats || 4;
   $("count").hidden = beat >= 0; if (beat < 0) { const c = String(Math.floor(((beat % n) + n) % n) + 1); if ($("count").textContent !== c) $("count").textContent = c; }
-  if (kit.mode !== "tuned" && kit.mode !== "solo") return;
-  // A hand on the keys takes the song over. Chimera lets go of whatever it was playing to itself and
-  // sings what is actually being pressed instead; when the keys are free it picks the song up again
-  // wherever the song has got to by then, rather than where it left off. -2 is not a note and not a
-  // rest, so the next tick with free hands always presses afresh.
-  if (TAKEOVER && kit.hand && kit.hand.size) {
-    if (kitKey !== null) { kit.press(false, kitKey); kitKey = null; }
-    kitNote = -2;
-    handFree = 0;
-    return;
-  }
-  // The hand has just come off the keys. The engine does not stop a voice the moment a key is let go:
-  // it waits a little in case another key is coming, and a key that arrives in that time cancels the
-  // stopping altogether. Press the song's next note straight away and that is exactly what happens -
-  // the hand's note is never stopped and rings on with nothing left to stop it. So the song waits for
-  // the engine to finish letting go before it starts playing again.
-  if (kitNote === -2) {
-    if (!handFree) { handFree = t; return; }
-    if (t - handFree < SETTLE) return;
-    handFree = 0;
-  }
+  if (kit.mode !== "tuned") return;
   // Which note is sounding now. It is let go when it is actually over, not 20 ms early: in a song
   // almost every syllable runs straight into the next one (183 of the 188 joins in In My Place), and
   // cutting each note short put a silence at every single word. i is -1 only where the song really

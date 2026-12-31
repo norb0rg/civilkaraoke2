@@ -1,0 +1,27 @@
+# SOS's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Dm | Bb | Dm | - | - | A/C# | Dm | - |
+# bars 9-16
+| A/C# | Dm | F | C | Gm | Dm | - | A/C# |
+# bars 17-24
+| Dm A/C# Dm C | F C Dm C | F C | Gm Bb | F Bb/F | Bb Bb/F | F C | Gm Bb |
+# bars 25-32
+| F Bb/F | F Bb/F | Bb | Db Eb | F | - | Bb | Db Eb |
+# bars 33-40
+| F | - | Dm | A/C# | Dm | - | A/C# | Dm |
+# bars 41-48
+| F | C | Gm | Dm | - | A/C# | Dm A/C# Dm C | F C Dm C |
+# bars 49-56
+| F C | Gm Bb | F Bb/F | F Bb/F | F C | Gm Bb | F Bb/F | F Bb/F |
+# bars 57-64
+| Bb | Db Eb | F | - | Bb | Db Eb | F | - |
+# bars 65-72
+| Dm/A | A | Dm/A | A | Dm A/C# | Dm C | F C | Gm Bb |
+# bars 73-80
+| F Bb/F | F Bb/F | F C | Gm Bb | F Bb/F | F Bb/F | Bb | Db Eb |
+# bars 81-88
+| F | - | Bb | Db Eb | F | - | Bb | Db Eb |
+# bars 89-95
+| F | - | Bb | Db Eb | F Am/E | Dm | - |

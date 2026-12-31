@@ -1,0 +1,10 @@
+{title: Oh! Susanna}
+{artist: Stephen Foster, 1848}
+{key: D}
+{bpm: 108}
+{time: 4/4}
+{beat: shuffle}
+| . . . I |[D]come from A~la~ |ba~ma with my |ban~jo on my |[A]knee _ .
+I'm |[D]going to Loui~si~ |a~na my _ |true love [A]for to |[D]see _ . .
+|[G]Oh! _ Su~san~ |na _ oh _ |[D]don't you cry for |[A]me _ .
+I've |[D]come from A~la~ |ba~ma with my |[A]ban~jo on my |[D]knee _ . .

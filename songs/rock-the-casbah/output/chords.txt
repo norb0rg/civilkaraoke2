@@ -1,0 +1,33 @@
+# Rock the Casbah's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| N.C. | Dm | Am G | Em Fmaj7 | Em C | Dm | Am G | Em Fmaj7 |
+# bars 9-16
+| Em C | Am | Em7 | G | Dm | Am | Em7 | G |
+# bars 17-24
+| Dm | Am | Em7 | G | Dm | Am | Em7 | F |
+# bars 25-32
+| - | Dm | Am G | Em Fmaj7 | Em C | Dm | Am G | Em Fmaj7 |
+# bars 33-40
+| Em C | Am | Em7 | G | Dm | Am | Em7 | G |
+# bars 41-48
+| Dm | Am | Em7 | G | Dm | Am | Em7 | F |
+# bars 49-56
+| - | Dm | Am G | Em Fmaj7 | Em C | Dm | Am G | Em Fmaj7 |
+# bars 57-64
+| Em C | Am | - | - | - | - | - | - |
+# bars 65-72
+| - | Fmaj7 | - | - | G | Am | - | - |
+# bars 73-80
+| - | Dm | Am G | Em Fmaj7 | Em C | Dm | Am G | Em Fmaj7 |
+# bars 81-88
+| Em C | Am | Em7 | G | Dm | Am | Em7 | G |
+# bars 89-96
+| Dm | Am | Em7 | G | Dm | Am | Em7 | F |
+# bars 97-104
+| - | Dm | Am G | Em Fmaj7 | Em C | Dm | Am G | Em Fmaj7 |
+# bars 105-112
+| Em C | Dm | Am G | Em Fmaj7 | Em C | Dm | Am G | Em Fmaj7 |
+# bars 113-119
+| Em C | Dm | Am G | Em Fmaj7 | Em C | Dm | Am G |

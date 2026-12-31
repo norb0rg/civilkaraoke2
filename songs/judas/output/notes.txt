@@ -1,0 +1,143 @@
+// Judas, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Left out to shorten the parts nobody sings: sheet bars 13-16 and 89-92 (there is one shout, "Ew", in bar 92).
+// The spoken part (x in the tab, sheet bars 96-104) has no pitch there, so it all gets one note, G.
+// Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+title: Judas
+artist: Lady Gaga
+bpm: 131
+key: Eb
+beat: disco
+chords: Ab Fm Cm Bb Ab Fm Cm Bb Cm Cm Cm Cm Cm Cm Cm Ab
+chords: Cm Cm Cm Cm Cm Cm Cm Ab Ab Fm Cm Bb Ab Fm Cm Bb
+chords: Ab Bb Eb Cm Ab Bb Eb Cm Ab Fm Cm Bb Ab Fm Cm Bb
+chords: Cm Cm Cm Ab Cm Cm Cm Cm Cm Cm Cm Ab Ab Fm Cm Bb
+chords: Ab Fm Cm Bb Ab Bb Eb Cm Ab Bb Eb Cm Ab Fm Cm Bb
+chords: Ab Fm Cm Bb Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm
+chords: Ab Fm Cm Bb Ab Fm Cm Bb Cm Cm Ab Bb Eb Cm Ab Bb
+chords: Eb Cm Ab Fm Cm Bb Ab Fm Cm Bb Cm Cm Cm Ab
+1 #Intro Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:1
+2 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+3 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+4 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+5 Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:.5 ~:s2f4:.5
+6 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+7 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+8 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+9 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+10 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+11 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+12 Ju-:s3f5:1 das,:s1f8:1 Ga-:s3f5:.75 ga:s1f4:.5 ~:s1f3:.75 /
+13 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+14 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+15 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+16 Ju-:s3f5:1 das,:s1f8:1 Ga-:s3f5:.75 ga:s1f4:.5 ~:s1f3:.75 /
+17 #Verse_1 When:s2f4:.5 he:s2f4:.5 calls:s2f4:.5 to:s2f4:.5 me,:s2f4:.5 / I:s2f4:.5 am:s2f4:.5 rea-:s2f4:.5
+18 dy:s2f4:1 r:2.5 / I'll:s2f4:.5
+19 wash:s2f4:.5 his:s2f4:.5 feet:s2f4:.5 with:s2f4:.5 my:s2f4:.5 hair:s2f4:.5 if:s2f4:.5 he:s2f4:.5
+20 needs:s2f4:1 r:2.5 / For-:s2f4:.5
+21 give:s2f4:.5 him:s2f4:.5 when:s2f4:.5 his:s2f4:.5 tongue:s2f4:.5 lies:s2f4:.5 through:s2f4:.5 his:s2f4:.5
+22 brain:s2f4:1 r:2.5 / E-:s2f4:.5
+23 ven:s2f4:.5 af-:s2f4:.5 ter:s2f4:.5 three:s2f4:.5 times:s2f4:.5 he:s2f4:.5 be-:s2f4:.5 trays:s2f4:.5
+24 me:s2f4:1 r:3 /
+25 #Pre-Chorus Ah-:s1f8:1.5 ah,:s2f8:.5 ah-:s2f11:1 ah-:s2f8:1
+26 ah-:s1f8:1.5 ah,:s2f8:.5 ah-:s2f11:1 ah,:s2f8:.5 / I'll:s3f8:.5
+27 bring:s3f8:.25 him:s3f8:.5 down,:s3f8:1.25 r:1 bring:s3f8:.25 him:s3f8:.75
+28 down,:s3f8:1 down:s3f8:1 r:2 /
+29 Ah-:s1f8:1.5 ah,:s2f8:.5 ah-:s2f11:1 ah-:s2f8:1
+30 ah-:s1f8:1.5 ah,:s2f8:.5 ah:s2f11:.5 / A:s3f8:.5 king:s3f8:.5 with:s3f8:.5
+31 no:s3f8:.75 crown,:s3f8:1.25 r:1 king:s3f8:.5 with:s3f8:.5
+32 no:s3f8:.75 crown:s3f8:1.25 r:1 / I'm:s2f6:1
+33 #Chorus just:s1f4:.5 a:s1f4:.5 Ho-:s1f4:.5 ly:s1f4:.5 Fool,:s1f4:.5 ~:s1f3:.5 oh:s1f3:.5 ba-:s1f1:.5
+34 ~:s1f1:.5 by:s1f1:.5 / It's:s1f1:.5 so:s2f4:.5 cruel,:s2f6:1 but:s2f4:.5 I'm:s2f4:.5
+35 still:s1f3:.5 in:s1f3:.5 love:s1f3:.5 with:s1f3:.5 Ju-:s1f6:1 das,:s1f8:.5 ba-:s2f6:.5
+36 ~:s2f6:.5 by:s2f8:1.5 r:1 / I'm:s1f3:.5 ~:s1f4:.5
+37 just:s1f4:.5 a:s1f4:.5 Ho-:s1f4:.5 ly:s1f4:.5 Fool,:s1f4:.5 ~:s1f3:.5 oh:s1f3:.5 ba-:s1f1:.5
+38 ~:s1f1:.5 by:s1f1:.5 / It's:s1f1:.5 so:s2f4:.5 cruel,:s2f6:1 but:s2f4:.5 I'm:s2f4:.5
+39 still:s1f3:.5 in:s1f3:.5 love:s1f3:.5 with:s1f3:.5 Ju-:s1f6:1 das,:s1f6:.5 ba-:s2f6:.5
+40 ~:s2f6:.5 by:s2f4:1.5 r:2 /
+41 Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:.5 ~:s2f4:.5
+42 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+43 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+44 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+45 Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:.5 ~:s2f4:.5
+46 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+47 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+48 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+49 #Judas Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+50 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+51 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+52 Ju-:s3f5:1 das,:s1f8:1 Ga-:s3f5:.75 ga:s1f4:.5 ~:s1f3:.25 / I:s2f4:.5
+53 #Verse_2 could-:s2f4:.5 n't:s2f4:.5 love:s2f4:.5 a:s2f4:.5 man:s2f4:1 so:s2f4:.5 pure-:s2f4:.5
+54 ly:s2f4:1 r:2.5 / E-:s2f4:.5
+55 ven:s2f4:.5 pro-:s2f4:.5 phets:s2f4:.5 for-:s2f4:.5 gave:s2f4:.5 his:s2f4:.5 goo-:s2f4:.5 fy:s2f4:.5
+56 way:s2f4:1 r:3 /
+57 I've:s2f4:.5 learned:s2f4:.5 love:s2f4:.5 is:s2f4:.5 like:s2f4:.5 a:s2f4:.5 brick:s2f4:.5 / You:s2f4:.5
+58 can:s2f4:1 r:3
+59 build:s2f4:.5 a:s2f4:.5 house:s2f4:.5 or:s2f4:.5 sink:s2f4:.5 a:s2f4:.5 dead:s2f4:.5 bo-:s2f4:.5
+60 dy:s2f4:1 r:3 /
+61 #Pre-Chorus Ah-:s1f8:1.5 ah,:s2f8:.5 ah-:s2f11:1 ah-:s2f8:1
+62 ah-:s1f8:1.5 ah,:s2f8:.5 ah-:s2f11:1 ah,:s2f8:.5 / I'll:s3f8:.5
+63 bring:s3f8:.25 him:s3f8:.5 down,:s3f8:1.25 r:1 bring:s3f8:.25 him:s3f8:.75
+64 down,:s3f8:1 down:s3f8:1 r:2 /
+65 Ah-:s1f8:1.5 ah,:s2f8:.5 ah-:s2f11:1 ah-:s2f8:1
+66 ah-:s1f8:1.5 ah,:s2f8:.5 ah:s2f11:.5 / A:s3f8:.5 king:s3f8:.5 with:s3f8:.5
+67 no:s3f8:.75 crown,:s3f8:1.25 r:1 king:s3f8:.5 with:s3f8:.5
+68 no:s3f8:.75 crown:s3f8:1.25 r:1 / I'm:s2f6:1
+69 #Chorus just:s1f4:.5 a:s1f4:.5 Ho-:s1f4:.5 ly:s1f4:.5 Fool,:s1f4:.5 ~:s1f3:.5 oh:s1f3:.5 ba-:s1f1:.5
+70 ~:s1f1:.5 by:s1f1:.5 / It's:s1f1:.5 so:s2f4:.5 cruel,:s2f6:1 but:s2f4:.5 I'm:s2f4:.5
+71 still:s1f3:.5 in:s1f3:.5 love:s1f3:.5 with:s1f3:.5 Ju-:s1f6:1 das,:s1f8:.5 ba-:s2f6:.5
+72 ~:s2f6:.5 by:s2f8:1.5 r:1 / I'm:s1f3:.5 ~:s1f4:.5
+73 just:s1f4:.5 a:s1f4:.5 Ho-:s1f4:.5 ly:s1f4:.5 Fool,:s1f4:.5 ~:s1f3:.5 oh:s1f3:.5 ba-:s1f1:.5
+74 ~:s1f1:.5 by:s1f1:.5 / It's:s1f1:.5 so:s2f4:.5 cruel,:s2f6:1 but:s2f4:.5 I'm:s2f4:.5
+75 still:s1f3:.5 in:s1f3:.5 love:s1f3:.5 with:s1f3:.5 Ju-:s1f6:1 das,:s1f6:.5 ba-:s2f6:.5
+76 ~:s2f6:.5 by:s2f4:1.5 r:2 /
+77 Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:.5 ~:s2f4:.5
+78 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+79 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+80 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+81 Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:.5 ~:s2f4:.5
+82 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+83 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+84 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+85 #Interlude r:4
+86 r:4
+87 r:4
+88 r:2.5 In:s4f5:.5 the:s4f5:.5 most:s4f5:.5
+89 Bi-:s4f5:.5 bli-:s4f5:.5 cal:s4f5:.5 sense,:s4f5:.5 r:.5 / I:s4f5:.5 am:s4f5:.5 be-:s4f5:.5
+90 yond:s4f5:.5 re-:s4f5:.5 pen-:s4f5:.5 tance:s4f5:.5 r:.5 / Fame:s4f5:.5 hoo-:s4f5:.5 ker,:s4f5:.5
+91 pros-:s4f5:.5 ti-:s4f5:.5 tute,:s4f5:.5 wench:s4f5:.5 r:.5 vo-:s4f5:.5 mits:s4f5:.5 her:s4f5:.5
+92 mind:s4f5:1 r:1.5 / But:s4f5:.5 in:s4f5:.5 the:s4f5:.5
+93 cul-:s4f5:.5 tu-:s4f5:.5 ral:s4f5:.5 sense,:s4f5:.5 r:.5 / I:s4f5:.5 just:s4f5:.5 speak:s4f5:.5
+94 in:s4f5:.5 fu-:s4f5:.5 ture:s4f5:.5 tense:s4f5:.5 r:.5 / Ju-:s4f5:.5 das,:s4f5:.5 kiss:s4f5:.5
+95 me,:s4f5:.5 if:s4f5:.5 of-:s4f5:.5 fensed,:s4f5:.5 r:.5 / or:s4f5:.5 wear:s4f5:.5 ear:s4f5:.5
+96 con-:s4f5:.5 dom:s4f5:.5 next:s4f5:.5 time:s4f5:.5 r:2 /
+97 #Bridge I:s3f5:2 r:1 wan-:s2f3:.5 na:s2f4:.5
+98 love:s2f4:1 you:s3f5:1 r:1.5 / But:s4f5:.5
+99 some-:s3f5:.75 thing's:s3f5:.75 pul-:s3f5:1 ling:s2f4:1 me:s1f3:.5
+100 ~:s1f3:.5 a-:s2f6:.5 way:s2f6:1 from:s2f8:1 you:s2f6:1 /
+101 Je-:s3f5:1 sus:s3f5:1 is:s2f3:1 my:s2f4:.5 vir-:s2f3:.5
+102 r:.5 tue,:s3f3:1.5 r:1.5 / and:s4f5:.5
+103 Ju-:s3f5:.75 das:s3f5:.75 is:s3f5:1 the:s2f4:1 de-:s1f3:.5
+104 ~:s1f3:.5 mon:s2f6:.5 I:s2f6:1 cling:s2f8:1 to:s2f6:1 /
+105 r:4
+106 r:1 I:s1f3:1 cling:s1f8:1 to:s1f6:1 /
+107 #Chorus just:s1f4:.5 a:s1f4:.5 Ho-:s1f4:.5 ly:s1f4:.5 Fool,:s1f4:.5 ~:s1f3:.5 oh:s1f3:.5 ba-:s1f1:.5
+108 ~:s1f1:.5 by:s1f1:.5 / It's:s1f1:.5 so:s2f4:.5 cruel,:s2f6:1 but:s2f4:.5 I'm:s2f4:.5
+109 still:s1f3:.5 in:s1f3:.5 love:s1f3:.5 with:s1f3:.5 Ju-:s1f6:1 das,:s1f8:.5 ba-:s2f6:.5
+110 ~:s2f6:.5 by:s2f8:1.5 r:1 / I'm:s1f3:.5 ~:s1f4:.5
+111 just:s1f4:.5 a:s1f4:.5 Ho-:s1f4:.5 ly:s1f4:.5 Fool,:s1f4:.5 ~:s1f3:.5 oh:s1f3:.5 ba-:s1f1:.5
+112 ~:s1f1:.5 by:s1f1:.5 / It's:s1f1:.5 so:s2f4:.5 cruel,:s2f6:1 but:s2f4:.5 I'm:s2f4:.5
+113 still:s1f3:.5 in:s1f3:.5 love:s1f3:.5 with:s1f3:.5 Ju-:s1f6:1 das,:s1f6:.5 ba-:s2f6:.5
+114 ~:s2f6:.5 by:s2f4:1.5 r:2 /
+115 Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:.5 ~:s2f4:.5
+116 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+117 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+118 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+119 Whoa-:s3f5:1 whoa-:s2f3:1 whoa-:s2f4:1 whoa-:s2f6:.5 ~:s2f4:.5
+120 whoa:s2f8:1 / I'm:s2f6:.5 in:s2f6:.5 love:s2f4:1 with:s2f3:1
+121 Ju-:s1f3:1 da-:s2f4:1 as,:s3f5:1 r:.5 Ju-:s2f6:.5
+122 ~:s2f6:.5 da-:s2f3:1 as:s3f3:1 r:1.5 /
+123 #Outro Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+124 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+125 Ju-:s3f5:1 das,:s1f8:1 Ju-:s3f5:.5 da-:s3f5:.25 ah-:s1f4:.25 r:.25 ah:s1f3:.75 /
+126 Ju-:s3f5:1 das,:s1f8:1 Ga-:s3f5:.75 ga:s1f4:.5 ~:s1f3:.75 /

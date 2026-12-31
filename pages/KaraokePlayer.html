@@ -224,10 +224,10 @@ dialog [hidden]{display:none}
     <div id="rVoice"><button data-oct="-1" aria-label="Melody one octave down">−</button><span id="rOct"></span><button data-oct="1" aria-label="Melody one octave up">+</button></div>
   </div>
   <div class="row" id="modes">
-    <button data-mode="regular">Regular</button><button data-mode="tuned">Tuned</button><button data-mode="key">Key Chimera</button>
+    <button data-mode="regular">Regular</button><button data-mode="tuned">Tuned</button><button data-mode="chimera">Chimera</button><button data-mode="key">Key Chimera</button>
   </div>
   <p class="note" id="why"></p>
-  <p class="note" id="rBoxes"><label id="rSoloWrap" hidden title="Chimera sings the whole song by itself, every syllable on its beat, with nobody playing"><input type="checkbox" id="rSolo"> Sing itself</label><label id="rTrackWrap" hidden title="Play the song's own recording underneath"><input type="checkbox" id="rTrack"> Backing track</label></p>
+  <p class="note" id="rBoxes"><label id="rSoloWrap" hidden title="Go straight in with Chimera singing the song by himself, whichever mode is chosen"><input type="checkbox" id="rSolo"> Sing itself</label><label id="rTrackWrap" hidden title="Play the song's own recording underneath"><input type="checkbox" id="rTrack"> Backing track</label></p>
   <div class="row">
     <button id="bBack">Back to songs (esc)</button>
     <button id="bEdit">Edit song</button>
@@ -383,7 +383,7 @@ function chordPitches(name){
 
 /* ---------- song text -> timed song ---------- */
 function parseSong(src){
-  const s={src,title:"Untitled",artist:"",bpm:100,beats:4,beat:"",count:0,per:1,timing:null,mel:[],from:"",track:"",start:0,errors:[]};
+  const s={src,title:"Untitled",artist:"",bpm:100,beats:4,beat:"",count:0,per:1,timing:null,mel:[],bass:[],from:"",track:"",start:0,errors:[]};
   let keyText="";
   const body=src.split(/\r?\n/).filter(l=>{
     if(/^\s*#/.test(l)) return false;
@@ -402,6 +402,7 @@ function parseSong(src){
       case"timing":s.timing=v.split(",").map(x=>x.split("-").map(Number));break;
       case"melody":s.mel=v.split(",").filter(x=>x.trim()).map(x=>x.split("-").map(Number));break;   // start-end-note, in beats and MIDI notes
       case"melody-from":s.from=v.toLowerCase();break;   // "sheet" if it was read off notation, "listening" if a machine heard it
+      case"bass":s.bass=v.split(",").filter(x=>x.trim()).map(x=>x.split("-").map(Number));break;   // written the same way: a bass line that goes to Logic one note at a time, in place of the chords
       case"track":s.track=v;break;              // the song's folder, so its recording can be fetched
       case"voice":s.voice=v.toLowerCase();break; // who sings it, so Chimera picks the right octave
       case"start":s.start=parseFloat(v)||0;break;  // the second of that recording where bar 1 falls
@@ -410,6 +411,8 @@ function parseSong(src){
   }).join("\n").trim();
   if(s.mel.some(x=>x.length!==3||!x.every(isFinite)||x[1]<=x[0]||x[2]<1||x[2]>126)){s.errors.push("The melody line has a mistake, so it's ignored.");s.mel=[];}
   s.mel.sort((a,b)=>a[0]-b[0]);
+  if(s.bass.some(x=>x.length!==3||!x.every(isFinite)||x[1]<=x[0]||x[2]<1||x[2]>126)){s.errors.push("The bass line has a mistake, so the chords play instead.");s.bass=[];}
+  s.bass.sort((a,b)=>a[0]-b[0]);
   s.key=parseKey(keyText);
   if(!s.key){s.errors.push("Add the key, for example {key: Am}.");s.key={pc:0,minor:false};}
   if(!(s.bpm>=30&&s.bpm<=300)){s.errors.push("Add a BPM between 30 and 300.");s.bpm=100;}
@@ -707,12 +710,14 @@ function buildEvents(s,shift,oct=0){
     if(fill) for(let i=0;i<grid;i++) hit(b*B+B-1+i/grid,S,70+Math.round(i*36/Math.max(1,grid-1)));
   }
   if(s.beat!=="none"){hit(s.end,K,110);hit(s.end,CR,105);}
-  s.chords.forEach(c=>ev.push({t:c.t,type:"chord",name:shiftChord(c.name,shift,key)}));
+  // A song with a bass line plays that where the others play their chords. The screen still shows the chords.
+  if(s.bass.length){const up=(shift+18)%12-6;s.bass.forEach(([a,z,n],i)=>{const next=s.bass[i+1]?.[0]??Infinity;ev.push({t:a,type:"bass",n:n+up});if(next-z>.02)ev.push({t:z,type:"bass",n:null})})}
+  else s.chords.forEach(c=>ev.push({t:c.t,type:"chord",name:shiftChord(c.name,shift,key)}));
   // the written melody, one note at a time; each note lasts over short gaps, for singers who hold on
   const up=(shift+18)%12-6+12*oct;
   s.mel.forEach(([a,z,n],i)=>{const next=s.mel[i+1]?.[0]??Infinity;ev.push({t:a,type:"mel",n:n+up});if(next-z>.5)ev.push({t:z+.5,type:"mel",n:null});});
   ev.push({t:s.end+2,type:"end"});
-  const rank={key:0,chord:1,mel:2,drum:3,end:4};
+  const rank={key:0,chord:1,bass:1,mel:2,drum:3,end:4};
   return ev.sort((a,b)=>a.t-b.t||rank[a.type]-rank[b.type]);
 }
 
@@ -883,11 +888,11 @@ function drum(n,v,at){
   if(cfg.sound){const t=when(at),g=v/127;if(n===K)beep(140,t,.18,.8*g,"sine",45);else if(n===S)hiss(t,.16,.35*g,1200);else if(n===CR)hiss(t,.9,.2*g,5000);else if(n===H||n===O||n===MA)hiss(t,n===O?.2:.05,.16*g,7000);else beep(n===LC?240:n===HC?330:900,t,.06,.3*g,"triangle")}
 }
 let ringing=[];
-function chordOut(name,at){
+function chordOut(name,at,notes){   // notes is a bass note on its own, played instead of a chord
   ringing.forEach(p=>send([0x80|CH.chords,p,0],at));
-  ringing=cfg.chords&&name?chordPitches(name):[];
+  ringing=!cfg.chords?[]:notes||(name?chordPitches(name):[]);
   ringing.forEach(p=>send([0x90|CH.chords,p,90],at+1));
-  if(cfg.sound){const t=when(at);hush(t);if(name)chordPitches(name).forEach(p=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type="triangle";o.frequency.value=440*2**((p+12-69)/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+.03);o.connect(g).connect(ctx.destination);o.start(t);pads.push([o,g])})}
+  if(cfg.sound){const t=when(at);hush(t);(notes||(name?chordPitches(name):[])).forEach(p=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type="triangle";o.frequency.value=440*2**((p+12-69)/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+.03);o.connect(g).connect(ctx.destination);o.start(t);pads.push([o,g])})}
 }
 let singing=null;
 function melodyOut(n,at){
@@ -909,7 +914,7 @@ try{const w=new Worker(URL.createObjectURL(new Blob(["setInterval(()=>postMessag
 const AHEAD=120;      // ms scheduled in advance
 const LEAD_IN=300;    // ms before the count-in
 const CHORD_LEAD=40;  // chords reach the scale script just before the beat
-const MODE={regular:0,tuned:1,key:2,solo:0};
+const MODE={regular:0,tuned:1,key:2,chimera:3};   // chimera came last, so the numbers Logic already knows stay the same
 let mode="regular",song=null,shift=0,oct=0,bpm=100,run=null,lock=null;
 const keyNow=()=>({pc:(song.key.pc+shift+12)%12,minor:song.key.minor});
 
@@ -1002,6 +1007,7 @@ function pump(){
     if(e.type==="end") return finish();
     if(e.type==="key") keyOut(e.key,at);
     else if(e.type==="chord") chordOut(e.name==="N.C."?null:e.name,Math.max(at,now));
+    else if(e.type==="bass") chordOut(null,Math.max(at,now),e.n?[e.n]:null);
     else if(e.type==="mel"){if(run.mode==="tuned") melodyOut(e.n,Math.max(at,now))}   // only Tuned sends the melody to the mic
     else if(at>now-80) drum(e.n,e.v,at);
   }
@@ -1037,7 +1043,7 @@ function tapKey(down){
   else if(t.down){t.down=false;t.times[t.n][1]=Math.max(beat,t.times[t.n][0]+.1);run.syl[t.n]=[...t.times[t.n]];t.n++;}
 }
 
-/* ---------- Tuned and Key Chimera: Chimera's page (../chimera/web, ?kit) on top of this one ---------- */
+/* ---------- Tuned, Chimera and Key Chimera: Chimera's page (../chimera/web, ?kit) on top of this one ---------- */
 let served=false,stage=null,opening=0,library={};
 // the page takes a moment to open, so it is opened as soon as a song that needs it is picked
 let stageComes=null;
@@ -1068,8 +1074,8 @@ function forChimera(s){
   return{title:s.title,artist:s.artist,bpm,trackStart:LEAD_IN/1000+s.count*B*spb,beats:s.end,low:Math.min(...all),high:Math.max(...all),bars:Array.from({length:s.bars},(_,i)=>({start:i*B,beats:B})),
     sections:[{name:"",start:0,end:s.end}],lines:out,gaps,sheet:!on.size&&!Object.keys(gaps).length?library[plain(s.title+"|"+s.artist)]:undefined};
 }
-const canChimera=()=>!song.mel.length?"This song has no vocal melody, so only Regular works. Open its .song or MusicXML file to get one.":!song.syl.length?"This song has no lyrics, so only Regular works.":!served?"Tuned and Key Chimera only work when this page is served: run python server/serve.py and open localhost:8060.":"";
-const TELL={regular:"Lyrics and chords. The mic follows the key.",tuned:"Chimera sings along without sound, and the mic is tuned to the melody.",key:"Play the falling notes on the keyboard: Chimera sings what you play."};
+const canChimera=()=>!song.mel.length?"This song has no vocal melody, so only Regular works. Open its .song or MusicXML file to get one.":!song.syl.length?"This song has no lyrics, so only Regular works.":!served?"Tuned, Chimera and Key Chimera only work when this page is served: run python server/serve.py and open localhost:8060.":"";
+const TELL={regular:"Lyrics and chords. The mic follows the key.",tuned:"Chimera sings along without sound, and the mic is tuned to the melody.",chimera:"Chimera sings the song by himself, with no keyboard. The mic follows the key.",key:"Play the falling notes on the keyboard: Chimera sings what you play."};
 function modes(){
   const no=canChimera();if(no&&mode!=="regular") mode="regular";
   document.querySelectorAll("[data-mode]").forEach(b=>{b.disabled=!!no&&b.dataset.mode!=="regular";b.classList.toggle("main",b.dataset.mode===mode)});
@@ -1081,10 +1087,10 @@ function modes(){
 async function go(m=mode){
   if(m!=="regular"&&canChimera()) return;
   mode=m;store.set("karaoke.mode",m);if(m==="regular") return start();
-  // Ticked, Chimera plays the song itself rather than waiting to be played: it presses the written
-  // melody on the beat and sings every syllable at its own time. Tuned and Key Chimera both become
-  // that, because both are Chimera modes and the choice is about who is playing, not which one.
-  if(cfg.solo) m="solo";
+  // Ticked, the box is a short cut to the Chimera mode: whichever button is lit, going in has Chimera
+  // sing the song by himself. It is the same one thing reached two ways, not two ways of doing it --
+  // the singing is the engine's own, walking the song's notes with nobody at a keyboard.
+  if(cfg.solo) m="chimera";
   const mine=opening=performance.now();$("why").textContent="Opening Chimera…";
   chimeraLook="roam";keepLook();            // before it opens: its page reads this as it comes up
   try{
@@ -1098,17 +1104,37 @@ async function go(m=mode){
   }catch(e){if(opening!==mine) return;stop();show("ready");$("why").textContent=typeof e==="string"?e:"Chimera couldn't start: "+e.message}
 }
 window.leaveChimera=()=>{stop();facts();modes();show("ready")};
-// songs in the civilkaraoke folder (chimera/songs) come into the songbook by themselves, once
 // Which songs had their melody read off a sheet, by song id, as the server reports it. Only a
 // melody from the sheets is the song as written, and those are the ones the list marks.
 const fromSheet={};
+// The songs in songs/ come into the songbook by themselves, once each, so that one you delete here stays
+// deleted. Most come from their song file. A song that has only a chart, songs/<id>/output/songbook.txt,
+// comes from the library of all the charts instead.
 async function readLibrary(){
   if(location.protocol==="file:") return;
   let files;try{const r=await fetch("/karaoke/api/files");if(!r.ok) return;files=await r.json()}catch{return}
-  served=true;const seen=store.get("karaoke.files",{}),have=new Set(book.map(songId));let added=0;
-  for(const f of files) try{
-    const src=fromSong(f.text,f.id).src,id=songId(src);library[id]=f.id;
-    if(f.from) fromSheet[id]=f.from==="sheet";       // read off a sheet, or heard in a recording
+  served=true;const seen=store.get("karaoke.library",{}),beats=store.get("karaoke.beats",{}),have=new Set(book.map(songId));let added=0;
+  const BEAT=/^\{beat:\s*(.*?)\s*\}$/m,beatOf=s=>BEAT.exec(s)?.[1];
+  // A song that was moved from songs/ to shelf/ is taken out of the saved songbook too, once. Its "seen" mark goes
+  // with it, so moving the folder back brings the song back. If you add it again here yourself, it stays.
+  try{const r=await fetch("/karaoke/api/shelved",{cache:"no-store"});
+    if(r.ok){const gone=(await r.json()).map(x=>({f:x.id,id:songId(x.text)})),done=store.get("karaoke.shelved",[]);
+      for(const {f,id} of gone) if(!done.includes(id)){
+        const n=book.length;book=book.filter(s=>sameSong(s)!==id);added+=n-book.length;have.delete(id);
+        for(const k of [f,"chart:"+id]){delete seen[k];delete beats[k]}
+      }
+      store.set("karaoke.shelved",gone.map(x=>x.id))}
+  }catch(e){console.warn("shelved songs",e)}
+  const found=[];
+  for(const f of files) try{const src=fromSong(f.text,f.id).src,id=songId(src);library[id]=f.id;found.push({f,src,id})}catch(e){console.warn(f.id,e)}
+  try{const r=await fetch("/karaoke-songs.txt",{cache:"no-store"});
+    if(r.ok) for(const src of splitBook(await r.text())){const id=songId(src),had=found.find(x=>x.id===id);
+      if(!library[id])found.push({f:{id:"chart:"+id},src,id});
+      // A song file cannot hold a bass line. Where the chart has one, as Clown's does, the chart is the newer of the two and is used.
+      else if(had&&parseSong(src).bass.length&&!parseSong(had.src).bass.length)had.src=src}
+  }catch(e){console.warn("karaoke-songs.txt",e)}
+  for(const {f,src,id} of found) try{
+    if(f.from) fromSheet[id]=f.from=="sheet";       // read off a sheet, or heard in a recording
     // A song saved by an older player has words and chords but no melody, and "seen" means it is never
     // offered again — so Tuned and Key Chimera would stay greyed out however often you delete it and
     // reload. Where the song file has a melody and the saved song has none, the saved one is replaced.
@@ -1118,11 +1144,45 @@ async function readLibrary(){
     // you deleted it and reloaded. Where the chart on disk knows something the saved song does not,
     // the saved one is replaced.
     const at=book.findIndex(s=>songId(s)===id);
-    if(at>=0){const was=parseSong(book[at]),now=parseSong(src);
-      if((!was.mel.length&&now.mel.length)||(!was.track&&now.track)){book[at]=src;seen[f.id]=1;added++;continue}}
+    // The same goes for a bass line: a saved song without one is replaced by the file's song that has it.
+    // And for the recording: a song saved before the player knew about recordings has no {track:} line, so
+    // its backing track could never play however often you deleted it and reloaded.
+    // And for chords: a saved song that says only N.C. (no chords) is replaced once its file has some.
+    const bare=s=>!parseSong(s).chords.some(c=>!/^n\.?c/i.test(c.name));
+    if(at>=0&&(bare(book[at])&&!bare(src)||!parseSong(book[at]).mel.length&&parseSong(src).mel.length||!parseSong(book[at]).bass.length&&parseSong(src).bass.length||!parseSong(book[at]).track&&parseSong(src).track)){book[at]=src;seen[f.id]=1;beats[f.id]=beatOf(src);added++;continue}
+    // A saved song takes two things from its song file later on. The first is the drum beat, so that changing
+    // beat: there reaches Logic without deleting the song first. "was" is what the file said last time;
+    // a saved song that says something else was changed by hand in the player, and keeps its own beat.
+    // One that names no beat at all has never had one chosen, so it takes the file's.
+    const was=beats[f.id]??"none",now=beatOf(src);
+    if(at>=0&&now&&!beatOf(book[at])){book[at]=book[at].replace(/^(\{time:.*\})$/m,`$1\n{beat: ${now}}`);added++}
+    if(at>=0&&now&&now!==was&&beatOf(book[at])===was){book[at]=book[at].replace(BEAT,`{beat: ${now}}`);added++}
+    if(now) beats[f.id]=now;
+    // The second is the melody: wrong notes put right in the song file reach a saved song, as long as its words and their timing
+    // are still the file's own. The melody is not something anyone changes by hand in the player.
+    const NOTES=/^\{melody:.*\}$/m,rest=s=>s.replace(NOTES,"").replace(BEAT,"").replace(/^\{(?!timing:).*\}$/gm,"").replace(/\s+/g," ");
+    const tune=NOTES.exec(src)?.[0];
+    if(at>=0&&tune&&NOTES.exec(book[at])&&NOTES.exec(book[at])[0]!==tune&&rest(book[at])===rest(src)){book[at]=book[at].replace(NOTES,tune);added++}
+    // The third is a set of chords written in the wrong key. If the words and the key are the file's own and the chords are the
+    // file's chords in the same order, all moved by one and the same step, then the file was corrected and the saved
+    // song still has the mistake. Only its chord names are moved; its timing is left alone. Chords that differ
+    // in any other way were changed by hand here, and are kept.
+    if(at>=0){
+      const A=parseSong(book[at]),Z=parseSong(src),names=s=>s.chords.map(c=>c.name).filter((n,i,all)=>n!==all[i-1]);
+      const a=names(A),z=names(Z),root=n=>parseChord(n)?.root??0,step=a.length?(root(z[0]??a[0])-root(a[0])+12)%12:0;
+      if(step&&A.key.pc===Z.key.pc&&A.key.minor===Z.key.minor&&a.length===z.length&&A.syl.map(x=>x.text).join("|")===Z.syl.map(x=>x.text).join("|")&&
+        a.every((n,i)=>shiftChord(n,step,Z.key)===shiftChord(shiftChord(z[i],1,Z.key),11,Z.key))){
+        book[at]=book[at].replace(/\[([A-G][^\]]*)\]/g,(all,n)=>`[${shiftChord(n,step,Z.key)}]`);added++}
+    }
     if(seen[f.id]) continue;seen[f.id]=1;if(!have.has(id)){book.push(src);have.add(id);added++}
   }catch(e){console.warn(f.id,e)}
-  store.set("karaoke.files",seen);if(added) saveBook();
+  // A song that is saved twice, as Clown was (once as "Clown" and once as "Clown (bass)"), is kept once: the one under
+  // the name its file has, and the one with a bass line if both have that name.
+  for(const {id} of found){
+    const own=book.filter(s=>songId(s)===id),keep=own.findLast(s=>parseSong(s).bass.length)??own.at(-1);if(!keep) continue;
+    const n=book.length;let kept=false;book=book.filter(s=>sameSong(s)!==id||(s===keep&&!kept&&(kept=true)));added+=n-book.length;
+  }
+  store.set("karaoke.library",seen);store.set("karaoke.beats",beats);if(added) saveBook();
   if(document.body.dataset.screen==="menu") list();else if(document.body.dataset.screen==="ready") modes();
 }
 
@@ -1306,11 +1366,13 @@ $("file").onchange=async e=>{
   scoreNote=told.join(" ");
   $("aText").textContent=`${files.length>1?files.length+" files have":files[0].name+" has"} ${b.length} ${b.length===1?"song":"songs"}.`;$("aRep").hidden=scores>0;$("ask").showModal();
   $("aAdd").onclick=()=>{$("ask").close();addSongs(b)};
-  $("aRep").onclick=()=>{$("ask").close();book=b;saveBook();home()}};
+  $("aRep").onclick=()=>{$("ask").close();book=b;store.set("karaoke.library",{});store.set("karaoke.beats",{});saveBook();home();readLibrary()}};   // the songs in songs/ come back after a replace
 $("aNo").onclick=()=>$("ask").close();$("ask").onclose=()=>{if(!$("say").open)scoreNote=""};
 $("sayOk").onclick=()=>$("say").close();$("say").onclose=()=>{if(document.body.dataset.screen==="menu"){$("search").blur();$("search").focus()}};
 function say(t){$("sayText").textContent=t;$("say").showModal()}
 const songId=s=>{const p=parseSong(s);return plain(p.title+"|"+p.artist)};
+// the same, for a song that may be saved under its working name: "Clown (bass)" is Clown
+const sameSong=s=>{const p=parseSong(s);return plain(p.title.replace(/\s*\(bass\)\s*$/i,"")+"|"+p.artist)};
 // lets you pick among songs that aren't in the songbook yet
 function chooseSongs(list){
   const have=new Set(book.map(songId)),fresh=list.filter(s=>!have.has(songId(s))).map(src=>({src,p:parseSong(src),on:false}))

@@ -1,0 +1,101 @@
+// My Way, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// Small notes at the end of a bracket are bends: the voice slides up to them, but the sheet does not say
+// when, so the note is shared about evenly between the two pitches (bars 7, 11, 22, 23, 26, 27, 51 and 55).
+// The sheet slows to 67 at bar 72 and to 60 at bar 82. A song here has one tempo, so that is not kept.
+// The words of bars 22-26, 51-55 and 81-83 are cut off in vocals.pdf and come from the chords page.
+title: My Way
+artist: Frank Sinatra
+bpm: 76
+key: D
+octave: -1
+beat: ballad
+chords: D D D Dmaj7 D/C B7 Em Em/D Em/C# D D7 D7 G Gm D A7 Asus4 D
+chords: D Dmaj7 D/C B7 Em Em/D Em/C# D D7 D7 G Gm D A7 Asus4 D
+chords: D D7 G G Em A7 F#m Bm Em A7 G D
+chords: D Dmaj7 D/C B7 Em Em/D Em/C# D D7 D7 G Gm D A7 Asus4 D
+chords: D D7 G G Em A7 F#m Bm Em A7 G D D D7 G G
+chords: Bm Em A7 G D D
+1 #Intro r:4
+2 r:3.25 #Verse_1 And:A3:.75
+3 now,:F#4:2 r:.5 the:A3:.5 end:F#4:.75 is:A3:.25
+4 near:F#4:1 r:1.25 / And:A3:.75 so:F#4:.25 I:A3:.75
+5 face:F#4:2 r:.5 the:A3:.5 fi-:F#4:.75 nal:E4:.25
+6 cur-:E4:.25 tain:D#4:.75 r:2.5 / My:A#3:.5
+7 ~:B3:.5 friend,:F#4:.75 ~:G4:.75 r:.75 I'll:B3:.75 say:G4:.25 it:F#4:.25
+8 clear:G4:1 r:1.5 / I'll:B3:.5 state:G4:.5 my:F#4:.5
+9 case,:G4:1 r:1.5 of:A3:.5 which:A4:.25 I'm:E4:.75
+10 cer-:G4:.25 tain:F#4:.75 r:2.5 / I've:C4:.5
+11 ~:D4:.5 lived:G4:.75 ~:A4:.75 r:.75 a:A4:.25 life:A4:.75 that's:A4:.25
+12 full:A4:1 r:2 / I:A4:1/3 travel-:A4:1/3 ed:B4:1/3
+13 r:.25 each:G4:.75 r:.5 and:G4:1.5 eve-:G4:1/3 ry:F#4:2/3
+14 high-:A4:.5 way:G4:1.5 r:1 / And:A4:1
+15 more,:F#4:1 r:1.5 much:A3:.5 more:G4:.75 than:F#4:.25
+16 this,:E4:.5 r:1.5 I:C#4:1 did:D4:.25 it:E4:.75
+17 r:.5 my:E4:3.5
+18 way:D4:2 r:1.5 #Verse_2 Re-:A3:.5
+19 grets,:F#4:1 r:1.25 I've:A4:.75 had:F#4:.25 a:E4:.25 few:F#4:.5
+20 ~:F#4:1 r:1.5 / But:A3:.5 then:F#4:.25 a-:E4:.25 gain,:F#4:.5
+21 ~:F#4:2 r:.5 too:F#4:.5 few:F#4:.75 to:E4:.25
+22 men-:E4:.25 tion:D#4:.75 r:2.25 / I:A#3:.5 ~:B3:.25
+23 did:F#4:.5 ~:G4:.5 r:1.25 what:G4:.25 I:F#4:.75 had:G4:.5 to:G4:.25
+24 do:G4:1 r:1.5 / and:B3:.5 saw:G4:.25 it:F#4:.75
+25 through:G4:1 r:1.25 with-:A4:.25 out:A4:.75 ex-:E4:.75
+26 emp-:G4:.25 tion:F#4:.75 r:2.5 / I:C4:.25 ~:D4:.25
+27 planned:G4:.5 ~:A4:.5 r:1.5 each:A4:.75 char-:A4:.5 ted:A4:.25
+28 course,:A4:1 r:1.5 / each:B4:.5 care-:F#4:.5 ful:A4:.5
+29 step:G4:1 r:1.75 a-:G4:.25 long:G4:2/3 the:F#4:1/3
+30 by-:A4:.5 way:G4:1.5 r:1.5 / And:A3:.5
+31 more,:F#4:1 r:1.25 much:A3:.75 more:G4:.75 than:F#4:.25
+32-33 = 16-17
+34 way:D4:2 #Chorus Yes,:F#4:2/3 there:G4:2/3 were:A4:2/3
+35 times,:A4:1 r:1 I'm:B4:.75 sure:A4:.75 you:G#4:.5
+36 knew:A4:1 r:2 / When:G4:.25 I:A4:.5 bit:B4:.25
+37 off:B4:1 r:1 more:C5:.75 than:C5:.25 I:B4:.75 could:A4:.25
+38 chew:B4:1 r:1 r:1/3 / But:B4:2/3 through:C#5:.25 it:D5:.25 all,:D5:.5
+39 ~:D5:2 r:1 when:B4:1/3 there:D5:1/3 was:B4:1/3
+40 doubt:C#5:1 r:2 / I:C#5:1/3 ate:D5:1/3 it:E5:1/3
+41 up:E5:.5 r:2 and:F#5:.5 spit:C#5:1/3 it:E5:1/2 out:D5:1/6
+42 ~:D5:1 r:1.5 / I:D5:.75 faced:D5:.5 it:C#5:.25
+43 all:D5:1 r:1.75 and:B4:.25 I:E5:.75 stood:D5:.25
+44 tall:C#5:2 r:1 / and:C#5:1/3 did:D5:1/6 it:E5:.5
+45 my:E5:4
+46 way:D5:2.5 #Verse_3 I've:A3:1.5
+47 loved,:F#4:2 r:.5 I've:A3:.5 laughed:F#4:.75 and:A3:.25
+48 cried:F#4:1 r:1.5 / I've:A3:.5 had:F#4:.5 my:E4:.5
+49 fill,:F#4:2 r:1 my:A3:.5 share:F#4:.25 of:E4:.25
+50 ~:E4:.5 r:.5 los-:E4:1/3 ing:D#4:2/3 r:1.5 / And:A#3:.5
+51 ~:B3:.5 now,:F#4:.75 ~:G4:.75 r:.75 as:B3:.25 tears:G4:.75 sub-:F#4:.25
+52 ~:F#4:.25 side,:G4:1.75 r:.75 / I:B3:.5 find:G4:.375 it:F#4:.375
+53 all:F#4:1/3 ~:G4:2/3 r:1.5 so:A4:1.25 a-:E4:.25
+54 mu-:G4:1 sing:F#4:1 r:1 r:2/3 / To:D4:1/3
+55 think:G4:.5 ~:A4:.5 r:1.5 I:A4:.5 did:A4:.25 all:G#4:.75
+56 that:A4:.5 r:2.5 / And:B4:.5 may:F#4:.25 I:A4:.25
+57 ~:A4:.5 say,:G4:.5 r:2 not:G4:1/3 in:G4:1/3 a:F#4:1/3
+58 shy:A4:.5 way:G4:1.5 r:1.75 / Oh,:A4:.25
+59 ~:A4:.25 no,:F#4:.75 r:1.5 oh,:A3:.5 no,:G4:.75 not:F#4:.25
+60 me,:E4:.5 r:2.5 r:1/6 I:C#4:1/3 did:D4:1/3 it:E4:1/6
+61 r:1 my:E4:3
+62 way:D4:1.5 #Chorus For:F#4:.5 what:F#4:.75 is:G4:.75 a:A4:.5
+63 man,:A4:1 r:2 what:B4:1/3 has:A4:1/3 he:G#4:1/3
+64 got?:A4:1 r:2 / If:G4:1/3 not:A4:1/3 him-:B4:1/3
+65 self,:B4:1 r:2 then:C5:.375 he:B4:.375 has:A4:.25
+66 naught:B4:1 r:1 / To:B4:2/3 say:C#5:2/3 the:D5:2/3
+67 things:D5:2 r:1 he:D5:.375 tru-:E5:.25 ly:D5:.375
+68 feels:C#5:1 r:2 / and:C#5:1/3 not:D5:1/3 the:E5:1/3
+69 words:E5:2 r:.5 of:E5:.5 one:F#5:.5 who:E5:.5
+70 kneels:D5:1 r:2.25 / The:D5:.25 re-:D5:.25 cord:D5:.25
+71 shows:D5:1 r:2 I:D5:.5 took:D5:.25 the:E5:.25
+72 blows:C#5:2 r:.5 / and:C#5:.5 did:D5:.25 it:E5:.75
+73 my:E5:4
+74 way:D5:4 /
+75 r:4
+76 r:4
+77 r:4
+78 r:4
+79 #Outro r:4
+80 r:3.75 Yes,:C#4:.25
+81 ~:C#4:2 it:D4:.5 was:E4:1.5
+82 my:E4:4
+83 way:D4:2 r:2 /
+84 r:4

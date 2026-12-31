@@ -1,0 +1,112 @@
+// SOS, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The guitar in the tab is tuned four semitones low (C F Bb Eb G C), which is counted in here.
+// The chorus is written in two and three voices; this is the top one.
+// The sheet starts at 116 and goes up to 122 at bar 21, where it stays until it slows down in the last two bars.
+// A chart has one tempo, so it is 122 from the start. The first 4 of the 8 bars before the voice and the last bar are left out.
+// The page spells one chord A/Db; it is written A/C# here, which is the same. Words cut off in vocals.pdf come from the chords page.
+title: SOS
+artist: ABBA
+bpm: 122
+key: Dm
+beat: rock
+chords: Dm Bb Dm Dm Dm A/C# Dm Dm A/C# Dm F C Gm Dm Dm A/C#
+chords: Dm+A/C#+Dm+C F+C+Dm+C F+C Gm+Bb F+Bb/F Bb+Bb/F F+C Gm+Bb F+Bb/F F+Bb/F Bb Db+Eb F F Bb Db+Eb
+chords: F F Dm A/C# Dm Dm A/C# Dm F C Gm Dm Dm A/C# Dm+A/C#+Dm+C F+C+Dm+C
+chords: F+C Gm+Bb F+Bb/F F+Bb/F F+C Gm+Bb F+Bb/F F+Bb/F Bb Db+Eb F F Bb Db+Eb F F
+chords: Dm/A A Dm/A A Dm+A/C# Dm+C F+C Gm+Bb F+Bb/F F+Bb/F F+C Gm+Bb F+Bb/F F+Bb/F Bb Db+Eb
+chords: F F Bb Db+Eb F F Bb Db+Eb F F Bb Db+Eb F+Am/E Dm Dm
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 r:.5 Where:s1f1:.5 are:s1f1:.5 those:s1f1:.5 hap-:s1f1:1 py:s1f0:.5 days,:s1f0:.5
+6 ~:s1f0:.5 / they:s1f3:.5 seem:s1f3:.5 so:s1f3:.5 hard:s1f3:1 to:s1f0:.5 find?:s1f1:.5
+7 ~:s1f1:1 r:3 /
+8 r:.5 I:s1f1:.5 try:s1f1:.5 to:s1f1:.5 reach:s1f1:1 for:s1f0:.5 you,:s1f0:.5
+9 ~:s1f0:.5 / but:s1f3:.5 you:s1f3:.5 have:s1f3:.5 closed:s1f3:1 my:s1f0:.5 mind.:s1f1:.5
+10 ~:s1f1:1 r:3 /
+11 r:.5 What-:s1f5:.5 ev-:s1f5:.5 er:s1f5:.5 hap-:s1f5:1 pened:s1f5:.5 to:s1f5:.5
+12 ~:s1f5:.5 our:s1f3:.5 love?:s1f3:1 r:2 /
+13 r:.5 I:s1f3:.5 wish:s1f3:.5 I:s1f3:.5 un-:s1f3:1 der-:s1f1:.5 stood,:s1f1:.25 ~:s1f0:.25
+14 ~:s4f12:1 r:3 /
+15 r:.5 it:s1f1:.5 used:s1f1:.5 to:s1f1:.5 be:s1f1:1 so:s1f0:.5 nice,:s1f0:.5
+16 ~:s1f0:.5 / it:s1f3:.5 used:s1f3:.5 to:s1f3:.5 be:s1f3:1 so:s1f0:.5 good.:s1f1:.5
+17 ~:s1f1:1 r:3 /
+18 r:4
+19 #Chorus r:.5 So:s1f5:.5 when:s1f5:.5 you're:s1f5:.5 near:s1f5:1 me:s1f3:.5 dar-:s1f3:.5
+20 ~:s1f3:.5 ling,:s1f3:.5 can't:s1f3:.5 you:s1f3:.5 hear:s1f3:1 me,:s1f1:.5 / S.:s1f5:.5
+21 ~:s1f5:.5 O.:s1f5:.5 S.:s1f3:.5 ~:s1f1:.5 r:2 /
+22 r:4
+23 r:.5 The:s1f5:.5 love:s1f5:.5 you:s1f5:.5 gave:s1f5:1 me,:s1f3:.5 noth-:s1f3:.5
+24 ~:s1f3:.5 ing:s1f3:.5 else:s1f3:.5 can:s1f3:.5 save:s1f3:1 me:s1f1:.5 / S.:s1f5:.5
+25 ~:s1f5:.5 O.:s1f5:.5 S.:s1f3:.5 ~:s1f1:.5 r:2 /
+26 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+27 ~:s1f1:1 r:1.5 / how:s1f4:.5 can:s1f3:.5 I:s1f1:.5
+28 ~:s1f1:.5 e-:s1f4:.5 ven:s1f3:.5 try:s1f1:1 to:s1f4:.5 go:s1f3:.5 on?:s1f1:.5
+29 ~:s1f1:1 r:3 /
+30 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+31 ~:s1f1:1 r:1.5 / though:s1f4:.5 I:s1f3:.5 try:s1f1:.5
+32 ~:s1f1:.5 how:s1f4:.5 can:s1f3:.5 I:s1f1:1 car-:s1f4:.5 ry:s1f3:.5 on?:s1f1:.5
+33 ~:s1f1:1 r:3 /
+34 r:4
+35 #Verse_2 r:.5 You:s1f1:.5 seen:s1f1:.5 so:s1f1:.5 far:s1f1:1 a-:s1f0:.5 way,:s1f0:.5
+36 ~:s1f0:.5 / though:s1f3:.5 you:s1f3:.5 are:s1f3:.5 stand-:s1f3:1 ing:s1f0:.5 near.:s1f1:.5
+37 ~:s1f1:1 r:3 /
+38 r:.5 You:s1f1:.5 make:s1f1:.5 me:s1f1:.5 feel:s1f1:1 a-:s1f0:.5 live,:s1f0:.5
+39 ~:s1f0:.5 / but:s1f3:.5 some-:s1f3:.5 thing:s1f3:.5 died:s1f3:1 I:s1f0:.5 fear.:s1f1:.5
+40 ~:s1f1:1 r:3 /
+41 r:.5 I:s1f5:.5 real-:s1f5:.5 ly:s1f5:.5 tried:s1f5:1 to:s1f5:.5 make:s1f5:.5
+42 ~:s1f5:.5 it:s1f3:.5 our.:s1f3:1 r:2 /
+43 r:.5 I:s1f3:.5 wish:s1f3:.5 I:s1f3:.5 un-:s1f3:1 der-:s1f1:.5 stood,:s1f1:.25 ~:s1f0:.25
+44 ~:s4f12:1 r:3 /
+45 r:.5 what:s1f1:.5 hap-:s1f1:.5 pened:s1f1:.5 to:s1f1:1 our:s1f0:.5 love,:s1f0:.5
+46 ~:s1f0:.5 / it:s1f3:.5 used:s1f3:.5 to:s1f3:.5 be:s1f3:1 so:s1f0:.5 good.:s1f1:.5
+47 ~:s1f1:1 r:3 /
+48 r:4
+49 #Chorus r:.5 So:s1f5:.5 when:s1f5:.5 you're:s1f5:.5 near:s1f5:1 me:s1f3:.5 dar-:s1f3:.5
+50 ~:s1f3:.5 ling,:s1f3:.5 can't:s1f3:.5 you:s1f3:.5 hear:s1f3:1 me,:s1f1:.5 / S.:s1f5:.5
+51 ~:s1f5:.5 O.:s1f5:.5 S.:s1f3:.5 ~:s1f1:.5 r:2 /
+52 r:4
+53 r:.5 The:s1f5:.5 love:s1f5:.5 you:s1f5:.5 gave:s1f5:1 me,:s1f3:.5 noth-:s1f3:.5
+54 ~:s1f3:.5 ing:s1f3:.5 else:s1f3:.5 can:s1f3:.5 save:s1f3:1 me:s1f1:.5 / S.:s1f5:.5
+55 ~:s1f5:.5 O.:s1f5:.5 S.:s1f3:.5 ~:s1f1:.5 r:2 /
+56 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+57 ~:s1f1:1 r:1.5 / how:s1f4:.5 can:s1f3:.5 I:s1f1:.5
+58 ~:s1f1:.5 e-:s1f4:.5 ven:s1f3:.5 try:s1f1:1 to:s1f4:.5 go:s1f3:.5 on?:s1f1:.5
+59 ~:s1f1:1 r:3 /
+60 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+61 ~:s1f1:1 r:1.5 / though:s1f4:.5 I:s1f3:.5 try:s1f1:.5
+62 ~:s1f1:.5 how:s1f4:.5 can:s1f3:.5 I:s1f1:1 car-:s1f4:.5 ry:s1f3:.5 on?:s1f1:.5
+63 ~:s1f1:1 r:3 /
+64 r:4
+65 #Break r:4
+66 r:4
+67 r:4
+68 r:4
+69 r:4
+70 r:4
+71 #Chorus r:.5 So:s1f5:.5 when:s1f5:.5 you're:s1f5:.5 near:s1f5:1 me:s1f3:.5 dar-:s1f3:.5
+72 ~:s1f3:.5 ling,:s1f3:.5 can't:s1f3:.5 you:s1f3:.5 hear:s1f3:1 me,:s1f1:.5 / S.:s1f5:.5
+73 ~:s1f5:.5 O.:s1f5:.5 S.:s1f3:.5 ~:s1f1:.5 r:2 /
+74 r:4
+75 r:.5 The:s1f5:.5 love:s1f5:.5 you:s1f5:.5 gave:s1f5:1 me,:s1f3:.5 noth-:s1f3:.5
+76 ~:s1f3:.5 ing:s1f3:.5 else:s1f3:.5 can:s1f3:.5 save:s1f3:1 me:s1f1:.5 / S.:s1f5:.5
+77 ~:s1f5:.5 O.:s1f5:.5 S.:s1f3:.5 ~:s1f1:.5 r:2 /
+78 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+79 ~:s1f1:1 r:1.5 / how:s1f4:.5 can:s1f3:.5 I:s1f1:.5
+80 ~:s1f1:.5 e-:s1f4:.5 ven:s1f3:.5 try:s1f1:1 to:s1f4:.5 go:s1f3:.5 on?:s1f1:.5
+81 ~:s1f1:1 r:3 /
+82 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+83 ~:s1f1:1 r:1.5 / though:s1f4:.5 I:s1f3:.5 try:s1f1:.5
+84 ~:s1f1:.5 how:s1f4:.5 can:s1f3:.5 I:s1f1:1 car-:s1f4:.5 ry:s1f3:.5 on?:s1f1:.5
+85 ~:s1f1:1 r:3 /
+86 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+87 ~:s1f1:1 r:1.5 / how:s1f4:.5 can:s1f3:.5 I:s1f1:.5
+88 ~:s1f1:.5 e-:s1f4:.5 ven:s1f3:.5 try:s1f1:1 to:s1f4:.5 go:s1f3:.5 on?:s1f1:.5
+89 ~:s1f1:1 r:3 /
+90 r:2.5 When:s1f4:.5 you're:s1f3:.5 gone,:s1f1:.5
+91 ~:s1f1:1 r:1.5 / though:s1f4:.5 I:s1f3:.5 try:s1f1:.5
+92 ~:s1f1:.5 how:s1f4:.5 can:s1f3:.5 I:s1f1:1 car-:s1f4:.5 ry:s1f3:.5 on?:s1f1:.5
+93 ~:s1f1:1 r:3 /
+94 #Outro r:4
+95 r:4

@@ -1,0 +1,74 @@
+# From "bob dylan it ain't me babe (vocals)" and "(chords)" (Ultimate Guitar, official). Format: see README.md
+# The sheet cuts off the words of bars 18-21, 41-45, 65-69 and 86-89: the words come from the chords PDF,
+# the note each one falls on from what is still visible of the row.
+# Bars 3, 43 and 64 are short on the sheet (2/4, 3/4 and 2/4). They have rests in front of the first word here, so that
+# every bar has four beats and the drums stay in step.
+# Bar 52 is 9/8 on the sheet. The karaoke player needs 4/4, so the held "Someone" there is half a beat shorter.
+title: It Ain't Me Babe
+artist: Bob Dylan
+bpm: 106
+time: 4/4
+# the chords page says G. The song file came from the vision repo.
+key: G
+beat: ballad
+bars: 94
+
+[Intro]
+_/4 | _/4 |
+
+[Verse 1]
+_/2.5 Go/.5/B3 ~/.75/B3 a-/.25/B3 | way/.75/B3 from/.25/B3 ~/1/B3 _/1 my/.5/D4 ~/.5/B3 | win-/.5/B3 dow/1/A3 _/2
+And/.25/G3 leave/.25/B3 | ~/.75/B3 at/.25/B3 ~/.5/B3 your/.25/D4 ~/.25/B3 own/1/B3 cho-/.5/B3 sen/.5/A3 | speed/1/G3 _/3 |
+_/3 I'm/.5/A3 ~/.5/B3 | not/.5/B3 the/1/B3 _/1 one/.5/B3 you/.5/D4 ~/.5/B3 | want,/.5/B3 ~/.5/A3 babe/1/A3 _/1
+And/.25/G3 I'm/.75/A3 | not/1/B3 the/.25/D4 ~/.75/B3 one/1/B3 you/.25/B3 ~/.75/A3 | need/1/G3 _/3 |
+_/3 You/.25/A3 say/.5/B3 you're/.25/B3 | ~/1/B3 look-/1/B3 in'/.25/B3 ~/.75/D4 ~/.5/D4 ~/.5/B3 | for/.75/B3 ~/.25/A3 some-/.5/A3 one/.5/A3 _/1
+Who'll/.75/G3 ne-/.25/G3 | ver/.25/A3 weak/.75/B3 _/.5 but/.25/B3 al-/.25/D4 ~/.5/D4 ~/.25/B3 ways/.25/B3 ~/.25/B3 ~/.5/A3 strong/.25/A3 | ~/1/A3 _/2
+To/.5/B3 pro-/.25/A3 tect/.25/B3 | ~/.25/B3 you/.75/B3 ~/.5/B3 an'/.25/B3 ~/.25/D4 ~/.5/D4 ~/.5/B3 de-/.5/B3 fend/.5/B3 | you/1/A3 _/2
+Whe-/.25/B3 ther/.5/B3 you/.25/B3 | ~/.5/B3 are/1.5/B3 right/.25/D4 ~/.5/B3 or/.25/B3 ~/.5/B3 wrong/.5/A3 | ~/1/A3 _/2
+Some-/.25/D4 ~/.5/E4 one/.25/E4 | ~/.75/E4 to/.25/E4 o-/.25/E4 pen/.5/E4 each/.25/E4 ~/.25/E4 ~/.25/D4 and/.25/D4 e-/.25/D4 ~/.25/D4 very/.5/E4 door/.25/E4 | ~/2/F#4 ~/.5/D4 _/.25
+But/.25/D4 it/.25/D4 ain't/.75/D4 | me,/1/D4 ~/.5/A3 babe/.5/G3 ~/.5/G3 _/1
+
+[Chorus]
+No,/.5/G4 | ~/1/G4 no,/1/F#4 no,/.5/E4 ~/.5/D4 it/.25/D4 ain't/.75/D4 | me,/.75/D4 ~/.25/G3 ~/.75/G3 babe/.75/G3 _/.5
+It/.25/B3 ain't/.75/C4 | me/1/C4 you're/1/B3 look-/.75/A3 in'/.25/A3 ~/1/A3 | for,/.25/A3 ~/.75/G3 ~/.25/G3 babe/.75/G3 _/2 |
+
+[Interlude]
+_/4 | _/4 | _/4 |
+
+[Verse 2]
+_/3 Go/.25/A3 ~/.75/B3 | light-/.5/B3 ly/1/B3 _/1.5 from/.5/B3 the/.5/D4 | ledge,/.5/B3 ~/.5/A3 babe/1/A3 _/1.5
+Go/.5/B3 | ~/.5/B3 light-/.5/B3 ly/.5/D4 on/.5/B3 ~/1/B3 the/.5/A3 ground/.5/G3 | ~/1/G3 _/3 |
+_/3 I'm/.25/A3 ~/.75/B3 | not/.5/B3 the/1.5/B3 one/1/B3 you/.25/D4 ~/.5/B3 want,/.25/B3 | ~/.5/B3 ~/.5/A3 babe/1/A3 _/1
+I/.5/A3 will/.25/A3 on-/.25/B3 | ~/.25/B3 ly/.75/D4 ~/.75/D4 ~/.25/B3 let/1/B3 you/.25/B3 ~/.75/A3 | down/1/G3 _/3 |
+_/4 | _/3 You/.25/A3 ~/.5/B3 say/.25/B3 | ~/1/B3 you're/1/B3 look-/.25/B3 in'/.75/D4 ~/.5/D4 ~/.25/B3 for/.25/B3 | ~/.5/A3 some-/.5/A3 one/1/A3 _/1
+Who/.25/G3 will/.25/A3 pro-/.25/A3 ~/.25/B3 | ~/.5/B3 mise/.5/B3 ~/.5/B3 ne-/.25/D4 ver/.25/D4 ~/.5/D4 ~/.5/B3 to/.25/B3 ~/.5/A3 part/.25/A3 | ~/1/A3 _/2.5
+Some-/.5/B3 | one/1/B3 to/1/B3 close/.5/D4 ~/.5/B3 his/.25/B3 eyes/.75/B3 | ~/.5/A3 for/.25/A3 you/.25/A3 ~/.5/A3 _/2
+Some-/.5/B3 | one/1/B3 to/1/B3 close/.5/D4 ~/.5/B3 his/.25/B3 ~/.5/A3 heart/.25/A3 | ~/1/A3 _/2
+Some-/.25/D4 ~/.5/E4 one/.25/E4 | ~/.5/E4 who/.25/E4 will/.5/E4 die/.25/E4 ~/.25/E4 for/.75/D4 you/.25/D4 an'/.5/D4 more/.25/E4 ~/.5/E4 | ~/2/F#4 ~/.5/D4
+But/.5/D4 it/.25/D4 ain't/.75/D4 | me,/1/D4 ~/.5/G3 babe/.5/G3 ~/.5/G3 _/1
+
+[Chorus]
+No,/.25/F#4 ~/.25/G4 | ~/.5/G4 ~/.5/E4 no,/1/F#4 no,/.5/E4 ~/.5/D4 it/.25/D4 ain't/.75/D4 | me,/1/D4 ~/.5/G3 babe/.5/G3 ~/.5/G3 _/.5
+It/.25/B3 ain't/.75/C4 | me/1/C4 you're/.25/C4 ~/.75/B3 look-/.75/A3 in'/.25/A3 ~/.75/A3 for,/.25/A3 | ~/1/G3 babe/1/G3 _/2 |
+
+[Interlude]
+_/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 3]
+_/3 Go/.25/A3 ~/.75/B3 | melt/.75/B3 back/.25/B3 ~/1/B3 in/1/B3 the/.5/D4 night,/.5/B3 | ~/.5/B3 _/3.5 |
+Eve-/.5/B3 ry-/.25/B3 thing/.25/B3 ~/.5/B3 in-/.25/D4 ~/.25/B3 side/.5/B3 is/.5/B3 made/.25/B3 of/.75/A3 | stone/1/G3 _/3 |
+_/3 There's/.5/A3 ~/.5/B3 | noth-/.5/B3 ing/1/B3 _/.5 in/.5/B3 here/1.5/B3 | mov-/.5/B3 ing/.5/A3 ~/1/A3 _/1
+An'/.25/G3 ~/.75/A3 | a-/.5/B3 ny-/1.5/D4 way/.5/B3 I'm/.5/B3 not/.5/B3 a-/.25/A3 lone/.25/G3 | ~/1/G3 _/3 |
+_/3 You/1/A3 | say/1/B3 you're/1/B3 look-/.25/B3 in'/.75/D4 ~/.5/D4 for/.5/B3 | ~/.75/B3 ~/.25/A3 some-/.5/A3 one/.5/A3 _/1.25
+Who'll/.25/G3 pick/.25/G3 you/.25/G3 | up/.25/A3 each/.75/B3 _/.5 time/.5/D4 ~/.5/D4 ~/.25/B3 you/.25/B3 ~/.5/B3 fall/.5/A3 | ~/1/A3 _/2.5
+To/.5/A3 | gath-/.5/B3 er/1.5/B3 flo-/.25/D4 wers/.75/B3 ~/1/B3 | cons-/.25/A3 tant-/.25/A3 ly/1.5/A3 _/1
+An'/.5/B3 to/.25/B3 come/.25/B3 | ~/.5/B3 each/1.5/B3 time/.25/D4 ~/.75/B3 you/.5/B3 call/.5/A3 | ~/1/A3 _/2
+A/1/D4 | lov-/.5/E4 er/.5/E4 for/.25/E4 your/.5/E4 life/.25/E4 ~/.25/E4 ~/.25/D4 an'/.5/D4 noth-/.5/D4 ing/.5/E4 | more/2/F#4 ~/.5/D4 _/.25
+But/.25/D4 it/.25/D4 ain't/.75/D4 | me,/1/D4 ~/.5/A3 babe/.5/G3 ~/.5/G3 _/1
+
+[Chorus]
+No,/.5/G4 | ~/1/G4 no,/1/F#4 no,/.5/E4 ~/.5/D4 it/.25/D4 ain't/.75/D4 | me,/.75/D4 ~/.25/G3 ~/.75/G3 babe/.75/G3 _/.5
+It/.25/B3 ain't/.75/C4 | me/1/C4 you're/1/B3 look-/.75/A3 in'/.25/A3 ~/1/A3 | for,/.25/A3 ~/.75/G3 ~/.25/G3 babe/.75/G3 _/2 |
+
+[Outro]
+_/4 | _/4 | _/4 | _/4 | _/4 |

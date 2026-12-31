@@ -1,0 +1,37 @@
+# Into the Groove's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 9-16
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 17-24
+| Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm | Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm |
+# bars 25-32
+| Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm | Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm |
+# bars 33-40
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 41-48
+| Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm | Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm |
+# bars 49-56
+| Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm | Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm |
+# bars 57-64
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 65-72
+| - | Ab | Bb | Ab | Bb | Ab | Bb | Ab Ab Ab Gm |
+# bars 73-80
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 81-88
+| Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm | Cm Cm Cm Gm | Fm Fm Fm Gm | Cm Cm Cm Bb | Fm Fm Fm Gm |
+# bars 89-96
+| Bb | Ab | Bb | Ab | Bb | Ab | Bb | Ab Ab Ab Gm |
+# bars 97-104
+| Bb | Ab | Bb | Ab | Bb | Ab | Bb | Ab Ab Ab Gm |
+# bars 105-112
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 113-120
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 121-128
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |
+# bars 129-136
+| Cm | Ab Fm | Cm | Ab Bb | Cm | Ab Fm | Cm | Ab Bb |

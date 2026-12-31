@@ -1,0 +1,33 @@
+# Believe's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 9-16
+| F# | - | F#maj7 | - | B | - | C# | - |
+# bars 17-24
+| F# | - | A#m7 | - | B | - | C# | - |
+# bars 25-32
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 33-40
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 41-48
+| F# | - | F#maj7 | - | B | - | C# | - |
+# bars 49-56
+| F# | - | A#m7 | - | B | - | C# | - |
+# bars 57-64
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 65-72
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 73-80
+| - | - | C# | - | D#m | - | C# | - |
+# bars 81-88
+| B | - | C# | - | B | G#m7 | C# | - |
+# bars 89-96
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 97-104
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 105-112
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |
+# bars 113-120
+| F# | C# | G#m7 | B | F# | A#m7 | G#m7 | D#m |

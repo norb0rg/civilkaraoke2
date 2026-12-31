@@ -1,0 +1,77 @@
+# It Ain't Me Babe, read by hand from input/lyrics chords.pdf on 2026-12-31. Each chord is put in the bar where the
+# word under it is sung. In the intro and the instrumental parts the page does not say how long each chord lasts, so the
+# lengths there follow the verses.
+
+[Intro]
+# bars 1-2
+| G C | G |
+
+[Verse 1]
+# bars 3-6
+| G | Dadd11 | C | Dadd11 D7 |
+# bars 7-10
+| G | - | Dadd11 | C |
+# bars 11-14
+| Dadd11 D7 | G | - | Bmadd11/F# |
+# bars 15-18
+| Am | Bmadd11/F# | Am | Bmadd11/F# |
+# bars 19-22
+| Am | Bmadd11/F# | Am | C/G |
+# bars 23-24
+| D/A | G |
+
+[Chorus]
+# bars 25-28
+| C/G D/A | G | C/G D/A | G |
+
+[Interlude]
+# bars 29-31
+| Dadd11 C | D/A G | C/G G |
+
+[Verse 2]
+# bars 32-35
+| - | Dadd11 | C7 C | Dadd11 D7 |
+# bars 36-39
+| G C | G | Dadd11 | C |
+# bars 40-43
+| Dadd11 | G C | G | - |
+# bars 44-47
+| Bmadd11/F# | Am | Bmadd11/F# | Am |
+# bars 48-51
+| Bmadd11/F# | Am | Bmadd11/F# | Am |
+# bars 52-54
+| C/G | D/A D7 | G |
+
+[Chorus]
+# bars 55-58
+| C/G D/A | G | C/G D/A | G |
+
+[Interlude]
+# bars 59-62
+| Dadd11 | C | Dadd11 D7 | G C |
+# bars 63-63
+| G |
+
+[Verse 3]
+# bars 64-67
+| - | Dadd11 | C | Dadd11 D7 |
+# bars 68-71
+| G | - | Dadd11 | C |
+# bars 72-75
+| Dadd11 D7 | G | - | Bmadd11/F# |
+# bars 76-79
+| Am | Bmadd11/F# | Am | Bmadd11/F# |
+# bars 80-83
+| Am | Bmadd11/F# | Am | C/G |
+# bars 84-85
+| D/A | G |
+
+[Chorus]
+# bars 86-89
+| C/G D/A | G | C D | G |
+
+[Outro]
+# bars 90-93
+| Dadd11 | C | Dadd11 D7 | G |
+# bars 94-94
+| - |

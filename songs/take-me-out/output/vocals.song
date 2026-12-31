@@ -1,0 +1,69 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Take Me Out, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The fast opening ("So if you're lonely", 143 beats a minute) and the slowing down after it are LEFT OUT, because the tempo changes there and a chart has one tempo.
+# Bar 1 here is bar 38 of the sheet, where the main riff starts at 107: add 37 to a bar number here to find it in vocals.pdf.
+# The words of bars 21-23, 43-45 and 63-69 are cut off in vocals.pdf and come from the chords page.
+# The chords page lists the riff's chords without bar lines: two bars of Em, one of Am, one of Bm, as under the sung lines.
+# a drum on every beat, as the riff wants
+title: Take Me Out
+artist: Franz Ferdinand
+bpm: 107
+time: 4/4
+bars: 75
+beat: disco
+key: Em
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/.5 I/.5/G4 say/.5/E4 _/.5 don't/.5/D4 you/.25/D4 know/1/E4 _/.25 |
+_/.5 You/.5/G4 say/.5/E4 _/.5 you/.5/D4 don't/.25/D4 know/1/E4 _/.25 |
+_/.5 I/.5/G4 say,/1/E4 _/2 | _/2 take/.5/D4 _/.5 me/.5/D4 out!/.5/E4 | ~/.25/E4 _/.25
+I/.5/G4 say/.5/E4 _/.5 you/.5/D4 don't/.25/D4 show/1/E4 _/.25 |
+_/.5 Don't/.5/G4 move,/.5/E4 _/.5 tide/.5/D4 is/.25/D4 low/1/E4 _/.25 |
+_/.5 I/.5/G4 say,/2/E4 _/1 | _/2 take/.5/D4 _/.5 me/.5/D4 out!/.5/E4 | ~/1/E4
+
+[Solo]
+_/3 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/.5 I/.5/G4 say/.5/E4 _/.5 you/.5/D4 don't/.25/D4 know/1/E4 _/.25 |
+_/.5 You/.5/G4 say/.5/E4 _/.5 you/.5/D4 don't/.25/D4 know/1/E4 _/.25 |
+_/.5 I/.5/G4 say,/1/E4 _/2 | _/2 take/.5/D4 _/.5 me/.5/D4 out!/.5/E4 | ~/.25/E4
+If/.25/E4 I/.5/G4 move/.5/E4 _/.5 this/.5/D4 could/.25/D4 die/1/E4 _/.25 |
+_/.5 Eyes/.5/G4 move/.5/E4 _/.5 this/.5/D4 can/.25/D4 die/1/E4 _/.25 |
+_/.5 I/.5/G4 want/.5/E4 _/.5 you/1/E4 _/1 | _/1.5 to/.5/D4 take/.5/D4 _/.5 me/.5/D4 out/.5/E4 | ~/1/E4 _/3 | _/4 |
+
+[Bridge]
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/E4 here/1.25/E4 _/2 |
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/A3 here/1.25/A3 _/2 |
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/E4 here/1.25/E4 _/2 |
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/A3 here/1.25/A3 _/1 with/1/G3 | you/1/E3
+
+[Solo]
+_/3 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/.5 I/.5/G4 say/.5/E4 _/.5 don't/.5/D4 you/.25/D4 know/1/E4 _/.25 |
+_/.5 You/.5/G4 say/.5/E4 _/.5 you/.5/D4 don't/.25/D4 know/1/E4 _/.25 |
+_/.5 I/.5/G4 say,/1/E4 _/2 | _/2 take/.5/D4 _/.5 me/.5/D4 out!/.5/E4 | ~/.25/E4
+If/.25/E4 I/.5/G4 wane/.5/E4 _/.5 this/.5/D4 could/.25/D4 die/1/E4 _/.25 |
+_/.5 I/.5/G4 wait/.5/E4 _/.5 this/.5/D4 could/.25/D4 die/1/E4 _/.25 |
+_/.5 I/.5/G4 want/.5/E4 _/.5 you/1/E4 _/1 | _/1.5 to/.5/D4 take/.5/D4 _/.5 me/.5/D4 out/.5/E4 | ~/.25/E4
+If/.25/E4 I/.5/G4 move/.5/E4 _/.5 this/.5/D4 could/.25/D4 die/1/E4 _/.25 |
+_/.5 Eyes/.5/G4 move/.5/E4 _/.5 this/.5/D4 can/.25/D4 die/1/E4 _/.25 |
+_/.5 Come/.5/E4 on,/3/E4 | _/2 take/.5/D4 _/.5 me/.5/D4 out/.5/E4 | ~/1/E4
+
+[Solo]
+_/3 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Bridge]
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/E4 here/1.25/E4 _/2 |
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/A3 here/1.25/A3 _/2 |
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/E4 here/1.25/E4 _/2 |
+I/1/A3 know/1/B3 I/1/C4 won't/.5/D4 be/.5/D4 | leav-/.5/E4 ing/.25/A3 here/1.25/A3 _/1 with/1/G3 | you/1/E3
+
+[Outro]
+_/3 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |

@@ -1,0 +1,81 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Suspicious Minds, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# LEFT OUT: the slow part ("Oh let our love survive", bars 51-62 of the sheet), because the tempo falls from 116 to 72 there and a chart has one tempo.
+# Bars 1-50 here are bars 1-50 of the sheet; from bar 51 on, add 12 to find a bar in vocals.pdf.
+# The sheet moves between 114 and 118 beats a minute outside that part; 116 is used all through.
+# Bar 50 has B on the chords page, which leads into the part that is left out. D is used instead, as at the end of the first chorus.
+# Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+title: Suspicious Minds
+artist: Elvis Presley
+bpm: 116
+time: 4/4
+bars: 116
+beat: rock
+key: G
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 |
+
+[Verse 1]
+_/1.5 We're/.5/B3 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1.5 Be-/.5/D4 cause/.5/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/.5/C4 _/.5 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/4 | _/2 Why/.5/B3 can't/.5/C4 you/.5/A3 see/.5/B3
+| _/4 | _/1 What/.5/C4 you're/.5/C4 do-/.5/C4 ing/.5/D4 to/.5/B3 me/.5/C4
+| _/4 | _/1 When/.5/D4 you/.5/D4 don't/.5/D4 be-/1/D4 lieve/.5/D4 | ~/.5/C4 a/1/C4 word/.5/C4 ~/.5/B3 I/1/B3 say?/.5/B3 | ~/2/A3 _/2
+| _/4 |
+
+[Chorus]
+_/2 We/.5/E4 can't/.75/F#4 go/.75/G4 | on/.5/G4 ~/.5/D4 to-/.5/D4 ge-/.5/D4 ~/.5/B3 ther/.5/B3 _/1
+| _/1 With/.5/B3 sus-/.5/B3 pi-/.5/D4 cious/1/A3 minds/.5/G3
+| _/4 | _/1 And/1/E4 we/.5/F#4 can't/1/G4 build/.5/G4 | ~/.5/D4 our/1/D4 dreams/1.5/B3 _/1
+| _/1 On/.5/G3 sus-/.5/G3 pi-/.5/G3 cious/.5/A3 _/1 | minds/1.25/B3 ~/.25/C4 ~/.25/B3 ~/1.25/A3 _/1
+|
+
+[Verse 2]
+_/.5 So,/.5/B3 if/.5/B3 an/.5/B3 old/.5/B3 friend/.5/C4 I/.5/A3 know/.5/B3
+| _/4 | _/.5 Stops/.5/C4 by/.5/C4 to/.5/C4 say/.5/C4 hel-/1/D4 lo/.5/C4
+| _/4 | _/1 Would/.5/D4 I/1/D4 still/1/D4 see/.5/D4 | ~/.5/C4 sus-/1/C4 pi-/1/C4 cion/1/D4 in/.5/C4 | ~/.5/B3 your/.5/B3 ~/.5/A3 eyes?/.5/B3 ~/.5/A3 ~/.5/G3 _/1
+| _/4 | _/1 Here/.5/B3 we/.5/B3 go/.5/B3 a-/1/C4 gain/.5/B3
+| _/4 | _/1 As-/.5/C4 king/.5/C4 where/.5/C4 I've/1/D4 been/.5/C4
+| _/4 | _/2 You/.5/D4 can't/1/D4 see/.5/D4 | the/.5/D4 tears/1/C4 are/.5/C4 real,/.75/C4 I'm/.75/B3 cry-/.5/B3 | ~/.5/B3 ing/1.5/A3 _/2
+| _/4 |
+
+[Chorus]
+_/1 We/1/E4 can't/.5/F#4 go/1/G4 on/.5/G4 | ~/1/D4 to-/.5/D4 ge-/.5/D4 ~/.5/B3 ther/.5/B3 _/1
+| _/1 With/.5/B3 sus-/.5/B3 pi-/.5/D4 cious/1/A3 minds/.5/G3 | ~/1/G3 _/3
+| _/1 And/1/E4 we/.5/F#4 can't/1/G4 build/.5/G4 | ~/.5/D4 our/1/D4 dreams/1.5/B3 _/1
+| _/1 On/.5/G3 sus-/.5/G3 pi-/.5/G3 cious/.5/A3 _/1 | minds/1.5/B3 ~/1.5/A3 _/1
+|
+
+[Verse 3]
+_/1.5 We're/.5/B3 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1 Be-/.5/D4 cause/1/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/1/C4 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/4 | _/2 Why/.5/B3 can't/.5/C4 you/.5/A3 see/.5/B3
+| _/4 | _/1 What/.5/C4 you're/.5/C4 do-/.5/C4 ing/.5/D4 to/.5/B3 me/.5/C4
+| _/4 | _/1 When/.5/D4 you/.5/D4 don't/.5/D4 be-/1/D4 lieve/.5/D4 | ~/.5/C4 a/1/C4 word/1/C4 I/1/D4 say?/.5/C4 | ~/1/B3 _/3
+| _/1.5 Well,/.5/D3 don't/.5/E3 you/.5/G3 know/.5/G3 I'm/.5/E3 |
+
+[Outro]
+_/2 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1 Be-/.5/D4 cause/1/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/1/C4 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/1.5 Well,/.5/D3 don't/.5/E3 you/.5/G3 know/.5/G3 I'm/.5/E3 | _/2 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1 Be-/.5/D4 cause/1/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/1/C4 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/1.5 Well,/.5/D3 don't/.5/E3 you/.5/G3 know/.5/G3 I'm/.5/E3 | _/2 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1 Be-/.5/D4 cause/1/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/1/C4 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/1.5 Well,/.5/D3 don't/.5/E3 you/.5/G3 know/.5/G3 I'm/.5/E3 | _/2 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1 Be-/.5/D4 cause/1/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/1/C4 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/1.5 Well,/.5/D3 don't/.5/E3 you/.5/G3 know/.5/G3 I'm/.5/E3 | _/2 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1 Be-/.5/D4 cause/1/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/1/C4 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/1.5 Well,/.5/D3 don't/.5/E3 you/.5/G3 know/.5/G3 I'm/.5/E3 | _/2 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 | _/1.5 I/.5/C4 can't/.5/C4 walk/1/D4 out/.5/C4 | ~/1/C4 _/3
+| _/1 Be-/.5/D4 cause/1/D4 I/1/D4 love/.5/D4 | ~/.5/C4 you/1/C4 too/1/C4 much/1/D4 ba-/.5/C4 | ~/.5/B3 by/.5/B3 ~/.5/A3 ~/.5/G3 _/2
+| _/1.5 Well,/.5/D3 don't/.5/E3 you/.5/G3 know/.5/G3 I'm/.5/E3 | _/2 caught/.5/B3 in/.5/C4 a/.5/A3 trap/.5/B3
+| _/4 |

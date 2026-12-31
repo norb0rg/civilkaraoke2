@@ -1,0 +1,102 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Valerie, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Quick slides on one word are written as held notes, the shortest ones left out. Bends are written as the note they reach.
+# Where two syllables share one printed note, the note is split. Words cut off in vocals.pdf come from the chords page.
+title: Valerie
+artist: Mark Ronson feat. Amy Winehouse
+bpm: 106
+time: 4/4
+bars: 96
+beat: rock
+key: Eb
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/3 Well/.5/A#3 some-/.5/C4 |
+
+[Verse 1]
+times/.5/D#4 _/.5 I/.5/D#4 go/.5/C4 out/1/D#4 by/.25/D#4 my-/.5/D#4 self/.25/C4 | ~/.5/C4 _/1
+And/.25/D#4 I/.5/C4 look/.25/D#4 a-/.5/C4 cross/.5/D#4 the/.25/D#4 wa-/.25/C4 | ~/.5/C4 ter/1/D#4 ~/.5/F4 _/2
+| _/3 And/.5/C4 I/.5/C4 | think/.5/D#4 of/.5/C4 all/.5/D#4 the/.25/C4 things,/.75/D#4 _/.5
+what/.5/F4 you're/.25/F4 do-/.25/C4 | ~/.25/C4 ing/.25/C4 _/.25
+And/.25/A#3 in/.25/A#3 my/.5/C4 head/.5/D#4 I/.25/F4 ~/.25/G4 _/.25 paint/.5/G4 a/.25/G4 pic-/.25/G4 | ~/.25/G4 ~/.25/F4 ture/1/F4 ~/.5/G4 _/2
+| _/3.5 'Cause/.5/A#3 |
+
+[Pre-Chorus]
+since/.5/C4 I've/.5/D#4 come/.5/D#4 on/.25/C4 home,/.25/D#4 ~/.25/C4 _/.75
+Well/.5/D#4 my/.25/F4 bo-/.25/A#3 | ~/.5/C4 dy's/.5/A#3 been/.5/A#3 a/.25/G3 mess/.5/A#3 ~/.25/C4 _/.5
+And/.25/A#3 I've/.5/A#3 missed/.25/C4 | ~/.5/C4 your/.5/D#4 gin-/.5/D#4 ger/.25/C4 hair/.25/D#4 _/1
+And/.5/D#4 the/.25/F4 way/.25/A#3 | ~/.5/C4 you/.5/A#3 like/.5/A#3 to/.25/G3 dress/.5/A#3 ~/.25/C4 _/1.5
+| _/.25 Won't/.25/C4 ~/.25/D#4 you/.25/C4 come/.5/D#4 on/.25/D#4 o-/.5/D#4 ver/.5/C4 _/1.25
+| _/.5 Stop/.25/G4 _/.25 ma-/.5/G4 king/.25/G4 a/.25/F4 fool/.5/G4 ~/.5/F4 out/.5/G4 of/.25/G4 me/.25/G4 | ~/.5/G4 ~/.5/F4 ~/1/G4 _/2
+| Why/.25/F4 don't/.5/G4 you/.25/G4 come/.25/G4 on/.5/G4 o-/.5/G4 ver/.25/F4 ~/.5/G4
+Va-/.25/F4 ~/.25/G4 ~/.25/F4 ~/.25/G4 | ~/.25/F4 ~/1/G4
+
+[Chorus]
+le-/.25/D#4 rie?/.75/D#4 ~/.25/C4 ~/.25/A#3 _/1.25
+| _/3 Va-/.5/G4 le-/.25/G4 rie/.25/F4 | ~/.5/G4 ~/.5/F4 ~/1/G4 _/2
+| _/3 Va-/.5/G4 ~/.5/F4 | ~/.25/G4 ~/1/F4 le-/.25/D#4 rie/.75/D#4 ~/.25/C4 ~/.25/A#3 _/1.25
+| _/3 Va-/.5/G4 le-/.25/G4 rie/.25/F4 | ~/.5/G4 ~/.5/F4 ~/1/G4 _/2
+| _/3 Did/.5/A#3 you/.5/C4 |
+
+[Verse 2]
+have/.5/D#4 to/.5/C4 go/.5/F4 to/.25/C4 jail,/.75/C4 _/1
+Put/.25/A#3 your/.25/C4 | house/.5/D#4 on/.25/C4 a/.25/C4 up/.25/F4 _/.25 for/.25/C4 sale,/.75/C4
+did/.333/D#4 you/.167/D#4 get/.25/D#4 a/.25/D#4 good/.5/F4 | law-/.5/C4 ~/.5/D#4 yer?/.5/F4 ~/1/G4 _/1.5
+| _/3 I/.5/A#3 hope/.25/C4 you/.25/C4 | did-/.5/D#4 n't/.5/C4 catch/.5/F4 a/.25/C4 tan,/.75/C4 _/1
+I/.25/A#3 hope/.125/C4 you'll/.125/C4 | find/1/D#4 the/.25/D#4 right/.5/F4 man/.5/G4 who'll/.25/F4 ~/.5/G4 fix/.5/A#4 it/.5/G4 | for/1/G4 ya/.5/F4 ~/2/G4 _/.5
+| _/3 Are/.5/D#4 you/.5/C4 | shop-/.5/D#4 ping/.5/C4 a-/.5/D#4 ny-/.25/F4 where,/.75/G4 _/.75
+Changed/.5/D#4 the/.25/C4 | co-/.25/D#4 lor/.75/C4 of/.5/D#4 your/.25/F4 hair,/.75/G4 _/1
+are/.5/F4 | ~/1/F4 you/.5/F4 bu-/.25/F4 sy?/.25/F4 _/2
+| _/3.25 And/.25/C4 did/.25/D#4 you/.25/C4 | have/.5/D#4 to/.25/C4 pay/.5/D#4 that/.5/F4 fine/.75/G4 _/.75
+If/.25/C4 you/.25/D#4 were/.25/C4 | dod-/.5/D#4 ging/.5/C4 all/.5/D#4 the/.25/F4 time,/.5/G4 are/.25/F4 you/.5/G4 ~/.5/A#4 still/.5/A#4 | diz-/1/G4 zy?/.5/F4 ~/.5/G4 _/2
+| _/4 |
+
+[Pre-Chorus]
+'Cause/.25/C4 since/.25/C4 I've/.5/D#4 come/.5/D#4 on/.25/C4 home,/.25/D#4 ~/.25/C4 _/.75
+Well/.5/D#4 my/.25/F4 bo-/.25/A#3 | ~/.5/C4 dy's/.5/A#3 been/.5/A#3 a/.25/G3 mess/.5/A#3 ~/.25/C4 _/.5
+And/.25/A#3 I've/.5/A#3 missed/.25/C4 | ~/.5/C4 your/.5/D#4 gin-/.5/D#4 ger/.25/C4 hair/.25/D#4 _/1
+And/.5/D#4 the/.25/F4 way/.25/A#3 | ~/.5/C4 you/.5/A#3 like/.5/A#3 to/.25/G3 dress/.75/A#3 ~/.25/C4 _/1.25
+| _/.5 Won't/.25/D#4 you/.25/C4 come/.25/D#4 on/.5/D#4 o-/.5/D#4 ver/.5/C4 _/1.25
+| _/.5 Stop/.25/G4 _/.25 ma-/.5/G4 king/.25/G4 a/.25/F4 fool/.5/G4 ~/.5/F4 out/.5/G4 of/.25/G4 me/.25/G4 | ~/.5/G4 ~/.5/F4 ~/1.5/G4 _/1.5
+| Why/.25/F4 don't/.5/G4 you/.25/G4 come/.25/G4 on/.5/G4 o-/.5/G4 ver/.25/F4 ~/.5/G4
+Va-/.25/F4 ~/.25/G4 ~/.25/F4 ~/.25/G4 | ~/.25/F4 ~/1/G4
+
+[Chorus]
+le-/.25/D#4 rie?/.75/D#4 ~/.25/C4 ~/.25/A#3 _/1.25
+| _/3 Va-/.5/G4 le-/.25/G4 rie/.25/F4 | ~/.5/G4 ~/.5/F4 ~/1/G4 _/2
+| _/3 Va-/.75/G4 ~/.25/F4 | ~/1.25/F4 le-/.25/D#4 rie/.75/D#4 ~/.25/C4 ~/.25/A#3 _/1.25
+| _/3 Va-/.5/G4 le-/.25/G4 rie/.25/F4 | ~/.5/G4 ~/.5/F4 ~/1.5/G4 _/1.5
+| _/3 Well/.5/A#3 some-/.5/C4 |
+
+[Verse 3]
+times/.5/D#4 _/.5 I/.25/D#4 go/.5/C4 out/1/D#4 by/.25/D#4 my-/.75/D#4 self/.25/C4 | ~/.5/C4 _/1
+And/.25/D#4 I/.5/C4 look/.5/D#4 a-/.25/C4 cross/.5/D#4 the/.5/D#4 | wa-/.5/C4 ter/1/D#4 ~/.5/F4 _/2
+| _/3 And/.5/C4 I/.5/C4 | think/.5/D#4 of/.5/C4 all/.5/D#4 the/.25/C4 things,/.75/D#4 _/.5
+what/.5/F4 you're/.25/F4 do-/.25/C4 | ~/.25/C4 ing/.25/C4 _/.25
+And/.25/A#3 in/.25/A#3 my/.5/C4 head/.5/D#4 I/.25/F4 ~/.25/G4 _/.25 paint/.5/G4 a/.25/G4 pic-/.25/G4 | ~/.25/G4 ~/.25/F4 ture/1/F4 ~/.5/G4 _/2
+| _/3.75 'Cause/.25/A#3 |
+
+[Pre-Chorus]
+since/.5/C4 I've/.5/D#4 come/.5/D#4 on/.25/C4 home,/.25/D#4 ~/.25/C4 _/.75
+Well/.5/D#4 my/.25/F4 bo-/.25/A#3 | ~/.5/C4 dy's/.5/A#3 been/.5/A#3 a/.25/G3 mess/.5/A#3 ~/.25/C4 _/.5
+And/.25/A#3 I've/.5/A#3 missed/.25/C4 | ~/.5/C4 your/.5/D#4 gin-/.5/D#4 ger/.25/C4 hair/.25/D#4 _/1
+And/.5/D#4 the/.25/F4 way/.25/A#3 | ~/.5/C4 you/.5/A#3 like/.5/A#3 to/.25/G3 dress/.75/A#3 ~/.25/C4 _/1.25
+| _/.25 Won't/.25/C4 ~/.25/D#4 you/.25/C4 come/.25/D#4 on/.5/D#4 o-/.5/D#4 ver/.5/C4 _/1.25
+| _/.5 Stop/.25/G4 _/.25 ma-/.5/G4 king/.25/G4 a/.25/F4 fool/.5/G4 ~/.5/F4 out/.5/G4 of/.25/G4 me/.25/G4 | ~/.5/G4 ~/.5/F4 ~/1.5/G4 _/1.5
+| Why/.25/F4 don't/.5/G4 you/.25/G4 come/.25/G4 on/.5/G4 o-/.5/G4 ver/.25/F4 ~/.5/G4
+Va-/.25/F4 ~/.25/G4 ~/.25/F4 ~/.25/G4 | ~/.25/F4
+
+[Chorus]
+le-/.25/D#4 rie?/.5/D#4 _/3
+| _/3 Va-/.5/G4 le-/.25/G4 rie/.25/F4 | ~/.5/G4 ~/.5/F4 ~/1.5/G4 _/1.5
+| _/3 Va-/.75/G4 ~/.25/F4 | ~/1.25/F4 le-/.25/D#4 rie/.75/D#4 ~/.25/C4 ~/.25/A#3 _/1.25
+| _/3 Va-/.5/G4 le-/.25/G4 rie/.25/F4 | ~/.5/G4 ~/.5/F4 ~/1/G4 _/2
+| _/2 Va-/.5/D#4 ~/.5/C4 ~/1/F4 |
+
+[Outro]
+le-/1/C4 ~/.5/A#3 rie/2.5/C4
+| _/3 Va-/.5/A#3 le-/.25/C4 rie/.25/D#4 | ~/.25/D#4 ~/.25/D4 ~/.25/C4 ~/.25/D4 ~/3/D#4
+| _/3.25 Va-/.25/C4 le-/.25/D#4 ~/.25/F4 | rie/.25/G4 ~/.25/F4 ~/.25/D#4 ~/.25/F4 ~/3/G4
+| _/2.5 Va-/.5/A#3 le-/1/A#4 | rie/.5/A#4 ~/.25/G#4 ~/.25/G4 ~/2/F4 _/.5
+Why/.5/D#4 | don't/.5/C4 you/.5/C4 come/.5/D#4 on/.5/F4 o-/.5/G4 ver/.5/F4 Va-/1/D#4 | ~/.5/D4 le-/.5/D4 ~/.5/D#4 ~/.5/D4 rie?/.75/C4 ~/1.25/A#3 | _/4 | _/4 |

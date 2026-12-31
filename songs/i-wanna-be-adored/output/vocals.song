@@ -1,0 +1,72 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# I Wanna Be Adored, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# SHORTENED: the sheet has 32 bars before the first word. The first 24 are left out, so bar 1 here is bar 25 of the sheet: add 24 to find a bar in vocals.pdf.
+# The sheet slows from 110 to 95 over the last four bars; a chart has one tempo, so it stays at 110.
+# Long stretched words ("adoooored") are written once and held. Words cut off in vocals.pdf come from the chords page.
+title: I Wanna Be Adored
+artist: The Stone Roses
+bpm: 110
+time: 4/4
+bars: 86
+beat: rock
+key: G
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/1 I/.5/G3 don't/1/D4 have/1.5/B3 | ~/1/B3 to/.5/G3 sell/1/D4 my/1/C4 soul/.5/B3 | ~/3/B3 _/.5
+He's/.5/B3 | al-/.5/C4 rea-/.5/B3 dy/.5/B3 in/1/A3 me/1.5/B3
+| _/1 I/.5/G3 don't/1/D4 need/1.5/B3 | ~/1/B3 to/.5/E4 sell/1/D4 my/1/C4 soul/.5/B3 | ~/3/B3 _/.5
+He's/.5/B3 | al-/.5/C4 rea-/.5/B3 dy/.5/B3 in/1/D4 me/1.5/B3
+|
+
+[Chorus]
+_/4 | _/.5 I/.5/E4 want/.5/D4 to/.5/D4 be/.5/B3 a-/1/C4 dored/.5/B3 | ~/4/B3 | ~/1/B3 _/3
+| _/4 | _/.5 I/.5/E4 want/.5/D4 to/.5/D4 be/.5/B3 a-/1/C4 dored/.5/B3 | ~/4/B3 | ~/1/B3 _/3
+| _/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+_/1 I/.5/G3 don't/1/D4 have/1.5/B3 | ~/1/B3 to/.5/G3 sell/1/D4 my/1/C4 soul/.5/B3 | ~/3/B3 _/.5
+He's/.5/B3 | al-/.5/C4 rea-/.5/B3 dy/.5/B3 in/1/A3 me/1.5/B3
+| _/1 I/.5/G3 don't/1/D4 need/1.5/B3 | ~/1/B3 to/.5/E4 sell/1/D4 my/1/C4 soul/.5/B3 | ~/3/B3 _/.5
+He's/.5/B3 | al-/.5/C4 rea-/.5/B3 dy/.5/B3 in/1/D4 me/1.5/B3
+|
+
+[Chorus]
+_/4 | _/.5 I/.5/D4 want/.5/D4 to/.5/D4 be/.5/D4 a-/1/D4 dored/.5/F#4 | ~/.5/F#4 ~/3.5/E4 | ~/3.5/E4 ~/.5/D4 | ~/.5/D4 ~/3.5/B3
+| _/.5 I/.5/D4 want/.5/D4 to/.5/D4 be/.5/D4 a-/1/D4 dored/.5/F#4 | ~/2/F#4 ~/2/E4 | ~/4/E4
+|
+
+[Bridge]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/3.5 A-/.5/C4 | dored/4/D4 | ~/3.5/D4 ~/.5/C4 | ~/4/D4
+| _/4 |
+
+[Chorus]
+_/4 | _/.5 I/.5/D4 want/.5/D4 to/.5/D4 be/.5/D4 a-/1/D4 dored/.5/F#4 | ~/.5/F#4 ~/3.5/E4 | ~/2.5/E4
+You/.5/D4 a-/.5/E4 dore/.5/E4 | ~/.5/E4
+
+[Interlude]
+me/3.5/D4 | ~/1/D4 _/1.5
+You/.5/B3 a-/.5/C4 dore/.5/C4 | ~/.5/C4 me/3.5/B3 | ~/1/B3 _/1.5
+You/.5/B3 a-/.5/C4 dore/.5/C4 | ~/.5/C4 me/1/B3
+I/.5/C4 want/.5/C4 to/.5/B3 _/.5
+I/.5/C4 | want/.5/C4 to/.5/B3 _/.5
+I/.5/C4 want/.5/C4 to/.5/B3 be/.5/A3 a-/.5/B3 | dored/1/B3 _/.5
+I/.5/C4 want/.5/C4 to/.5/B3 _/.5
+I/.5/C4 | want/.5/C4 to/.5/B3 _/.5
+I/.5/C4 want/.5/C4 to/.5/B3 be/.5/A3 a-/.5/B3 | dored/1/B3 _/.5
+I/.5/C4 want/.5/C4 to/.5/B3
+I/.5/C4 want/.5/C4 | ~/.5/C4 to/.5/B3
+I/.5/C4 want/1/C4 to/.5/B3 be/.5/A3 a-/.5/B3 | dored/1/B3 _/.5
+I/.5/C4 want/.5/C4 to/.5/B3 _/.5
+I/.5/C4 | want/.5/C4 to/.5/B3 _/.5
+I/.5/C4 want/.5/C4 to/.5/B3 be/.5/A3 a-/.5/B3 |
+
+[Solo]
+dored/4/B3 | ~/4/B3
+| _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Outro]
+_/4 | _/.5 I/.5/E4 want/.5/D4 to/.5/D4 be/.5/B3 a-/1/C4 dored/.5/B3 | ~/4/B3 | ~/4/B3 |

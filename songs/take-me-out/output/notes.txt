@@ -1,0 +1,92 @@
+// Take Me Out, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The fast opening ("So if you're lonely", 143 beats a minute) and the slowing down after it are LEFT OUT, because the tempo changes there and a chart has one tempo.
+// Bar 1 here is bar 38 of the sheet, where the main riff starts at 107: add 37 to a bar number here to find it in vocals.pdf.
+// The words of bars 21-23, 43-45 and 63-69 are cut off in vocals.pdf and come from the chords page.
+// The chords page lists the riff's chords without bar lines: two bars of Em, one of Am, one of Bm, as under the sung lines.
+title: Take Me Out
+artist: Franz Ferdinand
+bpm: 107
+key: Em
+// a drum on every beat, as the riff wants
+beat: disco
+chords: Em Em Am Bm Em Em Am Bm Em Em Am Bm Em Em Am Bm
+chords: Em Em Am Bm Em Em Am Bm Em Em Am Bm Em Em
+chords: Am C+D Am C+D Am C+D Am C+D Em Em Am Bm
+chords: Em Em Am Bm Em Em Am Bm Em Em Am Bm
+chords: Em Em Am Bm Em Em Am C+D Am C+D Am C+D Am C+D
+chords: Em Em Em Em Em Em Em
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 r:4
+6 r:4
+7 r:4
+8 r:4
+9 #Chorus r:.5 I:G4:.5 say:E4:.5 r:.5 don't:D4:.5 you:D4:.25 know:E4:1 r:.25
+10 / r:.5 You:G4:.5 say:E4:.5 r:.5 you:D4:.5 don't:D4:.25 know:E4:1 r:.25
+11 / r:.5 I:G4:.5 say,:E4:1 r:2
+12 r:2 take:D4:.5 r:.5 me:D4:.5 out!:E4:.5
+13 ~:E4:.25 r:.25 / I:G4:.5 say:E4:.5 r:.5 you:D4:.5 don't:D4:.25 show:E4:1 r:.25
+14 / r:.5 Don't:G4:.5 move,:E4:.5 r:.5 tide:D4:.5 is:D4:.25 low:E4:1 r:.25
+15 / r:.5 I:G4:.5 say,:E4:2 r:1
+16 r:2 take:D4:.5 r:.5 me:D4:.5 out!:E4:.5
+17 ~:E4:1 #Solo r:3
+18 r:4
+19 r:4
+20 r:4
+21 #Chorus r:.5 I:G4:.5 say:E4:.5 r:.5 you:D4:.5 don't:D4:.25 know:E4:1 r:.25
+22 / r:.5 You:G4:.5 say:E4:.5 r:.5 you:D4:.5 don't:D4:.25 know:E4:1 r:.25
+23 / r:.5 I:G4:.5 say,:E4:1 r:2
+24 r:2 take:D4:.5 r:.5 me:D4:.5 out!:E4:.5
+25 ~:E4:.25 / If:E4:.25 I:G4:.5 move:E4:.5 r:.5 this:D4:.5 could:D4:.25 die:E4:1 r:.25
+26 / r:.5 Eyes:G4:.5 move:E4:.5 r:.5 this:D4:.5 can:D4:.25 die:E4:1 r:.25
+27 / r:.5 I:G4:.5 want:E4:.5 r:.5 you:E4:1 r:1
+28 r:1.5 to:D4:.5 take:D4:.5 r:.5 me:D4:.5 out:E4:.5
+29 ~:E4:1 r:3
+30 r:4
+31 #Bridge I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+32 leav-:E4:.5 ing:E4:.25 here:E4:1.25 r:2
+33 / I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+34 leav-:E4:.5 ing:A3:.25 here:A3:1.25 r:2
+35 / I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+36 leav-:E4:.5 ing:E4:.25 here:E4:1.25 r:2
+37 / I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+38 leav-:E4:.5 ing:A3:.25 here:A3:1.25 r:1 with:G3:1
+39 you:E3:1 #Solo r:3
+40 r:4
+41 r:4
+42 r:4
+43 #Chorus r:.5 I:G4:.5 say:E4:.5 r:.5 don't:D4:.5 you:D4:.25 know:E4:1 r:.25
+44 / r:.5 You:G4:.5 say:E4:.5 r:.5 you:D4:.5 don't:D4:.25 know:E4:1 r:.25
+45 / r:.5 I:G4:.5 say,:E4:1 r:2
+46 r:2 take:D4:.5 r:.5 me:D4:.5 out!:E4:.5
+47 ~:E4:.25 / If:E4:.25 I:G4:.5 wane:E4:.5 r:.5 this:D4:.5 could:D4:.25 die:E4:1 r:.25
+48 / r:.5 I:G4:.5 wait:E4:.5 r:.5 this:D4:.5 could:D4:.25 die:E4:1 r:.25
+49 / r:.5 I:G4:.5 want:E4:.5 r:.5 you:E4:1 r:1
+50 r:1.5 to:D4:.5 take:D4:.5 r:.5 me:D4:.5 out:E4:.5
+51 ~:E4:.25 / If:E4:.25 I:G4:.5 move:E4:.5 r:.5 this:D4:.5 could:D4:.25 die:E4:1 r:.25
+52 / r:.5 Eyes:G4:.5 move:E4:.5 r:.5 this:D4:.5 can:D4:.25 die:E4:1 r:.25
+53 / r:.5 Come:E4:.5 on,:E4:3
+54 r:2 take:D4:.5 r:.5 me:D4:.5 out:E4:.5
+55 ~:E4:1 #Solo r:3
+56 r:4
+57 r:4
+58 r:4
+59 r:4
+60 r:4
+61 #Bridge I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+62 leav-:E4:.5 ing:E4:.25 here:E4:1.25 r:2
+63 / I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+64 leav-:E4:.5 ing:A3:.25 here:A3:1.25 r:2
+65 / I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+66 leav-:E4:.5 ing:E4:.25 here:E4:1.25 r:2
+67 / I:A3:1 know:B3:1 I:C4:1 won't:D4:.5 be:D4:.5
+68 leav-:E4:.5 ing:A3:.25 here:A3:1.25 r:1 with:G3:1
+69 you:E3:1 #Outro r:3
+70 r:4
+71 r:4
+72 r:4
+73 r:4
+74 r:4
+75 r:4

@@ -1,0 +1,139 @@
+// There Is A Light That Never Goes Out, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The chords page says capo 4. The tab is written as if there were no capo, so every note is raised four semitones to fit the chords.
+// A few notes in the tab have no words; they are left as rests. The last 13 bars, which nobody sings, are left out.
+// Words cut off in vocals.pdf come from the chords page.
+title: There Is A Light That Never Goes Out
+artist: The Smiths
+bpm: 132
+key: C#m
+beat: rock
+chords: F#m7 A+B6 C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B
+chords: A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B
+chords: A E+B F#m7 A+B6 E C#m7 A B6 E E A F#m E C#m7 A B6
+chords: E E A F#m C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B
+chords: C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B
+chords: C#m7+C#m7/B C#m7+C#m7/B A E+B F#m7 A+B6 E C#m7 A B6 E E A F#m E C#m7
+chords: A B6 E E A F#m C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B
+chords: A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B C#m7+C#m7/B C#m7+C#m7/B A E+B
+1 #Intro r:4
+2 r:4
+3 #Verse_1 r:2 Take:s5f7:1 me:s4f4:.25 ~:s4f6:.25 out:s4f6:.5
+4 ~:s4f6:3 to-:s5f7:.5 night:s5f7:.5
+5 ~:s5f7:.25 ~:s4f4:.25 ~:s4f6:3.5 /
+6 r:3 Where:s5f7:.5 there's:s4f4:.5
+7 mu-:s4f6:.5 sic:s4f6:.5 and:s5f7:.5 there's:s5f7:.5 peo-:s4f6:.5 ple:s4f6:.5 / And:s5f7:.5 they're:s5f7:.5
+8 young:s4f6:.5 and:s4f6:.5 a-:s4f6:.5 live:s4f7:1.5 ~:s4f6:.25 ~:s4f4:.25 ~:s5f7:.5
+9 ~:s5f7:3 r:1 /
+10 r:4
+11 Dri-:s3f4:1 ving:s4f6:1 in:s4f6:.5 your:s3f4:1 car:s4f6:.5
+12 ~:s4f6:2 r:.5 / I:s3f4:1 ne-:s3f4:.5
+13 ~:s3f4:.5 ver:s3f4:.5 ne-:s3f4:.5 ver:s3f4:.5 want:s3f4:.5 to:s4f7:.5 go:s4f6:.5 home:s4f6:.5
+14 ~:s4f6:1 r:.5 / Be-:s4f4:.5 cause:s5f7:.5 I:s5f7:.5 ha-:s5f7:.5 ven't:s4f4:.5
+15 got:s4f7:1 one:s4f6:3
+16 r:2.5 a-:s5f7:.5 ny-:s5f7:.5 more:s5f7:.5
+17 ~:s5f7:.5 ~:s4f4:.25 ~:s5f7:.25 ~:s5f4:3 /
+18 r:4
+19 #Verse_2 r:2 Take:s5f7:1 me:s4f6:.5 out:s4f6:.5
+20 ~:s4f6:3 to-:s5f7:.5 night:s5f7:.5
+21 ~:s5f4:4 /
+22 r:2.5 Be-:s5f7:.5 cause:s5f7:.5 I:s5f7:.5
+23 want:s4f6:.5 to:s4f6:.5 see:s5f7:1 peo-:s4f6:.5 ple:s4f6:.5 / and:s5f7:.5 I:s5f7:.5
+24 Want:s4f6:.5 to:s4f6:.5 see:s4f6:.5 life:s4f6:1 ~:s5f7:1.5
+25 ~:s5f7:2 r:2 /
+26 r:4
+27 Dri-:s3f4:1 ving:s4f6:1 in:s4f6:.5 your:s3f4:1 car:s4f6:.5
+28 ~:s4f6:2 r:.5 / Oh,:s3f4:1 please:s3f4:.5
+29 ~:s3f4:1 don't:s3f4:1 drop:s3f4:1 me:s4f7:.5 home:s4f6:.5
+30 ~:s4f6:1.5 / Be-:s4f6:.5 cause:s4f4:.5 it's:s4f4:.5 not:s4f4:1
+31 my:s4f6:1 home,:s5f7:.5 / it's:s5f7:.5 their:s4f6:.5 home,:s5f7:.5 / and:s5f7:.5 I'm:s5f7:.5
+32 wel-:s4f6:.5 come:s4f6:.5 no:s4f6:.5 more:s4f6:1 ~:s5f7:1.5 /
+33 r:4
+34 r:4
+35 r:4
+36 r:2.5 And:s3f4:.5 if:s3f4:.5 a:s3f4:.5
+37 #Chorus dou-:s3f4:.5 ble-:s3f4:1 de-:s3f4:1 cker:s4f7:1 bus:s4f6:.5
+38 ~:s4f6:3 r:1 /
+39 Cra-:s3f4:1 shes:s3f6:.5 in-:s3f4:1.5 to:s4f7:.5 us:s4f6:.5
+40 ~:s4f6:4 /
+41 r:1 To:s2f4:.5 die:s2f4:1 by:s3f4:1 your:s2f5:.5
+42 ~:s2f5:.5 side:s3f4:2 / Is:s3f4:.5 such:s3f4:.5 a:s3f4:.5
+43 hea-:s3f6:.5 ven-:s3f4:.5 ly:s4f7:.5 way:s4f6:1 to:s5f7:.5 die:s4f4:1
+44 ~:s4f4:2 r:.5 / And:s3f4:.5 if:s3f4:.5 a:s3f4:.5
+45 ten:s3f4:1.5 tonne:s4f7:1.5 truck:s4f6:1
+46 ~:s4f6:3 r:1 /
+47 Kills:s3f4:1 the:s3f6:.5 both:s3f4:1.5 of:s4f7:.5 us:s4f6:.5
+48 ~:s4f6:3 r:1 /
+49 r:1 To:s2f4:.5 die:s2f4:1 by:s3f4:1 your:s2f5:.5
+50 ~:s2f5:.5 side:s3f4:2 / Well,:s3f4:1 the:s3f4:.5
+51 plea-:s3f6:.5 sure:s3f4:1 the:s4f7:.5 privi-:s4f6:.5 lege:s4f4:.5 is:s5f7:.5 mine:s4f4:.25 ~:s4f7:.25
+52 ~:s4f4:3 r:1 /
+53 #Verse_3 r:2 Take:s5f7:1 me:s4f6:.5 out:s4f6:.5
+54 ~:s4f6:2 r:1 to-:s5f7:.5 night:s5f7:.5
+55 ~:s5f7:.5 ~:s4f4:.25 ~:s4f6:3.25 /
+56 r:1.5 Take:s4f7:1 me:s4f6:1.5
+57 a-:s4f7:.25 ny-:s4f6:.25 where,:s4f6:1 / I:s4f6:1/3 don't:s4f6:1/3 care:s4f6:5/6 / I:s4f6:.5 don't:s4f6:.5
+58 care,:s4f6:.5 / I:s4f6:.5 don't:s4f6:.5 care:s4f6:2.5
+59 ~:s4f6:2 r:2 /
+60 r:2.5 And:s4f6:.5 in:s4f6:.5 the:s4f6:.5
+61 dar-:s4f6:.5 kened:s3f4:.5 un-:s4f6:1 der-:s4f6:1 pass:s3f4:.5 ~:s4f6:.5
+62 ~:s4f6:.5 / I:s3f4:1 thought:s3f4:1 oh:s3f4:1 god,:s3f4:.5
+63 ~:s3f4:.5 / my:s4f7:.5 chance:s4f6:.5 has:s4f4:.5 come:s4f6:.5 at:s4f7:.5 last:s4f6:1
+64 ~:s4f6:1 r:1.5 / But:s5f7:.5 then:s5f7:.25 a:s5f7:.75
+65 strange:s4f6:1 fear:s5f7:1 gripped:s4f6:.5 me:s5f7:.5 / and:s5f7:.5 I:s5f7:.5
+66 just:s4f6:.5 could-:s4f6:.25 n't:s4f6:.75 ask:s4f6:.5 ~:s5f7:2 /
+67 r:4
+68 r:4
+69 #Verse_4 r:2 Take:s5f7:1 me:s4f6:.5 out:s4f6:.5
+70 ~:s4f6:3 to-:s5f7:.5 night:s5f7:.5
+71 ~:s5f4:4 /
+72 r:.5 Oh,:s4f6:1 take:s4f7:1 me:s4f6:1.5
+73 a-:s4f6:.25 ny-:s4f6:.25 where,:s4f6:1 / I:s4f6:1/3 don't:s4f6:1/3 care:s4f6:5/6 / I:s4f6:.5 don't:s4f6:.5
+74 care,:s4f6:.5 / I:s4f6:.5 don't:s4f6:.5 care:s4f7:2.5
+75 ~:s4f6:2 r:2 /
+76 r:3.5 Dri-:s4f6:.5
+77 ~:s3f4:1 ving:s4f6:1 in:s4f6:.5 your:s3f4:1 car:s4f6:.5
+78 ~:s4f6:2 r:.5 / I:s3f4:1 ne-:s3f4:.5
+79 ~:s3f4:.5 ver:s3f4:.5 ne-:s3f4:.5 ver:s3f4:.5 want:s3f4:.5 to:s4f7:.5 go:s4f6:.5 home:s4f6:.5
+80 ~:s4f6:1.5 / Be-:s4f6:.5 cause:s4f4:.5 I:s4f4:.5 ha-:s4f4:.5 ven't:s4f4:.5
+81 got:s4f7:1 one,:s4f6:1 oh:s5f7:.75 ~:s4f4:.25 ~:s4f6:1
+82 ~:s4f6:1.5 / Oh,:s5f7:1 I:s5f7:.5 ha-:s5f7:.5 ven't:s5f7:.5
+83 got:s5f7:1 one:s5f4:2 r:1 /
+84 r:4
+85 r:4
+86 r:2.5 And:s4f9:.5 if:s4f9:.5 a:s4f9:.5
+87 #Chorus dou-:s4f9:.5 ble-:s4f9:1 de-:s4f9:1 cker:s4f7:1 bus:s4f6:.5
+88 ~:s4f6:3 r:1 /
+89 Cra-:s3f4:1 shes:s3f6:.5 in-:s3f4:1.5 to:s4f7:.5 us:s4f6:.5
+90 ~:s4f6:4 /
+91 r:1 To:s2f4:.5 die:s2f4:1 by:s3f4:1 your:s2f5:.5
+92 ~:s2f5:.5 side:s3f4:2 / Is:s3f4:.5 such:s3f4:.5 a:s3f4:.5
+93 hea-:s3f6:.5 ven-:s3f4:.5 ly:s4f7:.5 way:s4f6:1 to:s5f7:.5 die:s4f4:1
+94 ~:s4f4:2 r:.5 / And:s3f4:.5 if:s3f4:.5 a:s3f4:.5
+95 ten:s3f4:1.5 tonne:s4f7:1.5 truck:s4f6:1
+96 ~:s4f6:3 r:1 /
+97 Kills:s3f4:1 the:s3f6:.5 both:s3f4:1.5 of:s4f7:.5 us:s4f6:.5
+98 ~:s4f6:3 r:1 /
+99 r:1 To:s2f4:.5 die:s2f4:1 by:s3f4:1 your:s2f5:.5
+100 ~:s2f5:.5 side:s3f4:2 / Well,:s3f4:1 the:s3f4:.5
+101 plea-:s3f6:.5 sure:s3f4:1 the:s4f7:.5 privi-:s4f6:.5 lege:s4f4:.5 is:s5f7:.5 mine:s4f4:.25 ~:s4f7:.25
+102 ~:s4f4:2 r:.5 / Oh,:s4f6:1.5
+103 #Outro There:s3f4:1 is:s3f4:.5 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+104 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+105 There:s3f4:1 is:s3f4:.5 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+106 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+107 There:s3f4:1 is:s3f4:.5 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+108 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+109 There:s3f4:1 is:s3f4:.5 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+110 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+111 There:s3f4:1 is:s3f4:.5 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+112 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+113 There:s3f4:1 is:s3f4:.5 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+114 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+115 There:s4f6:.5 is:s3f4:1 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+116 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+117 There:s3f4:1 is:s3f4:.5 a:s3f4:.5 light:s4f6:1 and:s4f6:.5 it:s4f6:.5
+118 ne-:s3f4:.5 ver:s3f4:.5 goes:s3f4:.5 out:s4f6:2.5 /
+119 r:4
+120 r:4
+121 r:4
+122 r:4

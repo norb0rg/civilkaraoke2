@@ -1,0 +1,87 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# 360, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The second chord of each bar comes half a beat before beat 3 on the chords page. A chart changes chord on whole beats only, so it is on beat 3 here.
+# The words of bars 14-17, 26-29, 41-44, 54-57 and 63-64 are cut off in vocals.pdf and come from the chords page.
+title: 360
+artist: Charli XCX
+bpm: 120
+time: 4/4
+bars: 65
+beat: disco
+key: C
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/3 I/.25/F4 ~/.75/G4 |
+
+[Verse 1]
+went/.5/C4 my/.5/C4 own/.5/C4 way/.5/C4 and/.5/C4 I/.5/C4 made/.5/C4 it/.5/C4
+| I'm/.5/C4 your/.5/C4 favo-/.5/C4 rite/.5/C4 refe-/.5/C4 rence,/.5/C4 ba-/.5/C4 by/.5/C4
+| Call/.5/C4 me/.5/C4 Gab-/.5/C4 bri-/.5/C4 ette,/.5/C4 you're/.5/C4 so/.5/C4 in-/.5/C4 | spired/.5/B3 _/.5
+Ah,/.5/G3 ~/.5/D4 ~/.5/C4 _/.5 ah/.5/G3 ~/.5/D4
+| I'm/.5/C4 tec-/.5/C4 ton-/.5/C4 ic,/.5/C4 moves,/.5/C4 I/.5/C4 make/.5/C4 'em/.5/C4
+| Shock/.5/C4 you/.5/C4 like/.5/C4 de-/.5/C4 fib-/.5/C4 ril-/.5/C4 la-/.5/C4 tors/.5/C4
+| _/.5 No/.5/C4 style,/.5/C4 I/.5/C4 can't/.5/C4 re-/.5/C4 late/.5/C4
+I'll/.5/C4 | al-/.5/C4 ways/.5/C4 be/.5/C4 the/.5/C4 one,/.5/C4 _/.5 ah/.5/G3 ~/.5/D4 | ~/1/C4
+
+[Pre-Chorus]
+_/.5
+Drop/.5/E4 down,/1.5/D4 yeah/.5/E4
+| _/1.5 Put/.25/C4 the/.25/C4 ca-/.25/C4 mera/.25/A3 flash/1/C4 on/.25/A3 ~/.25/G3
+| _/1.5 So/.5/E4 sty-/1.5/D4 lish/.5/E4
+| _/1.5 Ba-/.25/C4 by/.25/A3 tees/.5/C4 all/.5/C4 gone/.5/F4 ~/.5/E4 | ~/1/C4 _/.5
+Drop/.5/E4 down,/.25/C4 ~/1.25/D4 yeah/.5/G3
+| _/1.5 Look-/.25/D4 in'/.25/D4 like/.25/D4 an/.25/D4 i-/.5/D4 con/.5/E4 ~/.25/D4 ~/.25/E4
+| _/1.5 Work/.5/E4 an-/1.5/D4 gles,/.5/G3 | _/1 yeah/1/C4 _/.5
+Yeah,/.5/B3 three/.5/C4 six-/.5/C4 |
+
+[Chorus]
+ty/1/A3
+When/.25/C4 you're/.25/C4 in/.25/C4 the/.25/C4 mir-/.25/C4 ror,/.25/C4 do/.25/C4 you/.25/C4 like/.25/C4 what/.25/C4 you/.5/C4 | see?/1/A3
+When/.25/C4 you're/.25/C4 in/.25/C4 the/.25/C4 mir-/.25/C4 ror,/.25/C4 you're/.25/C4 just/.25/C4 look-/.25/C4 ing/.25/C4 at/.5/C4 | me/1/A3
+I'm/.5/E4 eve-/.25/D4 ry-/.25/D4 where,/.5/D4 I'm/.5/C4 so/.5/G3 Ju-/.25/G3 li-/.25/G3 | a/1/D4 _/.5 Ah/.5/C4 ~/1/G4 ah/.5/B3 ~/.5/D4 | ~/1/C4
+When/.25/C4 you're/.25/C4 in/.25/C4 the/.25/C4 par-/.25/C4 ty/.25/C4 ~/.25/C4 ~/.25/C4 bump-/.25/C4 in'/.25/A3 that/.5/C4 | beat/1/A3
+Six/.5/C4 six/.5/C4 six/.5/C4 with/.25/C4 a/.25/A3 prin-/.5/C4 cess/.5/C4 | streak/1/G3
+I'm/.5/E4 eve-/.25/D4 ry-/.25/D4 where,/.5/D4 I'm/.5/C4 so/.5/G3 Ju-/.25/G3 li-/.25/G3 | a/1/D4 _/.5 Ah/.5/C4 ~/1/G4 ah/.5/B3 ~/.5/D4 | ~/1/C4
+
+[Post-Chorus]
+_/2
+Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/3 Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/3 Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/3
+That/1/G4 |
+
+[Verse 2]
+ci-/.5/C4 ty/.5/C4 sew-/.5/C4 er/.5/C4 slut's/.5/C4 the/.5/C4 vibe/.5/C4
+In-/.5/C4 | ter-/.5/C4 na-/.5/C4 tional-/.5/C4 ly/.5/C4 re-/.5/C4 co-/.5/C4 gnized/.5/C4
+I/.5/C4 | set/.5/C4 the/.5/C4 tone,/.5/C4 it's/.5/C4 my/.5/C4 de-/.5/C4 sign/.5/C4
+And/.5/C4 | it's/.5/C4 stuck/.5/C4 in/.5/C4 your/.5/C4 mind/1/C4 _/1
+| Le-/.5/C4 ga-/.5/C4 cy/.5/C4 is/.5/C4 un-/.5/C4 de-/.5/C4 ba-/.5/C4 ted/.5/C4
+| You/.5/C4 gon'/.5/C4 jump/.5/C4 if/.5/C4 A./.5/C4 G./.5/C4 made/.5/C4 it/.5/C4
+| If/.5/C4 you/.5/C4 love/.5/C4 it,/.5/C4 if/.5/C4 you/.5/C4 hate/.5/C4 it/.5/C4
+| I/.5/G3 don't/.5/G3 fuck-/.5/G3 ing/.5/G3 care/.5/G3 what/.5/G3 you/.5/G3 think/.5/G3
+|
+
+[Pre-Chorus]
+_/1.5 Drop/.5/E4 down,/1.5/D4 yeah/.5/E4
+| _/1.5 Put/.25/C4 the/.25/C4 ca-/.25/C4 mera/.25/A3 flash/1/C4 on/.25/A3 ~/.25/G3
+| _/1.5 So/.5/E4 sty-/1.5/D4 lish/.5/E4
+| _/1.5 Ba-/.25/C4 by/.25/A3 tees/.5/C4 all/.5/C4 gone/.5/F4 ~/.5/E4 | ~/1/C4 _/.5
+Drop/.5/E4 down,/.25/C4 ~/1.25/D4 yeah/.5/G3
+| _/1.5 Look-/.25/D4 in'/.25/D4 like/.25/D4 an/.25/D4 i-/.5/D4 con/.5/E4 ~/.25/D4 ~/.25/E4
+| _/1.5 Work/.5/E4 an-/1.5/D4 gles,/.5/G3 | _/1 yeah/1/C4 _/.5
+Yeah,/.5/B3 three/.5/C4 six-/.5/C4 |
+
+[Chorus]
+ty/1/A3
+When/.25/C4 you're/.25/C4 in/.25/C4 the/.25/C4 mir-/.25/C4 ror,/.25/C4 do/.25/C4 you/.25/C4 like/.25/C4 what/.25/C4 you/.5/C4 | see?/1/A3
+When/.25/C4 you're/.25/C4 in/.25/C4 the/.25/C4 mir-/.25/C4 ror,/.25/C4 you're/.25/C4 just/.25/C4 look-/.25/C4 ing/.25/C4 at/.5/C4 | me/1/A3
+I'm/.5/E4 eve-/.25/D4 ry-/.25/D4 where,/.5/D4 I'm/.5/C4 so/.5/G3 Ju-/.25/G3 li-/.25/G3 | a/1/D4 _/.5 Ah/.5/C4 ~/1/G4 ah/.5/B3 ~/.5/D4 | ~/1/C4
+When/.25/C4 you're/.25/C4 in/.25/C4 the/.25/C4 par-/.25/C4 ty/.25/C4 ~/.25/C4 ~/.25/C4 bump-/.25/C4 in'/.25/A3 that/.5/C4 | beat/1/A3
+Six/.5/C4 six/.5/C4 six/.5/C4 with/.25/C4 a/.25/A3 prin-/.5/C4 cess/.5/C4 | streak/1/G3
+I'm/.5/E4 eve-/.25/D4 ry-/.25/D4 where,/.5/D4 I'm/.5/C4 so/.5/G3 Ju-/.25/G3 li-/.25/G3 | a/1/D4 _/.5 Ah/.5/C4 ~/1/G4 ah/.5/B3 ~/.5/D4 | ~/1/C4
+
+[Outro]
+_/2
+Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/3 Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/3 Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/1.5
+Ah/.5/C4 ~/1/G4 ah/.5/B3 ~/.5/D4 | ~/1/C4 _/2
+Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/3 Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/3 Bump-/.25/C4 in'/.25/A3 that/.5/C4 | _/1.5
+Ah/.5/C4 ~/1/G4 ah/.5/B3 ~/.5/D4 | ~/1/C4 _/3 |

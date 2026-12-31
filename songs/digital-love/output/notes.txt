@@ -1,0 +1,81 @@
+// Digital Love, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The page says the key is D, but the chords (D A F#m7, and C# later) and the tune have G# and no G, so the key here is A.
+// Left out to keep the waiting short: 6 of the 10 bars before the voice, most of the main theme, the bridge and the interlude
+// (sheet bars 57-96), and the guitar solo (109-134). The last 4 bars are the start of the fade out.
+// Words cut off in vocals.pdf come from the chords page.
+title: Digital Love
+artist: Daft Punk
+bpm: 125
+key: A
+beat: disco
+chords: D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E
+chords: D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E
+chords: D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E D+A F#m7+D/E
+chords: D+A F#m7+D/E D D/E D D/E D D/E D D/E D D/E D D/E D+A F#m7+D/E
+chords: D+A F#m7+D/E
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 r:1 Last:s3f7:1 night:s3f6:1 r:.5 I:s4f7:.5
+6 had:s4f9:.5 a:s4f7:.5 dream:s4f9:.5 a-:s4f7:.5 bout:s3f6:1 you:s4f9:.5 ~:s4f7:.5 /
+7 r:.5 In:s3f6:.667 this:s3f9:.667 dream:s2f7:.666 ~:s2f7:.5 r:.5 I'm:s4f7:.5
+8 dan-:s4f9:.5 cing:s4f7:.5 right:s4f9:.5 be-:s4f7:.5 side:s3f6:1 you:s4f9:.5 ~:s4f7:.5 /
+9 r:.5 And:s3f6:.5 it:s3f9:.5 looked:s2f7:.5 r:1 r:.5 like:s4f7:.5
+10 e-:s4f9:.5 very-:s4f7:.5 one:s4f9:.5 was:s4f7:.5 ha-:s4f9:.5 ving:s4f7:.5 fun:s3f6:1 /
+11 r:.5 the:s5f9:.5 kind:s4f7:.5 of:s5f9:.5 fee-:s4f7:.5 ling:s4f7:.5 r:.5 I've:s5f9:.5
+12 wai-:s4f7:.5 ted:s5f9:.5 so:s4f7:1 long:s5f9:1 ~:s5f7:1 /
+13 r:1 Don't:s3f7:1 stop:s3f6:1 r:1
+14 come:s4f9:.5 a:s4f7:.5 lit-:s4f9:.5 tle:s4f7:.5 clo-:s3f6:1 ser:s4f9:.5 ~:s4f7:.5 /
+15 r:.5 As:s3f6:.667 we:s3f9:.667 jam:s2f7:.666 ~:s2f7:.5 r:.5 the:s4f7:.5
+16 rhy-:s4f9:.5 thm:s4f7:.5 gets:s4f9:.5 ~:s4f7:.5 stron-:s3f6:1 ger:s4f9:.5 ~:s4f7:.5 /
+17 r:.5 There's:s4f7:.5 no-:s3f7:.5 thing:s3f7:.5 wrong:s3f6:1 r:.5 with:s4f7:.5
+18 just:s4f9:.5 a:s4f7:.5 lit-:s4f9:.5 tle:s4f7:.5 lit-:s4f9:.5 tle:s4f7:.5 fun:s3f6:1 /
+19 r:1 We:s4f7:.5 were:s5f9:.5 dan-:s4f7:.5 cing:s4f7:.5 r:1
+20 all:s4f7:1 night:s4f7:1 long:s5f9:1 ~:s5f7:1 /
+21 r:.5 The:s4f7:.5 time:s3f6:.5 is:s3f9:.5 right:s2f7:1 r:.5 to:s4f7:.5
+22 put:s4f9:.5 my:s4f7:.5 arms:s4f9:.5 a-:s4f7:.5 round:s3f6:1 you:s4f9:.5 ~:s4f7:.5 /
+23 r:.5 You're:s4f7:.5 fee-:s3f6:.5 ling:s3f9:.5 right:s2f7:1 r:.5 / You:s4f7:.5
+24 wrap:s4f9:.5 your:s4f7:.5 arms:s4f9:.5 a-:s4f7:.5 round:s3f6:1 too:s4f9:.5 ~:s4f7:.5 /
+25 r:.5 But:s4f7:.5 sud-:s3f7:.5 den-:s3f7:.5 ly:s3f6:1 r:1
+26 r:.5 I:s4f7:.5 feel:s4f9:.5 the:s4f7:.5 shi-:s4f9:.5 ning:s4f7:.5 sun:s3f6:1 /
+27 r:.5 Be-:s4f7:.5 fore:s4f7:.5 I:s4f7:.5 knew:s4f7:.5 it:s4f7:.5 r:.5 this:s5f9:.5
+28 dream:s4f7:.5 was:s5f9:.5 all:s4f7:1 gone:s5f9:1 ~:s5f7:1 /
+29 #Verse_2 Ooh:s3f6:1 r:3
+30 r:.5 I:s3f7:.5 don't:s3f7:.5 know:s3f7:1 what:s3f7:.5 to:s3f7:.5 do:s3f6:.5
+31 ~:s3f6:.5 r:3.5 /
+32 r:.5 A-:s4f7:.5 bout:s4f9:.5 this:s4f7:.5 dream:s4f9:.5 and:s3f6:1 you:s3f6:.5
+33 ~:s3f6:.5 r:3.5 /
+34 r:.5 I:s5f9:.5 wish:s4f7:.5 this:s4f7:.5 dream:s4f7:1 comes:s4f7:1
+35 true:s4f7:1 r:3 /
+36 r:4
+37 Ooh:s3f6:1 r:3
+38 r:.5 I:s3f7:.5 don't:s3f7:.5 know:s3f7:1 what:s3f7:.5 to:s3f7:.5 do:s3f6:.5
+39 ~:s3f6:.5 r:3.5 /
+40 r:.5 A-:s4f7:.5 bout:s4f9:.5 this:s4f7:.5 dream:s4f9:.5 and:s3f6:1 you:s3f6:.5
+41 ~:s3f6:.5 r:3.5 /
+42 r:.5 We'll:s5f9:.5 make:s4f7:.5 this:s4f7:.5 dream:s4f7:1 come:s4f7:1
+43 true:s4f7:4
+44 ~:s4f7:4
+45 ~:s4f7:4 /
+46 r:4
+47 #Main_Theme r:4
+48 r:4
+49 r:4
+50 r:4
+51 #Interlude r:4
+52 r:4
+53 r:4
+54 r:4
+55 Why:s5f7:.5 don't:s5f9:.5 you:s4f7:.5 play:s5f9:1 the:s4f7:.5 game?:s2f5:1
+56 ~:s2f5:2 r:2 /
+57 r:4
+58 r:4
+59 Why:s5f7:.5 don't:s5f9:.5 you:s4f7:.5 play:s5f9:1 the:s4f7:.5 game?:s2f5:1
+60 ~:s2f5:2 r:2 /
+61 r:4
+62 r:4
+63 #Fade_Out r:4
+64 r:4
+65 r:4
+66 r:4

@@ -1,0 +1,35 @@
+# (I Can't Get No) Satisfaction's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 9-16
+| E | - | A | - | E | - | A | - |
+# bars 17-24
+| E | B7 | E | A | E E E A | D D D A | E E E A | D D D A |
+# bars 25-32
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 33-40
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 41-48
+| E E E A | D D D A | E | - | A | - | E | - |
+# bars 49-56
+| A | - | E | B7 | E | A | E E E A | D D D A |
+# bars 57-64
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 65-72
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 73-80
+| E E E A | D D D A | E E E A | D D D A | E | - | A | - |
+# bars 81-88
+| E | - | A | - | E | B7 | E | A |
+# bars 89-96
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 97-104
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 105-112
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 113-120
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |
+# bars 121-126
+| E E E A | D D D A | E E E A | D D D A | E E E A | D D D A |

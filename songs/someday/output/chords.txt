@@ -1,0 +1,25 @@
+# Someday's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| A | - | Bm | D | A | - | Bm | D |
+# bars 9-16
+| A | - | Bm | D | A | - | Bm | D |
+# bars 17-24
+| A | - | Bm | D | A | - | Bm | D |
+# bars 25-32
+| A | A E | F#m | D | A | A E | F#m | D |
+# bars 33-40
+| A | A E | F#m | D | A | A E | F#m | D |
+# bars 41-48
+| A | E | - | - | - | A | Bm | D |
+# bars 49-56
+| A | - | Bm | D | A | - | Bm | D |
+# bars 57-64
+| A | - | Bm | D | A | A E | F#m | D |
+# bars 65-72
+| A | A E | F#m | D | A | A E | F#m | D |
+# bars 73-80
+| A | A E | F#m | D | A | E | - | - |
+# bars 81-83
+| - | - | - |

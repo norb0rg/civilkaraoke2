@@ -1,92 +1,27 @@
-# Don't Look Back In Anger, from input/lyrics chords.pdf.
-#
-# That page's heading says "Key: C", tuning E A D G B E with no capo, and 81 bpm, so its chords are
-# already in the key the notation is written in: no sharps and no flats, C major. Nothing had to be
-# moved. The sheet agrees - there is no key signature on the staff at all.
-#
-# Where a bar line falls is read off input/vocals.pdf, which is the half of the song that knows the
-# beats; the chords page only prints chord names over words, with no bars of its own. The notation's
-# own bar numbers give the sections:
-#
-#     Intro      bars 1-4     a four-bar multirest
-#     Verse 1    bars 5-12
-#     Pre-Chorus bars 13-24
-#     Chorus     bars 25-31
-#     Bridge     bars 32-35   the sheet marks bar 32, then a three-bar multirest
-#     Verse 2    bars 36-43
-#     Pre-Chorus bars 44-55
-#     Chorus     bars 56-63
-#     Solo       bars 64-75   a twelve-bar multirest
-#     Chorus     bars 76-83
-#     Chorus     bars 84-91
-#     Outro      bars 92-97
-#
-# The verses and pre-choruses are firm: each printed line of words is one bar of the notation, and
-# the chord changes where the page puts the name over the word. Four places are a reading rather
-# than a certainty, and are worth a check by ear:
-#   * the intro, which is a multirest with no words to hang a chord on. The page prints "C F C / F"
-#     for it, which is taken as one chord a bar.
-#   * bar 31, where the page puts F and G over "look back in anger" and C and G over "I heard you
-#     say", and the notation fits both into the one bar. Four chords, a beat each.
-#   * the bridge, bars 32-35. The page prints seven chords, "Am E F G C Am G", over four bars, so
-#     they are paired off two to a bar until the last.
-#   * the solo, bars 64-75. The page prints fifteen chords over the twelve bars, and they are laid
-#     out here the way the pre-chorus lays out the same run: F with Fm7add13, then C, three times
-#     over, then G, E7/G#, and Am G F G one to a bar.
-#
-# The second half of the song keeps changing its mind about the last line of the chorus: "I heard
-# you say" is C G in the first chorus and C Am G in the later ones, and the page prints it that way
-# each time, so it is written that way here.
+# Don't Look Back in Anger's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
 
-[Intro]
-# bars 1-4
-| C | F | C | F |
-
-[Verse 1]
-# bars 5-12
-| C G Am | E F G | C Am G | - |
-| C G Am | E F G | C Am G | - |
-
-[Pre-Chorus]
-# bars 13-24
-| F | Fm7add13 C | F Fm7add13 | C | F Fm7add13 | C |
-| G | E7/G# | Am G | F G | - | - |
-
-[Chorus]
-# bars 25-31
-| C Cadd9/B | Am E | F G | C Am G | C Cadd9/B | Am E | F G C G |
-
-[Bridge]
-# bars 32-35
-| Am E | F G | C Am | G |
-
-[Verse 2]
-# bars 36-43
-| C G Am | E F G | C Am G | - |
-| C G Am | E F G | C Am G | - |
-
-[Pre-Chorus]
-# bars 44-55
-| F | Fm7add13 C | F Fm7add13 | C | F Fm7add13 | C |
-| G | E7/G# | Am G | F G | - | - |
-
-[Chorus]
-# bars 56-63
-| C Cadd9/B | Am E | F G | C Am G | C Cadd9/B | Am E | F G C | Am G |
-
-[Solo]
-# bars 64-75
-| F Fm7add13 | C | F Fm7add13 | C | F Fm7add13 | C |
-| G | E7/G# | Am | G | F | G |
-
-[Chorus]
-# bars 76-83
-| C Cadd9/B | Am E | F G | C Am G | C Cadd9/B | Am E | F G C | Am G |
-
-[Chorus]
-# bars 84-91
-| C Cadd9/B | Am E | F G | C Am G | C Cadd9/B | Am | F Fm | - |
-
-[Outro]
-# bars 92-97
-| C G | Am E | F | - | Fm C | - |
+# bars 1-8
+| C | F | C | F | C G | Am E | F G | C C Am G |
+# bars 9-16
+| C G | Am E | F G | C C Am G | F Fm7add13 | C | F Fm7add13 | C |
+# bars 17-24
+| F Fm7add13 | C | G | E7/G# | Am G | F | G | - |
+# bars 25-32
+| C Cadd9/B | Am E | F G | C C Am G | C Cadd9/B | Am E | F G | C G |
+# bars 33-40
+| Am E | F G | C C Am G | C G | Am E | F G | C C Am G | C G |
+# bars 41-48
+| Am E | F G | C C Am G | F Fm7add13 | C | F Fm7add13 | C | F Fm7add13 |
+# bars 49-56
+| C | G | E7/G# | Am G | F | G | - | C Cadd9/B |
+# bars 57-64
+| Am E | F G | C C Am G | C Cadd9/B | Am E | F G | C C Am G | F Fm7add13 |
+# bars 65-72
+| C | F Fm7add13 | C | F Fm7add13 | C | G | E7/G# | Am G |
+# bars 73-80
+| F | G | - | C Cadd9/B | Am E | F G | C C Am G | C Cadd9/B |
+# bars 81-88
+| Am E | F G | C C Am G | C Cadd9/B | Am E | F G | C C Am G | C Cadd9/B |
+# bars 89-96
+| Am | F | Fm | - | C G | Am E | F Fm | C |

@@ -1,0 +1,75 @@
+// Can't Help Falling in Love, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The sheet says 6/8 with a quarter note at 97, which is three quarter notes a bar: written here as 3/4.
+// The sheet slows down to 75 from bar 93. A song here has one tempo, so that is not kept.
+// The words of bars 51-58 and 90-95 are cut off in vocals.pdf and come from the chords page.
+title: Can't Help Falling in Love
+artist: Elvis Presley
+bpm: 97
+time: 3/4
+key: D
+octave: -1
+beat: waltz
+chords: D A D A D F#m Bm Bm/A G D A A G A Bm Em D A D D
+chords: D F#m Bm Bm/A G D A A G A Bm Em D A D D
+chords: F#m C#7 F#m C#7 F#m C#7 F#m B Em A
+chords: D F#m Bm Bm/A G D A A G A Bm Em D A D D
+chords: F#m C#7 F#m C#7 F#m C#7 F#m B Em A
+chords: D F#m Bm Bm/A G D A A G A Bm Em D A D D
+chords: G A Bm Em D A D D D
+1 #Intro r:3
+2 r:3
+3 r:3
+4 r:3
+5 #Verse_1 Wise:D4:3
+6 men:A4:3
+7 say:D4:3 /
+8 r:2 on-:E4:.5 ly:F#4:.5
+9 fools:G4:3
+10 rush:F#4:3
+11 in:E4:3
+12 ~:E4:1 r:1.5 / But:A3:.5
+13 I:B3:3
+14 can't:C#4:3
+15 help:D4:1.5 r:1.5
+16 fal-:E4:1 ling:F#4:1 in:G4:1
+17 love:F#4:2 r:1
+18 with:E4:2 r:1
+19 you:D4:2 r:1 /
+20 r:3
+21 #Verse_2 Shall:D4:3
+22 I:A4:3
+23 stay:D4:3 /
+24 r:2 Would:E4:.5 it:F#4:.5
+25 be:G4:3
+26 a:F#4:3
+27 sin:E4:3
+28 ~:E4:1 r:1.5 / If:A3:.5
+29-36 = 13-20
+37 #Chorus Like:C#4:1 a:F#4:1 ri-:A4:.5 ver:C#5:.5
+38 flows:B4:2 r:1 /
+39 sure-:C#4:1 ly:F#4:1 to:A4:.5 the:C#5:.5
+40 sea:B4:2 r:1 /
+41 Dar-:C#4:1 ling:F#4:1 so:A4:.5 it:C#5:.5
+42 goes:B4:2 r:1 /
+43 Some:A4:1 things:A4:1 r:1
+44 r:1 are:F#4:1 meant:A4:.5 to:F#4:.5
+45 be:G4:2 r:1 /
+46 r:3
+47 #Verse_3 Take:D4:3
+48 my:A4:3
+49 hand,:D4:3 /
+50 r:2 take:E4:.5 my:F#4:.5
+51 whole:G4:3
+52 life:F#4:3
+53 too:E4:3
+54 ~:E4:1 r:1.5 / For:A3:.5
+55-62 = 13-20
+63-72 = 37-46
+73 #Verse_4 Take:D4:3
+74-80 = 48-54
+81-87 = 13-19
+88 r:2.5 #Outro For:A3:.5
+89-95 = 13-19
+96 r:3
+97 r:3

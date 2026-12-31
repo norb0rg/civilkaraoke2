@@ -1,0 +1,107 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# (I Can't Get No) Satisfaction, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# The sheet prints the same tune with its words on different notes from verse to verse, and often a note late
+# (bars 18, 45-49, 78-79, 86-88). Verse 1 is taken as the pattern, and the other verses follow it.
+# Words the sheet puts whole on one note are split for singing: infor-, ima-, cigar-, doin', baby, better, later,
+# satis-. The halves are a guess.
+# The words of bars 37-40, 71-74 and 105-108 are cut off in vocals.pdf and come from the chords page.
+# The riff's A comes just after beat 3 or on beat 4 on the record; it is put on beat 4 throughout.
+title: (I Can't Get No) Satisfaction
+artist: The Rolling Stones
+bpm: 136
+time: 4/4
+bars: 126
+beat: rock
+key: E
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/1 I/1.5/G#3 can't/1.5/B3 | get/1/D4 _/.5 no/1/B3 ~/1/C#4 _/.5 | _/1 sa-/1.5/C#3 tis-/.5/E3 fac-/1/E3 | tion/.5/G3 ~/.5/F#3 ~/.5/E3 ~/.5/E3 ~/1/G3 _/1
+| _/1 I/1.5/G#3 can't/1.5/B3 | get/1/D4 no/.5/B3 ~/.5/B3 ~/1/C#4 _/1 | _/1 sa-/1.5/C#3 tis-/.5/E3 fac-/1/E3 | tion/.5/G3 ~/.5/F#3 ~/.5/E3 ~/1/F#3
+
+[Pre-Chorus]
+'Cause/.5/C#4 I/.5/C#4 try/.5/A3 | ~/1/B3 _/1.5 and/.5/B3 I/.5/B3 try/.5/B3 | ~/1/C#4 _/1.5
+and/.5/E4 I/.5/E4 try/.5/E4 | ~/1/E4 _/1.5 and/.5/E4 I/.5/E4 try/.5/E4 | ~/1/E4 _/1.5
+
+[Chorus]
+I/.5/D4 can't/1/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 I/.5/D4 can't/1.5/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 When/.5/D4 I'm/1.5/E4 | dri-/1/E4 vin'/.5/E4 in/.5/D4 my/.5/E4 ~/.5/E4 car/.5/D4 ~/.5/E4 | ~/1/E4 _/1
+And/.5/D4 that/.5/E4 man/.5/D4 _/.5 | comes/1/E4 on/.5/E4 the/.5/D4 ra-/1/E4 di-/.5/D4 o/.5/E4 | ~/1/E4 ~/.5/D4 ~/1.5/E4 _/.5
+And/.5/E4 | he's/.5/E4 tel-/.5/D4 lin'/1/E4 me/1/E4 more/.5/D4 and/.5/E4 | more/.5/E4 _/1
+A-/.5/B3 bout/1/D4 some/.5/E4 use-/.5/D4 | less/1/E4 in-/.5/E4 for-/.5/E4 ma-/1/E4 tion/.5/D4 ~/.5/E4 | ~/.5/E4
+Sup-/.5/B3 _/.5 po-/.5/D4 sed/1/E4 to/.5/E4 fire/.5/D4 | my/1/E4 i-/.25/E4 ma-/.25/E4 gi-/.5/D4 na-/1/E4 tion/.5/D4 ~/.5/E4 | ~/.5/E4
+I/.5/B3 _/.5 can't/.5/B3 ~/1/D4 get/1/E4 | no,/1/G4 oh/.5/E4 _/2.5
+| _/2 no/.5/D4 no/1.5/E4 | no/1/E4 _/3
+|
+
+[Bridge]
+_/2 Hey/.5/G4 hey/1/E4 hey/.5/E4 | ~/1/E4 _/3
+| _/1 that's/1/E4 ~/.5/F#4 what/1/E4 I/.5/D4 | say/.333/E4 ~/.333/D4 ~/.333/B3 _/3
+| _/4 |
+
+[Verse 2]
+_/1 I/1.5/G#3 can't/1.5/B3 | get/1/D4 no/.5/B3 ~/.5/C#4 _/2 | _/1 sa-/1.5/C#3 tis-/.5/E3 fac-/1/E3 | tion/.5/G3 ~/.5/F#3 ~/.5/E3 ~/.5/E3 ~/1/G3 _/1
+| _/1 I/1.5/G#3 can't/1.5/B3 | get/1/D4 no/.5/B3 ~/.5/B3 ~/1/C#4 _/1 | _/1 sa-/1.5/C#3 tis-/.5/E3 fac-/1/E3 | tion/.5/G3 ~/.5/F#3 ~/.5/E3 ~/1/F#3
+
+[Pre-Chorus]
+'Cause/.5/C#4 I/.5/C#4 try/.5/A3 | ~/1/B3 _/1.5 and/.5/B3 I/.5/B3 try/.5/B3 | ~/1/C#4 _/1.5
+and/.5/E4 I/.5/E4 try/.5/E4 | ~/1/E4 _/1.5 and/.5/E4 I/.5/E4 try/.5/E4 | ~/1/E4 _/1.5
+
+[Chorus]
+I/.5/D4 can't/1/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 I/.5/D4 can't/1.5/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 When/.5/D4 I'm/1.5/E4 | wat-/1/E4 chin'/.5/E4 my/.5/D4 T-/.5/E4 V/.5/E4 ~/.5/D4 ~/.5/E4 | ~/1/E4 _/1
+And/.5/D4 that/.5/E4 ~/.5/D4 _/.5 | man/1/E4 comes/.5/E4 on/.5/D4 to/1/E4 tell/.5/D4 me/.5/E4 | ~/1/E4 _/1.5
+How/.5/D4 white/.5/E4 my/.5/E4 | shirts/.5/E4 can/.5/D4 be/1/E4 ~/1/E4 ~/.5/D4 ~/.5/E4 | ~/.5/E4 _/1.5
+But/1/D4 he/.5/E4 can't/.5/D4 | be/1/E4 a/1/E4 man/1/E4 'cause/.5/D4 he/.5/E4 | ~/.5/E4 does-/.5/E4 n't/.5/E4 smoke/.5/D4 ~/1/E4 _/.5
+The/.5/D4 | same/1/E4 ci-/.25/E4 gar-/.25/E4 rettes/.5/D4 as/1/E4 me/.5/D4 ~/.5/E4 | ~/1/E4 _/1.5
+I/.5/D4 can't/1/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 oh/.5/D4 no/1.5/E4 | no/.5/E4 no/.5/E4 _/3
+|
+
+[Bridge]
+_/2 Hey/.5/G4 hey/.5/E4 hey/1/E4 | ~/1/E4 _/3
+| _/1 that's/1/E4 what/.5/F#4 I/1/E4 say/.5/D4 | ~/.333/E4 ~/.333/D4 ~/.333/B3 _/3
+| _/4 |
+
+[Verse 3]
+_/1 I/1.5/G#3 can't/1.5/B3 | get/1/D4 no/.5/B3 ~/.5/C#4 _/2 | _/1 sa-/1.5/C#3 tis-/.5/E3 fac-/1/E3 | tion/1.5/G3 ~/.5/E3 _/2
+| _/1 I/1.5/G#3 can't/1.5/B3 | get/1/D4 no/.5/B3 ~/.5/B3 ~/1/C#4 _/1 | _/1 girl/1/C#3 re-/.5/C#3 ac-/.5/E3 tion/1/E3 | ~/.5/G3 ~/.5/F#3 ~/.5/E3 ~/1/F#3
+
+[Pre-Chorus]
+'Cause/.5/C#4 I/.5/C#4 try/.5/A3 | ~/1/B3 _/1.5 and/.5/B3 I/.5/B3 try/.5/B3 | ~/1/C#4 _/1.5
+and/.5/E4 I/.5/E4 try/.5/E4 | ~/1/E4 _/1.5 and/.5/E4 I/.5/E4 try/.5/E4 | ~/1/E4 _/1.5
+
+[Chorus]
+I/.5/D4 can't/1/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 I/.5/D4 can't/1.5/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 When/.5/D4 I'm/1.5/E4 | ri-/1/E4 din'/.5/E4 round/.5/D4 the/1/E4 world/.5/D4 ~/.5/E4 | ~/1/E4 _/1
+And/.5/D4 I'm/1.5/E4 | do-/.5/E4 in'/.5/E4 this/.5/E4 and/.5/D4 I'm/1/E4 sign-/.5/E4 ing/.5/D4 | that/.5/E4 _/2
+And/.5/D4 I'm/1/E4 | try-/.5/E4 in'/.5/E4 to/.5/D4 make/1/E4 some/1/D4 girl/.5/E4
+| _/3 Who/.5/D4 tells/.5/E4 | me/.5/E4 ba-/.25/D4 by/.25/D4 bet-/.25/E4 ter/.25/E4 come/.5/D4 back/.5/E4 la-/.5/D4 ter/.5/D4 next/.5/E4 | _/1 week/.5/D4 ~/1/E4
+Cause/1/E4 you/.5/E4 | see/.5/E4 I'm/.5/D4 on/.5/E4 los-/.5/D4 ing/.5/E4 streak/1/D4 ~/.5/E4 | ~/1/E4 _/1.5
+I/.5/D4 can't/1/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 oh/.5/D4 no/1.5/E4 | no/.5/E4 no/.5/E4 _/3
+|
+
+[Bridge 3]
+_/2 Hey/.5/G4 hey/.5/E4 hey/1/E4 | ~/1/E4 _/3
+| _/1 that's/1/E4 what/.5/F#4 I/1/E4 say/.5/D4 | ~/.333/E4 ~/.333/D4 ~/.333/B3 _/3
+|
+
+[Chorus]
+_/2 I/.5/D4 can't/1.5/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 I/.5/D4 can't/1.5/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 I/.5/D4 can't/1.5/E4 | get/.5/G4 _/.5 no,/1/E4 _/2
+| _/2 sa-/.5/G3 tis-/1.5/E3 | fac-/.5/G3 _/.5 tion/1/E3 _/2
+| _/2 No/.5/G3 sa-/.5/E3 tis-/1/E3 | fac-/.5/G3 _/.5 tion/1/E3 _/2
+| _/2 No/.5/G3 sa-/.5/E3 tis-/1/E3 | fac-/.5/G3 _/.5 tion/1/E3 _/2
+| _/2 No/.5/G3 sa-/.5/E3 tis-/1/E3 | fac-/.5/G3 _/.5 tion/1/E3 _/2
+
+[Fade Out]
+| _/4 | _/4 | _/4 |

@@ -1,0 +1,102 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Heaven Is A Place On Earth, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Three bars on the sheet (10, 46 and 74) are only two beats long. Each is joined with the first two beats of the bar after it,
+# so every bar has four beats; what is lost is two beats of the long note on "earth".
+# Left out to shorten the parts nobody sings: sheet bars 12-15, 76-82, 99-102 and the last repeats, 125-130.
+# The last chorus goes up a whole tone. The key line can only hold one key, so it says C#m all the way.
+# Words cut off in vocals.pdf come from the chords page.
+title: Heaven Is A Place On Earth
+artist: Belinda Carlisle
+bpm: 122
+time: 4/4
+bars: 108
+beat: rock
+key: C#m
+sheet: lyrics chords.pdf
+
+[Chorus]
+Ooh,/1.5/E4 ba-/1/E4 by,/.5/E4 do/.5/E4 you/.5/E4 | know/.5/F#4 what/.5/F#4 that's/1/G#4 worth?/2/G#4
+| Ooh/1.5/G#4 hea-/1/A4 ven/.5/G#4 is/.5/F#4 a/.5/E4 | place/1/F#4 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/.5/E4 _/.5
+They/.5/C#4 | say/.5/E4 in/1/E4 hea-/1/E4 ven/1/E4 _/.5 | love/1/F#4 comes/1/G#4 first/1.5/G#4 _/.5
+| We'll/.5/G#4 make/1/G#4 hea-/1/A4 ven/.5/G#4 a/.5/F#4 ~/.5/E4 | place/1/F#4 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/1/E4 _/.5
+| Ooh/1.5/G#4 hea-/1/A4 ven/.5/G#4 is/.5/F#4 a/.5/E4 | place/1/F#4 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/1.5/E4
+|
+
+[Break]
+_/4 | _/4 | _/4 | _/4 | _/3 When/.5/E4 the/.5/F#4 |
+
+[Verse 1]
+night/2/F#4 falls/2/E4 | down/2.5/C#4 _/1
+I/.5/G#3 | wait/.5/C#4 for/1/B3 you/1/B3 _/.5
+And/.5/B3 you/.5/E4 | come/.5/C#4 a-/1/B3 round/1.5/B3
+And/.5/E4 the/.5/F#4 | world's/2/F#4 a-/2/E4 | live/2.5/C#4 _/.5
+With/.5/A3 the/.5/A3 | sound/.5/C#4 of/1/B3 kids/1/B3 _/.5
+On/.5/B3 the/.5/E4 | street/.5/C#4 out-/1/B3 side/1.5/B3 _/1
+|
+
+[Bridge]
+_/1 When/.5/D4 you/.5/D4 walk/1/D4 in-/1/D4 | to/1/E4 the/1/E4 room/1/C#4 ~/.5/B3 ~/.5/A3 | ~/.5/A3
+You/.5/F#4 pull/.5/F#4 me/.5/F#4 close/1/F#4 and/.5/F#4 we/.5/F#4 | start/1/F#4 to/1/F#4 move/1/E4 ~/1/D4
+| _/1 And/.5/A4 we're/.5/A4 spin-/.5/G4 ning/.5/G4 with/.5/F#4 the/.5/F#4 | stars/1/E4 a-/1/F#4 bove/.5/E4 ~/1/D4
+And/.25/F#4 you/.25/F#4 | lift/.5/F#4 me/1/E4 up/1/E4 _/.5 in/.5/A4 a/.5/A4 | wave/.5/A4 of/1/F#4 love/2.25/E4 _/.25
+|
+
+[Chorus]
+Ooh,/1.5/E4 ba-/1/E4 by,/.5/E4 do/.5/E4 you/.5/E4 | know/.5/F#4 what/.5/F#4 that's/1/G#4 worth?/2/G#4
+| Ooh/1.5/G#4 hea-/1/A4 ven/.5/G#4 is/.5/F#4 a/.5/E4 | place/1/F#4 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/.5/E4 _/.5
+They/.5/C#4 | say/.5/E4 in/1/E4 hea-/1/E4 ven/1/E4 _/.5 | love/1/F#4 comes/1/G#4 first/1.5/G#4 _/.5
+| We'll/.5/G#4 make/1/G#4 hea-/1/A4 ven/.5/G#4 a/.5/F#4 ~/.5/E4 | place/1/F#4 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/1.5/E4
+| Ooh/1.5/G#4 hea-/1/A4 ven/.5/G#4 is/.5/F#4 a/.5/E4 | place/.5/F#4 _/.5 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/1.5/E4
+| _/3 When/.5/E4 I/.5/F#4 |
+
+[Verse 2]
+feel/2/F#4 a-/2/E4 | lone/2.5/C#4 _/1
+I/.5/G#3 | reach/.5/C#4 for/1/B3 you/1/B3 _/.5
+And/.5/B3 you/.5/E4 | bring/.5/C#4 me/1/B3 home/1.5/B3
+When/.5/E4 I'm/.5/F#4 | lost/2/F#4 at/2/E4 | sea/2.5/C#4 _/1
+I/.5/E3 | hear/.5/C#4 your/1/B3 voice/1/B3 _/.5
+And/.5/B3 it/.5/E4 | car-/.5/C#4 ries/1/B3 me/1.5/B3 _/1
+|
+
+[Bridge]
+_/1 In/.5/D4 this/.5/D4 world/1/D4 we're/1/D4 | just/1/E4 be-/1/E4 gin-/1/C#4 ning/.5/B3 ~/.5/A3 | ~/.5/A3
+To/.5/F#4 un-/.5/F#4 der-/.5/F#4 stand/1/F#4 the/1/F#4 | mir-/1/F#4 acle/.5/F#4 of/.5/F#4 li-/1/E4 ving/1/D4
+| _/1 Ba-/.5/A4 by/.5/A4 I/1/A4 was/.5/G4 a-/.5/F#4 | fraid/1/E4 be-/1/F#4 fore/.5/E4 ~/1/D4
+But/.25/F#4 I'm/.25/F#4 | not/.5/F#4 a-/1/E4 fraid/1/E4 _/1.5 | a-/.5/A4 ny-/1/F#4 more/2.25/E4 _/.25
+|
+
+[Chorus]
+Ooh,/1.5/E4 ba-/1/E4 by,/.5/E4 do/.5/E4 you/.5/E4 | know/.5/F#4 what/.5/F#4 that's/1/G#4 worth?/2/G#4
+| Ooh/1.5/G#4 hea-/1/A4 ven/.5/G#4 is/.5/F#4 a/.5/E4 | place/1/F#4 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/.5/E4 _/.5
+They/.5/C#4 | say/.5/E4 in/1/E4 hea-/1/E4 ven/1/E4 _/.5 | love/1/F#4 comes/1/G#4 first/1.5/G#4 _/.5
+| We'll/.5/G#4 make/1/G#4 hea-/1/A4 ven/.5/G#4 a/.5/F#4 ~/.5/E4 | place/1/F#4 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/1.5/E4
+| Ooh/1.5/G#4 hea-/1/A4 ven/.5/G#4 is/.5/F#4 a/.5/E4 | place/.5/F#4 _/.5 on/.5/F#4 ~/.5/E4 earth/.5/F#4 ~/1.5/E4
+|
+
+[Break]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Bridge]
+_/1 In/.5/D4 this/.5/D4 world/1/D4 we're/1/D4 | just/1/E4 be-/1/E4 gin-/1/C#4 ning/.5/B3 ~/.5/A3 | ~/.5/A3
+To/.5/F#4 un-/.5/F#4 der-/.5/F#4 stand/1/F#4 the/1/F#4 | mir-/.5/F#4 a-/.5/F#4 cle/.5/F#4 of/.5/F#4 li-/1/E4 ving/1/D4
+| _/1 Ba-/.5/A4 by/.5/A4 I/.5/A4 was/.5/G4 ~/.5/G4 a-/.5/F#4 | fraid/1/E4 be-/1/F#4 fore/.5/E4 ~/1/D4
+But/.5/F#4 | I'm/.5/F#4 not/.5/E4 a-/.5/E4 fraid/1/E4 _/1.5 | a-/.5/A4 ny-/1/F#4 more/2.5/E4
+|
+
+[Break]
+_/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+Ooh,/1.5/F#4 ba-/1/F#4 by,/.5/F#4 do/.5/F#4 you/.5/F#4 | know/.5/G#4 what/.5/G#4 that's/1/A#4 worth?/2/A#4
+| Ooh/1.5/A#4 hea-/1/B4 ven/.5/A#4 is/.5/G#4 a/.5/F#4 | place/1/G#4 on/.5/G#4 ~/.5/F#4 earth/.5/G#4 ~/.5/F#4 _/.5
+They/.5/D#4 | say/.5/F#4 in/1/F#4 hea-/1/F#4 ven/1/F#4 _/.5 | love/1/G#4 comes/1/A#4 first/1.5/A#4 _/.5
+| We'll/.5/A#4 make/1/A#4 hea-/1/B4 ven/.5/A#4 a/.5/G#4 ~/.5/F#4 | place/1/G#4 on/.5/G#4 ~/.5/F#4 earth/.5/G#4 ~/1.5/F#4
+| Ooh/1.5/A#4 hea-/1/B4 ven/.5/A#4 is/.5/G#4 a/.5/F#4 | place/1/G#4 on/.5/G#4 ~/.5/F#4 earth/.5/G#4 ~/1/F#4 _/.5
+|
+
+[Outro]
+Ooh/1.5/A#4 hea-/1/B4 ven/.5/A#4 is/.5/G#4 a/.5/F#4 | place/1/G#4 on/.5/G#4 ~/.5/F#4 earth/.5/G#4 ~/1/F#4 _/.5
+| Ooh/1.5/A#4 hea-/1/B4 ven/.5/A#4 is/.5/G#4 a/.5/F#4 | place/1/G#4 on/.5/G#4 ~/.5/F#4 earth/.5/G#4 ~/1/F#4 _/.5
+| Ooh/1.5/A#4 hea-/1/B4 ven/.5/A#4 is/.5/G#4 a/.5/F#4 | place/1/G#4 on/.5/G#4 ~/.5/F#4 earth/.5/G#4 ~/1/F#4 _/.5
+| Ooh/1.5/A#4 hea-/1/B4 ven/.5/A#4 is/.5/G#4 a/.5/F#4 | place/1/G#4 on/.5/G#4 ~/.5/F#4 earth/.5/G#4 ~/1/F#4 _/.5
+| _/4 | _/4 |

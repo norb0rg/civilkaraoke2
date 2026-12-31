@@ -1,0 +1,29 @@
+# Can't Help Falling in Love's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| D | A | D | A | D | F#m | Bm | Bm/A |
+# bars 9-16
+| G | D | A | - | G | A | Bm | Em |
+# bars 17-24
+| D | A | D | - | - | F#m | Bm | Bm/A |
+# bars 25-32
+| G | D | A | - | G | A | Bm | Em |
+# bars 33-40
+| D | A | D | - | F#m | C#7 | F#m | C#7 |
+# bars 41-48
+| F#m | C#7 | F#m | B | Em | A | D | F#m |
+# bars 49-56
+| Bm | Bm/A | G | D | A | - | G | A |
+# bars 57-64
+| Bm | Em | D | A | D | - | F#m | C#7 |
+# bars 65-72
+| F#m | C#7 | F#m | C#7 | F#m | B | Em | A |
+# bars 73-80
+| D | F#m | Bm | Bm/A | G | D | A | - |
+# bars 81-88
+| G | A | Bm | Em | D | A | D | - |
+# bars 89-96
+| G | A | Bm | Em | D | A | D | - |
+# bars 97-97
+| - |

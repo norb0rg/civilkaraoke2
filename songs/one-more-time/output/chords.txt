@@ -1,0 +1,35 @@
+# One More Time's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| G A | G | G A | F#m7 | F#m7 A | G | G A | G |
+# bars 9-16
+| G A | G | G A | F#m7 | F#m7 A | G | G A | G |
+# bars 17-24
+| G A | G | G A | G | G A | G | G A | G |
+# bars 25-32
+| G A | G | G A | G | G A | G | G A | G |
+# bars 33-40
+| G A | G | G A | F#m7 | F#m7 A | G | G A | G |
+# bars 41-48
+| G A | G | G A | G | G A | G | D | Em7 |
+# bars 49-56
+| Dsus2/A | G | D | Em7 | Dsus2/A | G | D | Em7 |
+# bars 57-64
+| Dsus2/A | G | D | Em7 | Dsus2/A | G | D | Em7 |
+# bars 65-72
+| Dsus2/A | G | D | Em7 | Dsus2/A | G | D | Em7 |
+# bars 73-80
+| Dsus2/A | G | D | Em7 | Dsus2/A | G | D | Em7 |
+# bars 81-88
+| Dsus2/A | G | D | Em7 | Dsus2/A | G | D | Em7 |
+# bars 89-96
+| Dsus2/A | G | D | Em7 | Dsus2/A | G | D | Em7 |
+# bars 97-104
+| Dsus2/A | G | D | Em7 | Dsus2/A | G | G A | G |
+# bars 105-112
+| G A | G | G A | F#m7 | F#m7 A | G | G A | G |
+# bars 113-120
+| G A | G | G A | F#m7 | F#m7 A | G | G A | G |
+# bars 121-125
+| G A | G | G A | F#m7 | F#m7 A |

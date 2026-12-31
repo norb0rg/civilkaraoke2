@@ -1,0 +1,108 @@
+// Jackson, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// It is a duet, and the sheet writes both voices where they sing together. Only one can be kept here:
+// the lower one in verse 1, the end of verse 5 and the outro, and the upper one in bars 66-74,
+// because those are the ones that carry the same tune as when each singer is alone.
+// Small notes in brackets are bends (bars 15, 18, 45, 76 and 79); how the time is shared there is a guess.
+// In bar 31 "gonna" shares one note, which is cut in half.
+// The words of bars 30-34, 66-69 and 84-87 are cut off in vocals.pdf and come from the chords page.
+title: Jackson
+artist: Johnny Cash and June Carter
+bpm: 128
+key: C
+octave: -1
+beat: rock
+chords: C C C C C C C C C C C C F F C C F G C
+chords: C C C C C C C C F F C C F G C
+chords: C C C C C C C C F F C C F G C
+chords: C C C C C C C C F F C C F G C C
+chords: C C C C C C C C F F C C F G C
+chords: C C C C C C C C
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 We:G4:.5 got:G4:1.5 mar-:G4:.5 ried:G4:.5 in:G4:.5 a:E4:.5
+6 fe-:G4:.75 ver,:A4:.75 r:2.5 /
+7 hot-:G4:.5 ter:G4:.5 than:G4:.5 a:E4:.5 pep-:G4:.5 per:G4:1.5
+8 sprout,:E4:.5 ~:C4:.5 r:3 /
+9 We've:G4:.5 been:G4:1.5 tal-:G4:.5 kin':G4:.5 'bout:G4:.5 ~:E4:.5
+10 r:1 Jack-:G4:1 son:A4:1 r:1 /
+11 e-:Bb4:.5 ver:A4:.5 since:G4:.5 the:E4:.5 fire:G4:1 went:E4:1
+12 out:Eb4:2 / I'm:E4:.75 goin':C4:.75 to:G3:.5
+13 Jack-:A3:.75 son,:C4:.75 r:2.5 /
+14 r:.5 I'm:G3:.5 gon-:G3:.5 na:A3:.5 mess:A3:.5 a-:C4:1.5
+15 round,:D4:.5 ~:Eb4:.25 ~:D4:.25 r:3 /
+16 r:1 Yeah,:Eb4:1 I'm:E4:.75 goin':C4:.75 to:G3:.5
+17 Jack-:A3:.75 son,:C4:.75 r:2.5 /
+18 r:.5 Look:G3:.5 out:A3:1 Jack-:D4:1 ~:Eb4:.25 ~:D4:.25 son:C4:.5
+19 town.:C4:1 r:2.5 #Verse_2 Well,:G5:.5
+20 go:G5:.5 on:G5:1.5 down:G5:1 to:G5:.5 ~:E5:.5
+21 Jack-:G5:.75 son;:G5:.75 r:2.5 /
+22 go:G5:.75 ahead:G5:.75 and:G5:.5 wreck:G5:1 your:A5:1
+23 health.:E5:1 r:2.5 / Go:G5:.5
+24 play:G5:1 your:G5:1 hand:G5:1 you:G5:1
+25 big-:G5:.75 tal-:G5:.75 kin':G5:.5 man,:G5:.75 / make:G5:.75 a:G5:.5
+26 big:Bb5:1 fool:G5:1 of:Eb5:.5 ~:D5:.5 your-:C5:.5 ~:G4:.5
+27 self,:C5:2 / Yeah,:D5:.75 go:E5:.75 to:C5:.5
+28 Jack-:C5:.75 son:C5:.75 r:2.5 /
+29 r:1.5 go:C5:.5 comb:D5:1 your:C5:1
+30 hair!:E5:1 r:1.5 / Hon-:E4:.5 ey,:E4:.5 I'm:E4:.5
+31 gon-:E4:.375 na:E4:.375 snow-:E4:.75 ball:C4:1.5 r:1
+32 Jack-:A3:.75 son.:C4:.75 r:2.5 /
+33 r:1 See:E5:1 if:E5:1 I:D5:1
+34 care.:C5:1 r:2.5 #Verse_3 When:G4:.5
+35 I:G4:.5 breeze:G4:1.5 in-:G4:.5 to:G4:.5 that:G4:.5 ~:E4:.5
+36 ci-:G4:.75 ty,:A4:.75 r:2.5 /
+37 peop-:G4:.5 le:G4:.5 gon-:G4:.5 na:E4:.5 stoop:G4:.5 and:G4:1.5
+38 bow.:E4:.5 ~:C4:.5 r:3 /
+39 All:G4:.5 them:G4:1.5 wo-:G4:.5 men:G4:.5 gon-:G4:.5 na:E4:.5
+40 make:G4:1 me,:A4:1 r:2 /
+41 teach:Bb4:.5 'em:A4:.5 what:G4:.5 they:E4:.5 don't:G4:1 know:E4:1
+42 how,:Eb4:2 / I'm:E4:.75 goin':C4:.75 to:G3:.5
+43 Jack-:A3:.75 son,:C4:.75 r:2.5 /
+44 r:.5 you:G3:.5 turn-:G3:.5 a:A3:.5 loose-:A3:.5 a:C4:.5 my:C4:1
+45 coat.:D4:.5 ~:Eb4:.25 ~:D4:.25 r:3 /
+46 r:1 'Cos:Eb4:1 I'm:E4:.75 goin':C4:.75 to:G3:.5
+47 Jack-:A3:.75 son.:C4:.75 r:2.5 /
+48 r:.5 Good-:E5:.5 bye,:E5:.5 that's:E5:.5 all:E5:1 she:D5:1
+49 wrote.:C5:1 r:1.5 #Verse_4 But:G5:1 they'll:G5:.5
+50 laugh:G5:1 at:G5:1 you:G5:1 in:G5:.5 ~:E5:.5
+51 Jack-:G5:.75 son,:G5:.75 r:1 / and:G5:.5 I'll:G5:.5 be:G5:.5
+52 dancin':G5:.75 on:G5:.75 a:G5:.5 Po-:G5:1 ny:A5:1
+53 Keg.:E5:1 r:2.5 / They'll:G5:.5
+54 lead:G5:.5 you:G5:.5 'round:G5:1 town:G5:.75 like:G5:.75 a:G5:.5
+55 scal-:G5:.75 ded:G5:.75 hound,:G5:1.25 / With:G5:.75 your:G5:.5
+56 tail:Bb5:1 tucked:G5:1 bet-:Eb5:.5 ween:D5:.5 your:C5:.5 ~:G4:.5
+57 legs,:C5:2 / Yeah,:D5:.75 go:E5:.75 to:C5:.5
+58 Jack-:A4:.75 son,:C5:.75 r:2.5 /
+59 r:1.5 you:C5:.5 big-:D5:1 tal-:C5:.5 kin':C5:.5
+60 man.:E5:1 r:3 /
+61 r:.5 And:E5:.5 I'll:E5:.5 be:E5:.5 wai-:E5:.75 tin':D5:.75 in:C5:.5
+62 Jack-:A4:.75 son,:C5:.75 r:2.5 /
+63 r:.5 be-:A4:.5 hind:G4:.5 my:G4:.5 Jay-:E5:1 pan:D5:1
+64 Fan,:C5:1 r:3 /
+65 #Verse_5 Well:C5:3 now,:C5:1
+66 we:G5:.5 got:G5:1.5 mar-:G5:.5 ried:G5:.5 in:G5:.5 a:G5:.5
+67 fe-:G5:.75 ver,:A5:.75 r:2.5 /
+68 hot-:G5:.5 ter:G5:.5 than:G5:.5 a:E5:.5 pep-:G5:.5 per:G5:1.5
+69 Sprout,:G5:1 r:3 /
+70 We've:G5:.5 been:G5:1.5 tal-:G5:.5 kin':G5:.5 'bout:G5:.5 ~:E5:.5
+71 r:1 Jack-:G5:1 son,:G5:1 r:1 /
+72 e-:Bb5:.5 ver:A5:.5 since:G5:.5 the:E5:.5 fire:G5:1 went:E5:1
+73 out:E5:1 r:1 / I'm:E5:.75 goin':E5:.75 to:E5:.5
+74 Jack-:C5:.75 son,:C5:.75 r:2.5 /
+75 r:.5 and:G3:1 that's:A3:.5 a:A3:.5 ~:C4:1.5
+76 fact.:D4:.5 ~:Eb4:.25 ~:D4:.25 r:3 /
+77 r:1 Yeah,:Eb4:1 we're:E4:.75 goin':C4:.75 to:G3:.5
+78 Jack-:A3:.75 son,:C4:.75 r:2.5 /
+79 r:.5 ain't:G3:.5 never:A3:1 co-:D4:1 ~:Eb4:.25 ~:D4:.25 min':C4:.5
+80 back.:C4:1 r:3 /
+81 #Outro r:2.5 Well,:E4:.5 ~:D4:1
+82 we:E4:.5 got:D4:1.5 mar-:E4:.5 ried:D4:.5 in:E4:.5 a:D4:.5
+83 fe-:E4:.5 ver,:D4:1 r:2.5 /
+84 hot-:E4:.25 ter:D4:.25 than:E4:1 a:D4:.5 pep-:E4:.5 per:E4:1.5
+85 sprout':C4:1.5 r:2 / And:E4:.5
+86 we've:E4:.5 been:E4:1 tal-:E4:1 kin':D4:.5 'bout:E4:.5 ~:D4:.5
+87 r:1 Jack-:E4:1 son,:D4:1 r:1 /
+88 r:4

@@ -1,0 +1,106 @@
+// Lovefool, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// Spoken notes (x in the tab) have no pitch there, so they are given a note near the ones around them. Bends are written as the note they reach.
+// The sheet slows to 86 in the last two bars; a chart has one tempo, so it stays at 111.
+// The verses are in A minor and the choruses in A major. The sheet says Am, and a song has one key here.
+// Eaddb13 on the chords page is written E. Words cut off in vocals.pdf come from the chords page.
+title: Lovefool
+artist: The Cardigans
+bpm: 111
+key: Am
+beat: disco
+chords: Am Am Am Am Dm7 G7 Cmaj7 Am Dm7 G7 Cmaj7 Am Dm7 G7 Cmaj7 Am
+chords: Dm7 G7 Cmaj7+C#dim7 Dm+Ebdim7 E7 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 F#m7 Bm7 E13
+chords: Amaj7 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 A+Dm E Am Am Am Dm7 G7 Cmaj7 Am Dm7 G7
+chords: Cmaj7 Am Dm7 G7 Cmaj7 Am Dm7 G7 Cmaj7+C#dim7 Dm+Ebdim7 E7 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 A+Dmaj7
+chords: Bm7+E13 A+Dmaj7 Bm7+E13 F#m7 Bm7 E13 Amaj7 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 A+Dm E A+Dmaj7 Bm7+E13 A+Dmaj7
+chords: Bm7+E13 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 A+Dmaj7 Bm7+E13 A+Dm E Am
+1 #Intro r:4
+2 r:4
+3 r:4
+4 #Verse_1 Dear,:s2f8:1 I:s2f5:.5 fear:s2f8:1 we're:s2f5:1 fa-:s2f8:.5
+5 ~:s2f8:.5 cing:s2f5:1 a:s2f8:.5 prob-:s3f9:1 lem:s3f7:.5 r:.5 /
+6 You:s2f6:.5 love:s3f7:1 me:s2f6:1 no:s3f7:1 lon-:s2f6:.5
+7 ~:s2f6:.5 ger,:s2f5:.5 r:.5 / I:s2f6:.5 know:s2f5:.5 ~:s2f1:.5 and:s2f1:.5 r:.5 /
+8 May-:s2f5:.5 be:s3f5:1 there:s3f9:1 is:s3f5:.5 r:.5 no-:s2f5:.5
+9 ~:s2f5:.5 thing:s3f7:1 that:s2f5:.5 I:s3f7:.5 can:s3f4:.5 r:.5 do:s3f7:.5
+10 ~:s3f4:.5 r:1 / To:s3f4:.5 make:s3f7:.5 you:s3f4:.5 r:.5 do:s3f5:.5
+11 ~:s3f5:1 r:3 /
+12 Ma-:s2f8:1 ma:s2f5:.5 tells:s2f8:1 me:s2f5:1 I:s2f8:.5
+13 ~:s2f8:.5 should-:s2f5:1 n't:s2f8:.5 bo-:s3f9:1 ther:s3f7:.5 r:.5 /
+14 That:s2f6:.5 I:s3f7:1 ought:s2f6:1 just:s3f7:1 stick:s2f5:.5
+15 ~:s2f5:.5 to:s2f5:1 a-:s2f6:.5 no-:s2f5:.5 ther:s2f1:1 man:s2f5:.5
+16 ~:s2f3:.5 r:1 / A:s2f5:.5 man:s2f5:.5 that:s2f5:1 sure-:s3f9:.5
+17 ~:s3f7:.5 ly:s3f7:1 de-:s2f5:.5 serves:s3f7:1 me:s3f4:1 /
+18 r:1 But:s3f7:.25 I:s3f7:.25 think:s3f7:.5 you:s3f7:.5 do:s3f7:.5 ~:s3f5:1 /
+19 r:4
+20 So:s3f5:.5 r:.5 I:s3f5:.5 cry,:s3f5:1 r:.25 / and:s3f5:.25 I:s3f5:1
+21 pray,:s2f5:.75 / and:s3f5:.25 I:s2f5:.5 beg:s2f5:.5 r:2 /
+22 #Chorus Love:s1f5:1 me,:s2f7:.5 love:s1f5:1 me:s2f7:1 / Say:s1f9:.5
+23 ~:s1f9:.5 that:s1f7:.75 you:s1f5:.75 love:s1f4:1 me:s2f5:1 /
+24 Fool:s1f4:1 me,:s2f5:.5 fool:s1f4:1 me:s2f5:1 / Go:s1f4:.5
+25 ~:s1f4:.5 on:s1f5:1 and:s1f4:.5 fool:s1f5:1 me:s1f7:1 /
+26 Love:s1f5:1 me,:s2f7:.5 love:s1f5:1 me:s2f7:.5 / Pre-:s1f5:.5 tend:s1f9:.5
+27 ~:s1f9:.5 that:s1f7:.75 you:s1f5:.75 love:s1f4:1 me:s2f5:1 /
+28 Leave:s1f4:1 me,:s2f5:.5 leave:s1f4:1 me:s2f5:.5 / Just:s1f2:.75 say:s1f4:.25
+29 ~:s1f4:.5 that:s1f5:.75 you:s1f4:.75 need:s1f2:1 me:s2f5:1 /
+30 r:2.5 So:s2f5:.5 I:s2f6:.5 cry:s2f7:.5
+31 ~:s2f7:3 r:1 /
+32 r:2.5 and:s2f7:.5 I:s2f6:.5 beg:s2f5:.5
+33 ~:s2f5:1.5 for:s2f5:.5 you:s2f7:.5 to:s2f9:1.5 /
+34 Love:s1f5:1 me,:s2f7:.5 love:s1f5:1 me:s2f7:1 / Say:s1f9:.5
+35 ~:s1f9:.5 that:s1f7:.75 you:s1f5:.75 love:s1f4:1 me:s2f5:1 /
+36 Leave:s1f4:1 me,:s2f5:.5 leave:s1f4:1 me:s2f5:.5 / Just:s1f2:.5 say:s1f4:.5
+37 ~:s1f4:.5 that:s1f5:.75 you:s1f4:.75 need:s1f5:1 me:s1f7:1 /
+38 I:s1f5:1 can't:s2f7:1 care:s1f5:1 a-:s2f6:.5 bout:s2f6:.5
+39 a-:s2f5:1 ny-:s2f7:1 thing:s1f4:.5 r:.5 but:s1f7:1
+40 #Break you:s1f5:4 /
+41 r:4
+42 #Verse_2 Late-:s2f8:.75 ly:s2f5:.75 I:s2f8:1 have:s2f5:1 des-:s2f8:.5
+43 ~:s2f8:.5 per-:s2f5:1 ate-:s2f8:.25 ly:s2f8:.25 pon-:s3f7:1 dered:s3f7:1 /
+44 r:.5 Spent:s2f6:1 my:s2f6:.5 nights:s2f6:.75 a-:s2f6:.75 wake:s2f6:.5
+45 ~:s2f6:.5 and:s2f5:1 I:s2f6:.5 won-:s2f5:1 der:s3f5:.5 r:.5 /
+46 What:s2f5:.75 I:s3f5:.75 could:s2f5:1 have:s3f5:1 done:s2f5:.5
+47 ~:s2f5:.5 in:s3f7:1 a-:s2f5:.5 no-:s3f7:.5 ther:s3f4:1 way:s3f7:.5 /
+48 r:1.5 To:s3f4:.5 make:s3f7:.5 you:s3f4:1 stay:s3f5:.5
+49 ~:s3f5:2 r:2 /
+50 Rea-:s2f8:1 son:s2f5:.5 will:s2f8:1 not:s2f5:1 lead:s2f8:.5
+51 ~:s2f8:.5 to:s2f5:1 so-:s2f8:.5 lu-:s3f9:1 tion:s3f7:.5 r:.5 /
+52 I:s2f6:.5 will:s3f7:1 end:s2f6:1 up:s2f6:1 lost:s2f5:.5
+53 ~:s2f5:.5 in:s2f5:1 con-:s2f6:.5 fu-:s2f5:1 sion:s2f1:1 /
+54 r:.5 I:s2f5:.75 don't:s2f5:.75 care:s2f5:1 if:s2f5:.5 you:s2f5:.5
+55 ~:s2f5:.5 real-:s3f7:1 ly:s2f5:.5 care:s3f7:1 / As:s3f4:1
+56 long:s3f7:.5 as:s3f4:1 you:s3f7:1 don't:s3f4:1 go:s3f5:.5
+57 ~:s3f5:2 r:2 /
+58 So:s3f5:.5 r:1 I:s3f5:.5 cry,:s3f5:1 r:.5 / and:s3f5:.25 I:s3f5:.25
+59 pray,:s2f5:.75 / and:s3f5:.25 I:s2f5:.5 beg:s2f5:.5 r:2 /
+60 #Chorus Love:s1f5:1 me,:s2f7:.5 love:s1f5:1 me:s2f7:1 / Say:s1f9:.5
+61 ~:s1f9:.5 that:s1f7:.75 you:s1f5:.75 love:s1f4:1 me:s2f5:1 /
+62 Fool:s1f4:1 me,:s2f5:.5 fool:s1f4:1 me:s2f5:1 / Go:s1f4:.5
+63 ~:s1f4:.5 on:s1f5:1 and:s1f4:.5 fool:s1f5:1 me:s1f7:1 /
+64 Love:s1f5:1 me,:s2f7:.5 love:s1f5:1 me:s2f7:.5 / Pre-:s1f5:.5 tend:s1f9:.5
+65 ~:s1f9:.5 that:s1f7:.75 you:s1f5:.75 love:s1f4:1 me:s2f5:1 /
+66 Leave:s1f4:1 me,:s2f5:.5 leave:s1f4:1 me:s2f5:.5 / Just:s1f2:.5 say:s1f4:.5
+67 ~:s1f4:.5 that:s1f5:.75 you:s1f4:.75 need:s1f2:1 me:s2f5:1 /
+68 r:2.5 So:s2f5:.5 I:s2f6:.5 cry:s2f7:.5
+69 ~:s2f7:3 r:1 /
+70 r:2.5 and:s2f7:.5 I:s2f6:.5 beg:s2f5:.5
+71 ~:s2f5:1.5 for:s2f5:.5 you:s2f7:.5 to:s2f9:1.5 /
+72 Love:s1f5:1 me,:s2f7:.5 love:s1f5:1 me:s2f7:1 / Say:s1f9:.5
+73 ~:s1f9:1.5 that:s1f7:.5 you:s1f5:.5 love:s1f4:.75 me:s2f5:.75 /
+74 Leave:s1f4:1 me,:s2f5:.5 leave:s1f4:1 me:s2f5:.5 / Just:s1f2:.5 say:s1f4:.5
+75 ~:s1f4:.5 that:s1f5:.75 you:s1f4:.75 need:s1f5:1 me:s1f7:1 /
+76 I:s1f5:1 can't:s2f7:1 care:s1f5:1 a-:s2f6:.5 bout:s2f6:.5
+77 a-:s2f5:1 ny-:s2f7:1 thing:s1f4:.5 r:.5 but:s1f7:1
+78 #Outro you:s1f5:4 /
+79 r:4
+80 r:4
+81 r:4
+82 r:3.5 Say:s3f5:.5
+83 that:s3f5:.25 you:s3f5:.25 love:s3f5:.5 me:s3f5:1 r:2 /
+84 r:4
+85 r:.5 Go:s3f5:.5 on:s3f5:.5 and:s3f5:.5 fool:s3f5:1 me:s3f5:1 /
+86 r:4
+87 r:.5 I:s3f5:.5 know:s3f5:.25 that:s3f5:.25 you:s3f5:.5 need:s3f5:.5 me:s3f5:.5 r:1 /
+88 I:s1f5:1 can't:s2f7:1 care:s1f5:1 a-:s2f6:.5 bout:s2f6:.5
+89 a-:s2f5:1 ny-:s2f7:1 thing:s1f4:.5 r:.5 but:s1f7:1
+90 you:s1f5:4

@@ -1,0 +1,110 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Believe, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The sheet has 16 bars before the voice. The first 8 (the Intro) are left out here, so the song starts at the Pre-Verse, sheet bar 9.
+# Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+title: Believe
+artist: Cher
+bpm: 133
+time: 4/4
+bars: 120
+beat: disco
+key: F#
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/1.5 No/.5/G#3 mat-/.5/A#3 ter/.5/G#3 how/.5/G#3 ~/.5/F#3 | hard/1/A#3 I/.5/C#4 try/.25/G#3 ~/2.25/A#3
+| _/2 You/.5/A#3 keep/.5/C#4 push-/.5/C#4 ing/.5/A#3 | me/1/D#4 a-/.5/A#3 side/1/C#4
+And/.5/C#4 I/.5/C#4 can't/.5/F#4 | ~/1/F#4 break/1/D#4 through/2/D#4
+| _/2.5 There's/.75/F#3 no/.75/F#3 | talk-/.75/A#3 ing/.75/C#4 to/.5/A#3 you/.5/C#4 ~/1.5/A#3
+| _/2.5 It's/.5/C#4 so/1/C#4 |
+
+[Pre-Chorus]
+sad/1/D#4 ~/.5/F4 ~/1/D#4 that/.5/C#4 you're/.5/A#3 leav-/.5/C#4 | ~/.5/C#4 ing/1.5/A#3 _/.5
+It/.5/C#4 takes/1/C#4 | time/1/D#4 ~/.5/F4 ~/1/D#4 to/.5/C#4 be-/.5/A#3 lieve/.5/C#4 | ~/.5/C#4 it/1.5/A#3 _/2
+| _/.5 But/.5/C#4 af-/.5/C#4 ter/.5/C#4 all/1.5/D#4 is/.5/A#3 | said/.5/C#4 and/1/C#4 done/1.5/D#4 _/1
+| _/1.5 You're/.5/C#4 gon-/.5/C#4 na/.5/C#4 be/.5/C#4 the/.5/C#4 | lone-/1/D#4 ly/.5/A#3 one/1/C#4
+Oh,/1/F#4 oh/.5/C#4
+|
+
+[Chorus]
+_/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+| _/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+|
+
+[Verse 2]
+_/2 What/.5/A#3 am/.5/G#3 I/.5/G#3 sup-/.5/F#3 | posed/1/A#3 to/.5/C#4 do?/.25/G#3 ~/2.25/A#3
+| _/2 Sit/.5/A#3 a-/.5/C#4 round/.5/C#4 and/.5/A#3 | wait/1/D#4 for/.5/A#3 you?/1/C#4
+Well,/.5/C#4 I/.5/C#4 can't/.5/F#4 | ~/1/F#4 do/1/D#4 that/2/D#4
+| _/2.5 There's/1/F#3 no/.5/A#3 | ~/.667/A#3 turn-/.667/C#4 ing/.667/A#3 back/.333/C#4 ~/.333/A#3 ~/.333/C#4 ~/.333/A#3 ~/.667/G#3
+| _/2.5 I/.5/C#4 need/1/C#4 |
+
+[Pre-Chorus]
+time/1/D#4 ~/.5/F4 ~/1/D#4 to/.5/C#4 ~/.5/A#3 move/.5/C#4 | ~/.5/C#4 on/1.5/A#3 _/.5
+I/.5/C#4 need/1/C#4 | love/1/D#4 ~/.5/F4 ~/1/D#4 to/.5/C#4 ~/.5/A#3 feel/.5/C#4 | ~/.5/C#4 strong/1.5/A#3 _/2
+| _/.5 'Cause/.5/C#4 I've/.5/C#4 had/.5/C#4 time/1.5/D#4
+To/.5/A#3 | think/.5/C#4 it/1/C#4 through/1.5/D#4 _/1
+| _/1.5 And/.5/C#4 may-/.5/C#4 be/.5/C#4 I'm/.5/C#4 too/.5/C#4 | good/1/D#4 for/.5/A#3 you/1/C#4
+Oh,/1/F#4 oh/.5/C#4
+|
+
+[Chorus]
+_/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+| _/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+|
+
+[Bridge]
+_/2.5 Well,/.5/C#4 I/.5/C#4 know/.5/C#5 | ~/1/A#4 that/.5/A#4 I'll/1/C#5 get/1/A#4 through/.5/C#5 | this/.5/A#4 ~/1.5/G#4 _/2
+| _/4 | _/2.5 'Cause/.5/C#4 I/.5/C#4 know/.5/C#5 | ~/1/A#4 that/.5/A#4 I/1/C#5 am/1/A#4 strong/.5/C#5 | ~/.5/C#5 ~/.25/A#4 ~/.25/C#5 ~/.25/A#4 ~/1.75/G#4 _/1
+| _/2.667 I/.667/A4 don't/.667/A4 | need/.75/G#4 You/.25/F#4 a-/.25/F#4 ny-/.5/D#4 more/.75/F#4 ~/1.5/D#4
+| _/1.5 I/1/A#4 don't/1/A#4 need/.5/A#4 | ~/.5/A#4 You/.5/G#4 a-/.25/G#4 ny-/.25/F#4 more/1/A#4 ~/1.5/G#4
+| _/1.5 I/1.5/A#4 don't/.5/A#4 need/.5/A#4 | ~/.5/A4 You/.5/G#4 a-/.25/F#4 ny-/.25/D#4 more/1/F#4 ~/1.5/D#4
+| _/1.5 No,/.5/F#4 I/.5/F#4 don't/1/F#4 need/.5/A#4 | ~/.5/A#4 You/.5/C#5 a-/.25/C#5 ny-/.25/A#4 more/.5/C#5 ~/.5/A#4 ~/1.5/G#4
+| _/4 |
+
+[Break]
+_/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+| _/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+|
+
+[Chorus]
+_/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+|
+
+[Outro]
+_/1.5 Do/.5/C#4 you/.5/C#4 be-/1/C#4 lieve/.5/A#4 | ~/1/G#4 In/.5/G#4 life/1/G#4 af-/.5/G#4 ter/.5/F#4 love?/.5/G#4
+| _/4 | _/2.5 I/.5/F#4 can/.5/F#4 feel/.5/F#4 | ~/1/F#4 some-/.5/C#4 thing/1.5/F#4
+In-/.5/C#4 side/.5/G#4 | ~/1/G#4 me/.5/G#4 say,/.5/G#4 ~/1/F#4 _/.5
+I/.5/C#4 | real-/.5/G#4 ly/.5/G#4 don't/1/G#4 think/1/G#4
+You're/.5/F#4 strong/.5/G#4 | ~/.5/G#4 e-/1/A#4 nough,/1/G#4 no./.75/A#4 ~/.25/G#4 ~/.5/F#4
+|

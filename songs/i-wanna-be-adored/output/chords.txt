@@ -1,0 +1,25 @@
+# I Wanna Be Adored's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| G D | G D | Em | - | G D | G D | Em | - |
+# bars 9-16
+| G D | G D | Em | - | G D | G D | Em | - |
+# bars 17-24
+| G D | G D | Em | - | G D | G D | Em | - |
+# bars 25-32
+| G D | G D | Em | - | G D | G D | Em | - |
+# bars 33-40
+| G D | G D | Em | - | G D | G D | Em | - |
+# bars 41-48
+| G D | G D | Em | - | D C | D C | D C | D C |
+# bars 49-56
+| D C | D C | D C | D C | D | - | G D | G D |
+# bars 57-64
+| Em | - | G D | G D | Em | - | G D | G D |
+# bars 65-72
+| Em | - | G D | G D | Em | - | G D | G D |
+# bars 73-80
+| Em | - | G D | G D | Em | - | G D | G D |
+# bars 81-86
+| Em | - | G D | G D | Em | - |

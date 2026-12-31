@@ -46,7 +46,8 @@ STEP = dict(C=0, D=2, E=4, F=5, G=7, A=9, B=11)
 MAJ = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88]
 MIN = [6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17]
 TONES = {"": [0, 4, 7], "m": [0, 3, 7], "7": [0, 4, 7, 10], "m7": [0, 3, 7, 10], "maj7": [0, 4, 7, 11],
-         "dim": [0, 3, 6], "aug": [0, 4, 8], "sus4": [0, 5, 7], "sus2": [0, 2, 7]}
+         "dim": [0, 3, 6], "aug": [0, 4, 8], "sus4": [0, 5, 7], "sus2": [0, 2, 7],
+         "5": [0, 7]}                                     # a power chord: neither major nor minor
 
 
 def say(text):
@@ -62,6 +63,8 @@ def kind_of(q):
     """The chord's quality, kept to the few kinds that are quick to read on stage."""
     q = q.strip()
     low = q.lower()
+    if q == "5":                                          # G5 has no third, and must not be given one
+        return "5"
     if low.startswith(("maj7", "maj9", "ma7", "m7+")) or q.startswith("M7"):
         return "maj7"
     if low.startswith(("min", "m")) and not low.startswith("maj"):
@@ -210,6 +213,8 @@ def even_bars(one, per_bar):
         ln["start"], ln["end"] = round(moved(ln["start"]), 3), round(moved(ln["end"]), 3)
         for syl in ln["syllables"]:
             syl["start"], syl["end"] = round(moved(syl["start"]), 3), round(moved(syl["end"]), 3)
+            for note in syl["notes"]:                         # the tune moves along with its words
+                note["start"] = round(moved(note["start"]), 3)
     one["beats"] = round(moved(one["beats"]), 3)
     return pads
 

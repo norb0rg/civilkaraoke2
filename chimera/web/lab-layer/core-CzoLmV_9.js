@@ -1,4 +1,6 @@
 import { n as e, t } from "./chimera-ChLshf5C.js";
+// Added in this repo: a Swedish song is sung with Chimera's Finnish. swedish.js says why, and holds the words to correct.
+import { isSwedish, asSung } from "../swedish.js";
 // \0rolldown/runtime.js
 var n = Object.create, r = Object.defineProperty, i = Object.getOwnPropertyDescriptor, a = Object.getOwnPropertyNames, o = Object.getPrototypeOf, s = Object.prototype.hasOwnProperty, c = (e, t) => () => (t || (e((t = { exports: {} }).exports, t, t.exports), e = null), t.exports), l = (e, t, n, o) => {
 	if (t && typeof t == "object" || typeof t == "function") for (var c = a(t), l = 0, u = c.length, d; l < u; l++) d = c[l], !s.call(e, d) && d !== n && r(e, d, {
@@ -1689,11 +1691,11 @@ async function Ht(e) {
 			await Xe.load();
 		} catch {}
 		if (I.getState().id !== e) return;
-		let r = n?.trackStart?.[e] ?? t.trackStart, i = 60 / t.bpm, a = [], o = [], s = [], c = T("ah", "en")[0], l = 0, u = (e) => e.map((e) => e.text.replace(/[-~]+$/, "")).join(""), d = (e) => {
-			let t = T(e.map(u).join(" "), "en").filter((e) => !e.melisma), n = [[]];
+		let r = n?.trackStart?.[e] ?? t.trackStart, i = 60 / t.bpm, a = [], o = [], s = [], c = T("ah", "en")[0], l = 0, u = (e) => e.map((e) => e.text.replace(/[-~]+$/, "")).join(""), sv = isSwedish(t.lines), lang = sv ? "fi" : "en", said = (e) => sv ? asSung(u(e)) : u(e), d = (e) => {
+			let t = T(e.map(said).join(" "), lang).filter((e) => !e.melisma), n = [[]];
 			for (let e of t) n[n.length - 1].push(e), e.wordEnd && n.push([]);
 			n[n.length - 1].length || n.pop();
-			let r = n.length === e.length ? n : e.map((e) => T(u(e), "en").filter((e) => !e.melisma));
+			let r = n.length === e.length ? n : e.map((e) => T(said(e), lang).filter((e) => !e.melisma));
 			return r.map((e, t) => e.map((n, i) => ({
 				...n,
 				wordEnd: i === e.length - 1,
@@ -1708,7 +1710,7 @@ async function Ht(e) {
 				let s = p(t), c = t > 0 && p(t - 1) === s;
 				Vt(e.notes).forEach((t, u) => {
 					let d = n[s];
-					a.push(u === 0 && !c ? { ...d } : {
+					a.push(u === 0 && !c ? sv ? { ...d, text: e.text.replace(/[-~]+$/, "") } : { ...d } : {
 						...d,
 						text: "~",
 						melisma: !0
@@ -1789,6 +1791,21 @@ Ct(() => {
 	let t = e === H && R() < L.notes[e].end;
 	return H = e, A.setState({ cursor: L.notes[e].index }), t;
 });
+// Added in this repo: Chimera can sing a song alone, with nobody at a keyboard. The same runs of syllables are
+// used as when one key is held down through a phrase, but every note takes its pitch from the song instead of
+// from the key, and a run ends where the song rests, so that Chimera is quiet there too.
+var ALONE = !1, REST = .06;
+function aloneShift() {
+	let e = I.getState();
+	return In(Ln[Ke(Z.getState().body)], e.low, e.high);
+}
+function singAlone(e) {
+	en(), ALONE = e, H = e ? B($n()) : -1;
+}
+function aloneKeys() {
+	let e = $n(), t = B(e);
+	return ALONE && t >= 0 && e < L.notes[t].end - .02 ? [L.notes[t].pitch + aloneShift()] : [];
+}
 var Yt = .35, Xt = .12, Zt = 3, Qt = 32, U = null, $t;
 function en() {
 	clearTimeout($t), U && (U = null, S.stopSpeech(), kt(), At());
@@ -1806,10 +1823,10 @@ function tn(e, t) {
 	};
 }
 function nn(e, t, n) {
-	let r = L.notes, i = [e];
-	for (; i.length < Qt && i[i.length - 1] + 1 < r.length && r[i[i.length - 1] + 1].start - r[i[i.length - 1]].end <= Zt;) i.push(i[i.length - 1] + 1);
-	let a = i[i.length - 1], o = r[a + 1], s = i.map((e, t) => t + 1 < i.length ? r[i[t + 1]].start : o && o.start - r[e].end <= Zt ? o.start : r[e].end), c = i.map((e, n) => ({
-		midi: t,
+	let r = L.notes, i = [e], g = ALONE ? REST : Zt, d = ALONE ? aloneShift() : 0, h = (e) => ALONE ? r[e].pitch + d : t;
+	for (; i.length < Qt && i[i.length - 1] + 1 < r.length && r[i[i.length - 1] + 1].start - r[i[i.length - 1]].end <= g;) i.push(i[i.length - 1] + 1);
+	let a = i[i.length - 1], o = r[a + 1], s = i.map((e, t) => t + 1 < i.length ? r[i[t + 1]].start : o && o.start - r[e].end <= g ? o.start : r[e].end), c = i.map((e, n) => ({
+		midi: h(e),
 		beats: Math.max(.05, s[n] - r[e].start),
 		syl: tn(e, n === 0)
 	})), l = Math.max(.02, r[e].start - n), u = Ie(c, {
@@ -1827,7 +1844,7 @@ function nn(e, t, n) {
 		to: a,
 		end: s[s.length - 1]
 	}, Ot(i.map((e, i) => ({
-		midi: t,
+		midi: h(e),
 		from: r[e].start - n,
 		to: s[i] - n,
 		text: c[i].syl.text
@@ -1840,9 +1857,9 @@ function rn() {
 }
 var an;
 Dt(() => {
-	if (!U || !V) return null;
-	let e = R(), t = Math.min(U.to, B(e));
-	if (t < U.from || e >= U.end) return null;
+	if (!V || !U && !ALONE) return null;
+	let e = ALONE ? $n() : R(), t = ALONE ? B(e) : Math.min(U.to, B(e));
+	if (ALONE ? t < 0 || e >= L.notes[t].end : t < U.from || e >= U.end) return null;
 	let n = L.notes[t].index;
 	for (; n > 0 && V[n].melisma;) n--;
 	return {
@@ -1859,12 +1876,12 @@ Dt(() => {
 		en();
 		return;
 	}
-	let t = Z.getState().heldNotes;
+	let t = ALONE ? [0] : Z.getState().heldNotes;
 	if (!t.length) return;
-	let n = R();
+	let n = ALONE ? $n() : R();
 	if (U) {
 		H = Math.max(H, Math.min(U.to, B(n)));
-		let e = L.notes[H].index + 1;
+		let e = H < 0 ? 0 : L.notes[H].index + 1;
 		if (A.getState().cursor !== e && A.setState({ cursor: e }), n < U.end - Yt) return;
 		H = Math.max(H, U.to), U = null;
 	}
@@ -1968,6 +1985,7 @@ function gn(e) {
 		e.type === "on" ? fn(e.note) : e.type === "cc" && dn(e.control, e.value);
 		return;
 	}
+	if (ALONE && e.type === "on") return;
 	let t = Z.getState();
 	e.type === "on" && !hn.has(e.note) ? (hn.add(e.note), t.noteOn(e.note, e.velocity)) : e.type === "off" && hn.delete(e.note) && t.noteOff(e.note);
 }
@@ -1990,12 +2008,16 @@ function Sn(e, t) {
 function Cn(e) {
 	for (let [t, n] of [...q]) for (let r of [...n]) e(r) && Sn(r, t);
 }
+// Changed in this repo: Chimera sings only what the topline synth plays, which is MIDI channel 1. The chord
+// synth (channel 8), the guitar, the bass and the player's own drums and chords have channels of their own,
+// and are heard in Logic only. The number is one less than the channel, because MIDI counts from 0.
+var TOPLINE = 0;
 function wn(e) {
 	let t = [], n = /* @__PURE__ */ new Set();
 	e.inputs.forEach((e) => {
 		e.state !== "disconnected" && (n.add(e.id), t.push(e.name || "MIDI keyboard"), e.onmidimessage = pn(e.name || "") ? (e) => e.data && mn(e.data) : (t) => {
 			let n = t.data;
-			if (!n || n.length < 2) return;
+			if (!n || n.length < 2 || (n[0] & 15) !== TOPLINE) return;
 			let r = n[0] & 240, i = e.id + bn + (n[0] & 15);
 			r === 144 && n.length > 2 && n[2] > 0 ? xn(i, n[1], n[2]) : r === 128 || r === 144 ? Sn(i, n[1]) : r === 176 && (n[1] === 123 || n[1] === 120) && Cn((e) => e === i);
 		});
@@ -2529,4 +2551,4 @@ function Cr(e, t) {
 		]), i.fill(), n || (i.strokeStyle = "#ffffff30", i.lineWidth = 1, i.stroke());
 	}
 }
-export { Wn as begin, vr as computerKeys, Cr as drawKeys, Qn as ended, ur as follow, yr as heldKeys, Yn as pause, Jn as play, Zn as playing, er as running, qn as setLevels, Gn as setSong, Kn as setVoice, nr as sleep, tr as songId, ir as status, Xn as stop, sr as syllable, or as tele, mr as teleFrame, $n as time, rr as wake, fr as watchKeys };
+export { singAlone, aloneKeys, Wn as begin, vr as computerKeys, Cr as drawKeys, Qn as ended, ur as follow, yr as heldKeys, Yn as pause, Jn as play, Zn as playing, er as running, qn as setLevels, Gn as setSong, Kn as setVoice, nr as sleep, tr as songId, ir as status, Xn as stop, sr as syllable, or as tele, mr as teleFrame, $n as time, rr as wake, fr as watchKeys };

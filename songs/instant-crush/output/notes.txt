@@ -1,0 +1,152 @@
+// Instant Crush, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+// The chords page says capo 1. The tab is written as if there were no capo, so every note is raised one semitone to fit the chords.
+// The page says the key is F, but the chords and the tune are in A# minor, so that is the key here.
+// Left out: the first 8 bars of the 12-bar intro, and the last 16 bars of the outro, which nobody sings.
+// The bridge (sheet bars 113-120) is written an octave lower than the tab, which is too high to sing.
+// Bends are written as the note they reach. Words cut off in vocals.pdf come from the chords page.
+title: Instant Crush
+artist: Daft Punk feat. Julian Casablancas
+bpm: 110
+key: A#m
+beat: rock
+chords: F# F# D#m D#m A#m A#m C#sus2 C#sus2 F# F# D#m D#m A#m A#m C#sus2 C#sus2
+chords: F# F# D#m D#m A#m A#m C#sus2 C#sus2 F# F# D#m D#m A#m A#m C#sus2 C#sus2
+chords: A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm
+chords: F# F# D#m D#m A#m A#m C#sus2 C#sus2 F# F# D#m D#m A#m A#m C#sus2 C#sus2
+chords: F# F# D#m D#m A#m A#m C#sus2 C#sus2 F# F# D#m D#m A#m A#m C#sus2 C#sus2
+chords: F# F# D#m D#m A#m A#m C#sus2 C#sus2 A#m F# D#m G# A#m F# D#m G#
+chords: A#m F# D#m G# A#m F# D#m G# A#m F# D#m G# A#m F# D#m G#
+chords: A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm A#m+A#m+A#m+G# F#+Fm D#m+A#m G#+Fm
+chords: A#m+G# F#+Fm D#m+A#m G#+Fm
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 r:.5 I:s3f8:.5 did-:s3f8:.5 n't:s3f6:.5 want:s3f6:.5 to:s3f6:.5 be:s3f6:.5 the:s3f5:.5
+6 one:s3f5:.5 to:s3f5:.5 for-:s3f5:.5 get:s3f6:2.5 /
+7 r:.5 I:s3f8:.5 thought:s3f8:.5 of:s3f6:.5 e-:s3f6:.5 very-:s3f6:.5 thing:s3f6:.5 I'd:s3f5:.5
+8 ne-:s3f5:.5 ver:s3f5:.5 re-:s3f5:.5 gret:s3f6:2.5 /
+9 r:.5 A:s2f9:.5 lit-:s2f9:.5 tle:s2f7:.5 time:s2f7:.5 with:s2f7:.5 you:s2f7:.5 is:s2f6:.5
+10 all:s2f6:.5 that:s2f6:.5 I:s2f6:.5 get:s2f7:2.5 /
+11 r:.5 That's:s3f8:.5 all:s3f8:.5 we:s3f6:.5 need:s3f6:.5 be-:s3f6:.5 cause:s3f6:.5 it's:s3f5:.5
+12 all:s3f11:.5 we:s3f11:.5 can:s3f11:.5 take:s3f11:.5 ~:s3f10:2 /
+13 r:.5 One:s3f8:.5 thing:s3f8:.5 I:s3f6:.5 ne-:s3f6:.5 ver:s3f6:.5 see:s3f6:.5 the:s3f5:.5
+14 same:s3f5:.5 when:s3f5:.5 you're:s3f5:.5 'round:s3f6:2.5 /
+15 r:.5 I:s3f8:.5 don't:s3f8:.5 be-:s3f6:.5 lieve:s3f6:.5 in:s3f6:.5 him:s3f6:.5 his:s3f5:.5
+16 lips:s3f5:.5 on:s3f5:.5 the:s3f5:.5 ground:s3f6:2.5 /
+17 r:.5 I:s2f9:.5 wan-:s2f9:.5 na:s2f7:.5 take:s2f7:.5 you:s2f7:.5 to:s2f7:.5 that:s2f6:.5
+18 place:s2f6:.5 in:s2f6:.5 the:s2f6:.5 Roche:s2f7:2.5 /
+19 r:.5 But:s3f8:.5 no:s3f8:.5 one:s3f6:.5 gives:s3f6:.5 us:s3f6:.5 a-:s3f6:.5 ny:s3f5:.5
+20 time:s3f11:.5 a-:s3f11:.5 ny-:s3f11:.5 more:s3f11:.5 ~:s3f10:2 /
+21 r:.5 He:s3f8:.5 ask:s3f8:.5 me:s3f6:.5 once:s3f6:.5 if:s3f6:.5 I'd:s3f6:.5 look:s3f5:.5
+22 in:s3f5:.5 on:s3f5:.5 his:s3f5:.5 dog:s3f6:2.5 /
+23 r:.5 You:s2f7:.5 made:s2f7:.5 an:s2f7:.5 of-:s2f7:.5 fer:s2f6:.5 for:s2f6:.5 it,:s2f6:.5
+24 then:s2f6:.5 you:s2f4:.5 ran:s2f4:.5 off:s2f7:2.5 /
+25 r:.5 I:s2f9:.5 got:s2f9:.5 this:s2f7:.5 pic-:s2f7:.5 ture:s2f7:.5 of:s2f7:.5 us:s2f6:.5
+26 kids:s2f6:.5 in:s2f6:.5 my:s2f6:.5 head:s2f7:2.5 /
+27 r:.5 And:s3f8:.5 all:s3f8:.5 I:s3f6:.5 hear:s3f6:.5 is:s3f6:.5 the:s3f6:.5 last:s3f5:.5
+28 thing:s3f11:.5 that:s3f11:.5 you:s3f11:.5 said:s3f11:.5 ~:s3f10:1 r:.5 / I:s2f11:.5
+29 #Pre-Chorus lis-:s2f14:.5 tened:s2f11:.5 to:s2f11:.5 your:s2f11:.5 prob-:s2f11:.5 lems:s2f11:1 / Now:s2f11:.5
+30 lis-:s2f14:.5 ten:s2f11:.5 to:s2f11:.5 mine.:s2f11:1 r:.5 / I:s2f6:.5 didn't:s2f6:.5
+31 want:s2f6:.5 to:s2f4:.5 a-:s2f6:.5 ny-:s2f7:1 more,:s2f7:1 r:.5
+32 r:1 oh,:s2f9:.5 oh,:s2f7:1.5 oh:s2f6:1 /
+33 #Chorus r:1.25 And:s3f10:.25 we:s3f10:.25 will:s3f10:.25 ne-:s3f10:.25 ver:s3f8:.25 be:s3f8:.5 a-:s3f8:.5 lone:s3f8:.25 a-:s3f6:.25
+34 gain:s3f5:.25 ~:s3f3:1 r:.5 / 'Cause:s3f11:.25 it:s3f11:.25 does-:s3f11:.25 n't:s3f11:.25 hap-:s3f11:.25 pen:s3f11:.25 e-:s3f11:.25 very:s3f10:.25 day:s3f11:.25
+35 ~:s3f11:1 r:.5 / Kin-:s3f8:.5 da:s3f11:.25 coun-:s3f11:.25 ted:s3f11:.25 on:s3f11:.25 you:s3f11:.25 being:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+36 ~:s3f8:1.5 / Can:s3f5:.25 I:s3f5:.25 give:s3f5:.25 it:s3f5:.25 up:s3f5:.25 or:s3f5:.25 give:s3f5:.25 it:s3f6:.25 a-:s3f5:.25 way?:s3f3:.25 /
+37 r:1.25 Now:s3f10:.25 I:s3f10:.25 thought:s3f10:.25 a-:s3f10:.25 bout:s3f8:.25 what:s3f8:.5 I:s3f8:.25 wan-:s3f8:.25 na:s3f8:.25 say:s3f6:.25
+38 ~:s3f5:.25 ~:s3f3:1 r:.25 / But:s3f11:.25 I:s3f11:.25 ne-:s3f11:.25 ver:s3f11:.25 real-:s3f11:.25 ly:s3f11:.25 know:s3f11:.25 where:s3f11:.25 to:s3f10:.25 go:s3f11:.25
+39 ~:s3f11:1 r:.5 / So:s3f8:.5 I:s3f11:.25 chained:s3f11:.5 my-:s3f11:.25 self:s3f11:.25 to:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+40 ~:s3f8:1.5 / 'Cause:s2f1:.25 I:s2f1:.25 know:s2f1:.25 it:s2f1:.25 un-:s2f1:.25 locks:s2f1:.5 like:s2f1:.25 a:s2f2:.25 door:s3f3:.25
+41 ~:s3f3:1 r:.25 / And:s3f10:.25 we:s3f10:.25 will:s3f10:.25 ne-:s3f10:.25 ver:s3f8:.25 be:s3f8:.5 a-:s3f8:.5 lone:s3f8:.25 a-:s3f6:.25
+42 gain:s3f5:.25 ~:s3f3:1 r:.5 / 'Cause:s3f11:.25 it:s3f11:.25 does-:s3f11:.25 n't:s3f11:.25 hap-:s3f11:.25 pen:s3f11:.25 e-:s3f11:.25 very:s3f10:.25 day:s3f11:.25
+43 ~:s3f11:1 r:.5 / Kin-:s3f8:.5 da:s3f11:.25 coun-:s3f11:.25 ted:s3f11:.25 on:s3f11:.25 you:s3f11:.25 being:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+44 ~:s3f8:1.5 / Can:s3f5:.25 I:s3f5:.25 give:s3f5:.25 it:s3f5:.25 up:s3f5:.25 or:s3f5:.25 give:s3f5:.25 it:s3f6:.25 a-:s3f5:.25 way?:s3f3:.25 /
+45 r:1 Now:s3f10:.25 I:s3f10:.25 thought:s3f10:.25 a-:s3f10:.25 bout:s3f10:.25 what:s3f8:.25 I:s3f8:.5 wan-:s3f8:.5 na:s3f8:.25 say:s3f6:.25
+46 ~:s3f5:.25 ~:s3f3:1 r:.25 / But:s3f11:.25 I:s3f11:.25 ne-:s3f11:.25 ver:s3f11:.25 real-:s3f11:.25 ly:s3f11:.25 know:s3f11:.25 where:s3f11:.25 to:s3f10:.25 go:s3f11:.25
+47 ~:s3f11:1 r:.5 / So:s3f8:.5 I:s3f11:.25 chained:s3f11:.5 my-:s3f11:.25 self:s3f11:.25 to:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+48 ~:s3f8:2 r:1 / Some:s3f3:1
+49 #Pre-Verse more:s3f6:1.5 a-:s3f3:.5 gain:s3f3:2
+50 ~:s3f3:4 /
+51 r:4
+52 r:4
+53 #Verse_2 r:.5 It:s3f8:.5 did-:s3f8:.5 n't:s3f6:.5 mat-:s3f6:.5 ter:s3f6:.5 what:s3f6:.5 they:s3f5:.5
+54 wan-:s3f5:.5 ted:s3f5:.5 to:s3f5:.5 see:s3f6:2.5 /
+55 r:.5 He:s3f8:.5 thought:s3f8:.5 he:s3f6:.5 saw:s3f6:.5 some-:s3f6:.5 one:s3f6:.5 that:s3f5:.5
+56 looked:s3f5:.5 just:s3f5:.5 like:s3f5:.5 me:s3f6:2.5 /
+57 r:.5 The:s2f9:.5 sum-:s2f9:.5 mer:s2f7:.5 me-:s2f7:.5 mo-:s2f7:.5 ry:s2f7:.5 that:s2f6:.5
+58 just:s2f9:.5 ne-:s2f7:.5 ver:s2f6:.5 dies:s2f7:2.5 /
+59 r:.5 We:s3f8:.5 worked:s3f8:.5 too:s3f8:.5 long:s3f8:.5 and:s3f6:.5 hard:s3f6:.5 to:s3f5:.5
+60 give:s3f11:.5 it:s3f11:.5 no:s3f11:.5 time:s3f11:.5 ~:s3f10:2 /
+61 r:.5 He:s3f8:.5 sees:s3f8:.5 right:s3f6:.5 through:s3f6:.5 me,:s3f6:.5 it's:s3f6:.5 so:s3f5:.5
+62 ea-:s3f5:.5 sy:s3f5:.5 with:s3f5:.5 lies:s3f6:2.5 /
+63 r:.5 Cracks:s3f8:.5 in:s3f8:.5 the:s3f6:.5 road:s3f6:.5 that:s3f6:.5 I:s3f6:.5 would:s3f5:.5
+64 try:s3f5:.5 and:s3f5:.5 dis-:s3f5:.5 guise:s3f6:2.5 /
+65 r:.5 He:s2f9:.5 runs:s2f9:.5 his:s2f7:.5 scis-:s2f7:.5 sor:s2f7:.5 at:s2f7:.5 the:s2f6:.5
+66 seem:s2f6:.5 in:s2f6:.5 the:s2f6:.5 wall:s2f7:2.5 /
+67 r:.5 He:s3f8:.5 can-:s3f8:.5 not:s3f8:.5 break:s3f6:.5 it:s3f6:.5 down:s3f6:.5 or:s3f5:.5
+68 else:s3f11:.5 he:s3f5:.5 would:s3f5:.5 fall:s3f6:.5 ~:s3f3:2 /
+69 r:.5 One:s1f9:.5 thou-:s1f9:.75 sand:s1f9:.75 lone-:s1f9:.75 ly:s1f1:.75
+70 ~:s1f1:.5 stars:s1f8:3 r:.5 /
+71 hi-:s1f8:.5 ding:s1f8:1 in:s1f8:.5 the:s1f8:.5 cold:s1f1:1.5
+72 ~:s1f1:2 r:2 /
+73 Take:s1f4:1.5 it,:s1f6:2.5
+74 ~:s1f6:1 r:.5 / I:s1f6:1 don't:s1f4:.5 wan-:s1f2:.5 na:s1f1:.5
+75 sing:s1f2:1.5 a-:s1f4:1.5 ny-:s1f1:.5 more:s2f6:.5
+76 ~:s2f4:2 r:2 /
+77 #Solo r:4
+78 r:4
+79 r:4
+80 r:4
+81 r:4
+82 r:4
+83 r:4
+84 r:3.5 I:s2f11:.5
+85 #Pre-Chorus lis-:s2f14:.5 tened:s2f11:.5 to:s2f11:.5 your:s2f11:.5 prob-:s2f11:.5 lems:s2f11:1 / Now:s2f11:.5
+86 lis-:s2f14:.5 ten:s2f11:.5 to:s2f11:.5 mine.:s2f11:1 r:.5 / I:s2f6:.5 didn't:s2f6:.5
+87 want:s2f6:.5 to:s2f4:.5 a-:s2f6:.5 ny-:s2f7:1 more,:s2f7:1.5
+88 r:1 oh,:s2f9:.5 oh,:s2f7:1.5 oh:s2f6:1 /
+89 #Chorus r:1.25 And:s3f10:.25 we:s3f10:.25 will:s3f10:.25 ne-:s3f10:.25 ver:s3f8:.25 be:s3f8:.5 a-:s3f8:.5 lone:s3f8:.25 a-:s3f6:.25
+90 gain:s3f5:.25 ~:s3f3:1 r:.5 / 'Cause:s3f11:.25 it:s3f11:.25 does-:s3f11:.25 n't:s3f11:.25 hap-:s3f11:.25 pen:s3f11:.25 e-:s3f11:.25 very:s3f10:.25 day:s3f11:.25
+91 ~:s3f11:1 r:.5 / Kin-:s3f8:.5 da:s3f11:.25 coun-:s3f11:.25 ted:s3f11:.25 on:s3f11:.25 you:s3f11:.25 being:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+92 ~:s3f8:1.5 / Can:s3f5:.25 I:s3f5:.25 give:s3f5:.25 it:s3f5:.25 up:s3f5:.25 or:s3f5:.25 give:s3f5:.25 it:s3f6:.25 a-:s3f5:.25 way?:s3f3:.25 /
+93 r:1.25 Now:s3f10:.25 I:s3f10:.25 thought:s3f10:.25 a-:s3f10:.25 bout:s3f8:.25 what:s3f8:.5 I:s3f8:.25 wan-:s3f8:.25 na:s3f8:.25 say:s3f6:.25
+94 ~:s3f5:.25 ~:s3f3:1 r:.25 / But:s3f11:.25 I:s3f11:.25 ne-:s3f11:.25 ver:s3f11:.25 real-:s3f11:.25 ly:s3f11:.25 know:s3f11:.25 where:s3f11:.25 to:s3f10:.25 go:s3f11:.25
+95 ~:s3f11:1 r:.5 / So:s3f8:.5 I:s3f11:.25 chained:s3f11:.5 my-:s3f11:.25 self:s3f11:.25 to:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+96 ~:s3f8:1.5 / 'Cause:s2f1:.25 I:s2f1:.25 know:s2f1:.25 it:s2f1:.25 un-:s2f1:.25 locks:s2f1:.5 like:s2f1:.25 a:s2f2:.25 door:s3f3:.25
+97 ~:s3f3:1 r:.25 / And:s3f10:.25 we:s3f10:.25 will:s3f10:.25 ne-:s3f10:.25 ver:s3f8:.25 be:s3f8:.5 a-:s3f8:.5 lone:s3f8:.25 a-:s3f6:.25
+98 gain:s3f5:.25 ~:s3f3:1 r:.5 / 'Cause:s3f11:.25 it:s3f11:.25 does-:s3f11:.25 n't:s3f11:.25 hap-:s3f11:.25 pen:s3f11:.25 e-:s3f11:.25 very:s3f10:.25 day:s3f11:.25
+99 ~:s3f11:1 r:.5 / Kin-:s3f8:.5 da:s3f11:.25 coun-:s3f11:.25 ted:s3f11:.25 on:s3f11:.25 you:s3f11:.25 being:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+100 ~:s3f8:1.5 / Can:s3f5:.25 I:s3f5:.25 give:s3f5:.25 it:s3f5:.25 up:s3f5:.25 or:s3f5:.25 give:s3f5:.25 it:s3f6:.25 a-:s3f5:.25 way?:s3f3:.25 /
+101 r:1 Now:s3f10:.25 I:s3f10:.25 thought:s3f10:.25 a-:s3f10:.25 bout:s3f10:.25 what:s3f8:.25 I:s3f8:.5 wan-:s3f8:.5 na:s3f8:.25 say:s3f6:.25
+102 ~:s3f5:.25 ~:s3f3:1 r:.25 / But:s3f11:.25 I:s3f11:.25 ne-:s3f11:.25 ver:s3f11:.25 real-:s3f11:.25 ly:s3f11:.25 know:s3f11:.25 where:s3f11:.25 to:s3f10:.25 go:s3f11:.25
+103 ~:s3f11:1 r:.5 / So:s3f8:.5 I:s3f11:.25 chained:s3f11:.5 my-:s3f11:.25 self:s3f11:.25 to:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+104 ~:s3f8:1.5 / 'Cause:s2f1:.25 I:s2f1:.25 know:s2f1:.25 it:s2f1:.25 un-:s2f1:.25 locks:s2f1:.5 like:s2f1:.25 a:s2f2:.25 r:.25 /
+105 #Bridge I:s1f4:1 ~:s1f6:1 don't:s1f6:.5 un-:s1f4:.5 der-:s1f4:.5 stand,:s1f4:.5
+106 ~:s1f6:2 / don't:s1f6:.5 get:s1f6:.5 up-:s1f9:.5 set:s1f9:.5
+107 ~:s1f11:2 / I'm:s1f11:.5 not:s1f11:.5 with:s1f13:.5 you:s1f11:.5
+108 ~:s1f11:2 r:2 /
+109 We're:s1f4:1 ~:s1f6:1 swim-:s1f6:.5 ming:s1f4:.5 a-:s1f4:.5 round,:s1f4:.5
+110 ~:s1f6:2 / It's:s1f6:.5 all:s1f6:.5 I:s1f9:.5 do,:s1f9:.5
+111 ~:s1f11:2 / when:s1f11:.5 I'm:s1f11:.5 with:s1f13:.5 you:s1f11:.5
+112 ~:s1f11:2 r:2 /
+113 #Chorus r:1.25 And:s3f10:.25 we:s3f10:.25 will:s3f10:.25 ne-:s3f10:.25 ver:s3f8:.25 be:s3f8:.5 a-:s3f8:.5 lone:s3f8:.25 a-:s3f6:.25
+114 gain:s3f5:.25 ~:s3f3:1 r:.5 / 'Cause:s3f11:.25 it:s3f11:.25 does-:s3f11:.25 n't:s3f11:.25 hap-:s3f11:.25 pen:s3f11:.25 e-:s3f11:.25 very:s3f10:.25 day:s3f11:.25
+115 ~:s3f11:1 r:.5 / Kin-:s3f8:.5 da:s3f11:.25 coun-:s3f11:.25 ted:s3f11:.25 on:s3f11:.25 you:s3f11:.25 being:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+116 ~:s3f8:1.5 / Can:s3f5:.25 I:s3f5:.25 give:s3f5:.25 it:s3f5:.25 up:s3f5:.25 or:s3f5:.25 give:s3f5:.25 it:s3f6:.25 a-:s3f5:.25 way?:s3f3:.25 /
+117 r:1.25 Now:s3f10:.25 I:s3f10:.25 thought:s3f10:.25 a-:s3f10:.25 bout:s3f8:.25 what:s3f8:.5 I:s3f8:.25 wan-:s3f8:.25 na:s3f8:.25 say:s3f6:.25
+118 ~:s3f5:.25 ~:s3f3:1 r:.25 / But:s3f11:.25 I:s3f11:.25 ne-:s3f11:.25 ver:s3f11:.25 real-:s3f11:.25 ly:s3f11:.25 know:s3f11:.25 where:s3f11:.25 to:s3f10:.25 go:s3f11:.25
+119 ~:s3f11:1 r:.5 / So:s3f8:.5 I:s3f11:.25 chained:s3f11:.5 my-:s3f11:.25 self:s3f11:.25 to:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+120 ~:s3f8:1.5 / 'Cause:s2f1:.25 I:s2f1:.25 know:s2f1:.25 it:s2f1:.25 un-:s2f1:.25 locks:s2f1:.5 like:s2f1:.25 a:s2f2:.25 door:s3f3:.25
+121 ~:s3f3:1 r:.25 / And:s3f10:.25 we:s3f10:.25 will:s3f10:.25 ne-:s3f10:.25 ver:s3f8:.25 be:s3f8:.5 a-:s3f8:.5 lone:s3f8:.25 a-:s3f6:.25
+122 gain:s3f5:.25 ~:s3f3:1 r:.5 / 'Cause:s3f11:.25 it:s3f11:.25 does-:s3f11:.25 n't:s3f11:.25 hap-:s3f11:.25 pen:s3f11:.25 e-:s3f11:.25 very:s3f10:.25 day:s3f11:.25
+123 ~:s3f11:1 r:.5 / Kin-:s3f8:.5 da:s3f11:.25 coun-:s3f11:.25 ted:s3f11:.25 on:s3f11:.25 you:s3f11:.25 being:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+124 ~:s3f8:1.5 / Can:s3f5:.25 I:s3f5:.25 give:s3f5:.25 it:s3f5:.25 up:s3f5:.25 or:s3f5:.25 give:s3f5:.25 it:s3f6:.25 a-:s3f5:.25 way?:s3f3:.25 /
+125 r:1 Now:s3f10:.25 I:s3f10:.25 thought:s3f10:.25 a-:s3f10:.25 bout:s3f10:.25 what:s3f8:.25 I:s3f8:.5 wan-:s3f8:.5 na:s3f8:.25 say:s3f6:.25
+126 ~:s3f5:.25 ~:s3f3:1 r:.25 / But:s3f11:.25 I:s3f11:.25 ne-:s3f11:.25 ver:s3f11:.25 real-:s3f11:.25 ly:s3f11:.25 know:s3f11:.25 where:s3f11:.25 to:s3f10:.25 go:s3f11:.25
+127 ~:s3f11:1 r:.5 / So:s3f8:.5 I:s3f11:.25 chained:s3f11:.5 my-:s3f11:.25 self:s3f11:.25 to:s3f11:.25 a:s3f13:.25 friend:s3f8:.25
+128 ~:s3f8:1.5 / 'Cause:s2f1:.25 I:s2f1:.25 know:s2f1:.25 it:s2f1:.25 un-:s2f1:.25 locks:s2f1:.5 like:s2f1:.25 a:s2f2:.25 door:s3f3:.25
+129 ~:s3f3:1 #Outro r:3 /
+130 r:4
+131 r:4
+132 r:4

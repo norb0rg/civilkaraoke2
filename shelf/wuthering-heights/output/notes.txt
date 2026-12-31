@@ -1,0 +1,132 @@
+// Wuthering Heights, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// The words of bars 28-31, 55-58 and 84-86 are cut off in vocals.pdf and come from the chords page.
+// The key signature is Db but the verses are full of naturals. In bars 8, 11, 12, 41, 42 and 48-50 the A has no
+// natural sign and is kept as Ab, as printed.
+// The solo's chords fit its 30 bars exactly. The fade-out names 8 bars of chords for 11 bars; Db is held at the end.
+title: Wuthering Heights
+artist: Kate Bush
+bpm: 125
+key: Db
+octave: -1
+beat: rock
+chords: A A A A A F E Db A F E Db A F E Db Ab
+chords: Ebm7+Gb Fsus4 Ebm7+Gb Fsus4 Ebm7+Gb Fsus4 Fsus4
+chords: Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db+Gb Asus2
+chords: A F E Db A F E Db A F E Db Ab
+chords: Ebm7+Gb Fsus4 Ebm7+Gb Fsus4 Ebm7+Gb Fsus4 Fsus4
+chords: Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db+Gb 
+chords: Bbm Ab Gb Ebm7+Db Bbm Ab Gb Ebm7+Db Bbm Ab/Bb Gb Gb Bbm
+chords: Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb
+chords: Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db+Gb Fsus4+Gb Ab Db Gb
+chords: Ab Db+Gb Fsus4+Gb Ab Db Gb Ab Db Db Db Db
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 #Verse_1 Out:E6:.5 on:D6:.5 the:Db6:.5 wi-:E6:1 ley,:E6:1 r:.5
+6 win-:E5:1 dy:A5:.5 moors:C6:1.5 / We'd:D6:1
+7 roll:B5:1 and:D6:1 fall:B5:1 in:Db6:1
+8 green:Ab5:2 r:2 /
+9 You:E6:.5 had:D6:.5 a:Db6:.5 tem-:E6:1 per:E6:1 r:.5
+10 r:.5 like:E5:1 my:A5:.5 jea-:C6:.5 lou-:D6:1 sy:B5:.5
+11 ~:B5:1 / Too:D6:1 hot,:B5:1 too:Ab5:1
+12 gree-:B5:1 dy:Ab5:2 r:1 /
+13 r:.5 How:A5:.5 could:E6:.5 you:E6:.5 leave:E6:1 me:Gb6:1 /
+14 r:1 When:C6:.5 I:C6:.5 nee-:E6:.5 ded:E6:.5 to:D6:1
+15 ~:D6:1 pos-:B5:.5 sess:D6:1 you?:B5:1.5 /
+16 r:1 I:Ab5:.5 ha-:B5:.5 ted:B5:.5 you,:Ab5:1 I:E5:.5
+17 loved:Ab5:.5 you,:Ab5:.5 too:Ab5:2 r:1 /
+18 #Bridge r:1 Bad:Eb6:1 dreams:Db6:1 in:Db6:.5 the:C6:.5
+19 night:C6:1 r:3 /
+20 r:.5 They:Gb5:.5 told:Eb6:1 me:Db6:1 I:Db6:.5 was:C6:.5
+21 go-:C6:.5 ing:C6:.5 to:Bb5:.5 lose:C6:1 the:Bb5:.5 fight:C6:1 /
+22 r:1 Leave:Eb6:.5 be-:Db6:.5 hind:Eb6:1.5 my:F5:.5
+23 wuth-:F5:.5 er-:Bb5:.5 ing,:C6:1 wuth-:F5:.5 er-:Bb5:.5 ing:C6:1 /
+24 Wuth-:F5:.5 er-:Bb5:.5 ing:C6:.5 ~:Bb5:.5 Heights:C6:1 / #Chorus Heath-:Db6:1
+25 cliff,:Db6:3 it's:F6:.5 me,:Eb6:.5
+26 ~:Eb6:.5 I'm:Db6:.5 Ca-:F6:.5 thy:Eb6:1 / I've:Db6:.5 come:F6:.5 home,:Eb6:.5
+27 ~:Eb6:1 I'm:Ab5:1 r:1 so:Gb5:1
+28 ~:Gb5:.5 ~:Ab5:.5 ~:Db6:.5 cold:Eb6:.5 ~:Eb6:1 / Let:Db6:.5 me:F6:.5
+29 ~:Eb6:.5 in:Db6:.5 through:Bb5:.5 your:Ab5:.5 r:1 win-:Gb5:1
+30 ~:Ab5:.5 ~:C6:.5 dow:Db6:1 r:1 / Heath-:Db6:1
+31-35 = 25-29
+36 ~:Ab5:.5 ~:C6:.5 dow:Db6:1 r:2 /
+37 r:4
+38 #Verse_2 Ooh,:E6:.5 it:D6:.5 gets:Db6:1 dark,:E6:1 r:1
+39 r:.5 it:C6:.5 gets:C6:1 lone-:E6:1 ~:D6:1
+40 ly:B5:1 / On:Ab5:.5 the:Ab5:.5 o-:B5:.5 ther:B5:1 side:Db6:.5
+41 ~:Db6:1 from:Ab5:.5 you:Ab5:2 r:.5 /
+42 r:1 I:Ab5:.5 pine:E6:1 a:E6:.5 lot,:Gb6:1
+43 r:1 I:C6:.5 find:E6:1 the:D6:.5 lot:D6:1
+44 ~:B5:1 / Falls:D6:1 through:B5:1 with-:Ab5:.5 out:B5:.5
+45 ~:B5:1 you:Ab5:2 r:1 /
+46 r:.5 I'm:A5:.5 co-:E6:.5 ming:E6:.5 back,:E6:1 love:Gb6:1 /
+47 r:1 Cru-:C6:.5 el:A5:.5 Heath-:E6:1 cliff,:C6:1
+48 r:1 my:Ab5:1 one:B5:1 dream:Db6:1 /
+49 r:1 My:Ab5:.5 on-:B5:1 ly:Ab5:1.5
+50 mas-:Ab5:1 ter:Ab5:2 r:1 /
+51 #Bridge r:.5 Too:Eb6:.5 long:Eb6:.5 I:Db6:.5 roam:Eb6:1 in:Eb6:.5 the:Db6:.5
+52 night:C6:1 r:3 /
+53 r:.5 I'm:F5:.5 co-:Eb6:.5 ming:Eb6:.5 back:Db6:1 to:Db6:.5 his:C6:.5
+54 side,:C6:1 to:Bb5:.5 put:Eb6:1 right:Bb5:1.5 /
+55 r:.5 I'm:F5:.5 co-:Eb6:.5 ming:Db6:.5 home:Eb6:1.5 to:F5:.5
+56-68 = 23-35
+69 ~:Ab5:.5 ~:C6:.5 dow:Db6:1 r:1.5 / Ooh,:F6:.5
+70 ~:F6:1 r:2 #Interlude let:F6:.5 me:Eb6:.5
+71 have:F6:1 it:Eb6:1 r:1 / Let:Eb6:.5 me:Db6:.5
+72 ~:F6:.5 ~:Eb6:.5 ~:Eb6:.5 grab:Bb5:.5 your:Bb5:.5 r:.5 soul:Db6:.5 a-:Eb6:.5
+73 ~:Eb6:1 way:Bb5:1 ~:Bb5:.5 ~:Db6:.5 ~:Eb6:.5 / Ooh,:F6:.5
+74 ~:F6:1 r:2 let:F6:.5 me:Eb6:.5
+75-76 = 71-72
+77 ~:Eb6:1 way:Bb5:1 ~:Bb5:.5 ~:Db6:.5 ~:Eb6:.5 / You:Eb6:.5
+78 ~:Eb6:.5 know:Eb6:.5 ~:Db6:.5 r:1.5 it's:Db6:.5 me,:Db6:.5
+79 ~:Db6:.5 ~:Eb6:1 r:1.5 Ca-:F6:1
+80 thy:Db6:4 /
+81 r:4
+82 r:3 #Chorus Heath-:Db6:1
+83-88 = 25-30
+89-94 = 25-30
+95-97 = 25-27
+98 ~:Gb5:.5 ~:Ab5:.5 ~:Db6:.5 cold:Eb6:1.5 r:1 /
+99 #Guitar_Solo r:4
+100 r:4
+101 r:4
+102 r:4
+103 r:4
+104 r:4
+105 r:4
+106 r:4
+107 r:4
+108 r:4
+109 r:4
+110 r:4
+111 r:4
+112 r:4
+113 r:4
+114 r:4
+115 r:4
+116 r:4
+117 r:4
+118 r:4
+119 r:4
+120 r:4
+121 r:4
+122 r:4
+123 r:4
+124 r:4
+125 r:4
+126 r:4
+127 r:4
+128 r:4
+129 #Fade_Out r:4
+130 r:4
+131 r:4
+132 r:4
+133 r:4
+134 r:4
+135 r:4
+136 r:4
+137 r:4
+138 r:4
+139 r:4

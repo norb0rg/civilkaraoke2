@@ -1,0 +1,19 @@
+# Don't Let Me Down's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| E | - | F#m | F#m7 | E Esus4 | E | F#m | F#m7 |
+# bars 9-16
+| E Esus4 | E | F#m | F#m7 | E Esus4 | E | F#m | F#m7 |
+# bars 17-24
+| E Esus4 | E | F#m | F#m7 | E Esus4 | E | F#m | F#m7 |
+# bars 25-32
+| E Esus4 | E | - | - | B7 | - | - | - |
+# bars 33-40
+| E Esus4 | E | F#m | F#m7 | E Esus4 | E | F#m | F#m7 |
+# bars 41-48
+| E Esus4 | E | F#m | F#m7 | E Esus4 | E | F#m | F#m7 |
+# bars 49-56
+| E Esus4 | E | F#m | F#m7 | E Esus4 | E | F#m | F#m7 |
+# bars 57-62
+| E Esus4 | E | F#m | F#m7 | E Esus4 | E |

@@ -1,0 +1,21 @@
+# In The Midnight Hour's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| D | B | A | G | E A | E A | E A | E A |
+# bars 9-16
+| E A | E A | E A | E A | E A | E A | E A | B |
+# bars 17-24
+| A | B | A | E A | E A | E A | D B | - |
+# bars 25-32
+| E A | E A | E A | E A | E A | E A | E A | E A |
+# bars 33-40
+| B | A | B | A | E A | E A | E A | D |
+# bars 41-48
+| B | E A | E A | E D | B | E A | E A | E A |
+# bars 49-56
+| B | E A | E A | E A | E A | E A | E A | E A |
+# bars 57-64
+| E A | E A | E A | E A | E A | E A | E A | E A |
+# bars 65-69
+| E A | E A | E A | E A | E A |

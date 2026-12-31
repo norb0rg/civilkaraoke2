@@ -1,0 +1,102 @@
+// Into the Groove, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// This sheet is written where it is sung, not an octave up like the others: an octave lower would take
+// the chorus down to C3. So there is no octave line.
+// The spoken intro (bars 2-8) has crosses for notes. They are kept at the height they are printed.
+// Where two voices are printed together, the one without brackets is written here.
+// The words of bars 27-29, 51-53, 77-79, 106-108, 130-131 and 136 are cut off in vocals.pdf and come from the chords page.
+title: Into the Groove
+artist: Madonna
+bpm: 117
+key: Cm
+beat: disco
+chords: Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb
+chords: Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb 
+chords: Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm 
+chords: Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb 
+chords: Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm 
+chords: Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb 
+chords: Bb Ab Bb Ab Bb Ab Bb Ab+Ab+Ab+Gm
+chords: Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb 
+chords: Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm Cm+Cm+Cm+Gm Fm+Fm+Fm+Gm Cm+Cm+Cm+Bb Fm+Fm+Fm+Gm 
+chords: Bb Ab Bb Ab Bb Ab Bb Ab+Ab+Ab+Gm Bb Ab Bb Ab Bb Ab Bb Ab+Ab+Ab+Gm
+chords: Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb Cm Ab+Fm Cm Ab+Bb 
+1 #Intro r:4
+2 r:1.5 And:Bb3:.25 you:Bb3:.25 can:Bb3:.25 dance:Bb3:.75 r:1 /
+3 r:4
+4 r:.75 For:Bb3:.25 in-:Bb3:.5 spi-:Bb3:.25 ra-:Bb3:.5 tion:Bb3:.75 r:1 /
+5 r:4
+6 r:1.75 Come:C4:.25 on:C4:.5 r:1.5 /
+7 r:4
+8 I'm:G3:.75 wait-:Ab4:.5 ing:G4:.75 r:2 /
+9 #Chorus r:1 Get:G4:1 in-:C4:.5 to:Eb4:.5 the:C4:.5 groove:F4:.5
+10 ~:G4:.5 r:.5 / Boy,:C4:1 you've:C4:.5 got:Eb4:.5 to:C4:.5 prove:F4:.5
+11 ~:G4:.5 r:.5 / Your:C4:1 love:C4:.5 to:Bb4:.5 ~:G4:.5 me,:G4:.5
+12 ~:G4:2 ~:G4:.5 yeah:G4:.5 ~:F4:1 /
+13 r:1 Get:G4:1 up:C4:.5 on:Eb4:.5 your:C4:.5 feet:F4:.5
+14 ~:G4:.5 r:.5 / Yeah,:C4:1 step:C4:.5 to:Eb4:.5 the:C4:.5 beat:F4:.5
+15 ~:G4:.5 r:.5 / Boy,:C4:1 what:C4:.5 will:C4:.5 it:Bb4:.5 be?:F4:.5
+16 ~:G4:3 r:1 /
+17 #Verse_1 Mu-:G4:.5 sic:F4:.5 can:Eb4:.5 be:Eb4:1 such:F4:1 a:Eb4:.5
+18 re-:G4:1 ve-:G4:1 la-:F4:1 tion:F4:.5 r:.5 /
+19 Dan-:G4:.5 cing:F4:.5 a-:Eb4:.5 round,:Eb4:.5 r:.5 you:Eb4:.5 feel:F4:.5 the:Eb4:.5
+20 sweet:C5:1 sen-:C5:1 sa-:Bb4:1 tion:G4:1 /
+21 r:.5 We:F4:.5 might:F4:.5 be:F4:.5 lo-:G4:.5 vers:F4:.5 if:Eb4:.5 the:F4:.5
+22 rhy-:F4:1 thm's:F4:1 right:D4:1 ~:Eb4:1 /
+23 r:.5 I:G4:.5 hope:G4:.5 this:G4:.5 feel-:G4:.5 ing:F4:.5 ne-:Eb4:.5 ver:Eb4:.5
+24 ends:Eb4:1 to-:Bb4:.5 night:C5:1 ~:G4:1.5 /
+25 #Pre-Chorus r:.5 On-:G4:.25 ly:G4:.25 when:G4:.5 I'm:G4:.5 dan-:G4:.5 cing:G4:.5 can:G4:.5 I:G4:.5
+26 feel:Bb4:1 this:G4:1 free:F4:1 ~:G4:1 /
+27 r:.5 At:G4:.5 night,:G4:.5 r:.25 I:G4:.25 lock:G4:.5 the:G4:.25 doors,:C4:.75 where:C4:.5
+28 no:F4:.5 one:G4:.5 else:C4:.5 can:C4:.5 see:F4:1 ~:Eb4:1 /
+29 r:.5 I'm:G4:.5 tired:G4:.5 of:G4:.5 dan-:G4:.5 cing:G4:.5 here:G4:.5 all:G4:.5
+30 by:Bb4:1 my-:G4:1 self:F4:1 ~:G4:1 /
+31 r:.5 To-:G4:.5 night,:G4:.5 r:.25 I:G4:.25 want:G4:.5 to:G4:.25 dance:C4:.75 with:C4:.5
+32 some-:C5:1 one:D5:1 else:C5:1 ~:Bb4:1 /
+33-35 = 9-11
+36 ~:G4:2 r:.5 yeah:G4:.5 ~:F4:1 /
+37-39 = 13-15
+40 ~:G4:2 r:.5 / #Verse_2 Gon-:C4:.25 na:C4:.25 get:Eb4:.5 to:C4:.5
+41 know:F4:1 you:C4:1 r:1 in:Eb4:.5 a:C4:.5
+42 spe-:F4:.75 cial:F4:.75 way:D4:.5 r:.5 / This:C4:.5 does-:Eb4:.5 n't:C4:.5
+43 hap-:F4:1 pen:C4:1 r:1 to:Eb4:.5 me:C4:.5
+44 eve-:C5:.75 ry:C5:.75 day:Bb4:1 ~:G4:1 r:.5 /
+45 r:.5 Don't:G4:.5 try:G4:.5 to:G4:.5 hide:G4:.5 it,:F4:.5 love:Eb4:.5 wears:F4:.5
+46 no:F4:1 dis-:F4:1 guise:D4:1 ~:Eb4:1 /
+47 r:.5 I:G4:.5 see:G4:.5 the:F4:.5 fi-:G4:.5 re:F4:.5 bur-:Eb4:.5 ning:Eb4:.5
+48 in:Eb4:.5 r:.5 your:Bb4:.5 eyes:C5:1 ~:G4:1.5 /
+49-56 = 25-32
+57-63 = 33-39
+64-64 = 36-36
+65 #Bridge r:1 Live:F4:1 out:F4:1 your:G4:1
+66 fan-:F4:.5 ta-:Eb4:.5 sy:Eb4:1 here:Eb4:1 with:G4:1
+67 me:F4:1 r:.5 / Just:F4:.5 let:F4:1 the:G4:1
+68 mu-:F4:.5 ~:Eb4:.5 sic:Eb4:.5 r:.5 set:Eb4:1 you:G4:1
+69 free:F4:1 r:1.5 / Touch:F4:.5 r:.5 my:F4:.5
+70 bo-:F4:.5 dy,:Eb4:.5 r:.5 and:C4:.5 move:Eb4:1 in:G4:1
+71 time:F4:1 r:1 / Now:F4:1 I:G4:1
+72 know:F4:.5 you're:Eb4:.5 mine:Eb4:1.5 / #Chorus You've:C4:.5 got:F4:.25 r:.25 to:Eb4:.5
+73 ~:C4:.5 r:.5 / Get:F4:1 in-:F4:.5 to:F4:.5 the:Eb4:.5 groove:Eb4:.5
+74 ~:Eb4:.5 r:.5 / Boy,:F4:1 you've:F4:.5 got:F4:.5 to:Eb4:.5 prove:Eb4:.5
+75 ~:Eb4:.5 r:.5 / Your:F4:1 love:F4:.5 to:F4:.5 ~:Eb4:.5 me:Eb4:.5
+76 ~:Eb4:.5 ~:F4:.5 ~:Eb4:.5 ~:F4:1.5 ~:F4:.5 r:.5 /
+77 r:1 Get:F4:1 up:F4:.5 on:F4:.5 your:Eb4:.5 feet:Eb4:.5
+78 ~:Eb4:.5 r:.5 / Yeah,:F4:1 step:F4:.5 to:F4:.5 the:Eb4:.5 beat:Eb4:.5
+79 ~:Eb4:.5 r:.5 / Boy,:F4:1 what:F4:.5 will:F4:.5 it:Eb4:.5 be?:Eb4:.5
+80-80 = 76-76
+81-88 = 25-32
+89-95 = 65-71
+96 know:F4:.5 you're:Eb4:.5 mine:Eb4:3 /
+97 r:2 Now:F4:1 I:G4:1
+98-99 = 96-97
+100-100 = 96-96
+101 r:2 Now:Bb4:1 I:C5:1
+102 know:Bb4:.5 you're:Ab4:.5 mine:Ab4:3 /
+103-103 = 97-97
+104 know:F4:.5 you're:Eb4:.5 mine:Eb4:1.5 / You've:C4:.5 got:F4:.5 to:C4:.5 /
+105-111 = 33-39
+112 ~:G4:2 r:.5 / You've:C4:.5 got:F4:.5 to:C4:.5 /
+113 r:1 Get:F4:1 in-:F4:.5 to:F4:.5 the:Eb4:.5 groove:Eb4:.5
+114-119 = 74-79
+120 ~:Eb4:.5 ~:F4:.5 ~:Eb4:.5 ~:F4:1 / You've:C4:.5 got:F4:.5 to:C4:.5 /
+121 #Fade_Out r:1 Get:G4:1 in-:C4:.5 to:Eb4:.5 the:C4:.5 groove:F4:.5
+122-136 = 106-120

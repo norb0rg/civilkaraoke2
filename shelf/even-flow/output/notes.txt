@@ -1,0 +1,142 @@
+// Even Flow, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+// The sheet is guitar notation, so everything is an octave lower than written.
+// Bars 5, 23, 27 and 57 are bars of 2. The player fills them out to 4, so the chart falls behind the record there.
+// The guitar riff changes chord between the beats (D5/A, C at 1¾, D at 2½). A chord can only change on a beat
+// here, so C is put on beat 2 and D on beat 3.
+// The chords page lists six rounds of the riff for the seven bars of the intro; which bar is left out is a guess.
+// Bars 91-95 have half-spoken noises with no words, left as rests. Bars 36, 66, 112 and 126 have sung notes
+// with no words; "ooh" is put there, and the sheet does not say it.
+// The words of bars 38-42, 72-76 and 123-125 are cut off in vocals.pdf and come from the chords page.
+title: Even Flow
+artist: Pearl Jam
+bpm: 103
+key: D
+octave: -1
+beat: rock
+chords: D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A D5/A+C+D+D D5/A+C+D+D
+chords: D5/A+C D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D
+chords: D5/A+D5/A+C+D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+D5/A+C+D D5/A+C+D+D D5/A+C+D+D D5/A
+chords: D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A D
+chords: D+A# A# D+C C D+A# A# D+C C D+A# A# D+C D+C D+C
+chords: D5/A+C D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D
+chords: D5/A+C D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C D5/A+C+D+D D5/A+C+D+D D5/A D
+chords: D+A# A# D+C C D+A# A# D+C C D+A# A# D+C C D+A# A# D+C D+C D+C D+C
+chords: C+D C+D C+D C+D D D D D D D D D D D D D
+chords: D D D D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D D5/A+C+D+D
+chords: D+A# A# D+C C D+A# A# D+C C D+A# A# D+C C D+A# A# D+C D+C D+C D+C
+chords: C+D C+D C+D C+D C+D C+D C+D C+D D
+1 #Intro r:4
+2 r:4
+3 r:4
+4 r:4
+5 2/4 r:2
+6 r:4
+7 r:4
+8 #Verse_1 Free-:F#5:2 zin':C5:2
+9 Rests:C5:.5 his:B4:.5 head:C5:.5 on:C5:.25 a:B4:.25 pi-:C5:.25 llow:A4:.75 made:A4:.5 of:B4:.25 conc-:C5:.25
+10 ~:C5:.5 rete,:D5:1 r:2 / a-:G4:.5
+11 gain:A4:1 r:2 / Oh,:D5:1
+12 fee-:F#5:2 lin':C5:2 /
+13 May-:C5:.25 be:B4:.25 he'll:C5:.5 see:C5:.25 a:B4:.25 lit-:C5:.25 tle:B4:.25 bet-:C5:.25 ter,:B4:.5 r:.25 set:A4:.5 of:B4:.25 days,:C5:.25
+14 ~:C5:.25 ~:A4:.5 r:2.75 / ooh:D5:.5
+15 yeah:A4:1 r:1.75 / Oh,:A4:.25 ~:C5:.25 ~:D5:.75
+16 hand:F#5:2 out:C5:2 /
+17 Fa-:C5:.25 ces:C5:.25 that:C5:.25 he:B4:.25 sees:C5:.5 time:C5:.25 a-:B4:.25 gain:C5:.25 ain't:B4:.75 that:A4:.5 fa-:B4:.25 mi-:C5:.25
+18 ~:C5:.5 liar,:D5:.75 r:2 / oh:D5:.75
+19 yeah:A4:.75 r:2 / Oh,:A4:.25 ~:C5:.25 ~:D5:.75
+20 dark:F#5:2 grin:C5:2 /
+21 He:C5:.5 can't:C5:.5 help,:C5:.5 when:C5:.25 he's:B4:.25 hap-:C5:.25 py:B4:.75 looks:A4:.25 in-:B4:.5 sane,:C5:.25
+22 ~:C5:.25 ~:B4:.5 r:2.75 / oh:E5:.5
+23 2/4 yeah:D5:.75 r:1.25 /
+24 #Bridge r:4
+25 r:4
+26 r:4
+27 2/4 r:2
+28 r:4
+29 #Chorus E-:F#5:.75 ven:D5:.75 flow,:C5:1 ~:A#4:1.5
+30 r:1 thoughts:A#4:.5 ar-:C5:.5 rive:G5:1 like:F#5:1
+31 but-:G5:.5 ter-:F#5:1 flies:C5:1.5 r:1 /
+32 r:3.25 Oh,:G5:.75
+33 he:G5:.5 don't:F#5:1 know,:C5:1 ~:D5:.5 ~:C5:1
+34 r:1 so:C5:.5 he:D5:.5 cha-:G5:.5 ses:F#5:.5 them:G5:.5 a-:F#5:.25 way:G5:.25
+35 ~:G5:.25 ~:A5:.25 ~:G5:.5 ~:D5:.5 ~:E5:.5 ~:D5:1 r:1 /
+36 r:1 ooh:D6:1 r:1.25 / Oh,:G5:.75
+37 some-:G5:.5 day:F#5:1 yet,:C5:1 ~:D5:.5 ~:C5:1
+38 r:1 he'll:C5:.5 be-:D5:.5 gin:G5:.5 ~:F#5:.5 his:G5:.5 ~:F#5:.5
+39 life:A5:.5 a-:G5:1 gain:F#5:.5 ~:D5:1 r:1 /
+40 Life:F#5:.75 a-:D5:.75 gain,:C5:1.5 r:1 /
+41 life:F#5:.75 a-:D5:.75 gain:C5:.5 ~:D5:2 /
+42 #Verse_2 Knee-:F#5:2 lin':C5:2 /
+43 Loo-:C5:.25 king:B4:.25 through:C5:.25 the:B4:.25 pa-:C5:.25 per:B4:.25 though:C5:.25 he:B4:.25 does-:C5:.25 n't:A4:.75 know:A4:.5 to:B4:.25 read,:C5:.25
+44 ~:C5:.25 ~:D5:.5 r:2.75 / oh:D5:.5
+45 yeah:A4:.5 r:2.5 / Oh,:D5:1
+46 pray-:F#5:2 in':C5:2 /
+47 Now:C5:.25 to:B4:.25 some-:C5:.25 thing:B4:.25 that:C5:.25 has:B4:.25 ne-:C5:.25 ver:B4:.25 sho-:C5:.25 wed:B4:.25 him:A4:.5 a-:A4:.5 ny-:B4:.25 thing:C5:.25
+48 ~:C5:.25 ~:A4:.5 r:3.25 /
+49 r:2.75 Oh,:G5:1.25
+50 fee-:F#5:2 lin':C5:2 /
+51 Un-:C5:.25 der-:B4:.25 stands:C5:.25 the:B4:.25 wea-:C5:.25 ther:B4:.25 of:C5:.25 the:B4:.25 win-:C5:.25 ters:B4:.75 on:A4:.5 its:B4:.25 way:C5:.25
+52 ~:C5:.5 ~:D5:.75 r:2.75 /
+53 r:3.25 Oh,:G5:.75
+54 cei-:F#5:2 lings:C5:2 /
+55 Few:C5:.25 and:B4:.25 far:C5:.25 bet-:B4:.25 ween:C5:.5 all:C5:.25 the:B4:.25 le-:C5:.25 gal:B4:.75 halls:A4:.25 of:B4:.5 shame,:C5:.25
+56 ~:C5:.25 ~:B4:.5 r:2.75 / hey:D5:.5 /
+57 2/4 r:2
+58 r:4
+59-65 = 29-35
+66 r:1 ooh:D6:1.5 r:.75 / Oh,:F#5:.75
+67-69 = 37-39
+70 r:2 Oh,:F#5:2
+71 whis-:G5:.5 pering:F#5:1 paths,:C5:1 ~:D5:.5 ~:C5:1 /
+72 r:1 gen-:C5:.5 tly:C5:.5 lead:C5:.5 r:.5 him:C5:.5 a-:B4:.25 way:C5:.25
+73 ~:C5:.5 ~:D5:.75 r:2.75 /
+74 Him:F#5:.75 a-:D5:.75 way,:C5:1.5 r:1 /
+75 him:F#5:.75 a-:D5:.75 way:C5:.5 ~:D5:1 r:1 /
+76 r:3 Yeah!:D6:1 /
+77 #Pre-Solo r:3 woo,:A5:1 /
+78 r:3 ah:C5:1
+79 yeah:F#5:.5 r:3.5 /
+80 r:2.5 fuck:C5:.25 it:C5:.25 up:C5:.5 r:.5 /
+81 #Solo r:4
+82 r:4
+83 r:4
+84 r:4
+85 r:4
+86 r:4
+87 r:4
+88 r:4
+89 r:4
+90 r:4
+91 r:4
+92 r:4
+93 #Bridge r:4
+94 r:4
+95 r:4
+96 r:4
+97 r:4
+98 r:4
+99 r:4
+100 r:4
+101 r:4
+102 r:4
+103 r:4
+104 r:4
+105-107 = 29-31
+108 r:2 Oh,:D5:1.25 ~:G5:.75
+109-111 = 33-35
+112 r:1 ooh:D6:2 r:.25 / Oh,:F#5:.75
+113-114 = 37-38
+115 life:A5:.5 a-:G5:1 gain:E5:.5 ~:D5:.5 ~:E5:1.5
+116 ~:E5:.5 ~:F#5:1 r:1.75 / Oh,:F#5:.75
+117 whis-:G5:.5 pering:F#5:1 hands,:C5:1 ~:D5:.5 ~:C5:1 /
+118 r:1 gen-:C5:.5 tly:C5:.5 lead:A4:.5 r:.5 him:C5:.5 a-:B4:.25 way:C5:.25
+119-122 = 73-76
+123 #Outro r:3 woo,:A5:1 /
+124 r:3 ah:C5:1
+125 yeah:G5:1 r:3 /
+126 r:.75 ooh:F#5:.5 ~:E5:.25 ~:F#5:.75 r:.25 ooh:C5:.25 ~:C5:.25 ~:C5:.5 ~:D5:.5 /
+127 r:4
+128 r:4
+129 r:4
+130 r:4
+131 r:4

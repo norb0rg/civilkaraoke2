@@ -1,0 +1,21 @@
+# 360's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 9-16
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 17-24
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 25-32
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 33-40
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 41-48
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 49-56
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 57-64
+| C/E F | C/E F | C/E F | G Am | C/E F | C/E F | C/E F | G Am |
+# bars 65-65
+| - |

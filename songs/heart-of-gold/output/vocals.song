@@ -1,0 +1,58 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Heart of Gold, read by eye from input/vocals.pdf and input/lyrics chords.pdf.
+# The sheet is guitar notation, so everything is an octave lower than written.
+# In bars 37, 41-42, 45-46, 55-56 and 59-60 the sheet has slid some words one note away from where the same
+# tune has them in bars 15 and 19-24. They are put back, one syllable to a note; the notes are the sheet's.
+# The words of bars 46-47 are cut off in vocals.pdf and come from the chords page.
+# Bars 63-64 have sung notes with no words. "ooh" is put there; the sheet does not say it.
+title: Heart of Gold
+artist: Neil Young
+bpm: 84
+time: 4/4
+bars: 64
+beat: rock
+key: Em
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/.5 I/.5/G3 want/.5/G3 to/.5/G3 live,/2/E4
+| _/.5 I/.5/D4 want/.5/D4 to/.5/A3 give/2/B3
+| _/.5 I've/.5/G3 been/.5/G3 a/.5/G3 mi-/.5/E4 ner/.5/E4 for/.5/E4 a/.5/E4 | heart/1/D4 of/.5/A3 gold./2.5/B3
+| _/.5 It's/.5/G3 these/.5/G3 ex-/.5/G3 pres-/1/E4 si-/.5/E4 ons/.5/D4 | _/.5 I/.5/D4 ne-/.5/D4 ver/.5/A3 give/2/B3
+|
+
+[Chorus]
+_/.5 That/.5/E3 keep/.5/B3 me/.5/A3 sear-/.5/B3 ching/.5/A3 for/.5/G3 a/.5/E3 | heart/1/B3 of/.5/E4 gold/1.5/D4 ~/.25/B3 ~/.75/G3
+| _/1 And/.5/E3 I'm/.5/E3 get-/.5/G3 ting/.25/G3 old./1.25/G3 | ~/1/G3 _/3
+| _/1 Keeps/1/B3 me/.5/B3 sear-/.25/A3 ching/.25/A3 for/.5/G3 a/.5/E3 | heart/1/B3 of/.5/E4 gold/1/D4 ~/1/B3 ~/.5/G3
+| _/1 And/.5/E3 I'm/.5/E3 get-/.5/G3 ting/.25/G3 old./1.25/G3 | ~/1/G3 _/3
+| _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+_/.5 I've/.5/G3 been/.5/G3 to/.5/G3 Hol-/.5/E4 ly-/.5/E4 wood/.5/E4 ~/.5/D4
+| _/.5 I've/.5/D4 been/.5/D4 to/.5/A3 Red-/1/B3 wood/1/B3
+| _/.5 I/.5/G3 crossed/.5/G3 the/.5/G3 o-/.5/E4 cean/.5/E4 for/.5/E4 a/.5/E4 | heart/1/D4 of/.5/A3 gold/2.5/B3
+| _/.5 I've/.5/G3 been/.5/G3 in/.5/G3 my/1/E4 mind,/.5/E4 ~/.5/D4 | _/.5 it's/.5/D4 such/.5/D4 a/.5/A3 fine/1/B3 line/1/B3
+|
+
+[Chorus]
+_/.5 That/.5/E3 keeps/.5/B3 me/.5/A3 sear-/.5/B3 ching/.5/A3 for/.5/G3 a/.5/E3 | heart/1/B3 of/.5/E4 gold/1.5/D4 ~/.25/B3 ~/.75/G3
+| _/1 And/.5/E3 I'm/.5/E3 get-/.5/G3 ting/.25/G3 old./1.25/G3 | ~/1/G3 _/3
+| _/1 Keeps/1/B3 me/.5/B3 sear-/.25/A3 ching/.25/A3 for/.5/G3 a/.5/E3 | heart/1/B3 of/.5/E4 gold/1/D4 ~/1/B3 ~/.5/G3
+| _/1 And/.5/E3 I'm/.5/E3 get-/.5/G3 ting/.25/G3 old./1.25/G3 | ~/1/G3 _/3
+|
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Chorus]
+_/1 Keep/.5/B3 me/.5/B3 sear-/.5/B3 ching/.5/B3 for/.5/B3 a/.5/B3 | heart/1/A3 of/.5/D3 gold/2.5/E3
+| _/.5 You/.5/E3 keep/.5/B3 me/.5/B3 sear-/.5/B3 ching/.5/B3
+And/.5/B3 I'm/.5/A#3 | grow-/1/A3 ing/.5/A3 old/2.5/G3
+| _/1 Keep/.5/B3 me/.5/B3 sear-/.5/B3 ching/.5/B3 for/.5/B3 a/.5/B3 | heart/1/A3 of/.5/D3 gold/2.5/E3
+| _/.5 I've/.5/E3 been/.5/C4 a/.5/C4 mi-/.5/C4 ner/.5/C4 for/.5/C4 a/.5/G3 | heart/1/C4 of/.5/E4 gold./.75/D4 ~/.25/A3 ~/.75/B3 ~/.25/A3 ~/.5/G3
+| _/1.5 ooh/1.5/B3 ~/.5/A3 ~/.5/G3 | ~/1.5/B3 _/2.5
+|

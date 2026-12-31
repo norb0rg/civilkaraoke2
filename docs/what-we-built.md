@@ -40,6 +40,23 @@ importantly — which claims have been checked in a real browser and which have 
 >   `rock` for any 4/4 song. Dare was therefore sending a rock kit to Logic on channel 10 on top of its
 >   own recording's drums. The song file can now say `beat:`, the chart always carries the line, and
 >   Dare is set to `beat: none` with a comment in its head saying why, for the user to review.
+>   **Reviewed and turned round the same day:** the user wants every song to have a beat, always. The five
+>   songs in the library now name one, and a song file that names none gets `rock` in 4/4 or `waltz` in 3/4.
+>   The player also takes a changed `beat:` into a song the browser has already saved, unless that song's
+>   beat was changed by hand in the player. Checked in Chrome; not yet checked with Logic itself.
+> - **Songs that have only a chart now reach the player.** It used to load only songs with a `vocals.song`;
+>   now it also takes the rest from `songs/karaoke-songs.txt`. Seventeen came in that way, from a songbook
+>   saved from the older player. Replacing the songbook no longer hides the songs in `songs/` for good.
+>   Agony, American Boy, It Ain't Me Babe, New Light, O helga natt and Rock With You have no chords yet.
+> - **Every song that has both its sheets is now transcribed.** Sixteen were done in one go with
+>   `TRANSCRIBE-SONGS.md`: My Way, which had been given up earlier, is one of them. Even Flow's chart, which
+>   had been made by listening, was replaced by one made from its sheets.
+> - **A fourth mode in the player: Chimera.** It stands between Tuned and Key Chimera. Chimera sings the written
+>   melody by himself, heard, and no keyboard is listened to. The vendored engine
+>   (`chimera/web/lab-layer/core-CzoLmV_9.js`) got `singAlone` for this: it plans the syllables ahead as it
+>   does when one key is held, but takes each pitch from the song and is quiet in the rests. Logic is told
+>   mode 3 on controller 20, which the Scripter script already treats like Regular. The sound was recorded in
+>   Chrome and measured on two songs: 67 of 71 notes were on the written pitch. Not yet tried with Logic.
 > - **Two tabs, not three, and different keys.** The old Chimera tab (`pages/chimera.html`) was dropped and
 >   the New player took its name, so the tabs are Karaoke and Chimera. `pages/stage.html` went with it: it
 >   was an earlier try at the same screen and shared the same vendored pieces. The sixteen files under
@@ -173,7 +190,10 @@ recordings for them — they are there as examples of how a song file is written
 | `start.cmd` | starts the server and opens the page |
 | `docs/transcription-notes.md` | notes taken while reading the sheets |
 
-Copied in from `vision`, unchanged: `chimera/web/lab-layer/`, `backdrop.js`, `chimera-3d.js`,
+`chimera/web/lab-layer/core-CzoLmV_9.js` has one change of ours since: `TOPLINE`, which makes Chimera
+listen to MIDI channel 1 only. Copying the file in from `vision` again would lose it.
+
+Copied in from `vision`, otherwise unchanged: `chimera/web/lab-layer/`, `backdrop.js`, `chimera-3d.js`,
 `live.js`, `singer.html`. `singer.html` is kept for reference only — it is bound to the Pi's API,
 its pre-sung audio and its video stream, and is not reachable from the tabs.
 
@@ -246,9 +266,85 @@ the chart honest with itself but leaves it two beats behind the record from bar 
 about one second. Free-running that is invisible. Against Logic it is not. Fixing it properly
 means teaching the chart and the player per-bar lengths.
 
-**My Way is not transcribed.** `songs/frank/` has its sheets and its recording, and nothing else.
-The sheet is a hard read and six of its fifteen systems were done before it was abandoned rather
-than invented. Dare replaced it.
+**The sixteen songs transcribed on 2026-12-30 have not been heard by anyone.** They were read off the
+sheets by eye with the method in `TRANSCRIBE-SONGS.md`. Every bar adds up and every song opens in Chrome,
+but that does not prove that a note or a word is the right one. What was guessed in a song is written at
+the top of its `output/notes.txt`; listen to those bars first. Always on My Mind was brought in from
+another chat and its sheets were not read again here. Even Flow and I Will Always Love You have short bars
+that were filled out, so they fall behind the record; both are now in `shelf/`.
+
+**Eight songs were taken out of the songbook on 2026-12-30**, after they were tried by people: Wuthering
+Heights, Dancing Queen, Once in a Lifetime, I Will Always Love You, Baba O'Riley, Anemone, Sweet Caroline and
+Even Flow. They are whole in `shelf/`. The server lists them at `/karaoke/api/shelved`, and the player takes
+each one out of the browser's saved songbook once. To bring one back, move its folder to `songs/` and run
+`python3 tools/songbook.py`. What worked was well-known songs with few chords, changing slowly, in one steady
+metre; what failed had long instrumental parts, many chords or a metre that changes.
+
+**Five more songs were transcribed late on 2026-12-30:** Let It Be, Come Together, 360, Baby One More Time and
+What Makes You Beautiful. Nobody has heard them yet. What was guessed is at the top of each `output/notes.txt`.
+From the same batch, Sweet Child O' Mine was left out (24 bars before the first word, 14 chords).
+
+**Party 4 U and Take Me Out followed on the user's word**, also not heard yet. Party 4 U is complete. Take Me Out
+is cut: a chart has one tempo and the song falls from 143 to 107, so the chart starts at bar 38 of the sheet, on
+the main riff, and the opening ("So if you're lonely") is not in it. A full recording will therefore not line up
+with bar 1 unless `track start:` is set to where that riff begins.
+
+**Seven songs came on 2026-12-31** and nobody has heard them yet: Someday, Last Nite, Baby I Love You, Reptilia,
+Suspicious Minds, I Wanna Be Adored and Song 2. Three are shortened: Reptilia and I Wanna Be Adored start eight bars
+before the first word, and Suspicious Minds leaves out the slow part in the middle, where the tempo falls to 72.
+Song 2's chords are a semitone lower than its chords page, which prints the shapes of a guitar tuned down. Can't Stop
+was left out: its vocals.pdf is the guitar part with the words under it, so there is no melody to read.
+
+**Eighteen more came the same day**, and nobody has heard these either. Every bar adds up, and all of them open in the
+player with a melody and a beat. Each song's `output/notes.txt` says at the top what was decided by hand.
+
+- **Whole, or as good as:** Valerie, Tears Dry On Their Own, Lovefool, Rocket Man, Murder On The Dancefloor, Lush Life,
+  and Fame Is A Gun (without one half bar that only holds the end of a note).
+- **Only bars without singing were left out:** Stronger, Believe, Can't Get You Out Of My Head, Instant Crush,
+  There Is A Light That Never Goes Out, Judas (one shout went too) and Hotline Bling.
+- **Shortened more than that:** Heaven Is A Place On Earth (fewer repeats at the end, and three half bars joined with the
+  next bar, so "earth" is held two beats less there), SOS (a shorter intro), One More Time (whole eight-bar rounds, some with
+  lines that are sung again elsewhere) and Heart Of Glass (shorter instrumental
+  parts, and its "la da da" ending twice instead of seven times).
+- **One tempo and one key for each song.** SOS starts at 116 on its sheet and is 122 here all the way. Lovefool's
+  slow-down in the last two bars is not there. The last chorus of Heaven goes up a tone, and Lovefool's chorus is in
+  A major, but the key sent to Logic stays the same.
+- **Capo or another tuning:** Instant Crush, SOS and There Is A Light are printed for a guitar with a capo
+  or another tuning. The chords and the tune are written here so that they fit each other.
+- **Another key than the page says:** Instant Crush is in A# minor, not F, and One More Time is in D, not G.
+- **Spoken and rapped parts have no pitch on the sheet**, so in Stronger, Judas and Tears Dry they were given one.
+
+**A song can have a bass line instead of chords.** `{bass: start-end-note,...}` in a chart, in beats and MIDI
+notes like `{melody:}`, goes to Logic on channel 15 one note at a time, and that song's chords are then only shown
+on the screen. Twenty-six songs have it. The first six were Shadowman, Clown, Evolution, Vem ska ta hand om disken, Make up
+Your Mind and Ängel i taket. Their charts were made by listening to the recordings, in another chat, so there is no
+sheet behind them. The last five came in one file, `Bass batch 1 songbook.txt`. Clown also has a song file from an
+earlier system. A song file cannot hold a bass line, so the player uses Clown's chart instead. Do not run
+`tools/song-to-songbook.py clown`: it would write over that chart. The chart it had before is beside it.
+
+**Twenty more bass-line songs came on 2026-12-31**, from the other chat's `All bass songs songbook.txt`: from (Jesus) Take
+the Wheel to Work for Free. Each folder's `input/info.txt` says so. That file named no drum beats, so one was picked for
+each here from its tempo and style: disco for the club songs, ballad for the slow ones and rock for the rest. Nobody has
+listened to those choices. Digital Love and Dance With Somebody were transcribed from their sheets the same day; the long
+parts without singing are cut, and their `notes.txt` says which.
+
+**Songs without chords or a tune went to the shelf on 2026-12-31**, as the user asked: Agony, American Boy, New Light,
+Rock With You, O helga natt, Oh! Susanna and Vem kan segla. It Ain't Me Babe got its chords instead, from the page in
+`~/civilkaraoke`. Its three short bars now have rests in front of the words, so the drums stay in step. A saved song
+that says only N.C. is replaced by the player once its file has chords.
+
+**The tune is now moved along with the words after a short bar.** `tools/song-to-songbook.py` used to move only the words,
+so the charts of Dare, Jolene and Dancing On My Own had the tune too early from there on. The player reads the song files
+of those three, so it played them right all along.
+
+**Chimera sings Swedish songs with his Finnish.** He has no Swedish, and his English skipped å, ä and ö. The player
+knows a Swedish song by its words, so nothing has to be written in the chart. `chimera/web/swedish.js` spells some
+words the way they sound first ("ljuset" is sung "juset"), and has a list, `WORDS`, for correcting one that sounds
+wrong. The screen keeps the real spelling. It is used for Clown, Evolution, Vem ska ta hand om disken, Ängel i taket and
+O helga natt. It has been checked in a browser that the words come in step, but nobody has listened yet.
+
+**Dancing On My Own had its chords a semitone too high.** The chords page prints D shapes and the melody is in
+D flat. The chords are now written as they sound, and the player moves them in a saved songbook too.
 
 **`songs/ha-det-kul/` has only an mp3** (it was `songs/civilpolis/`) — no sheets, so only the listening
 route could reach it, and that route cannot feed Chimera. An `input/info.txt` was written for it in the
@@ -260,6 +356,22 @@ kept in Git, made things included, so that a clone has the whole songbook withou
 the recordings are left out. The readable pictures are drawn in sixteen greys instead of full colour,
 which took them from 18.8 MB to 6.1 MB across the twenty songs.
 
+
+**360 and Bad Lyfe were taken out on 2026-12-31**, on the user's word, and are whole in `shelf/`. Clown could be saved
+twice in a browser, once as "Clown" and once as "Clown (bass)". The player now keeps one of such a pair: the one under
+the name its file has, with the bass line. This was tried in a test browser holding both.
+
+**Five more came from sheets later on 2026-12-31:** In The Midnight Hour, Dreams, The Best, I Want You Back and Don't Let
+Me Down. Nobody has heard them yet. The waiting is cut in four of them, and each `output/notes.txt` says which bars. Two had bars
+of another length: Don't Let Me Down has four 5/4 bars, whose extra beat is taken from the pause before the line, and I Want You
+Back has two half bars, which are filled up. The beat is therefore 4/4 all the way, but a recording will not line up with either.
+Somebody To Love was left out: only its chords page came, and no melody.
+
+**The last eight Civil Polis songs came on 2026-12-31** from the other chat, made by listening, with tune, chords and bass
+line: Mitten av allting, Spice Bar, Uffe sa, Duva lämna hasch, Ha det kul, PFAS, Så mycket pengar and Lagt kort ligger. Their beats
+were chosen here without hearing the songs. In My Place, Shoreline and Yours to Keep were taken from `main`, with "young" and
+"shouldn't" joined into one word. Varje dag and Love Will Tear Us Apart were left there: the first has guessed notes and almost
+no chords, the second has no tune.
 
 ## Running it
 

@@ -1,0 +1,67 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Song 2, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# The two pages disagree by a semitone: the melody is in F minor, and the chords page also says "Key: Fm", but its chords are written round Gb (the shapes of a guitar tuned down).
+# So every chord is one semitone lower here: Gb E A B Db D on the page are F Eb Ab Bb C Db.
+# The page's three chords in the second bar of the riff get one beat each, and the last is held for two.
+# In bars 31 and 53 the sheet's tiny tied notes are rounded to whole and half beats.
+# Words cut off at the bottom of a line in vocals.pdf come from the chords page.
+title: Song 2
+artist: Blur
+bpm: 130
+time: 4/4
+bars: 65
+beat: rock
+key: Fm
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/3 Woo-/1/D#5 | hoo/1/C5 ~/1/F4 _/2
+| _/3 Woo-/1/D#5 | hoo/1/C5 ~/1/F4 _/2
+| _/3 Woo-/1/D#5 | hoo/1/C5 ~/1/F4 _/2
+| _/3 Woo-/1/D#5 | hoo/1/C5 ~/1/F4 _/2
+|
+
+[Verse 1]
+_/2.5 I/.5/A#3 got/.5/A#3 my/.5/G#3 | head/.5/A#3 ~/.5/C4 checked/1/G#3 _/2
+| _/2.5 By/.5/A#3 a/.5/A#3 jum-/.5/G#3 | bo/.5/A#3 ~/.5/C4 jet/1/G#3 _/2
+| _/2.5 It/.5/A#3 was/.5/A#3 not/.5/G#3 | ea-/.5/A#3 ~/.5/C4 sy/1/G#3 _/2
+| _/2.5 But/.5/A#3 no-/.5/A#3 thing/.5/G#3 | is/.5/A#3 ~/.5/C4 ~/1/G#3 _/2
+| _/1.5 No/1/F3 _/.5
+Woo-/1/D#5 | hoo/1/C5 ~/1/F4
+
+[Chorus]
+_/1
+When/.5/F4 I/.5/F4 | feel/.5/F4 hea-/.5/F4 vy/.5/F4 me-/.5/F4 tal/1/F4
+Woo-/1/D#5 | hoo/1/C5 ~/1/F4 _/1
+And/.5/F4 I'm/.5/F4 | pins/.5/F4 and/.5/F4 I'm/.5/F4 nee-/.5/F4 dles/1/F4
+Woo-/1/D#5 | hoo/1/C5 ~/1/F4 _/1
+Well,/.5/F4 I/.5/F4 | lie/.5/F4 and/.5/F4 I'm/.5/F4 ea-/1/F4 sy/1/C4 _/.5
+| All/1/F4 the/1/C4 time/1/F4 but/.5/C4 I'm/.5/C4 | ne-/.5/F4 ver/1/C4 sure/.5/F4 _/.5
+Why/.5/C4 I/.5/C4 need/.5/C4 | you/1.5/G#3 _/2.5
+| _/.5 Pleased/.5/F4 to/.5/F4 meet/1/F4 you/1.5/A#3 | ~/1/A#3 _/3
+| _/4 | _/4 |
+
+[Verse 2]
+_/2.5 I/.5/A#3 got/.5/A#3 my/.5/G#3 | head/.5/A#3 ~/.5/C4 down/1/G#3 _/2
+| _/2.5 When/.5/A#3 I/.5/A#3 was/.5/G#3 | young/.5/A#3 ~/.5/C4 ~/1/G#3 _/2
+| _/2.5 It's/.5/A#3 not/.5/A#3 my/.5/G#3 | pro-/.5/A#3 ~/.5/C4 blem/1/G#3 _/2
+| _/2.5 It's/.5/A#3 not/.5/A#3 my/.5/G#3 | _/1 pro-/.5/A#3 ~/.5/C4 blem/2/G#3 | ~/2.5/F3 _/.5
+Woo-/1/D#5 | hoo/1/C5 ~/1/F4
+
+[Chorus]
+_/1
+When/.5/F4 I/.5/F4 | feel/.5/F4 hea-/.5/F4 vy/.5/F4 me-/.5/F4 tal/1/F4
+Woo-/1/D#5 | hoo/1/C5 ~/1/F4 _/1
+And/.5/F4 I'm/.5/F4 | pins/.5/F4 and/.5/F4 I'm/.5/F4 nee-/.5/F4 dles/1/F4
+Woo-/1/F5 | hoo/1/C5 ~/1/F4 _/1
+Well,/.5/F4 I/.5/F4 | lie/.5/F4 and/.5/F4 I'm/.5/F4 ea-/1/F4 sy/1/C4 _/.5
+| All/1/F4 the/1/C4 time/1/F4 but/.5/C4 I/.25/C4 am/.25/C4 | ne-/.5/F4 ver/1/C4 sure/.5/F4 _/.5
+Why/.5/C4 I/.5/C4 need/.5/C4 | you/1.5/G#3 _/2.5
+| _/.5 Pleased/.5/F4 to/.5/F4 meet/1/G#4 you/1.5/C4 | ~/1/C4
+
+[Outro]
+_/3
+| _/3 Yeah/.5/F4 yeah/.5/F4 | ~/1/C4 _/3
+| _/3 Yeah/.5/F4 yeah/.5/F4 | ~/1/C4 _/3
+| _/3 Yeah/.5/F4 yeah/.5/F4 | ~/1/C4 _/3
+| _/3 Oh/1/F4 | ~/.5/F4 yeah/1/F3 _/2.5 |

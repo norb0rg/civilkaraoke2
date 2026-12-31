@@ -1,0 +1,135 @@
+# Made from notes.txt by tools/transcribe.py. Correct it there, not here.
+# Stronger, read by eye from input/vocals.pdf (tab) and input/lyrics chords.pdf.
+# Most of it is rapped: those notes (x in the tab) have no pitch there, so they all get the main note of the chorus.
+# The sheet goes on for 21 bars after this without any singing; they are left out.
+# Words cut off in vocals.pdf come from the chords page.
+title: Stronger
+artist: Kanye West
+bpm: 104
+time: 4/4
+bars: 114
+beat: disco
+key: Ebm
+sheet: lyrics chords.pdf
+
+[Intro]
+Work/.5/F#3 it,/.5/F#3 make/.5/F#3 it,/.5/F#3 do/.5/F#3 it,/.5/F#3 makes/.5/F#3 us/.5/F#3 | Har-/.5/F#3 der,/.5/F#3 bet-/.5/F#3 ter,/.5/F#3 fas-/.5/F#3 ter,/.5/F#3 stron-/.5/F#3 ger/.5/F#3
+|
+
+[Chorus]
+_/.5 N/.25/F#3 Now/.25/F#3 _/.25 th/.25/F#3 _/.25 that/.5/F#3 that/.25/F#3 don't/.5/F#3 kill/.5/F#3 me/.5/F#3 | _/.75 Can/.25/F#3 on-/.5/F#3 ly/.5/F#3 make/.5/F#3 us/.5/F#3 stron-/.5/F#3 ger/.5/F#3
+| _/.75 I/.5/G#3 need/.5/G#3 you/.5/G#3 to/.25/G#3 hur-/.25/G#3 ry/.25/G#3 up/.5/A#3 now/.5/G#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 wait/.5/G#3 much/.5/F#3 lon-/.5/F3 ger/.5/F3
+| _/.5 I/.25/F#3 know/.5/F#3 I/.5/F#3 got/.5/G#3 to/.25/F#3 be/.5/F#3 right/.5/F#3 now/.5/F#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 get/.5/G#3 much/.5/F#3 wron-/.5/F3 ger/.5/F#3
+| _/.75 Man,/.5/F#3 I've/.25/F#3 been/.5/F#3 waiting/.5/F#3 all/.5/F#3 night/.5/G#3 now/.5/F#3 | _/.75 That's/.5/F#3 how/.25/F#3 long/.5/F#3 I/.5/F#3 been/.5/F#3 on/.5/F#3 ya/.5/F#3
+|
+
+[Post-Chorus]
+_/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/4 | _/3 Let's/.5/F#3 get/.5/F#3 |
+
+[Verse 1]
+lost/.5/F#3 to-/.25/F#3 night/.5/F#3 _/.75
+You/.25/F#3 could/.25/F#3 be/.25/F#3 my/.25/F#3 black/.5/F#3 Kate/.5/F#3 | Moss/.5/F#3 to-/.25/F#3 night/.5/F#3 _/.75
+Play/.5/F#3 sec-/.25/F#3 re-/.25/F#3 ta-/.25/F#3 ry,/.25/F#3 I'm/.25/F#3 the/.25/F#3 | boss/.5/F#3 to-/.25/F#3 night/.5/F#3 _/.5
+And/.25/F#3 you/.25/F#3 don't/.25/F#3 give/.25/F#3 a/.25/F#3 fuck/.5/F#3 what/.25/F#3 they/.25/F#3 | all/.5/F#3 say,/.25/F#3 right?/.25/F#3 _/1
+Awe-/.5/F#3 some,/.25/F#3 the/.25/F#3 Chris-/.5/F#3 tian/.25/F#3 in/.25/F#3 | Chris-/.5/F#3 tian/.25/F#3 Di-/.25/F#3 or/1/F#3
+Damn,/.5/F#3 they/.25/F#3 don't/.25/F#3 make/.25/F#3 'em/.25/F#3 like/.5/F#3 | this/.5/F#3 a-/.25/F#3 ny-/.25/F#3 more/1/F#3 _/.5
+I/.5/F#3 ask,/.75/F#3 'cause/.25/F#3 | I'm/.5/F#3 not/.5/F#3 sure/.75/F#3
+Do/.25/F#3 a-/.25/F#3 ny-/.25/F#3 bo-/.25/F#3 dy/.25/F#3 make/.5/F#3 real/.5/F#3 | shit/.5/F#3 a-/.25/F#3 ny-/.25/F#3 more?/.5/F#3 _/.5
+Bow/.5/F#3 in/.25/F#3 the/.25/F#3 pre-/.333/F#3 sence/.333/F#3 of/.333/F#3 | great-/.5/F#3 ness/.5/F#3 _/.75
+'Cause/.25/F#3 right/.5/F#3 now,/.5/F#3 thou/.5/F#3 hast/.25/F#3 for-/.25/F#3 | saken/.5/F#3 us/.5/F#3 _/1
+You/.25/F#3 should/.25/F#3 be/.5/F#3 ho-/.25/F#3 nored/.25/F#3 by/.25/F#3 my/.25/F#3 | late-/.5/F#3 ness/.5/F#3 _/.25
+That/.25/F#3 I/.25/F#3 would/.25/F#3 e-/.25/F#3 ven/.25/F#3 show/.5/F#3 up/.5/F#3 to/.25/F#3 this/.25/F#3 | fake/.5/F#3 shit/.5/F#3 _/.25
+So/.25/F#3 go/.25/F#3 a-/.25/F#3 head,/.5/F#3 go/.5/F#3 nuts,/.5/F#3 go/.5/F#3 | ape-/.5/F#3 shit!/.5/F#3 _/.5
+'Spe-/.25/F#3 cially/.25/F#3 in/.25/F#3 my/.25/F#3 Pas-/.5/F#3 telle,/.5/F#3 on/.25/F#3 my/.25/F#3 | Bape/.5/F#3 shit/.5/F#3 _/.5
+Act/.5/F#3 like/.25/F#3 you/.25/F#3 can't/.5/F#3 tell/.5/F#3 who/.5/F#3 | made/.5/F#3 this/.5/F#3
+New/.5/F#3 Gos-/.5/F#3 pel,/.5/F#3 ho-/.25/F#3 mie,/.25/F#3 take/.5/F#3 six/.5/F#3 | _/.75 And/.25/F#3 take/.5/F#3 this,/.5/F#3 _/1 ha-/.5/F#3 ters!/.5/F#3
+|
+
+[Chorus]
+_/.5 N/.25/F#3 Now/.25/F#3 _/.25 th/.25/F#3 _/.25 that/.5/F#3 that/.25/F#3 don't/.5/F#3 kill/.5/F#3 me/.5/F#3 | _/.75 Can/.25/F#3 on-/.5/F#3 ly/.5/F#3 make/.5/F#3 us/.5/F#3 stron-/.5/F#3 ger/.5/F#3
+| _/.75 I/.5/G#3 need/.5/G#3 you/.5/G#3 to/.25/G#3 hur-/.25/G#3 ry/.25/G#3 up/.5/A#3 now/.5/G#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 wait/.5/G#3 much/.5/F#3 lon-/.5/F3 ger/.5/F3
+| _/.5 I/.25/F#3 know/.5/F#3 I/.5/F#3 got/.5/G#3 to/.25/F#3 be/.5/F#3 right/.5/F#3 now/.5/F#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 get/.5/G#3 much/.5/F#3 wron-/.5/F3 ger/.5/F#3
+| _/.75 Man,/.5/F#3 I've/.25/F#3 been/.5/F#3 waiting/.5/F#3 all/.5/F#3 night/.5/G#3 now/.5/F#3 | _/.75 That's/.5/F#3 how/.25/F#3 long/.5/F#3 I/.5/F#3 been/.5/F#3 on/.5/F#3 ya/.5/F#3
+|
+
+[Post-Chorus]
+_/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/4 | _/1.75 Me/.25/F#3 li-/.5/F#3 key!/.5/F#3 _/1
+|
+
+[Verse 2]
+_/.5 I/.25/F#3 don't/.25/F#3 know/.5/F#3 if/.5/F#3 you/.5/F#3 got/.25/F#3 a/.25/F#3 man/.5/F#3 or/.25/F#3 not/.25/F#3
+| _/1.5 If/.5/F#3 you/.5/F#3 made/.5/F#3 plans/.5/F#3 or/.25/F#3 not/.25/F#3
+| _/1.25 If/.25/F#3 God/.5/F#3 put/.25/F#3 me/.25/F#3 in/.25/F#3 your/.25/F#3 plans/.5/F#3 or/.25/F#3 not/.25/F#3
+| _/.5 I'm/.5/F#3 trip-/.25/F#3 pin',/.25/F#3 this/.5/F#3 drink/.5/F#3 got/.25/F#3 me/.25/F#3 say-/.25/F#3 ing/.25/F#3 a/.25/F#3 lot/.25/F#3
+| _/.5 But/.25/F#3 I/.25/F#3 know/.5/F#3 that/.25/F#3 God/.5/F#3 put/.25/F#3 you/.25/F#3 in/.25/F#3 front/.25/F#3 of/.25/F#3 me/.5/F#3
+| _/1.25 So/.25/F#3 how/.25/F#3 the/.25/F#3 hell/.5/F#3 could/.25/F#3 you/.25/F#3 front/.25/F#3 on/.25/F#3 me?/.5/F#3
+| _/.5 There's/.25/F#3 a/.25/F#3 thou-/.5/F#3 sand/.25/F#3 you's,/.5/F#3 there's/.25/F#3 on-/.25/F#3 ly/.25/F#3 one/.25/F#3 of/.25/F#3 me/.5/F#3
+| _/.5 I'm/.5/F#3 trip-/.25/F#3 pin',/.25/F#3 I'm/.5/F#3 caught/.25/F#3 up/.25/F#3 in/.25/F#3 the/.25/F#3 mo-/.5/F#3 ment,/.25/F#3 right?/.25/F#3
+| _/1.25 'Cause/.25/F#3 it's/.25/F#3 Lo-/.25/F#3 uis/.25/F#3 Vuit-/.25/F#3 ton/.5/F#3 Don/.5/F#3 night/.5/F#3
+| _/.75 So/.25/F#3 we/.25/F#3 gon'/.25/F#3 do/.25/F#3 ev-/.25/F#3 ery-/.25/F#3 thing/.5/F#3 that/.25/F#3 Kan/.5/F#3 like/.5/F#3
+| _/.75 Heard/.5/F#3 they'd/.25/F#3 do/.25/F#3 a-/.25/F#3 ny-/.25/F#3 thing/.25/F#3 for/.25/F#3 a/.25/F#3 Klon-/.5/F#3 dike/.5/F#3
+| _/.75 Well,/.25/F#3 I'd/.5/F#3 do/.25/F#3 a-/.25/F#3 ny-/.25/F#3 thing/.25/F#3 for/.25/F#3 a/.25/F#3 blonde/.5/F#3 dyke/.5/F#3
+| _/.75 And/.25/F#3 she'll/.5/F#3 do/.25/F#3 a-/.25/F#3 ny-/.25/F#3 thing/.25/F#3 for/.25/F#3 the/.25/F#3 lime-/.5/F#3 light/.5/F#3
+| _/.75 And/.25/F#3 we'll/.5/F#3 do/.25/F#3 a-/.25/F#3 ny-/.25/F#3 thing/.25/F#3 when/.25/F#3 the/.25/F#3 time's/.5/F#3 right/.5/F#3
+| _/1.5 Uh,/.5/F#3 _/.25 ba-/.25/F#3 by,/.25/F#3 you're/.25/F#3 ma-/.25/F#3 kin'/.25/F#3 it/.5/F#3
+| _/3.5 Whoo/.5/A#3
+|
+
+[Chorus]
+_/.5 N/.25/F#3 Now/.25/F#3 _/.25 th/.25/F#3 _/.25 that/.5/F#3 that/.25/F#3 don't/.5/F#3 kill/.5/F#3 me/.5/F#3 | _/.75 Can/.25/F#3 on-/.5/F#3 ly/.5/F#3 make/.5/F#3 us/.5/F#3 stron-/.5/F#3 ger/.5/F#3
+| _/.75 I/.5/G#3 need/.5/G#3 you/.5/G#3 to/.25/G#3 hur-/.25/G#3 ry/.25/G#3 up/.5/A#3 now/.5/G#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 wait/.5/G#3 much/.5/F#3 lon-/.5/F3 ger/.5/F3
+| _/.5 I/.25/F#3 know/.5/F#3 I/.5/F#3 got/.5/G#3 to/.25/F#3 be/.5/F#3 right/.5/F#3 now/.5/F#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 get/.5/G#3 much/.5/F#3 wron-/.5/F3 ger/.5/F#3
+| _/.75 Man,/.5/F#3 I've/.25/F#3 been/.5/F#3 waiting/.5/F#3 all/.5/F#3 night/.5/G#3 now/.5/F#3 | _/.75 That's/.5/F#3 how/.25/F#3 long/.5/F#3 I/.5/F#3 been/.5/F#3 on/.5/F#3 ya/.5/F#3
+|
+
+[Post-Chorus]
+_/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/.5 You/.25/F#3 know/.5/F#3 how/.5/F#3 long/.5/F#3 I've/.25/F#3 been/.5/F#3 on/.5/F#3 ya/.5/F#3
+| _/.5 Since/.25/F#3 Prince/.5/F#3 was/.25/F#3 on/.5/F#3 A-/.5/F#3 po-/.5/F#3 llo-/.5/F#3 nia/.5/F#3
+| _/.5 Since/.25/F#3 O.-/.5/F#3 J./.25/F#3 had/.5/F#3 I-/.5/F#3 so-/.5/F#3 to-/.5/F#3 ners/.5/F#3
+| _/.5 Don't/.25/F#3 act/.5/F#3 like/.25/F#3 I/.5/F#3 ne-/.5/F#3 ver/.5/F#3 told/.5/F#3 ya/.5/F#3
+|
+
+[Pre-Chorus]
+_/4 | _/.5 Don't/.25/F#3 act/.5/F#3 like/.25/F#3 I/.5/F#3 _/1 told/.5/F#3 ya/.5/F#3
+| _/2.5 Uh/.5/F#3 _/1
+| _/.5 Don't/.25/F#3 act/.5/F#3 like/.25/F#3 I/.5/F#3 _/1 told/.5/F#3 ya/.5/F#3
+| _/.5 Don't/.25/F#3 act/.5/F#3 like/.25/F#3 I/.5/F#3 _/1 told/.5/F#3 ya/.5/F#3
+| _/.5 Don't/.25/F#3 act/.5/F#3 like/.25/F#3 I/.5/F#3 _/1 told/.5/F#3 ya/.5/F#3
+| _/1.5 Uh,/.5/F#3 _/.25 ba-/.25/F#3 by,/.25/F#3 you're/.25/F#3 ma-/.25/F#3 kin'/.25/F#3 it/.5/F#3
+| _/4 |
+
+[Chorus]
+_/.5 N/.25/F#3 Now/.25/F#3 _/.25 th/.25/F#3 _/.25 that/.5/F#3 that/.25/F#3 don't/.5/F#3 kill/.5/F#3 me/.5/F#3 | _/.75 Can/.25/F#3 on-/.5/F#3 ly/.5/F#3 make/.5/F#3 us/.5/F#3 stron-/.5/F#3 ger/.5/F#3
+| _/.75 I/.5/G#3 need/.5/G#3 you/.5/G#3 to/.25/G#3 hur-/.25/G#3 ry/.25/G#3 up/.5/A#3 now/.5/G#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 wait/.5/G#3 much/.5/F#3 lon-/.5/F3 ger/.5/F3
+| _/.5 I/.25/F#3 know/.5/F#3 I/.5/F#3 got/.5/G#3 to/.25/F#3 be/.5/F#3 right/.5/F#3 now/.5/F#3 | _/.75 'Cause/.25/F#3 I/.5/F#3 can't/.5/F#3 get/.5/G#3 much/.5/F#3 wron-/.5/F3 ger/.5/F#3
+| _/.75 Man,/.5/F#3 I've/.25/F#3 been/.5/F#3 waiting/.5/F#3 all/.5/F#3 night/.5/G#3 now/.5/F#3 | _/.75 That's/.5/F#3 how/.25/F#3 long/.5/F#3 I/.5/F#3 been/.5/F#3 on/.5/F#3 ya/.5/F#3
+|
+
+[Post-Chorus]
+_/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/4 | _/1.25 I/.5/B3 need/.5/B3 you/.25/B3 right/.5/A#3 now!/1/B3
+| _/.5 You/.25/F#3 know/.5/F#3 how/.5/F#3 long/.5/F#3 I've/.25/F#3 been/.5/F#3 on/.5/F#3 ya/.5/F#3
+| _/.5 Since/.25/F#3 Prince/.5/F#3 was/.25/F#3 on/.5/F#3 A-/.5/F#3 po-/.5/F#3 llo-/.5/F#3 nia/.5/F#3
+| _/.5 Since/.25/F#3 O.-/.5/F#3 J./.25/F#3 had/.5/F#3 I-/.5/F#3 so-/.5/F#3 to-/.5/F#3 ners/.5/F#3
+| _/.5 Don't/.25/F#3 act/.5/F#3 like/.25/F#3 I/.5/F#3 ne-/.5/F#3 ver/.5/F#3 told/.5/F#3 ya/.5/F#3
+| _/.5 You/.25/F#3 know/.5/F#3 how/.5/F#3 long/.5/F#3 I've/.25/F#3 been/.5/F#3 on/.5/F#3 ya/.5/F#3
+| _/.5 Since/.25/F#3 Prince/.5/F#3 was/.25/F#3 on/.5/F#3 A-/.5/F#3 po-/.5/F#3 llo-/.5/F#3 nia/.5/F#3
+| _/.5 Since/.25/F#3 O.-/.5/F#3 J./.25/F#3 had/.5/F#3 I-/.5/F#3 so-/.5/F#3 to-/.5/F#3 ners/.5/F#3
+| _/.5 Don't/.25/F#3 act/.5/F#3 like/.25/F#3 I/.5/F#3 ne-/.5/F#3 ver/.5/F#3 told/.5/F#3 ya/.5/F#3
+|
+
+[Bridge]
+Told/.5/F#3 ya/.5/F#3 told/.5/F#3 ya/.5/F#3 ne-/.5/F#3 ver/.5/F#3 told/.5/F#3 ya/.5/F#3
+| Told/.5/F#3 ya/.5/F#3 told/.5/F#3 ya/.5/F#3 ne-/.5/F#3 ver/.5/F#3 told/.5/F#3 ya/.5/F#3
+| Told/.5/F#3 ya/.5/F#3 told/.5/F#3 ya/.5/F#3 ne-/.5/F#3 ver/.5/F#3 told/.5/F#3 ya/.5/F#3
+| Told/.5/F#3 ya/.5/F#3 told/.5/F#3 ya/.5/F#3 ne-/.5/F#3 ver/.5/F#3 told/.5/F#3 ya/.5/F#3
+|
+
+[Outro]
+_/4 | _/4 | _/4 | _/4 |

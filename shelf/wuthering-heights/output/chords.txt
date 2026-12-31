@@ -1,0 +1,39 @@
+# Wuthering Heights's chords, made from notes.txt by tools/transcribe.py. Correct them there, not here.
+# One bar between every |, and - carries the last chord on.
+
+# bars 1-8
+| A | - | - | - | - | F | E | Db |
+# bars 9-16
+| A | F | E | Db | A | F | E | Db |
+# bars 17-24
+| Ab | Ebm7 Gb | Fsus4 | Ebm7 Gb | Fsus4 | Ebm7 Gb | Fsus4 | - |
+# bars 25-32
+| Fsus4 Gb | Ab | Db | Gb | Ab | Db Gb | Fsus4 Gb | Ab |
+# bars 33-40
+| Db | Gb | Ab | Db Gb | Asus2 | A | F | E |
+# bars 41-48
+| Db | A | F | E | Db | A | F | E |
+# bars 49-56
+| Db | Ab | Ebm7 Gb | Fsus4 | Ebm7 Gb | Fsus4 | Ebm7 Gb | Fsus4 |
+# bars 57-64
+| - | Fsus4 Gb | Ab | Db | Gb | Ab | Db Gb | Fsus4 Gb |
+# bars 65-72
+| Ab | Db | Gb | Ab | Db Gb | Bbm | Ab | Gb |
+# bars 73-80
+| Ebm7 Db | Bbm | Ab | Gb | Ebm7 Db | Bbm | Ab/Bb | Gb |
+# bars 81-88
+| - | Bbm | Fsus4 Gb | Ab | Db | Gb | Ab | Db Gb |
+# bars 89-96
+| Fsus4 Gb | Ab | Db | Gb | Ab | Db Gb | Fsus4 Gb | Ab |
+# bars 97-104
+| Db | Gb | Ab | Db Gb | Fsus4 Gb | Ab | Db | Gb |
+# bars 105-112
+| Ab | Db Gb | Fsus4 Gb | Ab | Db | Gb | Ab | Db Gb |
+# bars 113-120
+| Fsus4 Gb | Ab | Db | Gb | Ab | Db Gb | Fsus4 Gb | Ab |
+# bars 121-128
+| Db | Gb | Ab | Db Gb | Fsus4 Gb | Ab | Db | Gb |
+# bars 129-136
+| Ab | Db Gb | Fsus4 Gb | Ab | Db | Gb | Ab | Db |
+# bars 137-139
+| - | - | - |

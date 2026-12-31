@@ -13,6 +13,7 @@ Addresses:
   /<page>              anything else in pages/: the players, the Chimera tab, their scripts
   /karaoke-songs.txt   the songbook the karaoke player reads, from songs/karaoke-songs.txt
   /karaoke/...         chimera/web/, where Chimera's modules and its wasm engine live
+  /karaoke/api/shelved the songs taken out of the songbook, which wait in shelf/
   /api/songs           the prepared songs, as a list
   /api/song/<id>       one prepared song: words, notes and beats, from songs/<id>/output/vocals.song
   /karaoke/sheet/<id>/ the scrolling words: text.png and places.json, from songs/<id>/output/
@@ -38,6 +39,7 @@ PAGES = HERE / "pages"                      # served at /: the players and the C
 WEB = HERE / "chimera" / "web"              # served under /karaoke/
 STORE = HERE / "songs"                      # one folder per song
 SONGBOOK = HERE / "songs" / "karaoke-songs.txt"     # every song's karaoke chart in one file
+SHELF = HERE / "shelf"                      # songs taken out of the songbook, kept whole in case they are wanted
 
 
 # Chimera's head: what can be set about how it looks and moves. The words, the ranges and which looks
@@ -270,6 +272,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                                 "from": "sheet" if sheet.exists() else "listening"})
                 except Exception:                          # one song that cannot be read hides none of the rest
                     pass
+            return self.send_json(200, out)
+        if path == "/karaoke/api/shelved":          # the songs the karaoke player should take out of its songbook
+            out = []
+            for chart in sorted(SHELF.glob("*/output/songbook.txt")):
+                text = chart.read_text(encoding="utf-8")
+                # Only the title and the artist are sent: that is how the player tells songs apart.
+                out.append({"id": chart.parent.parent.name,
+                            "text": "\n".join(row for row in text.splitlines()
+                                              if row.startswith(("{title:", "{artist:")))})
             return self.send_json(200, out)
         if path == "/karaoke/api/midi":
             # The stream Chimera's engine opens when it starts. It stays open for as long as the
