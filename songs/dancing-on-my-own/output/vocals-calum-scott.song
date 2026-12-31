@@ -1,0 +1,91 @@
+# NOT THE SONG FILE THIS SONG USES. It is kept here as the other reading of the same sheet, to be
+# compared with vocals.song beside it. Nothing reads this file: every tool asks for vocals.song by
+# that exact name, so this one sits here until someone swaps it in by hand.
+#
+# How it differs from vocals.song: the same transcription of the same Calum Scott sheet, done twice -
+# 77 of the 120 bars are identical and both come to 479.75 beats. It calls the song Calum Scott's at
+# the sheet's own 113 bpm, where vocals.song keeps Robyn as the artist and takes 116.9 from her
+# record. It has words in bars 117-119 ("But you don't see me standing here", laid on the notes as in
+# bars 81-82) where vocals.song leaves those bars wordless. It reads the repeated chorus note as C
+# natural where vocals.song reads C sharp, six times over, and differs at bars 30, 88 and 113.
+#
+# To use it: copy it over vocals.song and run  python tools/make-song.py dancing-on-my-own . It has no
+# key:, beat: or track: line of its own, so add these four first or the chart will come out in the
+# wrong key with the wrong drums and no recording:
+#     key: Db
+#     beat: disco
+#     track: Robyn - Dancing on My Own.mp3
+#     track start: 0.4
+#
+# From "vocals.pdf" (Ultimate Guitar, official, Calum Scott's version), written an octave lower as sung (guitar notation).
+# Format: see README.md. The small slide-in notes are left out, except where a word ends on one.
+# Words hidden by the page breaks (bars 34-37, 68, 77, 105-106) are from "lyrics chords.pdf". Bar 30 has one note
+# (G#) without a word before "why": left as a rest.
+# Bars 117-120 have notes but no words in the sheet: "But you don't see me standing here" is from "lyrics chords.pdf",
+# laid on the notes as in bars 81-82. The sheet slows to 98 bpm at bar 118; that is not in here (one tempo per song).
+# original.mp3 in the song's folder is Robyn's version: another tempo, key and form, so it is not used as a track.
+title: Dancing On My Own
+artist: Calum Scott
+bpm: 113
+time: 4/4
+bars: 120
+# the text that scrolls over a video
+sheet: lyrics chords.pdf
+
+[Intro]
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+_/2 Some-/.5/A#3 bo-/.5/A#3 dy/.5/A#3 said/.5/G#3 | _/.5 you/.5/G#3 got/.5/G#3 a/.5/G#3 new/1/G#3 friend/1/G#3 | _/4 | _/4 |
+_/1.5 But/.5/G#3 does/.75/A#3 she/.75/A#3 love/.5/G#3 | ~/.5/G#3 you/.5/G#3 bet-/.5/G#3 ter/.5/G#3 than/.5/G#3 I/1/G#3 can?/.5/G#3 | ~/.5/A#3 _/3.5 | _/4 |
+_/.5 And/.5/C#3 there's/.5/C#3 a/.5/C#3 big/.75/A#3 black/.75/A#3 sky/.5/G#3 | ~/.5/G#3 _/.5 o-/.5/G#3 ver/.5/G#3 my/1/G#3 town/1/G#3 | ~/4/A#3 | _/4 |
+_/1.5 I/.5/G#3 know/.5/A#3 where/.5/A#3 you're/.5/A#3 at,/.5/G#3 | _/.5 I/.5/G#3 bet/1/G#3 she's/.5/G#3 a-/.5/F3 round/.75/G#3 ~/.25/A#3 | _/4 | _/4 |
+
+[Chorus]
+_/1.5 And/.5/F3 yeah,/.5/C#4 I/1/C#4 know/.5/C4 | ~/.5/C4 _/.5 it's/1/C#4 stu-/1/C4 pid/1/C#4 |
+_/1.5 But/.25/G#3 I/.25/G#3 just/.5/C#4 got-/.5/C#4 ta/.5/C#4 see/.5/C4 | ~/.5/C4 it/.5/C#4 _/1 for/.5/C4 my-/.5/C4 self/1/C#4 | ~/.5/C#4 _/1.5
+I'm/.5/F4 in/.5/D#4 the/.5/F4 cor-/.5/F4 | ~/.5/F4 ner,/.5/C#4 _/1 watch-/.5/F4 ing/.5/D#4 you/.5/F4 kiss/.5/F4 | ~/.5/F4 her,/.5/C#4 _/1 oh/1/F4 oh/.5/D#4 oh/.5/C#4 | _/4 |
+_/1.25 And/.25/G#3 I'm/.5/F4 right/.5/F4 o-/.5/D#4 ver/.5/F4 here,/.5/F4 | ~/1/C#4 _/1 why/.5/F4 can't/.5/D#4 you/.5/F4 see/.5/F4 | ~/.5/F4 me,/.5/C#4 _/1 oh/1/F4 oh/.5/D#4 oh/.5/C#4 | ~/.5/C#4 ~/.5/G#3 _/3 |
+_/1.25 And/.25/G#3 I'm/.5/G#4 gi-/.5/G#4 ving/.5/F4 it/.5/G#4 my/.5/G#4 | ~/.5/G#4 all,/.5/F4 _/.5
+But/.5/G#3 I'm/.5/G#4 not/.5/F4 the/.5/G#4 guy/.5/A#4 | ~/.5/A#4 you're/1/G#4 ta-/1.5/F4 king/.5/D#4 home,/.5/C#4 | ~/1/C#4 _/1 ooh/1/C#4 ~/.5/D#4 ~/.5/F4 | ~/1/F4 _/1
+I/1/F4 keep/1/D#4 | dan-/1/D#4 cing/1/D#4 on/1/D#4 my/.5/C4 own/.5/C#4 | ~/3/C#4 ~/.5/A#3 ~/.5/G#3 | ~/.5/G#3 ~/.5/A#3 _/3 |
+
+[Verse 2]
+_/1.5 I'm/.5/A#3 just/.5/A#3 wan-/.5/A#3 na/.5/A#3 dance/.5/G#3 | _/2 all/1/G#3 night/.75/G#3 ~/.25/A#3 | _/4 | _/4 |
+_/1 And/.5/C#3 I'm/.5/C#3 all/.75/A#3 messed/.75/A#3 up,/.5/G#3 | ~/.5/G#3 I'm/.5/G#3 so/1/G#3 out/.75/G#3 of/.75/F3 line,/.25/F3 ~/.25/F#3 | ~/3/F3 yeah/.5/F3 ~/.5/D#3 | ~/2/F3 _/2 |
+
+[Chorus]
+_/1.5 Sti-/.5/F3 let-/.5/C#4 tos/.5/C#4 and/.5/C#4 bro-/.5/C4 | ~/1/C4 ken/1/C4 bot-/1/C4 tles/1/C#4 |
+_/1.5 I'm/.5/F4 spin-/.5/D#4 ning/.5/D#4 a-/.5/C#4 round/.5/F4 | ~/1/F4 in/.5/F4 cir-/1/F4 ~/.5/D#4 cles/.5/C#4 _/.5 |
+_/1.5 And/.5/G#3 I'm/.5/F4 in/.5/D#4 the/.5/F4 cor-/.5/F4 | ~/.5/F4 ner,/.5/C#4 _/1 watch-/.5/F4 ing/.5/D#4 you/.5/F4 kiss/.5/F4 | ~/.5/F4 her,/.5/C#4 _/1 oh/1/F4 ~/.5/D#4 ~/.5/C#4 | _/4 |
+_/1.25 And/.25/G#3 I'm/.5/F4 right/.5/F4 o-/.5/D#4 ver/.5/F4 here,/.5/F4 | ~/1/C#4 _/1 why/.5/F4 can't/.5/D#4 you/.5/F4 see/.5/F4 | ~/.5/F4 me,/.5/C#4 _/1 oh/1/F4 ~/.5/D#4 ~/.5/C#4 | ~/.5/C#4 ~/.5/G#3 _/3 |
+_/1.25 And/.25/G#3 I'm/.5/G#4 gi-/.5/G#4 ving/.5/F4 it/.5/G#4 my/.5/G#4 | ~/.5/G#4 all,/.5/F4 _/.5
+But/.5/G#3 I'm/.5/G#4 not/.5/F4 the/.5/G#4 guy/.5/A#4 | ~/.5/A#4 you're/1/G#4 ta-/1.5/F4 king/.5/D#4 home,/.5/C#4 | ~/1/C#4 _/1 ooh/1/C#4 ~/.5/D#4 ~/.5/F4 | ~/1/F4 _/.5
+And/.5/A#3 I/1/F4 keep/1/D#4 | dan-/1/D#4 cing/1/D#4 on/1/D#4 my/.5/C4 own/.5/C#4 | ~/1/C#4 _/3 |
+_/1 And/.5/C#4 oh/1/F4 ~/.5/D#4 no/1/C#4 | ~/.5/C#4 ~/.5/G#3 _/3 |
+
+[Solo]
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Bridge]
+_/1.5 So/.5/G#3 far/1/C#4 a-/.5/C#4 way,/.5/C4 | ~/.5/C4 _/1 but/.5/A#3 still/1/C4 so/.5/A#3 near/.5/C#4 | ~/.5/C#4 _/1
+The/.5/C#4 lights/1/C#4 come/.5/D#4 up,/.5/C4 | ~/.5/C4 _/1 the/.5/A#3 mu-/.5/C4 sic/.5/C4 dies/1/C#4 | ~/.5/C#4 _/1
+But/.5/C#4 you/.75/C#4 don't/.75/G#4 see/.5/F4 | ~/.5/F4 me/.5/F4 _/1 stan-/1/F#4 ding/.5/F4 here/.5/C#4 | ~/.5/C#4 _/1.5
+I/.5/C#4 just/1/C#4 came/.5/C4 | ~/.5/C4 _/1 to/.5/C#4 say/.5/C4 good-/.5/C4 bye/1/C#4 |
+
+[Chorus]
+_/2 I'm/.5/F4 in/.5/D#4 the/.5/F4 cor-/.5/F4 | ~/.5/F4 ner,/.5/C#4 _/1 watch-/.5/F4 ing/.5/D#4 you/.5/F4 kiss/.5/F4 | {15/16} ~/.5/F4 her,/.5/C#4 _/1 oh/1/F4 ~/.5/F#4 ~/.25/F4 | {4/4} ~/2/F4 _/2 |
+_/1.25 And/.25/G#3 I'm/.5/G#4 gi-/.5/G#4 ving/.5/F4 it/.5/G#4 my/.5/G#4 | ~/.5/G#4 all,/.5/F4 _/.5
+But/.5/G#3 I'm/.5/G#4 not/.5/F4 the/.5/G#4 guy/.5/A#4 | ~/.5/A#4 you're/1/G#4 ta-/1.5/F4 king/.5/D#4 home,/.5/A#3 | ~/1/A#3 _/1 ooh/1/C#4 ~/.5/D#4 ~/.5/F4 | ~/1/F4 _/.5
+And/.5/A#3 I/1/F4 keep/1/D#4 | dan-/1/D#4 cing/1/D#4 on/1/D#4 my/.5/F4 own/.5/F4 | ~/.25/F4 ~/.25/D#4 ~/1/C#4 ~/1/A#3 ~/1/G#3 ~/.5/A#3 | ~/1/A#3
+And/.5/C#4 oh/1/F4 ~/.5/D#4 no/1/C#4 | ~/.5/C#4 ~/.5/G#3 _/.5
+Sit/.5/G#3 down/.5/F4 in/.5/D#4 the/.5/F4 cor-/.5/F4 | ~/.5/F4 ner,/.5/C#4 _/1 watch-/.5/F4 ing/.5/D#4 you/.5/F4 kiss/.5/F4 | ~/.5/F4 her,/.5/C#4 _/1 oh/1/F4 no/.5/D#4 ~/.5/C#4 | _/4 |
+_/1.25 And/.25/G#3 I'm/.5/F4 right/.5/F4 o-/.5/D#4 ver/.5/F4 here,/.5/F4 | ~/1/C#4 _/1 why/.5/G#4 can't/.5/F4 you/.5/F4 see/.5/D#4 | ~/.5/D#4 me,/.5/C#4 _/1 oh/1/F4 no/.5/D#4 ~/.5/C#4 | ~/.5/C#4 ~/.5/G#3 _/3 |
+_/1.25 And/.25/G#3 I'm/.5/G#4 gi-/.5/G#4 ving/.5/F4 it/.5/G#4 my/.5/G#4 | ~/.5/G#4 all,/.5/F4 _/.5
+But/.5/G#3 I'm/.5/G#4 not/.5/F4 the/.5/G#4 guy/.5/A#4 | ~/.5/A#4 you're/1/G#4 ta-/1.5/F4 king/.5/G#4 home,/.25/D#4 ~/.25/C#4 | ~/1/C#4 _/1 ooh/1/C#4 ~/.5/G#4 ~/.5/F4 | ~/.5/F4 ~/1/D#4
+And/.5/A#3 I/1/F4 keep/1/F4 | dan-/1/G#4 cing/1/G#4 on/1/F#4 my/.5/F4 own/.5/F4 | ~/.25/F4 ~/.25/D#4 ~/2/C#4 ~/.5/A#3 ~/1/G#3 | _/4 |
+
+[Outro]
+_/1.5 So/.5/G#3 far/1/C#4 a-/.5/C#4 way,/.5/C4 | ~/.5/C4 _/1 but/.5/A#3 still/1/C4 so/.5/A#3 near/.5/C#4 | ~/.5/C#4 _/1
+The/.5/C#4 lights/1/C#4 come/.5/D#4 up,/.5/C4 | _/1.5 the/.5/A#3 mu-/.5/C4 sic/.5/A#3 dies/1/C#4 |
+_/1.5 But/.5/C#4 you/.75/C#4 don't/.75/G#4 see/.5/F4 | ~/.5/F4 me/.5/F4 _/1 stan-/2/F4 | ding/3/G#4 here/.5/F4 ~/.5/F#4 | ~/.5/F4 ~/.25/D#4 ~/.25/C#4 ~/3/C#4 |

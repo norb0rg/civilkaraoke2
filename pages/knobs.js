@@ -23,49 +23,49 @@
   // What each knob moves. Read off Chimera's own table in lab-layer rather than guessed, so the
   // names and the ranges here are the ones the engine really uses.
   var KNOBS = [
-    {name: "Vibrato", min: 0, max: 80, step: 1, show: function (v) { return [v.toFixed(0), "cents"]; }},
-    {name: "Rate", min: 3.5, max: 7.5, show: function (v) { return [v.toFixed(1), "Hz"]; }},
-    {name: "Breathy", min: 0, max: 1, show: pct},
-    {name: "Ring", min: 0, max: 1, show: pct},
-    {name: "Tempo", min: .5, max: 1.5, step: .05, show: function (v) { return [v.toFixed(2), "\u00d7"]; }},
+    {name: "Vibrato", min: 0, max: 80, step: 1, start: 14, show: function (v) { return [v.toFixed(0), "cents"]; }},
+    {name: "Rate", min: 3.5, max: 7.5, start: 5.5, show: function (v) { return [v.toFixed(1), "Hz"]; }},
+    {name: "Breathy", min: 0, max: 1, start: .5, show: pct},
+    {name: "Ring", min: 0, max: 1, start: .5, show: pct},
+    {name: "Tempo", min: .5, max: 1.5, step: .05, start: 1, show: function (v) { return [v.toFixed(2), "\u00d7"]; }},
     // the sign follows the rounded number, so a hair above nothing still reads "0" and not "+0"
-    {name: "Key", min: -12, max: 12, step: 1, show: function (v) {
+    {name: "Key", min: -12, max: 12, step: 1, start: 0, show: function (v) {
       var n = Math.round(v);
       return [(n > 0 ? "+" : "") + n, "semitones"];
     }},
-    {name: "Bright", min: 0, max: 1, show: pct},
-    {name: "Volume", min: 0, max: 1, show: pct}
+    {name: "Bright", min: 0, max: 1, start: .5, show: pct},
+    {name: "Volume", min: 0, max: 1, start: 1, show: pct}
   ];
 
-  var TURN = 270 * Math.PI / 180, FROM = 225 * Math.PI / 180, STILL = 4000;
+  var TURN = 270 * Math.PI / 180, FROM = 225 * Math.PI / 180, STILL = 2200;
   // where a point sits on the dial: u is how far round, 0 to 1, and r how far out from the middle
   function at(u, r) { return [Math.cos(FROM - u * TURN) * r, -Math.sin(FROM - u * TURN) * r]; }
 
   var CSS = [
-    // below the back arrow in the same corner, so the two never sit on top of each other
-    "#knobs{position:fixed;top:60px;left:12px;z-index:60;display:grid;",
+    // One place, always the same one: below the back arrow in the same corner. Only the knobs
+    // actually being turned are in the row, and the first of them always lands on the same spot,
+    // so the eye knows where to look without reading. Turn two at once and they sit side by side.
+    "#knobs{position:fixed;top:60px;left:12px;z-index:60;display:flex;align-items:flex-start;",
+    "gap:18px;padding:0;pointer-events:none;",
     // No panel behind them: the dials sit straight on whatever is there. They stay readable over a
-    // bright picture because every mark carries its own small shadow.
-    "grid-template-columns:repeat(4,76px);gap:4px 10px;padding:0;pointer-events:none;",
-    "text-shadow:0 1px 3px rgb(0 0 0/.85);",
-    "font:12px/1.25 system-ui,-apple-system,'Segoe UI',sans-serif;",
-    "opacity:0;visibility:hidden;transition:opacity .18s ease,visibility .18s}",
-    "#knobs.on{opacity:1;visibility:visible}",
-    "#knobs .k{display:grid;justify-items:center;gap:1px;color:var(--slot)}",
-    "#knobs .k-name{font-size:10px;letter-spacing:.09em;text-transform:uppercase;white-space:nowrap}",
-    "#knobs svg{display:block;width:56px;height:56px;overflow:visible;",
-    "filter:drop-shadow(0 1px 3px rgb(0 0 0/.8)) drop-shadow(0 0 3px var(--slot))}",
-    "#knobs .tick{stroke:var(--slot);stroke-width:1;opacity:.35}",
-    "#knobs .ring{fill:none;stroke:var(--slot);stroke-width:1.1;opacity:.55}",
-    "#knobs .arc{fill:none;stroke:var(--slot);stroke-width:2.4;stroke-linecap:round}",
-    "#knobs .point{stroke:var(--slot);stroke-width:1.7;stroke-linecap:round}",
+    // bright picture because every mark carries its own shadow.
+    "text-shadow:0 1px 4px rgb(0 0 0/.9);",
+    "font:13px/1.25 system-ui,-apple-system,'Segoe UI',sans-serif}",
+    // A knob is in the row only while it is being turned, and leaves again when it goes still.
+    "#knobs .k{display:none;justify-items:center;gap:2px;color:var(--slot);",
+    "opacity:0;transition:opacity .15s ease}",
+    "#knobs .k.turned{display:grid;opacity:1}",
+    "#knobs .k-name{font-size:11px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}",
+    "#knobs svg{display:block;width:92px;height:92px;overflow:visible;",
+    "filter:drop-shadow(0 1px 4px rgb(0 0 0/.9))}",
+    // Clear outlines: the ring and the ticks are drawn properly rather than hinted at.
+    "#knobs .tick{stroke:var(--slot);stroke-width:1.6;opacity:.45}",
+    "#knobs .ring{fill:none;stroke:var(--slot);stroke-width:2;opacity:.7}",
+    "#knobs .arc{fill:none;stroke:var(--slot);stroke-width:4.5;stroke-linecap:round}",
+    "#knobs .point{stroke:var(--slot);stroke-width:3;stroke-linecap:round}",
     "#knobs .hub{fill:var(--slot)}",
-    "#knobs .k-read{font-size:16px;font-weight:600;text-shadow:0 0 3px var(--slot);white-space:nowrap}",
-    "#knobs .k-unit{font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}",
-    // the one just turned is brighter still, so the eye finds it at a glance
-    "#knobs .k{opacity:.72;transition:opacity .2s}",
-    "#knobs .k.turned{opacity:1}",
-    "#knobs .k.turned .k-read{text-shadow:0 0 10px var(--slot)}",
+    "#knobs .k-read{font-size:22px;font-weight:600;white-space:nowrap}",
+    "#knobs .k-unit{font-size:10px;letter-spacing:.07em;text-transform:uppercase;opacity:.8}",
     "body.projector #knobs{display:none}"
   ].join("");
 
@@ -102,7 +102,7 @@
   window.chimeraKnobs = function (host) {
     if (!host) return null;
     host.id = "knobs";
-    var dials = build(host), hide = 0, clear = 0;
+    var dials = build(host);
 
     // Where each knob stands, 0 to 1. The APC's knobs turn for ever, so a message does not say
     // where the knob is - it says how far it has just moved, and which way. Chimera's engine reads
@@ -110,7 +110,13 @@
     // so this adds them up the same way and by the same amount. Read as positions instead, 127
     // meant "one step down" but looked like "all the way up", which is why the dials leapt from
     // nothing to full on the smallest touch.
-    var pos = dials.map(function () { return 0.5; });
+    // Where each dial stands when nothing has been turned: the engine's own value, worked back into
+    // how far round the dial that is, so the picture and the voice agree from the first moment.
+    var pos = dials.map(function (d) {
+      var k = d.spec;
+      if (k.start === undefined) return 0.5;
+      return Math.min(1, Math.max(0, (k.start - k.min) / (k.max - k.min)));
+    });
 
     function turn(i, value) {
       var d = dials[i];
@@ -131,12 +137,9 @@
       d.read.textContent = out[0];
       d.unit.textContent = out[1];
 
-      host.classList.add("on");
-      for (var j = 0; j < dials.length; j++) dials[j].cell.classList.toggle("turned", dials[j] === d);
-      clearTimeout(clear);
-      clear = setTimeout(function () { d.cell.classList.remove("turned"); }, 700);
-      clearTimeout(hide);
-      hide = setTimeout(function () { host.classList.remove("on"); }, STILL);
+      d.cell.classList.add("turned");
+      clearTimeout(d.going);
+      d.going = setTimeout(function () { d.cell.classList.remove("turned"); }, STILL);
     }
 
     // Its own connection to the knobs, so that watching them never disturbs what anything else is

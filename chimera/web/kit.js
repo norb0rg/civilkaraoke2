@@ -57,15 +57,34 @@
   const VIRTUAL = /\biac\b|loopmidi/i, ask = navigator.requestMIDIAccess?.bind(navigator);
   const auto = {id: "auto", name: "auto", state: "connected", onmidimessage: null}, ports = new Map();
   K.press = (on, note) => auto.onmidimessage?.({data: new Uint8Array([on ? 0x90 : 0x80, note, on ? 100 : 0])});
-  K.release = () => { for (const p of [auto, ...ports.values()]) for (let ch = 0; ch < 16; ch++) p.onmidimessage?.({data: new Uint8Array([0xb0 | ch, 123, 0])}); };
-  const hears = p => K.mode === "key" && (!K.keyboard || K.keyboard === p.name);
+  K.release = () => { K.hand.clear(); for (const p of [auto, ...ports.values()]) for (let ch = 0; ch < 16; ch++) p.onmidimessage?.({data: new Uint8Array([0xb0 | ch, 123, 0])}); };
+  // Which keyboards are listened to. In Key Chimera, the real ones. While Chimera sings the song to
+  // itself they are listened to as well, so a hand on the keys can take the song over at any moment:
+  // K.hand is which notes that hand is holding, and the page stops playing to itself while it holds
+  // any. A note arriving from the song itself comes through the port called "auto" and is not a hand.
+  const hears = p => (K.mode === "key" || K.mode === "solo") && (!K.keyboard || K.keyboard === p.name);
+  const hand = K.hand = new Set();
+  const mark = d => {
+    if (!d || d.length < 2) return;
+    const kind = d[0] & 0xf0;
+    if (kind === 0x90 && d.length > 2 && d[2] > 0) hand.add(d[1]);
+    else if (kind === 0x80 || kind === 0x90) hand.delete(d[1]);
+    else if (kind === 0xb0 && (d[1] === 123 || d[1] === 120)) hand.clear();
+  };
   navigator.requestMIDIAccess = async o => {
     let access = null; try { access = await ask(o); K.midi = ""; } catch { K.midi = "Chrome blocks MIDI on this page. Allow it at the left of the address bar, then reload."; }
     const mine = () => {
       const all = new Map([["auto", auto]]);
       for (const [id, p] of access?.inputs ?? []) {
         if (VIRTUAL.test(p.name || "") || p.state === "disconnected") { ports.delete(id); continue; }
-        if (!ports.has(id)) { const q = {id, name: p.name || "MIDI keyboard", state: "connected", onmidimessage: null}; p.onmidimessage = e => hears(q) && q.onmidimessage?.(e); ports.set(id, q); }
+        if (!ports.has(id)) { const q = {id, name: p.name || "MIDI keyboard", state: "connected", onmidimessage: null}; p.onmidimessage = e => {
+            const d = e.data, k = d && d.length >= 2 ? d[0] & 0xf0 : 0;
+            const letGo = k === 0x80 || (k === 0x90 && (d.length < 3 || d[2] === 0))
+                       || (k === 0xb0 && (d[1] === 123 || d[1] === 120));
+            if (!hears(q) && !letGo) return;
+            mark(d);
+            if (hears(q)) q.onmidimessage?.(e);
+          }; ports.set(id, q); }
         all.set(id, ports.get(id));
       }
       K.keyboards = [...ports.values()].map(p => p.name); K.changed?.(); return all;

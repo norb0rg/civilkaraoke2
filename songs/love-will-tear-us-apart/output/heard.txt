@@ -1,0 +1,13 @@
+# What the recording itself says, found by listening with tools/listen.py. These are the
+# things the sheet cannot know: a printed tempo is what the publisher meant rather than what the
+# band played, and a capo makes the written key differ from the key you hear.
+#
+# A line in the head of output/vocals.song beats anything here, because that is a person's decision
+# and this is a measurement. Delete this file and it is found again by listening.
+
+key: D
+bpm: 147.0
+time: 4/4
+bars: 124
+chords: A Em D Bm G Asus4
+bar lines: clear

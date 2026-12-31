@@ -1,0 +1,16 @@
+# What the recording itself says, found by listening with tools/listen.py. These are the
+# things the sheet cannot know: a printed tempo is what the publisher meant rather than what the
+# band played, and a capo makes the written key differ from the key you hear.
+#
+# A line in the head of output/vocals.song beats anything here, because that is a person's decision
+# and this is a measurement. Delete this file and it is found again by listening.
+
+key: Bbm
+bpm: 136.0
+time: 4/4
+bars: 100
+chords: Bbm7 Db Bbm
+bar lines: clear
+pulse: 68.0 bpm, which is what the beat finder heard; the chart is written at twice that, so a rapped syllable is an eighth note. Both are the same pulse, counted twice.
+words: heard by KBLab/kb-whisper-large on the separated voice: 354 words, 86 % of the 378 in input/lyrics.txt recognised. The words themselves come from that file, not from here.
+melody: measured, not read: this song has no vocals.pdf. See the head of output/vocals.song.

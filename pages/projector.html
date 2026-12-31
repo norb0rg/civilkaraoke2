@@ -21,6 +21,8 @@
 <body>
 <iframe id="pic" allow="autoplay" title="What the projector is showing"></iframe>
 <p id="say"></p>
+<!-- and a plain way back here too, for the same reason: a black page with nothing on it needs to
+     say how to leave it. -->
 
 <script src="pistage.js"></script>
 <script>
@@ -31,10 +33,49 @@
     catch (e) { return "192.168.1.18"; }
   }
 
-  var pic = document.getElementById("pic"), say = document.getElementById("say");
+  var pic = document.getElementById("pic"), say = document.getElementById("say"), shown = "";
 
-  piStage.follow(host, function () { return "full"; }, function (got) {
-    if (got.src) { pic.src = got.src; say.textContent = ""; }
+  // The Pi's sound is wanted here. But this page opens in a tab of its own, and a browser will not
+  // start a video with sound in a tab nobody has touched - it would silently show nothing at all,
+  // which is worse than showing it quiet. So the picture starts quiet, and the first click, key or
+  // touch anywhere on the page brings the sound in by loading the same picture again with it.
+  piStage.sound(false);
+  function withSound() {
+    piStage.sound(true);
+    if (shown) { pic.src = shown.replace("muted=true", "muted=false"); }
+    for (var i = 0; i < 3; i++) document.removeEventListener(["click","keydown","touchstart"][i], withSound);
+  }
+  for (var i = 0; i < 3; i++)
+    document.addEventListener(["click","keydown","touchstart"][i], withSound, {once: false});
+
+  // The projector's shape is one setting for the whole thing, chosen on the home screen and kept
+  // where that screen keeps it. This page is a tab of its own, so nothing tells it - it reads the
+  // same setting, and watches for it changing so a tab left open follows along. The Pi has its own
+  // word for 4:3: its /stage page calls that layout "camera".
+  function shape() {
+    try { return localStorage.getItem("mac.shape") || "fill"; } catch (e) { return "fill"; }
+  }
+  function layout() { return shape() === "1.3333" ? "camera" : "full"; }
+  function pen() {
+    var v = shape();
+    if (v === "fill") { pic.style.width = "100%"; pic.style.height = "100%";
+                        pic.style.left = "0"; pic.style.top = "0"; pic.style.transform = ""; return; }
+    // penned into its shape, in the middle, with the page's own black either side
+    pic.style.width = "min(100vw, " + v + " * 100vh)";
+    pic.style.height = "min(100vh, 100vw / " + v + ")";
+    pic.style.left = "50%"; pic.style.top = "50%";
+    pic.style.transform = "translate(-50%, -50%)";
+  }
+  pen();
+  addEventListener("storage", function (e) {
+    if (e.key !== "mac.shape") return;
+    // The shape is part of the address the Pi is asked for, so the next ask differs by itself and
+    // the picture is rebuilt without having to be told.
+    pen();
+  });
+
+  piStage.follow(host, layout, function (got) {
+    if (got.src) { shown = got.src; pic.src = got.src; say.textContent = ""; }
     // No picture: take the dead frame away rather than leave the last one frozen on the wall, and
     // let the page's own black stand in for it.
     else { pic.removeAttribute("src"); say.textContent = got.label || "nothing to show"; }
@@ -43,7 +84,11 @@
   // The way back. This page is opened in a tab of its own, so back means closing that tab; a tab a
   // script did not open cannot be closed by one, and then the browser's own history is the way.
   window.goBack = function () {
-    window.close();
+    if (window.parent !== window) {              // inside the window: back to the songs
+      window.parent.postMessage({type: "shell-key", key: "k"}, "*");
+      return;
+    }
+    window.close();                              // a tab of its own: close it, or fall back to where it came from
     setTimeout(function () { if (history.length > 1) history.back(); else location.href = "/"; }, 120);
   };
 </script>

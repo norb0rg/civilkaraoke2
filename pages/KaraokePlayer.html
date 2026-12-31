@@ -22,9 +22,15 @@ button.main{background:var(--red);border-color:var(--red);color:var(--white);fon
 body[data-screen=menu] #menu,body[data-screen=ready] #ready,body[data-screen=edit] #edit{display:flex;flex-direction:column}
 body[data-screen=play] #play{display:grid}
 #chimera{display:none;position:fixed;inset:0;width:100%;height:100%;border:0;background:#000}
-#cam{display:none;position:fixed;inset:0;width:100%;height:100%;border:0;z-index:-1;pointer-events:none}
+#cam{display:none;position:fixed;inset:0;width:100%;height:100%;border:0;z-index:-2;pointer-events:none}
+/* The visual, between the Pi's picture and the songs: behind everything you read, in front of
+   whatever the Pi is throwing. It loops for ever and makes no sound, which is what lets a browser
+   start it without being asked. object-fit: cover fills the window whatever shape it is, cropping
+   rather than squashing. */
+#vis{display:none;position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;pointer-events:none}
+body[data-screen=menu] #vis{display:block}
 body.cam[data-screen=play] #cam{display:block}
-body.cam[data-screen=play] :is(#head,#next,#cInfo,.syl i){color:var(--white);opacity:1}
+body.cam[data-screen=play] :is(#head,#next,#next2,#cInfo,.syl i){color:var(--white);opacity:1}
 body.cam[data-screen=play] #lane{background:rgb(0 0 0/.55)}
 /* The song list over the video. The picture is the backdrop and the songs still have to be read off
    it, so the list and the search line sit on their own dark panel: enough to hold the words steady
@@ -36,10 +42,10 @@ body.cam[data-screen=menu] #cam{display:block}
    rather than on this page's own near-black. Nothing is dimmed and nothing is panelled, because
    there is no moving picture to read the words against. */
 body.black #cam{display:block;background:#000}
-body.cam[data-screen=menu] #scroll{background:rgb(0 0 0/.58);border-radius:12px;padding:0 1.2vw}
-body.cam[data-screen=menu] #search{background:rgb(0 0 0/.58);border-radius:12px 12px 0 0;padding-left:.4em;padding-right:.4em}
-body.cam[data-screen=menu] #menu > .row{background:rgb(0 0 0/.58);border-radius:12px;padding:.5rem .8rem}
-body.cam[data-screen=menu] :is(.num,.art,.meta){color:#cfd2d6}
+body:is(.cam,.vis)[data-screen=menu] #scroll{background:rgb(0 0 0/.58);border-radius:12px;padding:0 1.2vw}
+body:is(.cam,.vis)[data-screen=menu] #search{background:rgb(0 0 0/.58);border-radius:12px 12px 0 0;padding-left:.4em;padding-right:.4em}
+body:is(.cam,.vis)[data-screen=menu] #menu > .row{background:rgb(0 0 0/.58);border-radius:12px;padding:.5rem .8rem}
+body:is(.cam,.vis)[data-screen=menu] :is(.num,.art,.meta){color:#cfd2d6}
 body[data-screen=chimera] #chimera{display:block}
 #modes button{font-size:1.8rem}
 #why{margin:1.2vh 0 2vh;min-height:1.4em}
@@ -66,7 +72,14 @@ h1,h2,button,#search,.ttl,.num,.facts,#head b,.lyr,#count{font-family:Orbitron,s
    page is in the window that holds them, so both are hidden when it is opened on its own. */
 /* What you see of Chimera, over its own picture: quiet until you point at it, and gone on the
    projector, where the audience wants the singer and not the controls. */
-#looksHere{position:fixed;top:10px;right:10px;z-index:3;display:none;gap:4px;opacity:.1;transition:opacity .25s}
+#looksHere{position:fixed;left:10px;bottom:10px;z-index:4;display:none;flex-wrap:nowrap;gap:4px;opacity:.1;transition:opacity .25s}
+#cTrack{position:fixed;left:10px;bottom:52px;z-index:5;display:none;padding:.15rem .4rem;font-size:.68rem;background:none;color:var(--white);border:1px solid rgb(255 255 255/.18);border-radius:6px;cursor:pointer;text-shadow:0 1px 3px rgb(0 0 0/.9);opacity:.45;transition:opacity .25s}
+#cTrack:hover,#cTrack:focus-visible{opacity:1;background:rgb(0 0 0/.55)}
+#cTrack:disabled{opacity:.2;cursor:default}
+#cTrack[aria-pressed=true]{opacity:.55;border-color:var(--red);background:rgb(0 0 0/.55)}
+#cTrack[aria-pressed=true]:hover{opacity:1;background:var(--red)}
+body[data-screen=chimera] #cTrack{display:block}
+body.projector #cTrack{display:none}
 body[data-screen=chimera] #looksHere{display:flex}
 #looksHere:hover,#looksHere:focus-within{opacity:1}
 #looksHere button{padding:.15rem .4rem;font-size:.68rem;background:none;color:var(--white);border:1px solid rgb(255 255 255/.18);border-radius:6px;cursor:pointer;text-shadow:0 1px 3px rgb(0 0 0/.9)}
@@ -107,10 +120,27 @@ body.projector #looksHere{display:none}
    title, key, tempo and the backing-track box is put away. It comes back on leaving full screen. */
 body.projector #head{display:none}
 #head b{color:var(--white)}
+#rBoxes{display:flex;flex-direction:column;align-items:flex-start;gap:.35em}
+#rBoxes label[hidden]{display:none}
 #words{align-self:center;overflow:hidden;min-height:0;max-height:100%}
 .lyr{font-weight:700;letter-spacing:-.01em;line-height:1.05}
-#cur{font-size:var(--fs,6vw)}
-#next{font-size:calc(var(--fs2,6vw)*.55);opacity:.6;margin-top:4vh}
+/* Four rows of words: the two being sung now, full size, and the two coming after them, smaller and
+   dimmer. The pair only rolls when BOTH of the big lines have been sung, so the eye has somewhere
+   steady to sit instead of everything moving on every line.
+   The roll itself is a slide, not a switch: the two below rise into the place of the two above and
+   grow to full size as they come, so you can see where the words went and what is arriving. The
+   sliding is done on the whole block at once, which keeps the four rows locked to each other. */
+#words{transform:translateY(0);will-change:transform}
+#words.roll{transition:transform .42s cubic-bezier(.22,.61,.36,1)}
+#words.roll :is(#cur,#cur2){opacity:0;transition:opacity .42s ease}
+/* and the two arriving grow into the big size over the same moment */
+#words.roll :is(#next,#next2){font-size:var(--fs,6vw);opacity:1;
+  transition:font-size .42s cubic-bezier(.22,.61,.36,1),opacity .42s ease}
+#cur,#cur2{font-size:var(--fs,6vw)}
+#cur2{margin-top:.6vh}
+#next,#next2{font-size:calc(var(--fs2,6vw)*.72);opacity:.62;
+  transition:font-size .42s cubic-bezier(.22,.61,.36,1),opacity .42s ease}
+#next{margin-top:2.4vh}
 .word{display:inline-block;white-space:nowrap;margin-right:.24em}
 .syl{display:inline-grid;grid-template-rows:auto auto;vertical-align:bottom}
 .syl i{font-style:normal;font-size:.5em;line-height:1.1;height:1.1em;color:var(--soft);padding-right:.35em;letter-spacing:0}
@@ -126,12 +156,14 @@ body.projector #head{display:none}
 #cDots i.full{background:var(--white)}
 #count{font-size:14vh;font-weight:700;line-height:1;color:var(--white);letter-spacing:-.04em}
 #cue [hidden]{display:none}
-#words.wait #cur{opacity:.4}
-#lane{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--white)}
-.bar{position:relative;height:13vh;border-left:3px solid var(--rule);overflow:hidden}
-.bar:nth-child(n+5){height:8vh;opacity:.65;border-top:1px solid var(--rule)}
-.bar em{position:absolute;top:50%;translate:0 -50%;font-style:normal;font-weight:700;font-size:7.5vh;padding-left:.18em;line-height:1;white-space:nowrap}
-.bar:nth-child(n+5) em{font-size:4.4vh}
+#words.wait :is(#cur,#cur2){opacity:.4}
+/* The chords to play, on the regular screen. Smaller than it was and further down the page: it
+   is read at a glance, and the words above it are what somebody is actually singing from. */
+#lane{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--white);margin-top:2.5vh}
+.bar{position:relative;height:10vh;border-left:3px solid var(--rule);overflow:hidden}
+.bar:nth-child(n+5){height:6.2vh;opacity:.65;border-top:1px solid var(--rule)}
+.bar em{position:absolute;top:50%;translate:0 -50%;font-style:normal;font-weight:700;font-size:5.8vh;padding-left:.18em;line-height:1;white-space:nowrap}
+.bar:nth-child(n+5) em{font-size:3.4vh}
 .bar.on{background:var(--red)}
 .bar u{position:absolute;bottom:0;left:0;height:1vh;background:var(--white);width:0}
 
@@ -196,7 +228,7 @@ dialog [hidden]{display:none}
     <button data-mode="regular">Regular</button><button data-mode="tuned">Tuned</button><button data-mode="key">Key Chimera</button>
   </div>
   <p class="note" id="why"></p>
-  <p class="note"><label id="rTrackWrap" hidden><input type="checkbox" id="rTrack"> Play the song's own recording underneath</label></p>
+  <p class="note" id="rBoxes"><label id="rSoloWrap" hidden title="Chimera sings the whole song by itself, every syllable on its beat, with nobody playing"><input type="checkbox" id="rSolo"> Sing itself</label><label id="rTrackWrap" hidden title="Play the song's own recording underneath"><input type="checkbox" id="rTrack"> Backing track</label></p>
   <div class="row">
     <button id="bBack">Back to songs (esc)</button>
     <button id="bEdit">Edit song</button>
@@ -208,13 +240,14 @@ dialog [hidden]{display:none}
 <section class="screen" id="play">
   <div id="head"><b id="pTitle"></b><span id="pKey"></span><span id="pBpm"></span><span id="pTime"></span><label id="pTrackWrap" hidden><input type="checkbox" id="pTrack"> Backing track</label><span id="pTap" class="push"></span></div>
   <div id="cue"><b id="cWord"></b><span id="cDots"></span><span id="cInfo"></span><span id="count"></span></div>
-  <div id="words"><div id="cur" class="lyr"></div><div id="next" class="lyr"></div></div>
+  <div id="words"><div id="cur" class="lyr"></div><div id="cur2" class="lyr"></div><div id="next" class="lyr"></div><div id="next2" class="lyr"></div></div>
   <div id="lane"></div>
 </section>
 
 <audio id="backing" preload="auto"></audio>
+<video id="vis" src="visuals/globe-solo-3min.webm" autoplay muted loop playsinline aria-hidden="true"></video>
 <iframe id="cam" allow="autoplay" title="What the projector is showing"></iframe>
-<div id="chimeraBox"><div id="looksHere" role="radiogroup" aria-label="What you see of Chimera"><button role="radio" data-v="roam">Roaming head</button><button role="radio" data-v="body">3D body</button><button role="radio" data-v="flat">Side view</button></div></div>
+<div id="chimeraBox"><button id="cTrack" type="button" aria-pressed="false">Backing track</button><div id="looksHere" role="radiogroup" aria-label="What you see of Chimera"><button role="radio" data-v="roam">Roaming head</button><button role="radio" data-v="body">3D body</button><button role="radio" data-v="flat">Side view</button></div></div>
 
 <section class="screen" id="edit">
   <div class="row"><h2 id="eTitle"></h2>
@@ -265,6 +298,9 @@ dialog [hidden]{display:none}
 </dialog>
 <dialog id="say"><h2 id="sayText"></h2><div class="row"><button class="main" id="sayOk">OK</button></div></dialog>
 
+<!-- The Pi's picture, as the projector throws it. Loaded first: the script below calls it as
+     soon as the page opens, and a page cannot use what it has not loaded yet. -->
+<script src="pistage.js"></script>
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
@@ -522,6 +558,15 @@ function fromSong(raw,fallback){
   }
   let src=songText({title:head.title||fallback||"Untitled",who:head.artist||"",key,bpm:+head.bpm||100,B,syl,mel,chords,end,own:true});
   if(BEATS[head.beat]) src=src.replace(/^(\{time:.*\})$/m,`$1\n{beat: ${head.beat}}`);
+  // The song's own recording. The song file names the file; the chart names the song's folder,
+  // because that is what the server is asked for. Without this line the chart made here has no
+  // recording at all, so the backing track could never play - which is exactly what it did.
+  // "track start:" is where bar 1 falls in the recording, and the chart calls it {start:}.
+  if(head.track&&fallback){
+    src=src.replace(/^(\{time:.*\})$/m,`$1\n{track: ${fallback}}`);
+    const from=parseFloat(head["track start"]);
+    if(isFinite(from)) src=src.replace(/^(\{track:.*\})$/m,`$1\n{start: ${from}}`);
+  }
   return {src,notes};
 }
 
@@ -676,7 +721,11 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{re
 // is throwing, composited the way it composites it. Settings turns it off or back on, and sets how
 // far it is dimmed, but no longer picks a stream - picking one was what made this the camera alone.
 const CAM_WAS="192.168.0.10";                     // the address this page used to come set to
-const cfg=Object.assign({port:"",drums:true,chords:true,melody:true,lead:30,sound:false,off:0,url:"",cam:"projector",pi:"192.168.1.18",dark:45,track:false},store.get("karaoke.cfg",{}));
+const cfg=Object.assign({port:"",drums:true,chords:true,melody:true,lead:30,sound:false,off:0,url:"",cam:"projector",pi:"192.168.1.18",dark:45,track:false},store.get("karaoke.cfg",{}),{solo:false});
+// The recording underneath was briefly on by default, so a browser that saw those days has it saved
+// as on. Turn it off once, so the setting above is the one that actually applies; after that the box
+// is in charge and this never touches it again.
+if(!store.get("karaoke.boxesOff",false)){cfg.track=false;cfg.solo=false;store.set("karaoke.boxesOff",true);store.set("karaoke.cfg",cfg)}
 // This setting used to name one of the Pi's streams. It is now only on or off, because the picture
 // is always the projector's, so a saved stream name is read as "on" and written as such.
 if(cfg.cam&&cfg.cam!=="projector"&&cfg.cam!=="black"){cfg.cam="projector";store.set("karaoke.cfg",cfg)}
@@ -729,11 +778,14 @@ function camera(){
 // watch how a sound is made; on a stage they are writing over a face. So they are turned off here
 // whatever Chimera's own page was last left at - that is why each is named rather than left out,
 // since a setting not named is a setting not changed.
-const ROAM_RED={colours:"red",size:155,wander:100,speed:100,turn:30,tilt:8,nod:30,pulse:40,sing_zoom:40,
+// Every setting is named rather than left out, because a setting not named is a setting not changed:
+// Chimera's own page remembers what it was last set to, and anything missing here would survive from
+// there. The names are the engine's own, from the FX table at the top of chimera/web/chimera-3d.js.
+const ROAM_RED={colours:"red",size:155,wander:135,speed:100,turn:30,tilt:8,nod:30,pulse:0,sing_zoom:40,
   jumps:0,shake:0,inner:0,bone:0,outline:100,shell:100,features:100,particles:"on",pressure:"off",
-  grid:"off",calipers:"off",lip_skin:"on",mouth_words:"off",big_word:"off",readouts:"off"};
+  grid:"off",calipers:"off",lip_skin:"off",mouth_words:"on",big_word:"off",readouts:"off"};
 const CHIMERA_KEEP="singer-kit";          // where Chimera's page keeps what it was last set to
-let chimeraLook=store.get("karaoke.look","roam");
+let chimeraLook="roam";
 
 // Written where Chimera's page looks when it opens, so the first thing drawn is already right. Its
 // page is served from here, so this is the same store it reads.
@@ -757,7 +809,7 @@ function showLook(){
   }
   doc.getElementById("looks")?.querySelector(`[data-v="${chimeraLook}"]`)?.click();
 }
-function pickLook(v){chimeraLook=v;store.set("karaoke.look",v);keepLook();showLook()}
+function pickLook(v){chimeraLook=v;keepLook();showLook()}   // for this session only, until Save as default is pressed
 for(const b of $("looksHere").children) b.onclick=()=>pickLook(b.dataset.v);
 keepLook();showLook();
 
@@ -784,8 +836,13 @@ function under(){
 // by editing it. The words sit further left than its own middle so that the head has the right of
 // the picture to wander in, and the falling notes are bigger, because they are read from across a
 // room and were drawn for a lab bench.
-const SKIN=`#lines{translate:-48% !important}
-#keys{width:38% !important;height:38% !important;right:1% !important;bottom:1.5% !important}`;
+const SKIN=`#lines{translate:-56% !important;width:min(66cqw,116cqh) !important}
+#keys{width:38% !important;height:50% !important;right:1% !important;bottom:1.5% !important}
+/* The settings box opens from the right, where the hand already is, and the button that opens and
+   closes it sits inside its top corner rather than out on the picture. */
+.kit.open #set{left:auto !important;right:16px !important}
+.open #kit-set{right:34px !important;top:26px !important;z-index:11 !important}
+.kit.open #set{padding-top:58px !important}`;
 function layout(doc){
   if(doc.getElementById("ourskin")) return;
   const st=doc.createElement("style");st.id="ourskin";st.textContent=SKIN;
@@ -851,7 +908,7 @@ try{const w=new Worker(URL.createObjectURL(new Blob(["setInterval(()=>postMessag
 const AHEAD=120;      // ms scheduled in advance
 const LEAD_IN=300;    // ms before the count-in
 const CHORD_LEAD=40;  // chords reach the scale script just before the beat
-const MODE={regular:0,tuned:1,key:2};
+const MODE={regular:0,tuned:1,key:2,solo:0};
 let mode="regular",song=null,shift=0,oct=0,bpm=100,run=null,lock=null;
 const keyNow=()=>({pc:(song.key.pc+shift+12)%12,minor:song.key.minor});
 
@@ -866,10 +923,26 @@ function trackCanPlay(){return served&&!!song&&!!song.track}
 // starts, so it can be armed while the song is being set up, and in the head bar while it plays, so
 // it can be turned on and off mid-song. A song with no recording, or a page opened as a file rather
 // than served, gets neither.
+// Chimera singing by itself is offered wherever Chimera can run: it needs the written melody and the
+// words, exactly as Tuned and Key Chimera do.
+function soloShow(){
+  const can=!!song&&!canChimera();
+  $("rSoloWrap").hidden=!can;
+  $("rSolo").checked=!!cfg.solo&&can;
+}
 function trackShow(){
   const can=trackCanPlay();
   for(const id of ["pTrackWrap","rTrackWrap"]) $(id).hidden=!can;
   for(const id of ["pTrack","rTrack"]) $(id).checked=cfg.track&&can;
+  // Chimera has no room for a line of settings, so on that screen the same switch is one small
+  // button in the corner. Tuned and Key Chimera play the song's own recording underneath exactly as
+  // the regular screen does - the chart is still the clock, and the recording is moved to match it.
+  const b=$("cTrack");
+  b.disabled=!can;
+  b.setAttribute("aria-pressed",String(!!(cfg.track&&can)));
+  b.title=!can?"This song has no recording to play"
+        :cfg.track?"The song's recording is playing underneath. Click to silence it."
+                  :"Play the song's own recording underneath";
 }
 function trackLoad(){
   const el=$("backing"),want=trackCanPlay()?`/karaoke/track/${encodeURIComponent(song.track)}/music`:"";
@@ -897,7 +970,7 @@ function start(tap=false,how="regular"){
   if(!song||!song.bars) return;
   if(cfg.sound) audio();
   const spb=60000/bpm;
-  run={spb,mode:tap?"regular":how,zero:performance.now()+LEAD_IN+song.count*song.beats*spb,events:buildEvents(song,shift,oct),i:0,line:-1,row:-1,
+  run={spb,mode:tap?"regular":how,zero:performance.now()+LEAD_IN+song.count*song.beats*spb,events:buildEvents(song,shift,oct),i:0,line:-1,pair:-1,row:-1,
     tap:tap?{n:0,times:[],down:false}:null,syl:tap?song.syl.map(()=>[Infinity,Infinity]):song.syl.map(y=>[y.t0,y.t1])};
   // when the singer rests: before the first word, in breaks of a bar or more, and after the last word
   {const y=[...song.syl].sort((a,b)=>a.t0-b.t0);let end=-Infinity;run.rests=[];
@@ -909,8 +982,9 @@ function start(tap=false,how="regular"){
   $("cDots").replaceChildren(...Array.from({length:song.beats},()=>document.createElement("i")));
   $("pTitle").textContent=song.title;$("pKey").textContent=keyName(keyNow());$("pBpm").textContent=bpm+" BPM";$("pTime").textContent=song.beats+"/4";
   $("pTap").textContent=tap?"Hold space for each syllable":"";
-  trackShow();trackLoad();syncedAt=0;
-  $("cur").replaceChildren();$("next").replaceChildren();
+  trackShow();soloShow();trackLoad();syncedAt=0;
+  clearTimeout(rolling);$("words").classList.remove("roll");$("words").style.transform="translateY(0)";
+  for(const id of ["cur","cur2","next","next2"]) $(id).replaceChildren();
   modeOut(run.mode);
   if(run.mode==="regular"){show("play");requestAnimationFrame(draw)}
   tick=pump;
@@ -998,17 +1072,27 @@ const TELL={regular:"Lyrics and chords. The mic follows the key.",tuned:"Chimera
 function modes(){
   const no=canChimera();if(no&&mode!=="regular") mode="regular";
   document.querySelectorAll("[data-mode]").forEach(b=>{b.disabled=!!no&&b.dataset.mode!=="regular";b.classList.toggle("main",b.dataset.mode===mode)});
-  $("why").textContent=no||TELL[mode];
+  $("why").textContent=no||(cfg.solo&&mode!=="regular"
+    ? "Chimera sings the whole song by itself, every syllable on its beat. Nothing to play."
+    : TELL[mode]);
+  soloShow();
 }
 async function go(m=mode){
   if(m!=="regular"&&canChimera()) return;
   mode=m;store.set("karaoke.mode",m);if(m==="regular") return start();
+  // Ticked, Chimera plays the song itself rather than waiting to be played: it presses the written
+  // melody on the beat and sings every syllable at its own time. Tuned and Key Chimera both become
+  // that, because both are Chimera modes and the choice is about who is playing, not which one.
+  if(cfg.solo) m="solo";
   const mine=opening=performance.now();$("why").textContent="Opening Chimera…";
+  chimeraLook="roam";keepLook();            // before it opens: its page reads this as it comes up
   try{
     const kit=await openStage();if(opening!==mine) return;
     show("chimera");await kit.prepare(forChimera(song));if(opening!==mine) return;
     start(false,m);if(!run) return;
     const r=run;kit.start(m,()=>LEAD_IN/1000+song.count*song.beats*r.spb/1000+(performance.now()-r.zero)/1000);
+    showLook();                               // and pressed on the page itself, now it is there
+    if(cfg.track&&trackCanPlay()) trackSync(true);   // the recording only if the box asks for it
   }catch(e){if(opening!==mine) return;stop();show("ready");$("why").textContent=typeof e==="string"?e:"Chimera couldn't start: "+e.message}
 }
 window.leaveChimera=()=>{stop();facts();modes();show("ready")};
@@ -1027,8 +1111,13 @@ async function readLibrary(){
     // offered again — so Tuned and Key Chimera would stay greyed out however often you delete it and
     // reload. Where the song file has a melody and the saved song has none, the saved one is replaced.
     // A saved song that already has a melody is left exactly as it is, edits and timing and all.
+    // ...and the same for the {track:} line that names its recording: a song saved before the player
+    // knew about recordings has no such line, so its backing track could never play, however often
+    // you deleted it and reloaded. Where the chart on disk knows something the saved song does not,
+    // the saved one is replaced.
     const at=book.findIndex(s=>songId(s)===id);
-    if(at>=0&&!parseSong(book[at]).mel.length&&parseSong(src).mel.length){book[at]=src;seen[f.id]=1;added++;continue}
+    if(at>=0){const was=parseSong(book[at]),now=parseSong(src);
+      if((!was.mel.length&&now.mel.length)||(!was.track&&now.track)){book[at]=src;seen[f.id]=1;added++;continue}}
     if(seen[f.id]) continue;seen[f.id]=1;if(!have.has(id)){book.push(src);have.add(id);added++}
   }catch(e){console.warn(f.id,e)}
   store.set("karaoke.files",seen);if(added) saveBook();
@@ -1036,6 +1125,31 @@ async function readLibrary(){
 }
 
 /* ---------- drawing ---------- */
+// The four rows, filled straight in with no movement.
+function setRows(pair){
+  lyricLine($("cur"),song.lines[pair]);lyricLine($("cur2"),song.lines[pair+1]);
+  lyricLine($("next"),song.lines[pair+2]);lyricLine($("next2"),song.lines[pair+3]);
+  fit();
+}
+// The roll: the two sung lines fade and the block slides up by exactly their height, so the two
+// waiting lines land where the sung ones were, growing to full size as they rise. When the slide is
+// over the rows are filled again from the new pair and the block is put back without moving - which
+// the eye cannot see, because what is drawn then is what was already there.
+let rolling=0;
+function roll(pair){
+  const box=$("words"),a=$("cur"),b=$("cur2"),c=$("next");
+  // how far to travel: from the top of the first sung line to the top of the first waiting line
+  const up=Math.round(c.getBoundingClientRect().top-a.getBoundingClientRect().top);
+  if(!(up>0)){setRows(pair);return}                 // nothing measurable yet: just show it
+  clearTimeout(rolling);
+  box.classList.add("roll");
+  box.style.transform=`translateY(${-up}px)`;
+  rolling=setTimeout(()=>{
+    box.classList.remove("roll");
+    box.style.transform="translateY(0)";
+    setRows(pair);
+  },430);
+}
 function lyricLine(el,line){
   el.replaceChildren();if(!line) return;
   let word=null;const lastText=line.items.findLastIndex(x=>x.text);
@@ -1047,9 +1161,16 @@ function lyricLine(el,line){
   }
 }
 function fit(){
-  const box=$("words"),cur=$("cur");let fs=Math.min(innerWidth*.07,innerHeight*.17);
-  const set=()=>{cur.style.setProperty("--fs",fs+"px");$("next").style.setProperty("--fs2",fs+"px")};
-  for(set();fs>24&&(cur.scrollWidth>box.clientWidth||cur.offsetHeight>fs*3.7||box.scrollHeight>box.clientHeight+2||$("next").getBoundingClientRect().bottom>$("lane").getBoundingClientRect().top);){fs*=.93;set()}
+  const box=$("words"),cur=$("cur"),cur2=$("cur2");let fs=Math.min(innerWidth*.085,innerHeight*.2);
+  const set=()=>{for(const el of [cur,cur2]) el.style.setProperty("--fs",fs+"px");
+                 for(const id of ["next","next2"]) $(id).style.setProperty("--fs2",fs+"px")};
+  const tooWide=()=>cur.scrollWidth>box.clientWidth||cur2.scrollWidth>box.clientWidth;
+  const tooTall=()=>cur.offsetHeight>fs*2.6||cur2.offsetHeight>fs*2.6||box.scrollHeight>box.clientHeight+2
+                   ||$("next2").getBoundingClientRect().bottom>$("lane").getBoundingClientRect().top;
+  // Four rows in the room two used to have, so it starts below the ceiling and shrinks until it
+  // fits. The chord lane was made shorter to pay for this, so the words can be read from the floor.
+  fs*=.86;
+  for(set();fs>18&&(tooWide()||tooTall());){fs*=.93;set()}
 }
 function drawLane(row){
   const lane=$("lane"),B=song.beats;lane.replaceChildren();run.cells=[];
@@ -1087,8 +1208,18 @@ function draw(){
   let n=run.line<0?0:run.line;
   if(run.tap){n=song.lines.findIndex(l=>l.items.includes(song.syl[Math.min(run.tap.n,song.syl.length-1)]));}
   else while(n<song.lines.length-1&&beat>Math.min(run.early[n],Math.max(song.lines[n].t1,song.lines[n+1].t0-B),song.lines[n+1].t0-.25)) n++;
-  if(n!==run.line){run.line=n;lyricLine($("next"),song.lines[n+1]);lyricLine($("cur"),song.lines[n]);fit();}
-  song.lines[n]?.items.forEach(x=>{const i=song.syl.indexOf(x);if(i<0)return;const[a,z]=run.syl[i];
+  // The four rows move two at a time. The big pair starts on an even-numbered line and stays put
+  // while either of its two lines is being sung; the small pair underneath shows what comes next.
+  // Only when the singing reaches the line after the pair does everything roll up by two.
+  const pair=n-(n%2);
+  if(pair!==run.pair){
+    const first=run.pair<0;
+    run.pair=pair;run.line=n;
+    if(first) setRows(pair);            // the very first pair of the song simply appears
+    else roll(pair);                    // after that the words rise into place
+  } else run.line=n;
+  // Both big lines fill as they are sung: the second one simply has nothing filled in yet.
+  for(const k of [pair,pair+1]) song.lines[k]?.items.forEach(x=>{const i=song.syl.indexOf(x);if(i<0||!x.el)return;const[a,z]=run.syl[i];
     x.el.style.setProperty("--p",Math.max(0,Math.min(1,(beat-a)/(z-a)||0))*100+"%")});
   drawCue(beat,B);
   // chord lane
@@ -1127,7 +1258,7 @@ function list(){
 }
 function home(){stop();$("search").value="";sel=0;list();show("menu");}
 function facts(){$("rKey").textContent=keyName(keyNow());$("rBpm").textContent=bpm+" BPM";$("rTime").textContent=song.beats+"/4";$("rVoice").hidden=!song.mel.length;$("rOct").textContent="Melody "+(oct?`${Math.abs(oct)} octave${Math.abs(oct)>1?"s":""} ${oct>0?"up":"down"}`:"as written");keyOut(keyNow());}
-function pick(s){song=s;shift=0;oct=0;bpm=s.bpm;$("rTitle").textContent=s.title;$("rArtist").textContent=s.artist;mode=store.get("karaoke.mode","regular");facts();modes();trackShow();trackLoad();show("ready");if(!canChimera())openStage().catch(()=>{});}
+function pick(s){song=s;shift=0;oct=0;bpm=s.bpm;$("rTitle").textContent=s.title;$("rArtist").textContent=s.artist;mode=store.get("karaoke.mode","regular");facts();modes();trackShow();soloShow();trackLoad();show("ready");if(!canChimera()){keepLook();openStage().catch(()=>{})}}
 function edit(i){editing=i;$("text").value=i<0?"{title: }\n{artist: }\n{key: C}\n{bpm: 100}\n{time: 4/4}\n{beat: rock}\n\n":book[i];$("bDel").hidden=i<0;show("edit");check();$("text").focus();}
 function check(){
   const s=parseSong($("text").value);$("eTitle").textContent=s.title;
@@ -1207,11 +1338,14 @@ $("set").onchange=()=>{cfg.port=$("sPort").value;cfg.drums=$("sDrums").checked;c
 $("bDone").onclick=()=>$("set").close();$("set").onclose=()=>$("search").focus();
 // Switching it on part-way through drops the needle where the chart already is, rather than
 // starting the recording from its beginning; switching it off stops it where it stands.
-for(const id of ["pTrack","rTrack"]) $(id).onchange=()=>{
-  cfg.track=$(id).checked;store.set("karaoke.cfg",cfg);
-  trackShow();                                        // keep the other box in step with this one
+function trackSet(on){
+  cfg.track=on;store.set("karaoke.cfg",cfg);
+  trackShow();                                        // keep the other boxes in step with this one
   if(cfg.track) trackSync(true); else $("backing").pause();
-};
+}
+for(const id of ["pTrack","rTrack"]) $(id).onchange=()=>trackSet($(id).checked);
+$("rSolo").onchange=()=>{cfg.solo=$("rSolo").checked;store.set("karaoke.cfg",cfg);modes()};
+$("cTrack").onclick=()=>trackSet(!cfg.track);
 $("bTest").onclick=()=>{if(cfg.sound)audio();const t=performance.now()+50;keyOut({pc:0,minor:false},t);drum(K,110,t);drum(S,110,t+500);};
 addEventListener("resize",()=>{if(run){fit();run.row=-1}});
 addEventListener("keydown",e=>{
@@ -1252,6 +1386,12 @@ bringIn(BUNDLED);
 // it also sends is not used here: this page lays itself out from the window it is given, whatever
 // shape that is, and the page around it is what makes the window the right shape.
 // The window this page sits in holds the projector's shape and switches between this page and the
+</script>
+<!-- The way to the video and the projector's shape. A script of its own on purpose: these are the
+     buttons you reach for when something else has already gone wrong, so they must not be able to
+     go down with the rest of the page. -->
+<script>
+const $$=id=>document.getElementById(id);
 // video page, because both outlive any one of them. So the buttons for those live here, where the
 // song list is, and ask the window for what they want. Opened on its own there is no window to ask,
 // honour, are left out when there is no window to ask.
@@ -1259,19 +1399,27 @@ bringIn(BUNDLED);
 // window because that is the tab you drag onto the beamer and leave there, and because the songs
 // stay where they were meanwhile. If the Pi is not answering that tab is simply black, which is the
 // right thing to throw at a wall.
+// The panels behind the song list are only wanted while there is really something moving behind
+// them. The video says so itself: playing means panels, and a file that will not load means none,
+// leaving the page's own black, which needs no panelling.
+{const v=$$("vis");
+ const tell=()=>document.body.classList.toggle("vis",!v.paused&&!v.ended&&v.readyState>2);
+ for(const e of ["playing","pause","ended","emptied","error","canplay"]) v.addEventListener(e,tell);
+ v.play?.().catch(()=>{});      // a muted video is allowed to start by itself; if not, no panels
+ tell();}
 const framed=parent!==window;
-$("shape").hidden=!framed;
-$("bVid").title="Opens in a tab of its own, to put on the projector";
-$("bVid").onclick=()=>{
-  const w=window.open("projector.html","chimera-projector");
-  if(w) w.focus();
-  else if(framed) parent.postMessage({type:"shell-key",key:"v"},"*");  // the browser refused the tab
+$$("shape").hidden=!framed;
+$$("bVid").title="What the projector is showing";
+$$("bVid").onclick=()=>{
+  // In this window it is one of the two views, so it opens here and the way back is the same arrow
+  // every page has. Opened on its own, with no window around it, it is simply the next page.
+  if(framed) parent.postMessage({type:"shell-key",key:"v"},"*");
   else location.href="projector.html";
 };
-for(const b of $("shape").querySelectorAll("[data-ar]"))
+for(const b of $$("shape").querySelectorAll("[data-ar]"))
   b.onclick=()=>parent.postMessage({type:"shape",ar:b.dataset.ar},"*");
 function shapeNow(ar){
-  for(const b of $("shape").querySelectorAll("[data-ar]"))
+  for(const b of $$("shape").querySelectorAll("[data-ar]"))
     b.setAttribute("aria-current",String(b.dataset.ar===ar));
 }
 addEventListener("message",e=>{
@@ -1280,6 +1428,7 @@ addEventListener("message",e=>{
   if(e.data.shape) shapeNow(e.data.shape);
 });
 </script>
+
 <!-- The APC's knobs, drawn only while they are being turned. -->
 <script>
 // What the back arrow (shell.js) does here: one screen back towards the song list. The list itself
@@ -1292,7 +1441,6 @@ window.goBack=()=>{
   else home();
 };
 </script>
-<script src="pistage.js"></script>
 <script src="knobs.js"></script>
 <script>chimeraKnobs(document.body.appendChild(document.createElement("div")));</script>
 <script src="shell.js"></script>

@@ -1,0 +1,55 @@
+# In My Place, read by hand from songs/in-my-place/input/lyrics chords.pdf on 2026-12-30.
+# That page prints a chord name only where it changes, above the word it falls on, so each change
+# below is placed in the bar that word is sung in. Where two or more changes land inside one bar
+# they are written side by side and share the bar evenly.
+# The page's own heading says "Key: A", which is why the song file says so too.
+# The riff runs two chords to the bar all the way through: the verse is eight bars on the vocal
+# sheet and the page prints sixteen chords over it, and every chord name lands over the word the
+# vocal sheet puts in that bar. The same holds for the bridges.
+# A # comment has to be a whole line here, so the bar numbers sit above their row, not beside it.
+
+[Intro]
+# bars 1-10. The page prints sixteen chords for the intro, which is eight bars at two a bar, but
+# the vocal sheet's intro is a ten-bar rest - the record opens on its drums alone before the
+# guitar riff comes in. The two spare bars are given no chord, which is what N.C. means.
+| N.C. | N.C. |
+| A E/G# | C#m E | A F#m | C#m E |
+| A E/G# | C#m E | A F#m | C#m E |
+
+[Verse 1]
+# bars 11-18
+| A E/G# | C#m E | A F#m | C#m E |
+| A E/G# | C#m E | A F#m | C#m E |
+
+[Chorus]
+# bars 19-26. D stands over every "Yeah", A over every "long", E/G# over "wait" and "pay", and the
+# last E over "Oh for it".
+| D | A E/G# | D | A E/G# |
+| D | A E/G# | D | E |
+
+[Bridge]
+# bars 27-30
+| A E/G# | C#m E | A F#m | C#m E |
+
+[Verse 2]
+# bars 31-38
+| A E/G# | C#m E | A F#m | C#m E |
+| A E/G# | C#m E | A F#m | C#m E |
+
+[Chorus]
+# bars 39-46
+| D | A E/G# | D | A E/G# |
+| D | A E/G# | D | E |
+
+[Bridge]
+# bars 47-54
+| A E/G# | C#m E | A F#m | C#m E |
+| A E/G# | C#m E | A F#m | C#m E |
+
+[Outro]
+# bars 55-68. The outro does not keep to two a bar: the page's twenty-five chords fall where its
+# words fall, so bars 57 and 62 take three changes each and bars 58, 63 and 67 take one.
+| A E/G# | C#m E | A F#m C#m | E |
+| A E/G# | C#m E | A F#m | C#m E A |
+| E/G# | C#m E | A F#m | C#m E |
+| A | - |

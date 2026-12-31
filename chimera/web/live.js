@@ -1,7 +1,7 @@
 // The Live view of the Chimera tab: Chimera's engine (vendor/chimera-vocal-synth, MIT, converted by viewer/build.sh) runs in
 // this browser and makes the voice as you play, so the sound comes from this computer.
 // Played by: the APC Key 25 on the Pi (its keys come over /karaoke/api/midi), a MIDI keyboard plugged into this computer
-// (Web MIDI), or the computer keyboard (A W S E D F T G Y H U J K = one octave from C, Z/X = octave down/up).
+// (Web MIDI), or the computer keyboard (A W S E D F T G Y H U J K = C4 up to C5, Z/X = octave down/up).
 // Modes: Sing (each key sings the next syllable of the words, at its pitch), Ah (each key an open vowel), Speak (the words spoken).
 // The APC's knobs: 1 volume, 2 vibrato, 3 breathiness, 4 tension (bright/dark), 5 roughness, 6 pitch glide, 7 fry, 8 transpose.
 // The browser only starts the engine on a secure page: see ~/Documents/Markdown/CHIMERA-APP.md for the Edge/Chrome flag.
@@ -13,9 +13,17 @@ const KEEP = "chimera-live", OWN_WORDS = "Lights go low and the room starts to h
 // time, with Z and X moving the whole set down and up, so X then A-K plays the octave above.
 // Keys are read by their PLACE (e.code), so this is the same shape on a Swedish keyboard.
 const PC_CODES = ["KeyA", "KeyW", "KeyS", "KeyE", "KeyD", "KeyF", "KeyT",
-                  "KeyG", "KeyY", "KeyH", "KeyU", "KeyJ", "KeyK"];
+                  "KeyG", "KeyY", "KeyH", "KeyU", "KeyJ", "KeyK",
+                  // the same nineteen as the Chimera tab's own keyboard, so one row of letters
+                  // means the same thing on both pages
+                  "KeyO", "KeyL", "KeyP", "Semicolon", "Quote", "BracketRight", "Backslash"];
 const KEYS = Object.fromEntries(PC_CODES.map((c, i) => [c, i]));
 const BASE = 48;                                      // C3, where the APC Key 25's own keys start
+// Where A-K starts on the computer's own keyboard. The vision repo has had this at C4 all along,
+// and C4 is right: C3 is low for a voice, and the thirteen letters then stop at C4 with nothing
+// above it, which is what "the keys do not go up to C5" meant. From C4 the same thirteen letters
+// reach C5, and Z and X still move the whole set an octave at a time.
+const PC_BASE = 60;
 const KNOBS = {                                         // APC knob (control change) -> what it changes
   48: {name: "Volume", apply: (e, v) => e.setVolume(v / 127)},
   49: {name: "Vibrato", apply: (e, v, s) => s.setVibrato(Math.round(v / 127 * 100))},
@@ -40,6 +48,10 @@ export async function live(ui) {
   st.engine = engine; st.sing = sing; st.speech = speech;
   const body = () => PRESETS[ui.voice()] || PRESETS.male;
   sing.useSing.getState().setLyrics(kept.words); sing.ensureDictionary();
+  // How much the voice wavers on a held note. Chimera's own default is 35, which is a singing
+  // teacher's vibrato and too much for a room: on a long note it wanders far enough to read as out
+  // of tune. 22 keeps the life in the voice without the wobble. Knob 2 still moves it either way.
+  sing.useSing.getState().setVibrato(14);
 
   // the head follows the engine as it plays
   const liveTele = {message: () => engine.latest, indexAt: () => 0};
@@ -74,10 +86,21 @@ export async function live(ui) {
     const p = st.held.get(note); if (p === undefined) return; st.held.delete(note);
     if (kept.mode !== "speak") sing.singNoteOff(p, body());
   }
+  // The APC Key 25's knobs turn for ever, so a message does not say where a knob IS - it says how far
+  // it just moved and which way: a small number up, and 128 less than it (127 for one step down) the
+  // other way. Read as a position instead, one click up reads as almost nothing and one click down
+  // reads as full, which is why the volume knob seemed to do nothing at all: a click up set the
+  // voice to 1/127 of its loudness. So each knob keeps a place of its own here and the message moves
+  // it, which is exactly how Chimera's own engine reads the same knobs.
+  const STEP = 2;                                     // of 127, so about sixty clicks end to end
+  const place = {48: 100, 49: 18, 50: 64, 51: 64, 52: 64, 53: 64, 54: 64, 55: 64};
   function knob(control, value) {
     const k = KNOBS[control]; if (!k || !st.ready) return;
-    k.apply(engine, value, sing.useSing.getState(), st);
-    ui.knobs.textContent = `${k.name}: ${control === 55 ? (st.shift > 0 ? "+" : "") + st.shift : Math.round(value / 127 * 100) + "%"}`;
+    const by = value < 64 ? value : value - 128;
+    place[control] = Math.min(127, Math.max(0, (place[control] ?? 64) + by * STEP));
+    const at = place[control];
+    k.apply(engine, at, sing.useSing.getState(), st);
+    ui.knobs.textContent = `${k.name}: ${control === 55 ? (st.shift > 0 ? "+" : "") + st.shift : Math.round(at / 127 * 100) + "%"}`;
   }
   function midi(e) {
     // the APC sends keys on its "keys" port and pads (0-39), buttons (64-98) and knobs on its "control" port; both on channel 1
@@ -115,7 +138,7 @@ export async function live(ui) {
   setMode(kept.mode);
 
   // where the keys come from
-  const sources = {pi: "APC on the Pi: looking…", here: "", keys: "Computer keyboard: A–K one octave, Z/X an octave down and up"};
+  const sources = {pi: "APC on the Pi: looking…", here: "", keys: "Computer keyboard: A–K is C4 up to C5, Z/X an octave down and up"};
   const showSources = () => { ui.sources.textContent = Object.values(sources).filter(Boolean).join(" · "); };
   (function listen() {
     const es = new EventSource("/karaoke/api/midi");
@@ -142,9 +165,9 @@ export async function live(ui) {
     if (e.code === "KeyZ") { st.octave = Math.max(-2, st.octave - 1); return; }
     if (e.code === "KeyX") { st.octave = Math.min(2, st.octave + 1); return; }
     const i = KEYS[e.code];
-    if (i !== undefined && !down.has(e.code)) { down.add(e.code); noteOn(BASE + i); e.preventDefault(); }
+    if (i !== undefined && !down.has(e.code)) { down.add(e.code); noteOn(PC_BASE + i); e.preventDefault(); }
   });
-  addEventListener("keyup", e => { const i = KEYS[e.code]; if (i !== undefined && down.delete(e.code)) noteOff(BASE + i); });
+  addEventListener("keyup", e => { const i = KEYS[e.code]; if (i !== undefined && down.delete(e.code)) noteOff(PC_BASE + i); });
 
   say(window.isSecureContext ? "Press Start, or just play: the first key starts the voice." : "Live sound needs the browser flag first (see Start).");
   return {voiceChanged, stop: () => { for (const n of [...st.held.keys()]) noteOff(n); sing.stopSinging(); speech.stopSpeaking(); }};

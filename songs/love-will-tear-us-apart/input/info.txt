@@ -1,5 +1,6 @@
 artist: Joy Division
-title: Love Will Tear Us Apart
+title: Love Will Tear Us Apart - 2020 Remaster
+from: C:\Users\User\Documents\repos\chimera-mac\songs\love-will-tear-us-apart\input\Joy Division - Love Will Tear Us Apart - 2020 Remaster.mp3
 
 # What came in from outside. The pipeline reads these lines to decide what it can make for this song,
 # so a file not named here is a file it will not use. Run  python tools/make-song.py <id>  to write

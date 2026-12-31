@@ -14,3 +14,7 @@ civil-radio/
 __pycache__/
 .venv/
 .DS_Store
+
+# The visuals that play behind the menu. Same reason as the recordings: far too big for Git.
+*.webm
+*.mp4

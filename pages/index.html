@@ -39,8 +39,10 @@
     // what it was given, so everything that inner frame asks for has to be allowed here too: without
     // autoplay, microphone and speaker-selection Chimera is refused them and never opens.
     karaoke: `<iframe src="KaraokePlayer.html" allow="midi; autoplay; microphone; speaker-selection; screen-wake-lock; clipboard-write"></iframe>`,
-    // What the Pi is throwing at the projector, with its own controls for picking an effect.
-    video: `<iframe src="VideoTest.html" allow="autoplay"></iframe>`,
+    // What the Pi is throwing at the projector, and nothing else: the picture as the projector has
+    // it, black when there is none. VideoTest.html, which has the controls for picking an effect, is
+    // still there to be opened on its own when those are wanted.
+    video: `<iframe src="projector.html" allow="autoplay"></iframe>`,
   };
   const view = document.getElementById("view");
   const keep = (k, v) => localStorage.setItem("mac." + k, v);
@@ -53,7 +55,6 @@
     now = name;
     // Leaving a view throws its frame away, so nothing keeps playing behind the one you can see.
     view.innerHTML = SRC[name];
-    keep("view", name);
     tellFrame();
   }
 
@@ -109,7 +110,11 @@
   });
 
   setShape(shape);
-  show(read("view", "karaoke"));
+  // Always the songs, however this window was left. The video page has no way back to the song list
+  // except its own small arrow, so remembering it meant opening on a black screen with no songs in
+  // sight and no obvious way out - which is exactly what it looked like.
+  show("karaoke");
+  localStorage.removeItem("mac.view");
 </script>
 </body>
 </html>

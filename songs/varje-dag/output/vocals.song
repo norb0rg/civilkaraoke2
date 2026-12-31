@@ -1,0 +1,148 @@
+# Varje dag, and nothing here was read off a sheet: this song has none.
+# Everything below was MEASURED, on 2026-12-31, and it is a guess at the song rather than the song as written:
+#   * the words are the user's own, from input/lyrics.txt, and they are right;
+#   * their timing is the transcriber's: KBLab/kb-whisper-large listened to the separated
+#     voice (output/vocals.mp3) and said when each word it recognised began. 326 of the
+#     378 words (86%) were recognised and carry a time of their own; 31 fell inside
+#     a stretch it heard as different words and share that stretch; 21 were not heard at all
+#     and sit evenly between their neighbours.
+#   * the pitches are MEASURED SPEECH, not a written melody. This is rap: the voice slides and
+#     talks rather than holding notes, so the notes below wander, and a line of them is not a
+#     tune anyone wrote down. They come from tracking how fast the voice stem repeats itself
+#     (autocorrelation, 70-500 Hz, the median of the voiced frames inside each syllable), and
+#     every note is folded into the octave and a half around the voice's own middle, because a
+#     tracker hears an octave wrong now and then and a rap vocal does not really leap one.
+#     508 of 565 syllables (90%) had a pitch that could be measured; the rest keep
+#     the note before them.
+#   * the syllable splits are a rule of thumb for Swedish, not a dictionary: 161 words are
+#     split, 217 (57%) are sung whole because the rule found no split or there was no
+#     room for one.
+# So: good enough for Chimera to sing the right words at roughly the right moments, and not to
+# be trusted as notation. A vocals.pdf would beat all of it.
+#
+# The pulse the recording was found to have is 68.0 bpm, in 4/4, and the bar lines were
+# clear (steadiness 1.00). It is written here at twice that, 136 bpm, so that a
+# rapped syllable is an eighth note rather than a thirty-second; a bar below is therefore half
+# of one of the heard bars. Logic gets 136 either way, which is the same pulse counted twice.
+title: Varje dag
+artist: Mange Schmidt
+key: Bbm
+# beat: none because this is played along to its own record, which has drums of its own.
+beat: none
+bpm: 136
+time: 4/4
+bars: 100
+track: Mange Schmidt - Varje dag (Outro).mp3
+# where bar 1 falls in the recording. Not found by tools/find-start.py, which needs a melody to
+# match and would have nothing to match here: it is the first downbeat itself. beat-this put the
+# first beat at 0.30 s and called it a bar line, and a second measurement agreed - the rises in
+# the backing stem repeat every 0.8824 s and line up best starting at 0.313 s, with the strongest
+# of every four landing on that first one.
+track start: 0.30
+
+[Intro]
+_/4 |
+_/4 |
+_/1.25 Var-/0.25/A3 je/0.25/F4 dag/0.5/F4 Käm-/0.25/Ab3 par/0.25/Ab3 på/0.25/Ab3 med/0.75/G3 mi-/0.25/Eb3 |
+na/0.5/G3 pro-/0.75/Ab3 jekt/0.5/Ab3 Och/1/Bb3 spot-/0.5/Bb3 tar/0.5/D3 sven-/0.25/Ab3 |
+_/0.5 ska/0.5/A3 med/0.5/Bb3 min/0.25/C4 stock-/0.75/A3 holms-/0.75/B3 dia-/0.75/E3 |
+lekt/0.75/D4 ba'/0.25/D4 Var-/0.25/D4 je/0.25/D4 dag/0.25/D4 Det/1/C4 hän-/1.25/Bb3 |
+der/1.5/Ab3 Var-/0.25/Ab3 je/0.25/Ab3 dag/0.25/Ab3 Det/1/B3 på-/0.75/A3 |
+_/0.75 går/1.25/Ab3 Var-/0.25/C4 je/0.5/C4 dag/0.5/Bb3 Jag/0.75/Bb3 |
+_/0.5 gör/1/Bb3 det/0.25/Bb3 Var-/0.5/C4 je/1/C4 dag/0.75/A3 |
+_/0.75 Var-/0.75/Ab3 je/1/Ab3 dag/1.5/Bb3 |
+[Vers 1]
+I/1.5/Ab3 stort/1/G3 sett/0.75/G3 hit-/0.75/Ab3 |
+tar/0.75/G3 du/0.25/Eb3 mig/0.75/Gb3 i/0.5/E3 min/0.5/Gb3 bil/1.25/Eb3 |
+_/0.25 Ca-/0.5/F3 dil-/0.25/E3 la-/0.5/G3 cen/0.25/F3 har/0.25/E3 bli-/0.75/Gb3 vit/0.5/G3 en/0.5/C4 del/0.25/E3 |
+_/0.25 av/0.5/Gb3 min/0.5/F3 pro-/0.75/Gb3 fil/1/Ab3 By-/0.25/Gb3 ter/0.5/Ab3 vin-/0.25/E3 |
+_/0.25 ter-/0.75/G3 däck/0.5/G3 mot/0.25/Eb3 som-/0.5/Eb3 mar-/0.75/Ab3 däck/0.5/Ab3 Och/0.25/F3 vin-/0.25/G3 |
+_/0.25 ter-/0.75/Ab3 gäck/0.5/Ab3 mot/0.25/E3 som-/0.75/Ab3 mar-/0.5/G3 fläkt/0.75/Ab3 Di-/0.25/E3 |
+_/0.5 rekt/0.5/Ab3 upp/0.25/Ab3 på/0.5/G3 lis-/0.75/Ab3 tor/0.75/Eb4 Sam-/0.75/Gb3 |
+lar/0.75/Ab3 guld/0.75/Ab3 och/0.25/Gb3 pen-/0.5/Ab3 gar/0.5/Ab3 i/0.25/Ab3 kis-/0.75/Ab3 tor/0.25/A3 |
+_/1.5 Spa-/0.75/A3 rar/0.75/Ab3 till/0.25/Ab3 en/0.75/G3 |
+reg-/0.5/Gb3 nig/0.25/Gb3 dag/0.75/E3 Om/0.75/G3 e-/0.5/F3 ko-/0.5/A3 no-/0.5/F3 min/0.25/E3 |
+_/0.25 blir/0.5/G3 svag/1/G3 har/0.5/F3 jag/0.5/A3 så/0.25/A3 jag/0.5/Bb3 kla-/0.5/Bb3 |
+_/0.25 rar/0.5/C4 mig/0.5/C4 Var-/1/C4 je/1.25/B3 dag/0.5/Bb3 |
+_/1.5 Pla-/0.5/F3 ne-/0.25/E3 rar/0.5/F3 kö-/0.5/F3 ra/0.5/F3 på/0.25/F3 |
+_/0.25 tills/1/G3 det/0.5/G3 bris-/0.5/F3 ter/0.75/Ab3 Mis-/0.25/G3 ter,/0.25/G3 mis-/0.5/G3 |
+ter/1/C4 Man-/0.25/Ab3 ge/0.5/Ab3 Schmidt/0.5/G3 i/1/Bb3 ditt/0.75/Bb3 |
+_/0.25 iPod-register/2.5/A3 som/0.25/E3 klis-/0.5/D3 ter/0.5/A3 |
+I/1/A3 ditt/1/B3 ö-/0.25/B3 ra,/0.5/B3 så/0.25/B3 till/0.5/Bb3 al-/0.5/B3 |
+la/0.5/Bb3 som/0.5/Bb3 vill/0.75/Bb3 hö-/0.5/A3 ra/0.5/Bb3 Kör/0.75/Bb3 jag/0.25/Bb3 sön-/0.25/Bb3 |
+_/0.25 dag,/0.5/A3 mån-/0.75/A3 dag,/0.5/Bb3 tis-/0.25/Bb3 dag,/0.75/Bb3 ons-/0.25/A3 dag,/0.75/Bb3 |
+tors-/0.25/Ab3 dag,/0.75/Bb3 fre-/0.5/A3 dag,/0.25/A3 lör-/0.5/A3 dag/0.25/A3 Så/0.5/Bb3 med/0.75/A3 an-/0.25/Ab3 |
+_/0.25 dra/0.25/A3 ord,/1/Bb3 vad/0.25/Gb3 hör-/0.5/Ab3 de/0.5/A3 jag?/0.5/A3 Just/0.75/Bb3 |
+_/0.25 det/1/A3 Var-/1.25/C4 je/1.25/Bb3 dag/0.25/Bb3 |
+[Refräng]
+_/1.5 För-/0.25/F3 sö-/0.5/A3 ker/0.25/A3 hål-/0.75/G3 la/0.5/Ab3 håll-/0.25/Ab3 |
+_/0.25 nin-/0.25/A3 gen/0.25/A3 sträckt/2.5/Ab3 Och/0.25/A3 för-/0.25/Gb3 hål-/0.25/Gb3 |
+_/0.25 la/0.5/Bb3 mig/0.25/A3 till/0.75/Gb3 kol-/0.5/A3 len/0.5/Bb3 kor-/0.5/Gb3 rekt,/0.5/A3 eh/0.25/B3 |
+_/1.75 Var-/0.75/C4 je/0.75/B3 dag/0.75/Bb3 |
+_/0.75 Gör/1.5/Ab3 som/0.25/Ab3 al-/0.5/A3 la/0.5/G3 an-/0.5/Eb4 |
+dra,/1/G3 an-/0.5/E3 das/0.5/D3 in/0.5/A3 och/0.5/Bb3 an-/0.5/Bb3 das/0.5/B3 |
+_/0.25 ut/0.5/Bb3 Var-/0.5/Bb3 je/0.75/Gb4 dag/0.75/A3 och/0.75/Bb3 mi-/0.25/B3 nut/0.25/Bb3 |
+tills/0.75/Bb3 det/0.25/Bb3 tar/0.5/Bb3 slut/1.25/Bb3 Var-/0.25/Eb4 je/0.25/Bb3 dag/0.75/Bb3 |
+_/1.5 Käm-/0.75/F3 par/0.5/Ab3 på/0.5/G3 med/0.5/Ab3 mi-/0.25/E3 |
+na/0.5/G3 pro-/0.75/Ab3 jekt/0.5/Ab3 Och/1/Bb3 spot-/0.5/Bb3 tar/0.5/D3 sven-/0.25/Gb3 |
+_/0.25 ska/0.75/A3 med/0.5/Bb3 min/0.25/C4 stock-/0.75/A3 holms-/0.75/Bb3 dia-/0.75/E3 |
+lekt/0.75/D4 ba'/0.75/Ab3 Var-/0.75/Ab3 je/0.75/C4 dag/1/Bb3 |
+_/0.5 Det/0.25/Ab3 hän-/0.25/Ab3 der/1/Ab3 Var-/0.5/Bb3 je/0.5/B3 dag/1/Bb3 |
+_/0.25 Det/0.25/Ab3 på-/0.75/Ab3 går/1.25/A3 Var-/0.25/B3 je/0.25/Ab3 dag/1/Bb3 |
+_/0.5 Jag/0.25/Bb3 gör/0.5/Bb3 det/0.75/Bb3 Var-/0.5/C4 je/0.5/E4 dag/1/Bb3 |
+[Vers 2]
+_/2.75 Till/0.75/Db4 al-/0.5/Ab3 |
+la/0.5/A3 er/0.75/Ab3 som/1/A3 sö-/0.75/A3 ker/0.75/A3 mig/0.25/G3 |
+_/0.5 via/1/Ab3 e--/1/Ab3 mail/1/Ab3 el-/0.5/Ab3 |
+ler/0.75/Ab3 in-/0.5/G3 ter-/0.5/Ab3 net,/1.5/G3 på/0.25/Ab3 an-/0.5/A3 |
+dra/0.5/A3 sätt/1.25/G3 Det/0.5/Eb3 är/0.25/Gb3 in-/0.5/G3 te/0.5/G3 lätt/0.5/Gb3 |
+_/0.25 att/0.5/G3 hin-/0.5/Gb3 na/0.5/Gb3 sva-/0.5/F3 ra,/0.75/Gb3 men/0.25/Gb3 jag/0.5/G3 skul-/0.25/G3 |
+le/0.5/Gb3 al-/0.5/Gb3 drig/0.75/G3 kla-/0.75/Gb3 ra/0.5/G3 mig/0.25/G3 U-/0.75/G3 |
+tan/0.75/G3 er/0.5/Ab3 sup-/0.5/Ab3 port,/1/Gb3 helt/1/Bb3 en-/0.25/Bb3 |
+_/0.25 kelt/0.5/Bb3 skit-/0.75/Bb3 svårt/1.25/B3 Så/0.25/B3 tack/1/B3 |
+_/0.75 Tack/0.25/B3 så/0.75/Bb3 myc-/0.25/A3 ket,/0.75/Bb3 tryc-/0.5/G3 ket/0.25/A3 finns/0.5/Bb3 |
+_/0.25 ock-/0.25/Bb3 så/0.5/Bb3 från/0.75/Bb3 vis-/0.5/A3 sa/0.75/Bb3 Att/0.25/A3 jag/0.5/A3 bor-/0.25/Ab3 |
+_/0.25 de/0.25/A3 tip-/0.75/A3 sa/0.5/Ab3 om/0.25/A3 hur/0.75/A3 man/0.5/A3 gör/0.75/A3 |
+_/0.5 Hur/0.75/Db4 man/0.5/A3 rim-/0.75/A3 mar,/0.5/A3 hur/0.25/G3 man/0.5/A3 bör/0.25/Ab3 |
+_/0.25 Fö-/1.25/Ab3 ra/1.25/A3 sig,/1/A3 rö-/0.25/Ab3 |
+_/0.25 ra/0.5/A3 sig/0.25/A3 på/0.75/Ab3 sce-/0.5/Ab3 nen/0.75/A3 Med/0.25/A3 sta-/0.5/A3 ti-/0.25/A3 |
+_/0.25 vet/0.75/A3 mel-/0.25/A3 lan/0.25/A3 be-/0.75/Ab3 nen/0.75/A3 och/0.25/G3 od-/0.75/F3 |
+la/1/A3 rap-/0.5/A3 ge-/0.5/A3 nen/0.75/A3 Mitt/0.5/Ab3 bäs-/0.75/E3 |
+ta/0.5/Ab3 knep/1.25/A3 u-/0.5/A3 tan/0.25/A3 om-/1.25/A3 svep/0.25/A3 |
+_/1 är/0.25/A3 det-/0.5/G3 ta:/1/A3 Du/1/E4 mås-/0.25/G3 |
+te/0.5/A3 svet-/0.75/Ab3 tas,/0.75/A3 lät-/0.25/A3 ta/0.5/A3 på/0.25/Ab3 tryc-/0.75/A3 ket/0.25/A3 |
+_/0.25 och/1/A3 be-/0.5/G3 rät-/0.5/A3 ta/1/Bb3 Nåt/0.25/A3 du/0.25/Ab3 vet,/0.25/Ab3 |
+_/0.75 el-/0.75/A3 ler/1/Bb3 nåt/1/A3 du/0.25/A3 hört,/0.25/Ab3 |
+_/0.75 vem/0.5/F3 vet?/1.5/A3 Kan-/0.75/A3 ske/0.5/A3 |
+e/0.25/Ab3 det/0.5/A3 nån-/0.5/Ab3 ting/0.25/A3 stört/1.25/A3 och/0.5/A3 sen/0.75/Ab3 |
+ba-/0.5/A3 ra/0.75/A3 gört/1.75/Ab3 Men/0.25/G3 vik-/0.75/Gb3 |
+ti-/0.5/Bb3 gast/0.75/A3 av/0.5/Ab3 allt,/1/A3 num-/0.5/Bb3 mer/0.5/A3 ett/0.25/C4 |
+_/0.75 och/1/Bb3 det/0.5/E3 e/0.5/G3 lag/0.75/Gb3 Du/0.25/D3 mås-/0.25/F3 |
+te/0.25/G3 trä-/1/Gb3 na/0.75/G3 och/0.75/G3 trä-/0.5/F3 na/0.5/G3 och/0.25/G3 |
+_/0.5 trä-/0.75/E3 na/0.75/G3 Var-/0.75/B3 je/0.75/Bb3 dag/0.5/Bb3 |
+[Refräng]
+_/1.25 Var-/2.75/Ab3 |
+_/0.25 je/3/B3 dag/0.75/Bb3 |
+_/1 För-/0.5/Bb3 sö-/0.5/F3 ker/0.5/A3 hål-/0.75/G3 la/0.5/A3 håll-/0.25/A3 |
+_/0.25 nin-/0.25/A3 gen/0.25/A3 sträckt/1.5/Bb3 Och/0.75/A3 för-/0.5/Db4 hål-/0.5/Db4 |
+la/0.75/A3 mig/0.25/A3 till/0.75/G3 kol-/0.5/Db4 len/0.25/A3 kor-/1/A3 rekt,/0.5/B3 |
+_/0.25 eh/1.5/Gb4 Var-/0.75/C4 je/0.75/Bb3 dag/0.75/Bb3 |
+_/1 Gör/1/F3 som/0.5/B3 al-/0.5/A3 la/0.25/G3 an-/0.75/E4 |
+dra,/1/G3 an-/0.5/Eb3 das/0.5/Db3 in/0.5/A3 och/0.5/Bb3 an-/0.5/B3 das/0.5/C4 |
+ut/0.5/A3 Var-/0.75/Bb3 je/0.75/Gb4 dag/1.25/A3 och/0.5/B3 mi-/0.25/F3 |
+nut/0.25/Bb3 tills/0.5/Bb3 det/0.25/A3 tar/0.5/A3 slut/2.5/C4 |
+_/1 Var-/0.25/C4 je/0.25/F3 dag/0.5/F3 Käm-/0.5/G3 par/0.25/Ab3 på/0.5/Ab3 med/0.5/Ab3 mi-/0.25/E3 |
+na/0.5/G3 pro-/0.75/Ab3 jekt/1.25/Ab3 Och/0.25/Ab3 spot-/0.5/Eb3 tar/0.5/D3 sven-/0.25/G3 |
+_/0.25 ska/0.75/A3 med/0.5/Bb3 min/1.75/B3 stock-/0.25/B3 holms-/0.5/Eb3 |
+dia-/0.25/D4 lekt/0.5/Ab3 ba'/0.5/Ab3 Var-/0.25/Ab3 je/0.25/Ab3 dag/0.25/A3 Det/1.5/B3 hän-/0.5/Bb3 |
+_/0.5 der/1/C4 Var-/0.25/C4 je/0.25/C4 dag/0.25/Bb3 Det/1.25/B3 på-/0.5/Bb3 |
+_/0.75 går/1.25/Ab3 Var-/0.25/Ab3 je/0.25/C4 dag/0.5/B3 Jag/1/Bb3 |
+_/0.75 gör/0.75/Bb3 det/0.25/Bb3 Var-/0.25/Bb3 je/0.5/C4 dag/1.5/C4 |
+_/4 |
+[Outro]
+_/1.5 Fräsch,/2.5/D4 |
+_/0.5 för/1.5/A3 he-/0.5/A3 la/0.5/C4 jäv-/1/Bb3 |
+la/1/Bb3 tvåtusentalet/3/Ab3 |
+_/1.5 Man-/0.75/A3 ge/0.75/F3 Schmidt/0.75/G3 och/0.25/Gb3 |
+_/1 Sas-/0.75/F4 ka,/0.5/F4 aight?/1.75/A3 |
+_/4 |

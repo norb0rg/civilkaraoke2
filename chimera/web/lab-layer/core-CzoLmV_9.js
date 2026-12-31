@@ -1395,7 +1395,7 @@ var k = lt(), ut = (() => {
 	lang: k.lang,
 	syllables: T(k.lyrics, k.lang),
 	cursor: 0,
-	vibrato: 35,
+	vibrato: 14,
 	tune: k.tune,
 	tempo: k.tempo,
 	key: k.key,
@@ -2474,7 +2474,7 @@ function Cr(e, t) {
 	(e.width !== Math.round(n.width * r) || e.height !== Math.round(n.height * r)) && (e.width = Math.round(n.width * r), e.height = Math.round(n.height * r));
 	let i = e.getContext("2d"), a = n.width, o = n.height;
 	if (i.setTransform(r, 0, 0, r, 0, 0), i.clearRect(0, 0, a, o), !a || !o) return;
-	let s = xr(), c = pr(), l = Math.round(o * .3), u = o - l, d = Array.from({ length: 25 }, (e, t) => s + t), f = d.filter((e) => !Sr(e)), p = a / f.length, m = p * .62, h = /* @__PURE__ */ new Map();
+	let s = xr(), c = pr(), l = Math.round(o * .228), u = o - l, d = Array.from({ length: 25 }, (e, t) => s + t), f = d.filter((e) => !Sr(e)), p = a / f.length, m = p * .62, h = /* @__PURE__ */ new Map();
 	f.forEach((e, t) => h.set(e, {
 		x: t * p,
 		w: p,

@@ -13,6 +13,9 @@
 // states - a preview of an effect that is not on the projector, and the moment while one effect gives
 // way to another - are left out: these pages follow what is actually running.
 
+// The Pi's sound comes through unless a page says otherwise. A browser will not start a video with
+// sound in a tab nobody has touched, so a page that opens cold asks for sound after the first click.
+var piStageSound = true;
 window.piStage = (function () {
   var DASH = 8080, WEBRTC = 8889, EVERY = 2000;
 
@@ -51,7 +54,8 @@ window.piStage = (function () {
       ? "http://" + host + ":" + DASH + "/stage?video=" + (source ? "aw-source" : "") +
         "&layer=" + (below === "aw-source" ? "" : below) +
         "&chimera=" + chimera + "&layout=" + (layout || "full")
-      : "http://" + host + ":" + WEBRTC + "/" + stream + "/";
+      : "http://" + host + ":" + WEBRTC + "/" + stream + "/?controls=false&muted=" +
+        (piStageSound ? "false" : "true");
     return {src: src, label: (t.label || t.id) + (source ? " over the video" : ""), pid: up[stream] || ""};
   }
 
@@ -95,5 +99,8 @@ window.piStage = (function () {
     return function () { stopped = true; };
   }
 
-  return {picture: picture, follow: follow, effectNow: effectNow, DASH: DASH, WEBRTC: WEBRTC};
+  return {picture: picture, follow: follow, effectNow: effectNow, DASH: DASH, WEBRTC: WEBRTC,
+          // Whether the Pi's sound is wanted. A browser will not start a video with sound in a tab
+          // nobody has touched yet, so a page asks for sound once someone has clicked in it.
+          sound: function (on) { piStageSound = !!on; }};
 })();

@@ -206,6 +206,7 @@ function state() {
 }
 async function choose() {
   halt(); loading++; save(); say(""); ready = Date.now();
+  pcHome();                                       // a different voice draws a different keyboard, so A moves with it
   for (const [box, v] of [["songs", set.song], ["voices", set.voice], ["rings", set.ring]]) for (const b of $(box).children) b.setAttribute("aria-checked", b.dataset.v === v);
   if (song?.id !== set.song) {
     const next = await getJson("/karaoke/song/" + set.song); if (next.id !== set.song) return;
@@ -419,13 +420,41 @@ function hereTick(m) {
 // shape is the same on a Swedish keyboard as on an American one. The letters below are the
 // American ones, which is where each key sits.
 const PC_CODES = ["KeyA", "KeyW", "KeyS", "KeyE", "KeyD", "KeyF", "KeyT",
-                  "KeyG", "KeyY", "KeyH", "KeyU", "KeyJ", "KeyK"];
+                  "KeyG", "KeyY", "KeyH", "KeyU", "KeyJ", "KeyK",
+                  // and on to the right, where the row carries on: the drawn keyboard is 25 keys
+                  // wide and thirteen letters only ever reached its left half, so the right half
+                  // could not be played at all. These six carry the same pattern up to F sharp.
+                  "KeyO", "KeyL", "KeyP", "Semicolon", "Quote", "BracketRight", "Backslash"];
 const PC_KEYS = Object.fromEntries(PC_CODES.map((c, i) => [c, i]));
-const PC_HINT = "the computer keys A-K (W, E, T, Y and U are the black keys). Z and X move them " +
-                "down and up an octave, so X then A-K plays the octave above.";
+const PC_HINT = "the computer keys, white ones along the home row from A and black ones on the row " +
+                "above, twenty in all. The drawn keyboard is 25 keys wide and the row of letters is " +
+                "not long enough to reach the top of it, so Z and X move the whole set down and up " +
+                "an octave.";
 const PC_LOW = 24, PC_HIGH = 84;
-const pcDown = {}; let pcBase = 48;              // C3, where the APC Key 25's own keys start
-const pcSend = (type, note) => kit ? kit.mode === "key" && kit.press(type === "on", note) : fetch(api + "key", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({type, note, velocity: 100})}).catch(() => {});
+// Where A sits. The drawn keyboard shows 25 keys starting at the voice's own lowest, and it SHIFTS
+// if a note arrives from outside that window - which is why the first press of A used to drag the
+// whole picture to the left: A was C3, below where a female or child voice starts. Starting the
+// letters where the voice's own window starts means the first note is already inside it, so nothing
+// moves, and the letters line up with the keys that are drawn.
+const PC_START = {male: 48, female: 57, child: 60};
+const pcDown = {}; let pcBase = 48;
+const pcHome = () => { const b = PC_START[set.voice] ?? 48; if (!Object.keys(pcDown).length) pcBase = b; };
+// A key of the computer's own keyboard, on its way to the voice. Inside the karaoke player it goes
+// straight to the engine; on the Chimera page of its own it is posted to the server, which passes it
+// on. Key Chimera takes these keys, and so does Chimera singing to itself - where they also count as
+// a hand, which is what makes the song stand aside and let them be played.
+function pcSend(type, note) {
+  if (!kit) {
+    fetch(api + "key", {method: "POST", headers: {"Content-Type": "application/json"},
+                        body: JSON.stringify({type, note, velocity: 100})}).catch(() => {});
+    return;
+  }
+  if (kit.mode !== "key" && kit.mode !== "solo") return;
+  if (kit.mode === "solo") {
+    if (type === "on") kit.hand.add(note); else kit.hand.delete(note);
+  }
+  kit.press(type === "on", note);
+}
 function pcKey(e) {                               // what this key press should do; exported for testing
   if (e.code === "KeyZ") return {octave: -12};
   if (e.code === "KeyX") return {octave: +12};
@@ -445,7 +474,24 @@ addEventListener("keyup", e => pcUp(e.code)); addEventListener("blur", () => Obj
 
 // Inside the karaoke player (kit.js). mode "key": sung on the keyboard, heard. mode "tuned": the written melody presses the keys by itself
 // and nothing is heard here; the player sends the same notes to Logic, where they tune the singer's microphone.
+// mode "solo": the same keys pressed by the written melody, but heard - Chimera sings the song by itself,
+// every syllable at its own beat, with nobody playing. Nothing is sent to the microphone in that mode,
+// because there is no singer to tune: Chimera is the singer.
 let kitClock = null, kitNote = -1, kitKey = null, kitNotes = [];
+// Two numbers decide how the singing joins up, and both are meant to be tried by ear.
+//
+// A note is pressed a little BEFORE its written beat, as a singer puts a word's consonant before the
+// beat so the vowel lands on it; pressing exactly on the beat puts the whole syllable late, which is
+// part of what sounds mechanical. It also buys the one thing that helps two different words on the
+// same note, which is the only join the engine cannot glide: a key that is already down cannot be
+// pressed again, so the voice has to be let go and taken again. But the engine does not let go at
+// once - it waits out whatever is left of the written note, and if another key goes down in that time
+// it does not let go at all. Pressing early puts the new key inside exactly that wait. The engine
+// only waits when more than 30 ms is left, so this has to stay comfortably above .03 to do any good.
+const LEAD_IN_SEC = .05;    // how far before its written beat a note is pressed, in seconds
+const HOLD_OVER = 110;      // how long the key before it stays down after, in milliseconds
+const SETTLE = .16;         // how long the song waits after a hand leaves the keys, in seconds
+let handFree = 0;           // when the keys came free, by the song's own clock; 0 while a hand is on them
 const kitOpen = on => { document.documentElement.classList.toggle("open", on); $("kit-set").textContent = on ? "Close settings" : "Settings"; if (!on) $("stage").focus?.(); };
 const kitShift = (base, low, high) => { let k = Math.ceil((base - low) / 12); if (high + 12 * k > base + 24 && low + 12 * (k - 1) >= base - 6) k -= 1; return 12 * k; };      // as songShift in the Voice lab
 async function kitPrepare(one) {                    // the song is ready to start when this is done
@@ -456,22 +502,63 @@ async function kitPrepare(one) {                    // the song is ready to star
   if (liveMod.status().bad) throw new Error(liveMod.status().text);
 }
 function kitStart(mode, clock) {                     // clock(): seconds in the song's silent recording, by the player
-  kit.release(); kit.mode = mode; kitClock = clock; kitNote = -1; kitKey = null; kitOpen(false);
+  kit.release(); kit.mode = mode; kitClock = clock; kitNote = -1; kitKey = null; handFree = 0; kitOpen(false);
+  pcHome();                                       // and when the Chimera tab starts a song, before a key is touched
   liveMod.follow(clock, () => liveMod.heldKeys()); liveMod.play(true); kit.follow(clock); focus();
 }
-function kitStop() { kit.follow(null); kit.release(); kit.mode = ""; kitClock = null; kitKey = null; $("count").hidden = true; liveMod?.sleep(); }
+function kitStop() { kit.follow(null); kit.release(); kit.mode = ""; kitClock = null; kitKey = null; handFree = 0; $("count").hidden = true; liveMod?.sleep(); }
 function kitTick(m) {
-  m.setLevels(kit.mode === "key" ? set["v-voice"] : 0, null); m.setVoice(set.voice);
+  m.setLevels(kit.mode === "key" || kit.mode === "solo" ? set["v-voice"] : 0, null); m.setVoice(set.voice);
   const s = m.status(), note = !kitClock ? "" : s.bad ? s.text : kit.mode === "key" && kit.midi ? kit.midi : kit.mode === "key" && !kit.keyboards.length ? "No MIDI keyboard found. Plug one in." : "";
   if ($("kit-note").textContent !== note) $("kit-note").textContent = note;
   if (!kitClock) return;
   const t = kitClock(), beat = (t - song.trackStart) / sec(), n = song.bars[0]?.beats || 4;
   $("count").hidden = beat >= 0; if (beat < 0) { const c = String(Math.floor(((beat % n) + n) % n) + 1); if ($("count").textContent !== c) $("count").textContent = c; }
-  if (kit.mode !== "tuned") return;
-  let i = kitNotes.length - 1; while (i >= 0 && kitNotes[i].from > t) i--; if (i >= 0 && t >= kitNotes[i].to - .02) i = -1;
+  if (kit.mode !== "tuned" && kit.mode !== "solo") return;
+  // A hand on the keys takes the song over. Chimera lets go of whatever it was playing to itself and
+  // sings what is actually being pressed instead; when the keys are free it picks the song up again
+  // wherever the song has got to by then, rather than where it left off. -2 is not a note and not a
+  // rest, so the next tick with free hands always presses afresh.
+  if (kit.hand && kit.hand.size) {
+    if (kitKey !== null) { kit.press(false, kitKey); kitKey = null; }
+    kitNote = -2;
+    handFree = 0;
+    return;
+  }
+  // The hand has just come off the keys. The engine does not stop a voice the moment a key is let go:
+  // it waits a little in case another key is coming, and a key that arrives in that time cancels the
+  // stopping altogether. Press the song's next note straight away and that is exactly what happens -
+  // the hand's note is never stopped and rings on with nothing left to stop it. So the song waits for
+  // the engine to finish letting go before it starts playing again.
+  if (kitNote === -2) {
+    if (!handFree) { handFree = t; return; }
+    if (t - handFree < SETTLE) return;
+    handFree = 0;
+  }
+  // Which note is sounding now. It is let go when it is actually over, not 20 ms early: in a song
+  // almost every syllable runs straight into the next one (183 of the 188 joins in In My Place), and
+  // cutting each note short put a silence at every single word. i is -1 only where the song really
+  // does ask for a rest.
+  let i = kitNotes.length - 1; while (i >= 0 && kitNotes[i].from > t + LEAD_IN_SEC) i--; if (i >= 0 && t >= kitNotes[i].to) i = -1;
   if (i === kitNote) return; kitNote = i;
-  if (kitKey !== null) { kit.press(false, kitKey); kitKey = null; }
-  if (i >= 0) kit.press(true, kitKey = kitNotes[i].pitch + kitShift(set.voice === "male" ? 48 : 57, song.low, song.high));
+  const want = i < 0 ? null : kitNotes[i].pitch + kitShift(set.voice === "male" ? 48 : 57, song.low, song.high);
+  const was = kitKey;
+  // Which way round the two presses go decides whether the voice glides or starts again, and the
+  // right answer differs. On a new pitch the next key goes down while the old one is still held, so
+  // the engine has a key under its hand the whole way and slides from one note to the next. On the
+  // same pitch again it has to be let go first, or pressing a key that is already down would change
+  // nothing and two syllables would slur into one held note. A rest is simply a release.
+  if (was !== null && (want === null || want === was)) kit.press(false, was);
+  if (want !== null) kit.press(true, want);
+  // On a new pitch the old key is not let go at once but held a moment longer, which is what a player
+  // does by hand and what the engine is built for: let go while another key is still down and it does
+  // not release the voice at all, it carries the note over to the newest key. Let go with nothing
+  // else held and it releases properly, which is the hard restart that sounds mechanical.
+  if (was !== null && want !== null && want !== was) {
+    const old = was;
+    setTimeout(() => { if (kitKey !== old) kit.press(false, old); }, HOLD_OVER);
+  }
+  kitKey = want;
 }
 async function kitSettings() {
   $("kit-set").onclick = () => kitOpen(!document.documentElement.classList.contains("open"));

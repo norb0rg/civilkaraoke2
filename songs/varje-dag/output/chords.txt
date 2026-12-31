@@ -1,0 +1,25 @@
+# Varje dag: the chords HEARD in the recording by tools/listen.py's chord finder, one
+# bar at a time. There is no chords sheet for this song. The song sits on one chord
+# nearly all the way through, which the finder heard as Bb minor 7 with the seventh
+# coming and going; a bar written - carries the chord before it on.
+| N.C. | - |
+[Intro]
+| - | Bbm7 | - | - | - | - | - | - |
+[Vers 1]
+| - | - | Db | Bbm7 | - | - | - | - |
+| - | - | - | - | - | - | - | - |
+| - | - | - | - | - | - |
+[Refräng]
+| - | - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - |
+[Vers 2]
+| - | - | - | Bbm | - | Bbm7 | - | Bbm |
+| Bbm7 | - | - | Bbm | - | Bbm7 | - | - |
+| - | - | - | Bbm | - | Bbm7 | - | Bbm |
+| - | Bbm7 | - | - | - |
+[Refräng]
+| - | - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - | - |
+| - | - |
+[Outro]
+| - | - | - | - | - | - |

@@ -1,0 +1,7 @@
+artist: Mange Schmidt
+title: Varje dag
+
+# What came in from outside. The pipeline reads these lines to decide what it can make for this song,
+# so a file not named here is a file it will not use. Run  python tools/make-song.py <id>  to write
+# them again after putting a file in or taking one out.
+recording: Mange Schmidt - Varje dag (Outro).mp3

@@ -1,0 +1,138 @@
+# In My Place, read by hand from songs/in-my-place/input/vocals.pdf on 2026-12-30.
+# Format: see README.md
+# Ultimate Guitar vocal sheets are guitar notation: they sound an octave lower than they are
+# written. Every note below is written one octave down from the printed one, so the first sung
+# note, printed as B above the staff (B5), is B4 here. The sheet's own footer says
+# tabs.ultimate-guitar.com, and "Tuning: E A D G B E" stands above the first staff, so this is
+# that kind of sheet. Checked against the recording as well, and it holds: the chorus "Yeah" is a
+# sustained F sharp 5 in the record (at 59.8 s and again at 126.3 s), and it is written on the
+# sheet as F sharp 6; the "yeah" that closes the outro is G sharp 4 in the record, written G
+# sharp 5. So the sheet is an octave high, as its kind always is, and every note below is an
+# octave below what is printed.
+# The key signature is three sharps and the chords page says "Key: A", so key: A is read off the
+# sheet twice over. The sheet prints no naturals anywhere, so every C, F and G below is sharp;
+# the only accidentals printed are the sharps on the G of "for"/"it"/"you"/"yeah", which the key
+# signature would have given anyway.
+# The sheet's tempo mark is a quarter note = 75, and the chords page prints "WHOLE SONG 75 bpm",
+# so 75 is what is written here - the timing comes from the sheet. BUT THE RECORD IS SLOWER. Its
+# drum hits and its chord changes are 0.828 s apart, which is 72.5 beats a minute, and 68 bars at
+# that speed last 225 s, which is what the 227 s recording holds. At 75 the chart lasts 218 s, so
+# it runs about 7.5 s ahead of the record by the end: roughly a bar early at the last chorus, and
+# two bars early at the end of the outro. Change bpm to 72.5 here if the chart is meant to be
+# followed against this recording rather than played live.
+# The sheet's last numbered bar is 68, and the three many-bar rests in it (10 at the start, 4 at
+# the first bridge, 8 at the second) are written out below as bars of rest.
+# Pitches were measured off the engraving with .claude/skills/chimera-song/notes.py and then the
+# key signature and the octave were applied by hand; rhythms, ties and slurs were read by eye.
+#
+# Two places needed a decision, and both are marked again where they happen:
+#  * bar 61: the sheet prints two dotted half notes there and crams "to me," under the second,
+#    so that one note is written here as two of one beat each. Nothing else in the bar moves.
+#  * bars 65-67: this PDF cuts the last line of words off at the foot of page 2, leaving only the
+#    tops of the tall letters. Those tops were measured, and they say the first five syllables are
+#    "change And I lost, oh" - one mark over the first note (the h of "change", not the two an
+#    "And" would leave), two over the second ("And"), one wide serifed capital over the third
+#    ("I"), an l and a t over the fourth ("lost,") and an h over the fifth ("oh"). The chords page
+#    prints the line as "And I was lost, oh yeah, oh yeah", so the sheet has dropped "was"; the
+#    sheet is followed here, because it is the sheet that has the notes.
+title: In My Place
+artist: Coldplay
+key: A
+# beat: rock. The record opens with its drums alone and keeps a plain straight-eight backbeat
+# under the whole song - no swing, no shuffle, and far too insistent for ballad.
+beat: rock
+bpm: 75
+time: 4/4
+bars: 68
+track: Coldplay - In My Place.mp3
+sheet: lyrics chords.pdf
+# track start: where bar 1 falls in the recording. tools/find-start.py could not settle it (its
+# best answer beat the next by 1.01x, which is nothing, and it was listening on a 75 bpm grid that
+# the record does not keep), so it was measured instead, three ways, and all three agree:
+#  * the record's beat is 0.828 s. The riff's first A chord - bar 3, where the chords page's
+#    sixteen intro chords begin, two chords to the bar - arrives at 6.74 s, which puts bar 1 two
+#    bars earlier at 0.12 s.
+#  * the first chorus "Yeah", bar 19, is a sustained F sharp at 59.75 s; 18 bars before it is 0.1 s.
+#  * the second chorus "Yeah", bar 39, is the same note at 126.2 s; 38 bars before it is 0.1 s.
+# So the record opens on bar 1, with its first drum hit on beat 2 at 0.94 s. One beat here is 0.8 s,
+# so move this line by ear if the words run early or late at the very start.
+track start: 0.1
+
+[Intro]
+# bars 1-10: the sheet prints a ten-bar rest. The drums play alone, then the guitar riff comes in.
+_/4 | _/4 | _/4 | _/4 | _/4 |
+_/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Verse 1]
+# bars 11-18
+_/1 In/.25/B4 my/.75/C#5 place,/1/C#5 in/.25/B4 my/.75/C#5 |
+place/1.75/C#5 Were/.25/C#5 lines/.75/E5 that/.3333/D5 I/.3333/D5 could-/.3333/D5 n't/.25/C#5 |
+change/1.5/C#5 I/.25/B4 was/.25/C#5 lost,/1/C#5 oh/1/A4 |
+yeah/4/G#4 |
+_/1 I/.25/B4 was/.75/C#5 lost,/1/C#5 I/.25/B4 was/.75/C#5 |
+lost/1.5/C#5 ~/.25/C#5 Crossed/.25/C#5 lines/.75/E5 I/.3333/D5 shouldn/.3333/D5 't/.3333/D5 have/.25/C#5 |
+crossed/1.5/C#5 I/.25/B4 was/.25/C#5 lost,/1/C#5 oh/1/A4 |
+yeah/4/G#4 |
+
+[Chorus]
+# bars 19-26
+Yeah/3.5/F#5 how/.5/E5 |
+long/.75/E5 must/.75/E5 you/.5/E5 wait/1/E5 for/1/G#4 |
+it?/1.5/F#4 Yeah/2/F#5 how/.5/E5 |
+long/.75/E5 must/.75/E5 you/.5/E5 pay/1/E5 for/1/G#4 |
+it?/1.5/F#4 Yeah/2/F#5 how/.5/E5 |
+long/.75/E5 must/.75/E5 you/.5/E5 wait/1/E5 for/1/G#4 |
+it?/4/F#4 |
+# bar 26: "for" and "it" are printed as X note heads, which mean spoken rather than sung. They are
+# given the pitch of the "Oh" before them so that Chimera has something to sing.
+Oh/2/E4 for/1/E4 it/1/E4 |
+
+[Bridge]
+# bars 27-30: the sheet prints a four-bar rest
+_/4 | _/4 | _/4 | _/4 |
+
+[Verse 2]
+# bars 31-38
+_/1 I/.25/B4 was/.75/C#5 scared,/1/C#5 I/.25/B4 was/.75/C#5 |
+scared/1.75/C#5 _/.25 Tired/.75/E5 and/.3333/D5 un-/.3333/D5 der/.3333/D5 pre-/.25/C#5 |
+pared/1.5/C#5 But/.25/B4 I/.25/C#5 wait/1/C#5 for/1/A4 |
+it/4/G#4 |
+# bars 35-36 are one line because bar 36 opens on a tie: the note in brackets at the end of bar 35
+# is held over the bar line, and the word is split "g - o" in the sheet.
+_/1 If/.25/C#5 you/.5/C#5 go,/1/C#5 if/.5/B4 you/.25/C#5 g-/.25/C#5 ~/.25/D5 | ~/1.5/D5 o/.25/C#5 Leave/.25/C#5 me/.75/E5 down/.3333/D5 here/.3333/D5 on/.3333/D5 my/.25/C#5 |
+own/1.5/C#5 Then/.25/B4 I'll/.25/C#5 wait/1/C#5 for/1/A4 |
+you/4/G#4 |
+
+[Chorus]
+# bars 39-46
+Yeah/3.5/F#5 how/.5/E5 |
+long/.75/E5 must/.75/E5 you/.5/E5 wait/1/E5 for/1/G#4 |
+it?/1.5/F#4 Yeah/2/F#5 how/.5/E5 |
+long/.75/E5 must/.75/E5 you/.5/E5 pay/1/E5 for/1/G#4 |
+it?/1.5/F#4 Yeah/2/F#5 how/.5/E5 |
+long/.75/E5 must/.75/E5 you/.5/E5 wait/1/E5 for/1/G#4 |
+it?/4/F#4 |
+Oh/2/E4 for/1/E4 it/1/E4 |
+
+[Bridge]
+# bars 47-54: the sheet prints an eight-bar rest
+_/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 | _/4 |
+
+[Outro]
+# bars 55-68
+_/.5 Sing/.5/C#5 it,/1/C#5 please,/1.5/C#5 please,/.5/C#5 |
+please/1.5/C#5 Come/.5/C#5 back/.5/B4 and/.5/C#5 sing/.5/D5 to/.5/C#5 |
+# bars 57-58 are one line because bar 58 opens on a slur held over from the last note of bar 57.
+me,/1.5/C#5 to/.25/A4 me,/1.5/C#5 me/.25/A4 ~/.25/C#5 ~/.25/B4 | ~/1.5/B4 Come/.5/C#5 on/.5/B4 and/.5/C#5 sing/.5/D5 it/.5/C#5 |
+# bars 59 and 61: two dotted half notes under a 3, which is two beats each in a bar of four.
+out,/2/C#5 now,/2/C#5 |
+now/1.5/C#5 Come/.5/C#5 on/.5/B4 and/.5/C#5 sing/.5/D5 it/.5/C#5 |
+# bar 61: the second of the two notes carries "to me," under it, so it is split into two beats.
+out,/2/C#5 to/1/C#5 me,/1/C#5 |
+# bars 62-63 are one line because bar 63 opens on a slur held over from the last note of bar 62.
+me/1.5/C#5 Come/.5/C#5 back/.5/B4 and/.5/C#5 sing/.5/D5 it/.5/A4 | ~/1/A4 In/.25/B4 my/.75/C#5 place,/1/C#5 in/.25/B4 my/.75/C#5 |
+place/1.75/C#5 Were/.25/A4 lines/.75/A4 that/.3333/A4 I/.3333/A4 could-/.3333/A4 n't/.25/F#4 |
+change/1/E4 And/.25/B4 I/.75/C#5 lost,/1/C#5 oh/1/A4 |
+yeah,/3/G#4 oh/1/A4 |
+yeah/4/C#4 |
+_/4 |
