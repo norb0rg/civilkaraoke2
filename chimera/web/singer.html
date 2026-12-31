@@ -451,6 +451,7 @@ function pcSend(type, note) {
   }
   if (kit.mode !== "key" && kit.mode !== "solo") return;
   if (kit.mode === "solo") {
+    if (!TAKEOVER) return;            // the song is singing itself; the keys are quiet until this is fixed
     if (type === "on") kit.hand.add(note); else kit.hand.delete(note);
   }
   kit.press(type === "on", note);
@@ -491,6 +492,18 @@ let kitClock = null, kitNote = -1, kitKey = null, kitNotes = [];
 const LEAD_IN_SEC = .05;    // how far before its written beat a note is pressed, in seconds
 const HOLD_OVER = 110;      // how long the key before it stays down after, in milliseconds
 const SETTLE = .16;         // how long the song waits after a hand leaves the keys, in seconds
+// How far behind the song the voice sings, in seconds. The words on the screen, the chords, the drums
+// and the recording all keep their own time; this moves only the singing, and only when the song is
+// playing itself. Set it to 0 and the voice is back on the beat it is written on. The karaoke page
+// sets kit.late from its own settings while the song plays, so it can be tuned by ear; this is only
+// what is used until it says otherwise.
+const SING_LATE = .5;
+// TEMPORARY, 2026-12-31. Playing a key while the song sings itself hands the song over to the hand
+// and picks it up again when the hand leaves. It has a bug: the voice can stick on one word and sing
+// it over and over. Until that is found, the song ignores the keys while it is singing by itself --
+// they still work in Key Chimera, where the song is not playing itself. Put this back to true for
+// the takeover again.
+const TAKEOVER = false;
 let handFree = 0;           // when the keys came free, by the song's own clock; 0 while a hand is on them
 const kitOpen = on => { document.documentElement.classList.toggle("open", on); $("kit-set").textContent = on ? "Close settings" : "Settings"; if (!on) $("stage").focus?.(); };
 const kitShift = (base, low, high) => { let k = Math.ceil((base - low) / 12); if (high + 12 * k > base + 24 && low + 12 * (k - 1) >= base - 6) k -= 1; return 12 * k; };      // as songShift in the Voice lab
@@ -508,7 +521,8 @@ function kitStart(mode, clock) {                     // clock(): seconds in the 
 }
 function kitStop() { kit.follow(null); kit.release(); kit.mode = ""; kitClock = null; kitKey = null; handFree = 0; $("count").hidden = true; liveMod?.sleep(); }
 function kitTick(m) {
-  m.setLevels(kit.mode === "key" || kit.mode === "solo" ? set["v-voice"] : 0, null); m.setVoice(set.voice);
+  const who = kit.voice || set.voice;   // the song's own voice, or the one chosen on the page
+  m.setLevels(kit.mode === "key" || kit.mode === "solo" ? set["v-voice"] : 0, null); m.setVoice(who);
   const s = m.status(), note = !kitClock ? "" : s.bad ? s.text : kit.mode === "key" && kit.midi ? kit.midi : kit.mode === "key" && !kit.keyboards.length ? "No MIDI keyboard found. Plug one in." : "";
   if ($("kit-note").textContent !== note) $("kit-note").textContent = note;
   if (!kitClock) return;
@@ -519,7 +533,7 @@ function kitTick(m) {
   // sings what is actually being pressed instead; when the keys are free it picks the song up again
   // wherever the song has got to by then, rather than where it left off. -2 is not a note and not a
   // rest, so the next tick with free hands always presses afresh.
-  if (kit.hand && kit.hand.size) {
+  if (TAKEOVER && kit.hand && kit.hand.size) {
     if (kitKey !== null) { kit.press(false, kitKey); kitKey = null; }
     kitNote = -2;
     handFree = 0;
@@ -539,9 +553,10 @@ function kitTick(m) {
   // almost every syllable runs straight into the next one (183 of the 188 joins in In My Place), and
   // cutting each note short put a silence at every single word. i is -1 only where the song really
   // does ask for a rest.
-  let i = kitNotes.length - 1; while (i >= 0 && kitNotes[i].from > t + LEAD_IN_SEC) i--; if (i >= 0 && t >= kitNotes[i].to) i = -1;
+  const at = t - (typeof kit.late === "number" ? kit.late : SING_LATE);   // the voice reads the song from a little way behind
+  let i = kitNotes.length - 1; while (i >= 0 && kitNotes[i].from > at + LEAD_IN_SEC) i--; if (i >= 0 && at >= kitNotes[i].to) i = -1;
   if (i === kitNote) return; kitNote = i;
-  const want = i < 0 ? null : kitNotes[i].pitch + kitShift(set.voice === "male" ? 48 : 57, song.low, song.high);
+  const want = i < 0 ? null : kitNotes[i].pitch + kitShift(who === "male" ? 48 : 57, song.low, song.high);
   const was = kitKey;
   // Which way round the two presses go decides whether the voice glides or starts again, and the
   // right answer differs. On a new pitch the next key goes down while the old one is still held, so

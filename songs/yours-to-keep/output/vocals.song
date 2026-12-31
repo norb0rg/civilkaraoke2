@@ -49,6 +49,10 @@
 title: Yours to Keep
 artist: Teddybears STHLM feat. Neneh Cherry
 key: F
+# voice: sung by Neneh Cherry, and the sheet is a publisher's lead sheet at sounding pitch, so the
+# melody really does sit between F4 and D5. Told nothing, Chimera fits a song to a man's register and
+# drops this one an octave to F3-D4. Naming the voice here keeps it where it was actually sung.
+voice: female
 # beat: a straight-eighths backbeat under a steady mid-tempo rock track -- no shuffle, no four on the
 # floor -- so rock. It is written in rather than left out because this one is played live as often as
 # it is played along to the record.

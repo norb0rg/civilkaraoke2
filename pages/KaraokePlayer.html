@@ -277,6 +277,7 @@ dialog [hidden]{display:none}
   <label>Send melody early by (ms) <input type="number" id="sLead" step="5" min="0" max="200"></label>
   <label>Play preview sound in the browser <input type="checkbox" id="sSound"></label>
   <label>Show lyrics later by (ms) <input type="number" id="sOff" step="10" min="-500" max="500"></label>
+  <label>Chimera sings later by (ms) <input type="number" id="sSing" step="10" min="0" max="2000"></label>
   <label>Background behind the songs <select id="sCam"><option value="">None</option><option value="projector">What the projector is showing</option><option value="black">A black screen</option></select></label>
   <p class="note">One stream, taken as it comes. Camera and Source look right on their own; Person effects is a layer, twice as wide as its picture, and shows the person beside a white silhouette.</p>
   <label>The Pi's address <input type="text" id="sPi" spellcheck="false" autocomplete="off"></label>
@@ -404,6 +405,7 @@ function parseSong(src){
       case"melody":s.mel=v.split(",").filter(x=>x.trim()).map(x=>x.split("-").map(Number));break;   // start-end-note, in beats and MIDI notes
       case"melody-from":s.from=v.toLowerCase();break;   // "sheet" if it was read off notation, "listening" if a machine heard it
       case"track":s.track=v;break;              // the song's folder, so its recording can be fetched
+      case"voice":s.voice=v.toLowerCase();break; // who sings it, so Chimera picks the right octave
       case"start":s.start=parseFloat(v)||0;break;  // the second of that recording where bar 1 falls
     }
     return false;
@@ -558,6 +560,7 @@ function fromSong(raw,fallback){
   }
   let src=songText({title:head.title||fallback||"Untitled",who:head.artist||"",key,bpm:+head.bpm||100,B,syl,mel,chords,end,own:true});
   if(BEATS[head.beat]) src=src.replace(/^(\{time:.*\})$/m,`$1\n{beat: ${head.beat}}`);
+  if(head.voice) src=src.replace(/^(\{time:.*\})$/m,`$1\n{voice: ${head.voice}}`);
   // The song's own recording. The song file names the file; the chart names the song's folder,
   // because that is what the server is asked for. Without this line the chart made here has no
   // recording at all, so the backing track could never play - which is exactly what it did.
@@ -721,7 +724,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{re
 // is throwing, composited the way it composites it. Settings turns it off or back on, and sets how
 // far it is dimmed, but no longer picks a stream - picking one was what made this the camera alone.
 const CAM_WAS="192.168.0.10";                     // the address this page used to come set to
-const cfg=Object.assign({port:"",drums:true,chords:true,melody:true,lead:30,sound:false,off:0,url:"",cam:"projector",pi:"192.168.1.18",dark:45,track:false},store.get("karaoke.cfg",{}),{solo:false});
+const cfg=Object.assign({port:"",drums:true,chords:true,melody:true,lead:30,sound:false,off:0,url:"",cam:"projector",pi:"192.168.1.18",dark:45,track:false,sing:500},store.get("karaoke.cfg",{}),{solo:false});
 // The recording underneath was briefly on by default, so a browser that saw those days has it saved
 // as on. Turn it off once, so the setting above is the one that actually applies; after that the box
 // is in charge and this never touches it again.
@@ -1042,7 +1045,7 @@ let served=false,stage=null,opening=0,library={};
 let stageComes=null;
 function openStage(){
   return stageComes??=new Promise((ok,no)=>{
-    window.chimeraReady=kit=>{stage=kit;under();showLook();ok(kit)};   // the look it was left at, once its page is there
+    window.chimeraReady=kit=>{stage=kit;kit.late=cfg.sing/1000;under();showLook();ok(kit)};   // the look it was left at, once its page is there
     const f=document.createElement("iframe");f.id="chimera";f.title="Chimera";f.src="/karaoke/singer?kit";f.allow="midi; autoplay; microphone; speaker-selection; screen-wake-lock";
     $("chimeraBox").append(f);setTimeout(()=>no("Chimera didn't open. Reload the page and try again."),25000);
   });
@@ -1091,6 +1094,7 @@ async function go(m=mode){
     show("chimera");await kit.prepare(forChimera(song));if(opening!==mine) return;
     start(false,m);if(!run) return;
     const r=run;kit.start(m,()=>LEAD_IN/1000+song.count*song.beats*r.spb/1000+(performance.now()-r.zero)/1000);
+    kit.voice=song.voice||"";                 // a song sung by a woman says so; otherwise Chimera chooses
     showLook();                               // and pressed on the page itself, now it is there
     if(cfg.track&&trackCanPlay()) trackSync(true);   // the recording only if the box asks for it
   }catch(e){if(opening!==mine) return;stop();show("ready");$("why").textContent=typeof e==="string"?e:"Chimera couldn't start: "+e.message}
@@ -1333,8 +1337,8 @@ function addSongs(list){
 $("bGet").onclick=async()=>{
   try{const r=await fetch(cfg.url,{cache:"no-store"});if(!r.ok)throw 0;const b=splitBook(await r.text());b.length?chooseSongs(b):say("There are no songs there yet.")}
   catch{say("Couldn't get the songs. Check the internet connection and the address in Settings.")}};
-$("bSet").onclick=()=>{midiStatus();$("sDrums").checked=cfg.drums;$("sChords").checked=cfg.chords;$("sSound").checked=cfg.sound;$("sMel").checked=cfg.melody;$("sLead").value=cfg.lead;$("sOff").value=cfg.off;$("sUrl").value=cfg.url;$("sCam").value=cfg.cam;$("sPi").value=cfg.pi;$("sDark").value=cfg.dark;$("set").showModal()};
-$("set").onchange=()=>{cfg.port=$("sPort").value;cfg.drums=$("sDrums").checked;cfg.chords=$("sChords").checked;cfg.sound=$("sSound").checked;cfg.melody=$("sMel").checked;cfg.lead=Math.max(0,Math.min(200,+$("sLead").value||0));cfg.off=+$("sOff").value||0;cfg.url=$("sUrl").value.trim();cfg.cam=$("sCam").value;cfg.pi=$("sPi").value.trim().replace(/^\w+:\/\//,"").replace(/[:\/].*$/,"");cfg.dark=Math.max(0,Math.min(90,+$("sDark").value||0));camera();$("bGet").hidden=!cfg.url;store.set("karaoke.cfg",cfg);midiStatus()};
+$("bSet").onclick=()=>{midiStatus();$("sDrums").checked=cfg.drums;$("sChords").checked=cfg.chords;$("sSound").checked=cfg.sound;$("sMel").checked=cfg.melody;$("sLead").value=cfg.lead;$("sOff").value=cfg.off;$("sSing").value=cfg.sing;$("sUrl").value=cfg.url;$("sCam").value=cfg.cam;$("sPi").value=cfg.pi;$("sDark").value=cfg.dark;$("set").showModal()};
+$("set").onchange=()=>{cfg.port=$("sPort").value;cfg.drums=$("sDrums").checked;cfg.chords=$("sChords").checked;cfg.sound=$("sSound").checked;cfg.melody=$("sMel").checked;cfg.lead=Math.max(0,Math.min(200,+$("sLead").value||0));cfg.off=+$("sOff").value||0;cfg.sing=Math.max(0,Math.min(2000,+$("sSing").value||0));if(stage) stage.late=cfg.sing/1000;cfg.url=$("sUrl").value.trim();cfg.cam=$("sCam").value;cfg.pi=$("sPi").value.trim().replace(/^\w+:\/\//,"").replace(/[:\/].*$/,"");cfg.dark=Math.max(0,Math.min(90,+$("sDark").value||0));camera();$("bGet").hidden=!cfg.url;store.set("karaoke.cfg",cfg);midiStatus()};
 $("bDone").onclick=()=>$("set").close();$("set").onclose=()=>$("search").focus();
 // Switching it on part-way through drops the needle where the chart already is, rather than
 // starting the recording from its beginning; switching it off stops it where it stands.

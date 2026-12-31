@@ -6,7 +6,7 @@ import { hfont, label, labelWidth, seg } from "./render/vector.js";
 * fast scat run leaves a short trail instead of a pile-up.
 */
 /** how long a word takes to fly off (s) */
-var FADE = .45;
+var FADE = .28;
 /**
 * The trail at `clock` given the word sounding now: a new key starts a new entry and sends the
 * last one off; the same key coming back while its entry is still flying off brings it back
@@ -62,7 +62,7 @@ function mouthWords(now, color, facing = 1) {
 				color,
 				weight: "m",
 				ls: .05,
-				alpha: left === null ? 1 : .75 * (1 - u) ** 1.5,
+				alpha: left === null ? 1 : .75 * (1 - u) ** 2.6,
 				moving: left !== null
 			};
 			if (left === null) newestUnder = under;

@@ -77,6 +77,7 @@ def load(path):
     here = song_id(path)
     return {"id": here, "title": head["title"], "artist": head["artist"], "bpm": float(head["bpm"]),
             "key": head.get("key", ""), "beat": head.get("beat", ""), "beats": beat,
+            "voice": head.get("voice", ""),
             "trackStart": float(head.get("track start", 0)), "low": min(pitches), "high": max(pitches), "bars": bars,
             "sheet": media(head["sheet"], here) if "sheet" in head else None, "sections": sections, "lines": lines,
             "tracks": {k: media(head[key], here) for k, key in (("music", "track"), ("vocals", "track vocals")) if key in head}}
