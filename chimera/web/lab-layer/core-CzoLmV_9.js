@@ -2479,6 +2479,16 @@ function vr() {
 }
 var yr = () => Z.getState().heldNotes, br = null;
 function xr() {
+let SONG = I.getState();
+if (SONG.id && !SONG.loading) {
+let sh = aloneShift(), lo = SONG.low + sh, hi = SONG.high + sh, mid = (lo + hi) >> 1, best = null;
+for (let b = hi - 30; b <= lo + 6; b++) {
+if (Sr(b)) continue;
+let miss = Math.max(0, b - lo) + Math.max(0, hi - (b + 24)), slack = Math.abs(b + 12 - mid);
+if (!best || miss < best[0] || miss === best[0] && slack < best[1]) best = [miss, slack, b];
+}
+if (best) return best[2];
+}
 	let e = pr(), t = br ?? Ln[Ke(Z.getState().body)];
 	if (!e.length) return t;
 	let n = Math.min(...e), r = Math.max(...e);
@@ -2515,7 +2525,7 @@ function Cr(e, t) {
 	i.globalAlpha = 1;
 	let g = I.getState();
 	if (g.id && !g.loading) {
-		let e = In(s, g.low, g.high), n = $n() + t, r = u / Rn;
+		let e = aloneShift(), n = $n() + t, r = u / Rn;
 		i.font = `600 ${Math.round(Math.max(13, o * .055))}px system-ui, sans-serif`, i.textBaseline = "bottom";
 		let a = L.notes;
 		for (let t = 0; t < a.length; t++) {
