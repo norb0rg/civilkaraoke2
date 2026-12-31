@@ -15,6 +15,12 @@ __pycache__/
 .venv/
 .DS_Store
 
-# The visuals that play behind the menu. Same reason as the recordings: far too big for Git.
+# Video, for the same reason as the recordings: far too big for Git.
 *.webm
 *.mp4
+
+# Except the menu's own visual. It plays behind the song list, so the page is not whole without it,
+# and it is kept small enough to live here - re-encoded to about a quarter of what came off the
+# camera. Keep it that way: every version of a video is stored whole and for good, so a big one
+# swapped a few times costs more than it looks.
+!pages/visuals/*.webm
