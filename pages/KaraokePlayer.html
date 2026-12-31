@@ -1107,6 +1107,9 @@ window.leaveChimera=()=>{stop();facts();modes();show("ready")};
 // Which songs had their melody read off a sheet, by song id, as the server reports it. Only a
 // melody from the sheets is the song as written, and those are the ones the list marks.
 const fromSheet={};
+// Whether the list puts a dot beside a song whose melody was read off a sheet. Off: with nearly every
+// song transcribed it marked most of the list, which says nothing. Set it to true to have it back.
+const SHEET_DOT=false;
 // The songs in songs/ come into the songbook by themselves, once each, so that one you delete here stays
 // deleted. Most come from their song file. A song that has only a chart, songs/<id>/output/songbook.txt,
 // comes from the library of all the charts instead.
@@ -1313,7 +1316,7 @@ function list(){
     // The chart says where the melody came from, but a chart saved in this browser before that line
     // existed does not - so the server's own answer is believed first, and the line is the fallback
     // for a songbook opened from a file with no server behind it.
-    if(s.mel.length&&(fromSheet[songId(s.src)]??(s.from==="sheet"))){
+    if(SHEET_DOT&&s.mel.length&&(fromSheet[songId(s.src)]??(s.from==="sheet"))){
       const d=sp("chim","");d.title="Transcribed from the sheets: Chimera sings this one from the written notes.";n.append(d)}
     b.append(n,t,sp("meta",`${keyName(s.key)}, ${s.bpm} BPM, ${s.beats}/4`));
     b.setAttribute("aria-current",i===sel);b.onclick=()=>pick(s);li.append(b);return li;
