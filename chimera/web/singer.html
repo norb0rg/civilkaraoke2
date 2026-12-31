@@ -492,12 +492,6 @@ let kitClock = null, kitNote = -1, kitKey = null, kitNotes = [];
 const LEAD_IN_SEC = .05;    // how far before its written beat a note is pressed, in seconds
 const HOLD_OVER = 110;      // how long the key before it stays down after, in milliseconds
 const SETTLE = .16;         // how long the song waits after a hand leaves the keys, in seconds
-// How far behind the song the voice sings, in seconds. The words on the screen, the chords, the drums
-// and the recording all keep their own time; this moves only the singing, and only when the song is
-// playing itself. Set it to 0 and the voice is back on the beat it is written on. The karaoke page
-// sets kit.late from its own settings while the song plays, so it can be tuned by ear; this is only
-// what is used until it says otherwise.
-const SING_LATE = .5;
 // TEMPORARY, 2026-12-31. Playing a key while the song sings itself hands the song over to the hand
 // and picks it up again when the hand leaves. It has a bug: the voice can stick on one word and sing
 // it over and over. Until that is found, the song ignores the keys while it is singing by itself --
@@ -553,8 +547,7 @@ function kitTick(m) {
   // almost every syllable runs straight into the next one (183 of the 188 joins in In My Place), and
   // cutting each note short put a silence at every single word. i is -1 only where the song really
   // does ask for a rest.
-  const at = t - (typeof kit.late === "number" ? kit.late : SING_LATE);   // the voice reads the song from a little way behind
-  let i = kitNotes.length - 1; while (i >= 0 && kitNotes[i].from > at + LEAD_IN_SEC) i--; if (i >= 0 && at >= kitNotes[i].to) i = -1;
+  let i = kitNotes.length - 1; while (i >= 0 && kitNotes[i].from > t + LEAD_IN_SEC) i--; if (i >= 0 && t >= kitNotes[i].to) i = -1;
   if (i === kitNote) return; kitNote = i;
   const want = i < 0 ? null : kitNotes[i].pitch + kitShift(who === "male" ? 48 : 57, song.low, song.high);
   const was = kitKey;
