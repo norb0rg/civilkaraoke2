@@ -122,24 +122,23 @@ body.projector #head{display:none}
 #head b{color:var(--white)}
 #rBoxes{display:flex;flex-direction:column;align-items:flex-start;gap:.35em}
 #rBoxes label[hidden]{display:none}
-#words{align-self:center;overflow:hidden;min-height:0;max-height:100%}
+#words{align-self:center;width:100%;overflow:hidden;min-height:0;max-height:100%}
 .lyr{font-weight:700;letter-spacing:-.01em;line-height:1.05}
-/* Four rows of words: the two being sung now, full size, and the two coming after them, smaller and
-   dimmer. The pair only rolls when BOTH of the big lines have been sung, so the eye has somewhere
+/* Four rows of words, all the same size: the two being sung now, and the two coming after them,
+   dimmer. The pair only rolls when BOTH of the top lines have been sung, so the eye has somewhere
    steady to sit instead of everything moving on every line.
-   The roll itself is a slide, not a switch: the two below rise into the place of the two above and
-   grow to full size as they come, so you can see where the words went and what is arriving. The
-   sliding is done on the whole block at once, which keeps the four rows locked to each other. */
+   The roll itself is a slide, not a switch: the two below rise into the place of the two above, so
+   you can see where the words went and what is arriving. The sliding is done on the whole block at
+   once, which keeps the four rows locked to each other. A line too long for the screen stacks onto
+   a second row rather than running off the edge. */
 #words{transform:translateY(0);will-change:transform}
 #words.roll{transition:transform .42s cubic-bezier(.22,.61,.36,1)}
 #words.roll :is(#cur,#cur2){opacity:0;transition:opacity .42s ease}
 /* and the two arriving grow into the big size over the same moment */
-#words.roll :is(#next,#next2){font-size:var(--fs,6vw);opacity:1;
-  transition:font-size .42s cubic-bezier(.22,.61,.36,1),opacity .42s ease}
-#cur,#cur2{font-size:var(--fs,6vw)}
+#words.roll :is(#next,#next2){opacity:1;transition:opacity .42s ease}
+#cur,#cur2,#next,#next2{font-size:var(--fs,6vw)}
 #cur2{margin-top:.6vh}
-#next,#next2{font-size:calc(var(--fs2,6vw)*.72);opacity:.62;
-  transition:font-size .42s cubic-bezier(.22,.61,.36,1),opacity .42s ease}
+#next,#next2{opacity:.62;transition:opacity .42s ease}
 #next{margin-top:2.4vh}
 .word{display:inline-block;white-space:nowrap;margin-right:.24em}
 .syl{display:inline-grid;grid-template-rows:auto auto;vertical-align:bottom}
@@ -1164,16 +1163,18 @@ function lyricLine(el,line){
   }
 }
 function fit(){
-  const box=$("words"),cur=$("cur"),cur2=$("cur2");let fs=Math.min(innerWidth*.085,innerHeight*.2);
-  const set=()=>{for(const el of [cur,cur2]) el.style.setProperty("--fs",fs+"px");
-                 for(const id of ["next","next2"]) $(id).style.setProperty("--fs2",fs+"px")};
-  const tooWide=()=>cur.scrollWidth>box.clientWidth||cur2.scrollWidth>box.clientWidth;
-  const tooTall=()=>cur.offsetHeight>fs*2.6||cur2.offsetHeight>fs*2.6||box.scrollHeight>box.clientHeight+2
+  const box=$("words"),rows=["cur","cur2","next","next2"].map($);
+  let fs=Math.min(innerWidth*.085,innerHeight*.2);
+  const set=()=>{for(const el of rows) el.style.setProperty("--fs",fs+"px")};
+  // A line longer than the screen stacks onto a second row of its own, which is better than shrinking
+  // the whole song to suit one long line. So width is no longer what decides the size: height is, and
+  // a row is allowed the two rows a stacked line needs.
+  const tooTall=()=>rows.some(el=>el.offsetHeight>fs*2.4)||box.scrollHeight>box.clientHeight+2
                    ||$("next2").getBoundingClientRect().bottom>$("lane").getBoundingClientRect().top;
-  // Four rows in the room two used to have, so it starts below the ceiling and shrinks until it
-  // fits. The chord lane was made shorter to pay for this, so the words can be read from the floor.
+  // Four rows in the room two used to have, so it starts below the ceiling and shrinks until it fits.
+  // The chord lane was made shorter to pay for this, so the words can be read from the floor.
   fs*=.86;
-  for(set();fs>18&&(tooWide()||tooTall());){fs*=.93;set()}
+  for(set();fs>18&&tooTall();){fs*=.93;set()}
 }
 function drawLane(row){
   const lane=$("lane"),B=song.beats;lane.replaceChildren();run.cells=[];
